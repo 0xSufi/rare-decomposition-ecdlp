@@ -1,0 +1,40 @@
+{
+  "status": "conditional_all_roots_gate_not_an_attack",
+  "curve": "NIST P-256 / secp256r1",
+  "source_gate": "data/p256_subgroup_gate.json",
+  "assumptions": [
+    "Each full-root S_8 solve returns every distinct target decomposition.",
+    "Each returned decomposition yields one independent useful relation row on average.",
+    "Relation collection needs B unique rows; sparse linear algebra costs B^2.",
+    "The fitted t7 is used only as a baseline cost for a one-witness solve; its source actually labels it ops per relation."
+  ],
+  "model": {
+    "factor_base_log2": 38.0746303970425,
+    "expected_distinct_decompositions_per_target_log2": 5.223204761246137,
+    "expected_distinct_decompositions_per_target": 37.354360574434665,
+    "expected_distinct_relation_rows_per_column_log2": 2.223204761246137,
+    "linear_algebra_log2": 76.149260794085,
+    "one_witness_fitted_t7_log2": 48.82283693721072,
+    "one_witness_total_work_log2": 86.89830585874897,
+    "all_roots_work_if_solver_cost_equals_one_witness_log2": 81.70525884905541,
+    "max_all_roots_solver_log2_for_total_below_85": 52.145446071915885,
+    "max_overhead_over_one_witness_factor": 10.004721722678088,
+    "max_overhead_bits": 3.322609134705168
+  },
+  "output_size": {
+    "ordered_rational_x_tuples_log2": 17.522412779633417,
+    "ordered_rational_x_tuples": 188265.9772951508,
+    "bytes_for_unordered_relation_supports_per_target": 8367.376768673364,
+    "bytes_for_all_ordered_tuples_per_target": 42171578.91411378,
+    "interpretation": "S_8 is symmetric in the seven leaf coordinates. A direct ordered solver may emit about 7! copies per unordered support; a symmetric quotient or streaming deduplication avoids charging those as separate relation rows."
+  },
+  "output_scaling_sensitivity": {
+    "symmetric_root_count_alpha_threshold": 0.6361246182338962,
+    "ordered_root_count_alpha_threshold": 0.18962052637905494,
+    "definition": "If full-root runtime is t_one * roots^alpha, the all-roots gate crosses 85 only below the listed alpha, using the fitted one-witness t7 as t_one.",
+    "toy_all_roots_slope_reference": 1.2577774271350124,
+    "toy_slope_is_not_a_p256_extrapolation": true
+  },
+  "rank_caveat": "Roots returned for one target share the same target column and may be dependent. The per-target row yield must be measured or rank-tested; raw decomposition multiplicity is not sufficient.",
+  "claim_limit": "The all-roots crossing is conditional on a full-root P-256 restricted-input S_8 solve under the computed cap and adequate row rank. Neither has been demonstrated."
+}

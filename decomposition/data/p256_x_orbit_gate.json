@@ -1,0 +1,626 @@
+{
+  "status": "conditional_cost_model_only_no_attack",
+  "curve": "NIST P-256 / secp256r1",
+  "group_order": 115792089210356248762697446949407573529996955224135760342422259061068512044369,
+  "orbit_model": {
+    "columns": "one column per x-coordinate orbit {P,-P}",
+    "signed_point_choices_per_x_tuple": "2^m",
+    "shared_base_distinct_support_count": "2^m * binom(B,m), hence lambda ~= 2^m*B^m/(m!*n)",
+    "independent_tagged_tuple_count": "2^m * product(B_i), with no permutation divisor",
+    "coverage_probability": "1-exp(-lambda), Poisson heuristic"
+  },
+  "rows": [
+    {
+      "summands": 6,
+      "shared_base": {
+        "factor_base_mode": "shared_base",
+        "summands": 6,
+        "oracle_log2_assumption": 42.6,
+        "poisson_optimized": {
+          "log2_mean_decompositions": 0.2031929191180884,
+          "mode_description": "one common x-orbit base; unordered supports deduplicate m! permutations",
+          "mean_signed_decompositions_per_target": 1.1512434268522052,
+          "decomposition_success_probability_poisson": 0.68375670060612,
+          "columns_log2": 43.2825076691853,
+          "per_block_x_orbit_size_log2": 43.2825076691853,
+          "signed_point_support_per_block_log2": 44.2825076691853,
+          "relation_collection_log2": 86.43095269812892,
+          "linear_algebra_log2": 86.5650153383706,
+          "total_work_log2": 87.49954068201077,
+          "oracle_log2_cap_for_total_below_85": null,
+          "margin_below_85_bits": -2.4995406820107746
+        },
+        "lambda_10": {
+          "mode_description": "one common x-orbit base; unordered supports deduplicate m! permutations",
+          "mean_signed_decompositions_per_target": 9.999999999999998,
+          "decomposition_success_probability_poisson": 0.9999546000702375,
+          "columns_log2": 43.80229686514685,
+          "per_block_x_orbit_size_log2": 43.80229686514685,
+          "signed_point_support_per_block_log2": 44.80229686514685,
+          "relation_collection_log2": 86.40236236488722,
+          "linear_algebra_log2": 87.6045937302937,
+          "total_work_log2": 88.12524485783607,
+          "oracle_log2_cap_for_total_below_85": null,
+          "margin_below_85_bits": -3.1252448578360656
+        },
+        "oracle_cost_assumptions": [
+          "One oracle call costs 2^t even when the target has no decomposition.",
+          "The fitted t_m is uniform in the factor-base size and representation.",
+          "Sparse linear algebra on N columns costs N^2 field operations."
+        ]
+      },
+      "independent_tagged_bases": {
+        "factor_base_mode": "independent_tagged_bases",
+        "summands": 6,
+        "oracle_log2_assumption": 42.6,
+        "poisson_optimized": {
+          "log2_mean_decompositions": -0.459124682588937,
+          "mode_description": "m independent x-orbit bases; one tagged block per summand, no m! loss",
+          "mean_signed_decompositions_per_target": 0.7274274723562286,
+          "decomposition_success_probability_poisson": 0.5168496897303478,
+          "columns_log2": 44.17510838690035,
+          "per_block_x_orbit_size_log2": 41.590145886179194,
+          "signed_point_support_per_block_log2": 42.590145886179194,
+          "relation_collection_log2": 87.7272917049419,
+          "linear_algebra_log2": 88.3502167738007,
+          "total_work_log2": 89.072116999432,
+          "oracle_log2_cap_for_total_below_85": null,
+          "margin_below_85_bits": -4.072116999431998
+        },
+        "lambda_10": {
+          "mode_description": "m independent x-orbit bases; one tagged block per summand, no m! loss",
+          "mean_signed_decompositions_per_target": 9.999999999999998,
+          "decomposition_success_probability_poisson": 0.9999546000702375,
+          "columns_log2": 44.805283849813065,
+          "per_block_x_orbit_size_log2": 42.22032134909191,
+          "signed_point_support_per_block_log2": 43.22032134909191,
+          "relation_collection_log2": 87.40534934955343,
+          "linear_algebra_log2": 89.61056769962613,
+          "total_work_log2": 89.89372123115315,
+          "oracle_log2_cap_for_total_below_85": null,
+          "margin_below_85_bits": -4.893721231153151
+        },
+        "oracle_cost_assumptions": [
+          "One oracle call costs 2^t even when the target has no decomposition.",
+          "The fitted t_m is uniform in the factor-base size and representation.",
+          "Sparse linear algebra on N columns costs N^2 field operations."
+        ]
+      }
+    },
+    {
+      "summands": 7,
+      "shared_base": {
+        "factor_base_mode": "shared_base",
+        "summands": 7,
+        "oracle_log2_assumption": 48.82283693721072,
+        "poisson_optimized": {
+          "log2_mean_decompositions": 1.6467114385006472,
+          "mode_description": "one common x-orbit base; unordered supports deduplicate m! permutations",
+          "mean_signed_decompositions_per_target": 3.131190835407025,
+          "decomposition_success_probability_poisson": 0.9563342324625727,
+          "columns_log2": 37.56370277950743,
+          "per_block_x_orbit_size_log2": 37.56370277950743,
+          "signed_point_support_per_block_log2": 38.56370277950743,
+          "relation_collection_log2": 86.45095289293465,
+          "linear_algebra_log2": 75.12740555901486,
+          "total_work_log2": 86.45151570373103,
+          "oracle_log2_cap_for_total_below_85": 47.370344262352575,
+          "margin_below_85_bits": -1.4515157037310331
+        },
+        "lambda_10": {
+          "mode_description": "one common x-orbit base; unordered supports deduplicate m! permutations",
+          "mean_signed_decompositions_per_target": 9.999999999999998,
+          "decomposition_success_probability_poisson": 0.9999546000702375,
+          "columns_log2": 37.803019444705534,
+          "per_block_x_orbit_size_log2": 37.803019444705534,
+          "signed_point_support_per_block_log2": 38.803019444705534,
+          "relation_collection_log2": 86.62592188165662,
+          "linear_algebra_log2": 75.60603888941107,
+          "total_work_log2": 86.6266165134432,
+          "oracle_log2_cap_for_total_below_85": 47.19476903718778,
+          "margin_below_85_bits": -1.6266165134431958
+        },
+        "oracle_cost_assumptions": [
+          "One oracle call costs 2^t even when the target has no decomposition.",
+          "The fitted t_m is uniform in the factor-base size and representation.",
+          "Sparse linear algebra on N columns costs N^2 field operations."
+        ]
+      },
+      "independent_tagged_bases": {
+        "factor_base_mode": "independent_tagged_bases",
+        "summands": 7,
+        "oracle_log2_assumption": 48.82283693721072,
+        "poisson_optimized": {
+          "log2_mean_decompositions": 1.6461817152374443,
+          "mode_description": "m independent x-orbit bases; one tagged block per summand, no m! loss",
+          "mean_signed_decompositions_per_target": 3.1300413477424587,
+          "decomposition_success_probability_poisson": 0.9562840103421005,
+          "columns_log2": 38.61395230990068,
+          "per_block_x_orbit_size_log2": 35.80659738784308,
+          "signed_point_support_per_block_log2": 36.80659738784308,
+          "relation_collection_log2": 87.50127818879174,
+          "linear_algebra_log2": 77.22790461980136,
+          "total_work_log2": 87.50244340238952,
+          "oracle_log2_cap_for_total_below_85": 46.314943654863164,
+          "margin_below_85_bits": -2.502443402389517
+        },
+        "lambda_10": {
+          "mode_description": "m independent x-orbit bases; one tagged block per summand, no m! loss",
+          "mean_signed_decompositions_per_target": 9.999999999999998,
+          "decomposition_success_probability_poisson": 0.9999546000702375,
+          "columns_log2": 38.85334464985067,
+          "per_block_x_orbit_size_log2": 36.045989727793064,
+          "signed_point_support_per_block_log2": 37.045989727793064,
+          "relation_collection_log2": 87.67624708680177,
+          "linear_algebra_log2": 77.70668929970134,
+          "total_work_log2": 87.6776852961638,
+          "oracle_log2_cap_for_total_below_85": 46.13736291879375,
+          "margin_below_85_bits": -2.6776852961638014
+        },
+        "oracle_cost_assumptions": [
+          "One oracle call costs 2^t even when the target has no decomposition.",
+          "The fitted t_m is uniform in the factor-base size and representation.",
+          "Sparse linear algebra on N columns costs N^2 field operations."
+        ]
+      }
+    },
+    {
+      "summands": 8,
+      "shared_base": {
+        "factor_base_mode": "shared_base",
+        "summands": 8,
+        "oracle_log2_assumption": 56.74628937997329,
+        "poisson_optimized": {
+          "log2_mean_decompositions": 1.728955522984014,
+          "mode_description": "one common x-orbit base; unordered supports deduplicate m! permutations",
+          "mean_signed_decompositions_per_target": 3.3148774216287142,
+          "decomposition_success_probability_poisson": 0.9636614973811842,
+          "columns_log2": 33.12852044262942,
+          "per_block_x_orbit_size_log2": 33.12852044262942,
+          "signed_point_support_per_block_log2": 34.12852044262942,
+          "relation_collection_log2": 89.92821145341156,
+          "linear_algebra_log2": 66.25704088525885,
+          "total_work_log2": 89.92821156141613,
+          "oracle_log2_cap_for_total_below_85": 51.8180746381807,
+          "margin_below_85_bits": -4.928211561416134
+        },
+        "lambda_10": {
+          "mode_description": "one common x-orbit base; unordered supports deduplicate m! permutations",
+          "mean_signed_decompositions_per_target": 9.999999999999998,
+          "decomposition_success_probability_poisson": 0.9999546000702375,
+          "columns_log2": 33.327642014117345,
+          "per_block_x_orbit_size_log2": 33.327642014117345,
+          "signed_point_support_per_block_log2": 34.327642014117345,
+          "relation_collection_log2": 90.07399689383101,
+          "linear_algebra_log2": 66.65528402823469,
+          "total_work_log2": 90.0739970224898,
+          "oracle_log2_cap_for_total_below_85": 51.67228815237663,
+          "margin_below_85_bits": -5.073997022489806
+        },
+        "oracle_cost_assumptions": [
+          "One oracle call costs 2^t even when the target has no decomposition.",
+          "The fitted t_m is uniform in the factor-base size and representation.",
+          "Sparse linear algebra on N columns costs N^2 field operations."
+        ]
+      },
+      "independent_tagged_bases": {
+        "factor_base_mode": "independent_tagged_bases",
+        "summands": 8,
+        "oracle_log2_assumption": 56.74628937997329,
+        "poisson_optimized": {
+          "log2_mean_decompositions": 1.7289551097570404,
+          "mode_description": "m independent x-orbit bases; one tagged block per summand, no m! loss",
+          "mean_signed_decompositions_per_target": 3.314876472158085,
+          "decomposition_success_probability_poisson": 0.9636614628788268,
+          "columns_log2": 34.21611938867764,
+          "per_block_x_orbit_size_log2": 31.21611938867764,
+          "signed_point_support_per_block_log2": 32.21611938867764,
+          "relation_collection_log2": 91.01581045111318,
+          "linear_algebra_log2": 68.43223877735528,
+          "total_work_log2": 91.01581068064453,
+          "oracle_log2_cap_for_total_below_85": 50.73046407690304,
+          "margin_below_85_bits": -6.015810680644535
+        },
+        "lambda_10": {
+          "mode_description": "m independent x-orbit bases; one tagged block per summand, no m! loss",
+          "mean_signed_decompositions_per_target": 9.999999999999998,
+          "decomposition_success_probability_poisson": 0.9999546000702375,
+          "columns_log2": 34.415241011818935,
+          "per_block_x_orbit_size_log2": 31.415241011818935,
+          "signed_point_support_per_block_log2": 32.415241011818935,
+          "relation_collection_log2": 91.1615958915326,
+          "linear_algebra_log2": 68.83048202363787,
+          "total_work_log2": 91.16159616495834,
+          "oracle_log2_cap_for_total_below_85": 50.584673914982666,
+          "margin_below_85_bits": -6.16159616495834
+        },
+        "oracle_cost_assumptions": [
+          "One oracle call costs 2^t even when the target has no decomposition.",
+          "The fitted t_m is uniform in the factor-base size and representation.",
+          "Sparse linear algebra on N columns costs N^2 field operations."
+        ]
+      }
+    }
+  ],
+  "m7_full_coordinate_degree_box_proxy": {
+    "oracle_log2_assumption": 52.203945481834296,
+    "shared_base_optimized_total_log2": 89.83211544361839,
+    "shared_base_lambda_10_total_log2": 90.00709711219018
+  },
+  "m7_all_roots_per_target_counterfactual": {
+    "public_fitted_t7": {
+      "status": "counterfactual_all_roots_per_target_oracle",
+      "summands": 7,
+      "oracle_log2_assumption": 48.82283693721072,
+      "poisson_optimized": {
+        "mean_distinct_roots_per_target": 2786.8568634324474,
+        "columns_log2": 38.96337588691108,
+        "target_solves_log2_to_collect_B_rows": 27.518952696584883,
+        "relation_collection_log2": 76.3417896337956,
+        "linear_algebra_log2": 77.92675177382216,
+        "total_work_log2": 78.34178936327466
+      },
+      "lambda_10": {
+        "mean_distinct_roots_per_target": 10,
+        "columns_log2": 37.803019444705534,
+        "target_solves_log2_to_collect_B_rows": 34.48109134981817,
+        "relation_collection_log2": 83.30392828702888,
+        "linear_algebra_log2": 75.60603888941107,
+        "total_work_log2": 83.31085991419934,
+        "maximum_target_solver_overhead_factor_for_sub85": 3.23535875337749
+      },
+      "at_single_witness_optimal_coverage": {
+        "mean_distinct_roots_per_target": 3.131190835407025,
+        "columns_log2": 37.56370277950743,
+        "relation_collection_log2": 84.7398282782175,
+        "linear_algebra_log2": 75.12740555901486,
+        "total_work_log2": 84.7416701937239,
+        "maximum_target_solver_overhead_factor_for_sub85": 1.1963437132672279,
+        "maximum_target_solver_overhead_log2": 0.25863193985901667
+      },
+      "critical_unverified_assumption": "A witness-producing target solver returns all distinct roots of the S_8/factor-base system for cost 2^t, rather than charging 2^t for each returned relation. It must also produce enough informative rows across target tags."
+    },
+    "full_degree_box_t7": {
+      "status": "counterfactual_all_roots_per_target_oracle",
+      "summands": 7,
+      "oracle_log2_assumption": 52.203945481834296,
+      "poisson_optimized": {
+        "mean_distinct_roots_per_target": 21662.213336112745,
+        "columns_log2": 39.38601443648692,
+        "target_solves_log2_to_collect_B_rows": 24.983121399129864,
+        "relation_collection_log2": 77.18706688096415,
+        "linear_algebra_log2": 78.77202887297383,
+        "total_work_log2": 79.18706649943056
+      },
+      "lambda_10": {
+        "mean_distinct_roots_per_target": 10,
+        "columns_log2": 37.803019444705534,
+        "target_solves_log2_to_collect_B_rows": 34.48109134981817,
+        "relation_collection_log2": 86.68503683165247,
+        "linear_algebra_log2": 75.60603888941107,
+        "total_work_log2": 86.68570358234676,
+        "maximum_target_solver_overhead_factor_for_sub85": 0.3105327104228652
+      },
+      "at_single_witness_optimal_coverage": {
+        "mean_distinct_roots_per_target": 3.1321628470009655,
+        "columns_log2": 37.563766748720305,
+        "relation_collection_log2": 88.12055300756384,
+        "linear_algebra_log2": 75.12753349744061,
+        "total_work_log2": 88.12072996112116,
+        "maximum_target_solver_overhead_factor_for_sub85": 0.11485671210646749,
+        "maximum_target_solver_overhead_log2": -3.122092926114394
+      },
+      "critical_unverified_assumption": "A witness-producing target solver returns all distinct roots of the S_8/factor-base system for cost 2^t, rather than charging 2^t for each returned relation. It must also produce enough informative rows across target tags."
+    },
+    "interpretation": "This counterfactual can cross 85 only if one target solve enumerates all roots at approximately the single-witness oracle cost. The public source labels t_m as a per-relation fit and does not establish this amortization."
+  },
+  "m7_grouped_tagged_bases": {
+    "status": "conditional_partition_sweep",
+    "model": "Each integer-partition block gets its own tagged x-orbit base; summands within a block share a base, so support permutations divide by the product of block factorials. The matrix has one B-column block per partition part.",
+    "assumptions": [
+      "The fitted t7 applies unchanged to every tagged-block encoding.",
+      "Different tagged bases have equal size B and negligible overlap.",
+      "Each target success yields one informative row on average.",
+      "Sparse linear algebra costs N^2 field operations on N columns."
+    ],
+    "best_partition": {
+      "groups": [
+        7
+      ],
+      "mean_signed_decompositions_per_target": 3.131190835407025,
+      "decomposition_success_probability_poisson": 0.9563342324625727,
+      "columns_log2": 37.56370277950743,
+      "per_block_x_orbit_size_log2": 37.56370277950743,
+      "relation_collection_log2": 86.45095289293465,
+      "linear_algebra_log2": 75.12740555901486,
+      "total_work_log2": 86.45151570373103,
+      "summands": 7,
+      "oracle_log2_assumption": 48.82283693721072,
+      "log2_mean_decompositions_at_optimum": 1.6467114385006472,
+      "margin_below_85_bits": -1.4515157037310331
+    },
+    "all_partitions_sorted": [
+      {
+        "groups": [
+          7
+        ],
+        "mean_signed_decompositions_per_target": 3.131190835407025,
+        "decomposition_success_probability_poisson": 0.9563342324625727,
+        "columns_log2": 37.56370277950743,
+        "per_block_x_orbit_size_log2": 37.56370277950743,
+        "relation_collection_log2": 86.45095289293465,
+        "linear_algebra_log2": 75.12740555901486,
+        "total_work_log2": 86.45151570373103,
+        "summands": 7,
+        "oracle_log2_assumption": 48.82283693721072,
+        "log2_mean_decompositions_at_optimum": 1.6467114385006472,
+        "margin_below_85_bits": -1.4515157037310331
+      },
+      {
+        "groups": [
+          4,
+          3
+        ],
+        "mean_signed_decompositions_per_target": 3.1309729541060127,
+        "decomposition_success_probability_poisson": 0.9563247174718003,
+        "columns_log2": 37.83093372105482,
+        "per_block_x_orbit_size_log2": 36.83093372105482,
+        "relation_collection_log2": 86.71819818856225,
+        "linear_algebra_log2": 75.66186744210964,
+        "total_work_log2": 86.71887549529619,
+        "summands": 7,
+        "oracle_log2_assumption": 48.82283693721072,
+        "log2_mean_decompositions_at_optimum": 1.6466110462773949,
+        "margin_below_85_bits": -1.7188754952961887
+      },
+      {
+        "groups": [
+          5,
+          2
+        ],
+        "mean_signed_decompositions_per_target": 3.130874549119491,
+        "decomposition_success_probability_poisson": 0.956320419394739,
+        "columns_log2": 37.93620804251721,
+        "per_block_x_orbit_size_log2": 36.93620804251721,
+        "relation_collection_log2": 86.82347899404445,
+        "linear_algebra_log2": 75.87241608503442,
+        "total_work_log2": 86.82420755594222,
+        "summands": 7,
+        "oracle_log2_assumption": 48.82283693721072,
+        "log2_mean_decompositions_at_optimum": 1.6465657023478304,
+        "margin_below_85_bits": -1.8242075559422233
+      },
+      {
+        "groups": [
+          3,
+          2,
+          2
+        ],
+        "mean_signed_decompositions_per_target": 3.1307645011145455,
+        "decomposition_success_probability_poisson": 0.9563156122795348,
+        "columns_log2": 38.04660214245562,
+        "per_block_x_orbit_size_log2": 36.461639641734465,
+        "relation_collection_log2": 86.9338803459651,
+        "linear_algebra_log2": 76.09320428491124,
+        "total_work_log2": 86.93466682561349,
+        "summands": 7,
+        "oracle_log2_assumption": 48.82283693721072,
+        "log2_mean_decompositions_at_optimum": 1.646514991756007,
+        "margin_below_85_bits": -1.9346668256134905
+      },
+      {
+        "groups": [
+          3,
+          3,
+          1
+        ],
+        "mean_signed_decompositions_per_target": 3.130674770031099,
+        "decomposition_success_probability_poisson": 0.9563116922562235,
+        "columns_log2": 38.13016230687482,
+        "per_block_x_orbit_size_log2": 36.54519980615367,
+        "relation_collection_log2": 87.01744642413256,
+        "linear_algebra_log2": 76.26032461374965,
+        "total_work_log2": 87.01827978435632,
+        "summands": 7,
+        "oracle_log2_assumption": 48.82283693721072,
+        "log2_mean_decompositions_at_optimum": 1.646473641969319,
+        "margin_below_85_bits": -2.0182797843563236
+      },
+      {
+        "groups": [
+          6,
+          1
+        ],
+        "mean_signed_decompositions_per_target": 3.1306390880272237,
+        "decomposition_success_probability_poisson": 0.9563101333420448,
+        "columns_log2": 38.162615756384135,
+        "per_block_x_orbit_size_log2": 37.162615756384135,
+        "relation_collection_log2": 87.04990222542698,
+        "linear_algebra_log2": 76.32523151276827,
+        "total_work_log2": 87.05075453755587,
+        "summands": 7,
+        "oracle_log2_assumption": 48.82283693721072,
+        "log2_mean_decompositions_at_optimum": 1.646457198695205,
+        "margin_below_85_bits": -2.050754537555875
+      },
+      {
+        "groups": [
+          4,
+          2,
+          1
+        ],
+        "mean_signed_decompositions_per_target": 3.1306080207260547,
+        "decomposition_success_probability_poisson": 0.956308775994715,
+        "columns_log2": 38.18944898389814,
+        "per_block_x_orbit_size_log2": 36.604486483176984,
+        "relation_collection_log2": 87.07673750064451,
+        "linear_algebra_log2": 76.37889796779628,
+        "total_work_log2": 87.0776058075422,
+        "summands": 7,
+        "oracle_log2_assumption": 48.82283693721072,
+        "log2_mean_decompositions_at_optimum": 1.646442881853671,
+        "margin_below_85_bits": -2.0776058075421986
+      },
+      {
+        "groups": [
+          2,
+          2,
+          2,
+          1
+        ],
+        "mean_signed_decompositions_per_target": 3.1305549557835235,
+        "decomposition_success_probability_poisson": 0.9563064574609081,
+        "columns_log2": 38.23520263244368,
+        "per_block_x_orbit_size_log2": 36.23520263244368,
+        "relation_collection_log2": 87.12249464695287,
+        "linear_algebra_log2": 76.47040526488736,
+        "total_work_log2": 87.12339092180005,
+        "summands": 7,
+        "oracle_log2_assumption": 48.82283693721072,
+        "log2_mean_decompositions_at_optimum": 1.6464184274416955,
+        "margin_below_85_bits": -2.123390921800052
+      },
+      {
+        "groups": [
+          3,
+          2,
+          1,
+          1
+        ],
+        "mean_signed_decompositions_per_target": 3.1304532907107387,
+        "decomposition_success_probability_poisson": 0.9563020151279144,
+        "columns_log2": 38.31876201077231,
+        "per_block_x_orbit_size_log2": 36.31876201077231,
+        "relation_collection_log2": 87.20606072705229,
+        "linear_algebra_log2": 76.63752402154462,
+        "total_work_log2": 87.2070104239708,
+        "summands": 7,
+        "oracle_log2_assumption": 48.82283693721072,
+        "log2_mean_decompositions_at_optimum": 1.6463715750209427,
+        "margin_below_85_bits": -2.2070104239708
+      },
+      {
+        "groups": [
+          5,
+          1,
+          1
+        ],
+        "mean_signed_decompositions_per_target": 3.130377197635458,
+        "decomposition_success_probability_poisson": 0.9562986898873496,
+        "columns_log2": 38.37828065811406,
+        "per_block_x_orbit_size_log2": 36.7933181573929,
+        "relation_collection_log2": 87.26558439092264,
+        "linear_algebra_log2": 76.75656131622812,
+        "total_work_log2": 87.26657407002112,
+        "summands": 7,
+        "oracle_log2_assumption": 48.82283693721072,
+        "log2_mean_decompositions_at_optimum": 1.6463365064776996,
+        "margin_below_85_bits": -2.2665740700211217
+      },
+      {
+        "groups": [
+          2,
+          2,
+          1,
+          1,
+          1
+        ],
+        "mean_signed_decompositions_per_target": 3.1303293414642237,
+        "decomposition_success_probability_poisson": 0.9562965984599262,
+        "columns_log2": 38.414258730677155,
+        "per_block_x_orbit_size_log2": 36.09233063578979,
+        "relation_collection_log2": 87.30156561866654,
+        "linear_algebra_log2": 76.82851746135431,
+        "total_work_log2": 87.30258027779574,
+        "summands": 7,
+        "oracle_log2_assumption": 48.82283693721072,
+        "log2_mean_decompositions_at_optimum": 1.6463144508644918,
+        "margin_below_85_bits": -2.302580277795741
+      },
+      {
+        "groups": [
+          4,
+          1,
+          1,
+          1
+        ],
+        "mean_signed_decompositions_per_target": 3.1302647993080623,
+        "decomposition_success_probability_poisson": 0.9562937776571299,
+        "columns_log2": 38.461606743569135,
+        "per_block_x_orbit_size_log2": 36.461606743569135,
+        "relation_collection_log2": 87.34891788710456,
+        "linear_algebra_log2": 76.92321348713827,
+        "total_work_log2": 87.34996638355521,
+        "summands": 7,
+        "oracle_log2_assumption": 48.82283693721072,
+        "log2_mean_decompositions_at_optimum": 1.646284704598712,
+        "margin_below_85_bits": -2.3499663835552127
+      },
+      {
+        "groups": [
+          3,
+          1,
+          1,
+          1,
+          1
+        ],
+        "mean_signed_decompositions_per_target": 3.1302140785938066,
+        "decomposition_success_probability_poisson": 0.9562915607900951,
+        "columns_log2": 38.49781721322027,
+        "per_block_x_orbit_size_log2": 36.17588911833291,
+        "relation_collection_log2": 87.3851317011953,
+        "linear_algebra_log2": 76.99563442644055,
+        "total_work_log2": 87.38620683467403,
+        "summands": 7,
+        "oracle_log2_assumption": 48.82283693721072,
+        "log2_mean_decompositions_at_optimum": 1.6462613279451506,
+        "margin_below_85_bits": -2.3862068346740273
+      },
+      {
+        "groups": [
+          2,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "mean_signed_decompositions_per_target": 3.1301604250643744,
+        "decomposition_success_probability_poisson": 0.9562892156151527,
+        "columns_log2": 38.53442487198389,
+        "per_block_x_orbit_size_log2": 35.94946237126273,
+        "relation_collection_log2": 87.42174289797656,
+        "linear_algebra_log2": 77.06884974396777,
+        "total_work_log2": 87.42284564823103,
+        "summands": 7,
+        "oracle_log2_assumption": 48.82283693721072,
+        "log2_mean_decompositions_at_optimum": 1.6462365991750763,
+        "margin_below_85_bits": -2.422845648231032
+      },
+      {
+        "groups": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "mean_signed_decompositions_per_target": 3.1300413477424587,
+        "decomposition_success_probability_poisson": 0.9562840103421005,
+        "columns_log2": 38.61395230990068,
+        "per_block_x_orbit_size_log2": 35.80659738784308,
+        "relation_collection_log2": 87.50127818879174,
+        "linear_algebra_log2": 77.22790461980136,
+        "total_work_log2": 87.50244340238952,
+        "summands": 7,
+        "oracle_log2_assumption": 48.82283693721072,
+        "log2_mean_decompositions_at_optimum": 1.6461817152374443,
+        "margin_below_85_bits": -2.502443402389517
+      }
+    ],
+    "interpretation": "The shared-base partition [7] is best at the public fitted t7; no intermediate tagged-base partition crosses 85 bits."
+  },
+  "claim_limit": "The single-witness models do not cross below 85 bits. The all-roots counterfactual is not supported by the public per-relation fit (the public code explicitly calls t6 ops per relation), and its informative-row condition is unmeasured. All t_m values are fitted, not measured; Poisson coverage is heuristic."
+}

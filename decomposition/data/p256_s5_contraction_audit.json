@@ -1,0 +1,42 @@
+{
+  "status": "coset_parameterized_s5_generic_bound_does_not_certify_p256",
+  "scope": "direct S5 factor with four 53-bit affine syndrome-coset indices",
+  "raw_256_bit_encoding": {
+    "edge_count": 2048,
+    "maximum_degree": 1024,
+    "degree_condition_holds": false,
+    "minimum_edges_after_trivial_padding": 2212,
+    "formal_asymptotic_leaf_threshold_after_padding_H": 738
+  },
+  "coset_parameterized_encoding": {
+    "index_bits_per_leaf": 53,
+    "edge_count": 424,
+    "maximum_degree": 212,
+    "degree_limit_ceil_s_0_9": 232,
+    "degree_condition_holds": true,
+    "lambda_ceil_log2_edges": 9,
+    "formal_asymptotic_leaf_threshold_H": 142,
+    "leaf_divisor_floor_sqrt_lambda": 3,
+    "ring_precision_bits_P0": 213,
+    "P0_less_than_edge_count": true,
+    "prefix_self_reduction_contractions": 213
+  },
+  "finite_recursion_audit": {
+    "finite_theorem_requires_u_d_at_least": 2,
+    "active_root_call_edge_cap_M": 142,
+    "minimum_a0_if_u0_at_least_2": 4,
+    "r": 17,
+    "minimum_D_arr": 6975757441,
+    "condition_2_requires_M_at_least_2_D_arr_squared_Delta": 22578793030309426975184,
+    "finite_recursion_conditions_possible_at_this_size": false,
+    "fallback_edge_assignments_if_using_direct_sum": 43322963970637732180912721627235682866194329302747133987038743447103457934462900359999600095377180907771737671271930809827721216,
+    "fallback_work_exponent_minus_oracle_budget_bits": 399.00000000083975,
+    "interpretation": "the stated finite recursion cannot be instantiated here; direct summation is only a generic fallback, not a lower bound on other solvers"
+  },
+  "work_gate": {
+    "log2_max_oracle_D_for_pollard_rho_comparison": 24.999999999160238,
+    "log2_max_single_contraction_if_all_prefix_queries_cost_the_same": 17.2652903789344,
+    "interpretation": "work allowance from the index-calculus balance; no contraction cost below this allowance has been established"
+  },
+  "claim_limit": "Coset parameterization reduces the S5 network to 424 edges and meets the degree condition, but the resulting generic finite theorem still does not certify a query cost below the P-256 gate."
+}

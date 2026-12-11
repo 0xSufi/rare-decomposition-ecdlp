@@ -1,0 +1,62 @@
+{
+  "required_extension_degree": 541,
+  "extension_degree": 541,
+  "raw_polynomial_degree": 1020,
+  "raw_coefficient_slots": 1021,
+  "quadratic_fiber_degree": 479,
+  "modulus_coefficient_slots": 542,
+  "base_coordinate_slots": 514,
+  "setup_complete": true,
+  "setup_seconds": 0.004277063999779784,
+  "setup_group_additions": 14,
+  "setup_field_operations": {
+    "modular_powers": 3,
+    "field_inversions": 1,
+    "field_translations": 1,
+    "gcd_calls": 1
+  },
+  "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+  "budget_kind": "cooperative; native polynomial operations are not interrupted",
+  "status": "recovered",
+  "reason": "",
+  "certificate": {
+    "columns": [],
+    "U": 199,
+    "V": 1,
+    "scalar": 342,
+    "terms": [
+      {
+        "weight": 1,
+        "u": 199,
+        "v": 1,
+        "row": []
+      }
+    ]
+  },
+  "frobenius_steps": 342,
+  "query_field_operations": {
+    "modular_powers": 684,
+    "field_inversions": 1,
+    "field_translations": 1,
+    "gcd_calls": 0
+  },
+  "query_seconds": 0.6166743149997274,
+  "query_group_additions": 69,
+  "seconds": 0.6209694930003025,
+  "max_field_degree": 4096,
+  "cost_scope": "Includes fresh validation, explicit degree-r field construction, Frobenius orbit scan, and full point-certificate verification. This representation alone has linear coefficient storage.",
+  "curve": {
+    "p": 509,
+    "a": 3,
+    "b": 3,
+    "order": 541,
+    "generator": [
+      2,
+      148
+    ]
+  },
+  "target": [
+    381,
+    458
+  ]
+}

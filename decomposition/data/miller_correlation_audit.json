@@ -1,0 +1,3188 @@
+{
+  "audit_complete": true,
+  "status": "cheap_correlation_with_nonadditive_coefficient",
+  "censuses": [
+    {
+      "curve": {
+        "p": 5,
+        "a": 2,
+        "b": 1,
+        "order": 7,
+        "generator": [
+          0,
+          1
+        ]
+      },
+      "rows": [
+        {
+          "reference_scalar": 1,
+          "target": [
+            0,
+            1
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 0,
+            "centered_correlation": 4,
+            "miller_steps": 4,
+            "line_kinds": {
+              "tangent": 2,
+              "secant": 1,
+              "vertical": 1
+            },
+            "group_additions": 14,
+            "operation_counts": {
+              "validation_group_additions": 10,
+              "miller_group_additions": 4
+            },
+            "seconds": 4.379300025902921e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 0,
+            "pole_order": 7,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 7
+          },
+          "explicit_field_trace": 4,
+          "explicit_kernel_trace": 0
+        },
+        {
+          "reference_scalar": 2,
+          "target": [
+            1,
+            3
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 3,
+            "centered_correlation": 0,
+            "miller_steps": 4,
+            "line_kinds": {
+              "tangent": 2,
+              "secant": 1,
+              "vertical": 1
+            },
+            "group_additions": 14,
+            "operation_counts": {
+              "validation_group_additions": 10,
+              "miller_group_additions": 4
+            },
+            "seconds": 2.8082999961043242e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 3,
+            "pole_order": 7,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 8
+          },
+          "explicit_field_trace": 0,
+          "explicit_kernel_trace": 3
+        },
+        {
+          "reference_scalar": 3,
+          "target": [
+            3,
+            3
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 4,
+            "centered_correlation": 1,
+            "miller_steps": 4,
+            "line_kinds": {
+              "tangent": 2,
+              "secant": 1,
+              "vertical": 1
+            },
+            "group_additions": 14,
+            "operation_counts": {
+              "validation_group_additions": 10,
+              "miller_group_additions": 4
+            },
+            "seconds": 2.518700011933106e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 4,
+            "pole_order": 7,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 8
+          },
+          "explicit_field_trace": 1,
+          "explicit_kernel_trace": 4
+        },
+        {
+          "reference_scalar": 4,
+          "target": [
+            3,
+            2
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 1,
+            "centered_correlation": 1,
+            "miller_steps": 4,
+            "line_kinds": {
+              "tangent": 2,
+              "secant": 1,
+              "vertical": 1
+            },
+            "group_additions": 14,
+            "operation_counts": {
+              "validation_group_additions": 10,
+              "miller_group_additions": 4
+            },
+            "seconds": 2.335399994990439e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 1,
+            "pole_order": 7,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 8
+          },
+          "explicit_field_trace": 1,
+          "explicit_kernel_trace": 1
+        },
+        {
+          "reference_scalar": 5,
+          "target": [
+            1,
+            2
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 2,
+            "centered_correlation": 0,
+            "miller_steps": 4,
+            "line_kinds": {
+              "tangent": 2,
+              "secant": 1,
+              "vertical": 1
+            },
+            "group_additions": 14,
+            "operation_counts": {
+              "validation_group_additions": 10,
+              "miller_group_additions": 4
+            },
+            "seconds": 2.281300021422794e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 2,
+            "pole_order": 7,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 8
+          },
+          "explicit_field_trace": 0,
+          "explicit_kernel_trace": 2
+        },
+        {
+          "reference_scalar": 6,
+          "target": [
+            0,
+            4
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 0,
+            "centered_correlation": 4,
+            "miller_steps": 4,
+            "line_kinds": {
+              "tangent": 2,
+              "secant": 1,
+              "vertical": 1
+            },
+            "group_additions": 14,
+            "operation_counts": {
+              "validation_group_additions": 10,
+              "miller_group_additions": 4
+            },
+            "seconds": 2.273299969601794e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 0,
+            "pole_order": 7,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 7
+          },
+          "explicit_field_trace": 4,
+          "explicit_kernel_trace": 0
+        }
+      ],
+      "cocycle_pairs": 49,
+      "nonzero_additivity_defects": 24,
+      "distinct_finite_coefficients": 5,
+      "anomalous_control_scalars": [],
+      "diagnostic_scope": "Explicit fields, linear chains, and full pair enumeration are correctness diagnostics only; excluded from public evaluator cost."
+    },
+    {
+      "curve": {
+        "p": 13,
+        "a": 0,
+        "b": 2,
+        "order": 19,
+        "generator": [
+          1,
+          4
+        ]
+      },
+      "rows": [
+        {
+          "reference_scalar": 1,
+          "target": [
+            1,
+            4
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 0,
+            "centered_correlation": 12,
+            "miller_steps": 6,
+            "line_kinds": {
+              "tangent": 4,
+              "secant": 1,
+              "vertical": 1
+            },
+            "group_additions": 20,
+            "operation_counts": {
+              "validation_group_additions": 14,
+              "miller_group_additions": 6
+            },
+            "seconds": 3.240099977119826e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 0,
+            "pole_order": 19,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 25
+          },
+          "explicit_field_trace": 12,
+          "explicit_kernel_trace": 0
+        },
+        {
+          "reference_scalar": 2,
+          "target": [
+            2,
+            7
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 1,
+            "centered_correlation": 8,
+            "miller_steps": 6,
+            "line_kinds": {
+              "tangent": 4,
+              "secant": 1,
+              "vertical": 1
+            },
+            "group_additions": 20,
+            "operation_counts": {
+              "validation_group_additions": 14,
+              "miller_group_additions": 6
+            },
+            "seconds": 3.402400034246966e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 1,
+            "pole_order": 19,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 26
+          },
+          "explicit_field_trace": 8,
+          "explicit_kernel_trace": 1
+        },
+        {
+          "reference_scalar": 3,
+          "target": [
+            6,
+            7
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 9,
+            "centered_correlation": 7,
+            "miller_steps": 6,
+            "line_kinds": {
+              "tangent": 4,
+              "secant": 1,
+              "vertical": 1
+            },
+            "group_additions": 20,
+            "operation_counts": {
+              "validation_group_additions": 14,
+              "miller_group_additions": 6
+            },
+            "seconds": 3.2480999834660906e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 9,
+            "pole_order": 19,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 26
+          },
+          "explicit_field_trace": 7,
+          "explicit_kernel_trace": 9
+        },
+        {
+          "reference_scalar": 4,
+          "target": [
+            10,
+            1
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 8,
+            "centered_correlation": 1,
+            "miller_steps": 6,
+            "line_kinds": {
+              "tangent": 4,
+              "secant": 1,
+              "vertical": 1
+            },
+            "group_additions": 20,
+            "operation_counts": {
+              "validation_group_additions": 14,
+              "miller_group_additions": 6
+            },
+            "seconds": 3.182000000379048e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 8,
+            "pole_order": 19,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 26
+          },
+          "explicit_field_trace": 1,
+          "explicit_kernel_trace": 8
+        },
+        {
+          "reference_scalar": 5,
+          "target": [
+            5,
+            6
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 10,
+            "centered_correlation": 11,
+            "miller_steps": 6,
+            "line_kinds": {
+              "tangent": 4,
+              "secant": 1,
+              "vertical": 1
+            },
+            "group_additions": 20,
+            "operation_counts": {
+              "validation_group_additions": 14,
+              "miller_group_additions": 6
+            },
+            "seconds": 3.084899981331546e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 10,
+            "pole_order": 19,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 26
+          },
+          "explicit_field_trace": 11,
+          "explicit_kernel_trace": 10
+        },
+        {
+          "reference_scalar": 6,
+          "target": [
+            4,
+            1
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 7,
+            "centered_correlation": 9,
+            "miller_steps": 6,
+            "line_kinds": {
+              "tangent": 4,
+              "secant": 1,
+              "vertical": 1
+            },
+            "group_additions": 20,
+            "operation_counts": {
+              "validation_group_additions": 14,
+              "miller_group_additions": 6
+            },
+            "seconds": 3.064800011998159e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 7,
+            "pole_order": 19,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 26
+          },
+          "explicit_field_trace": 9,
+          "explicit_kernel_trace": 7
+        },
+        {
+          "reference_scalar": 7,
+          "target": [
+            9,
+            4
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 0,
+            "centered_correlation": 10,
+            "miller_steps": 6,
+            "line_kinds": {
+              "tangent": 4,
+              "secant": 1,
+              "vertical": 1
+            },
+            "group_additions": 20,
+            "operation_counts": {
+              "validation_group_additions": 14,
+              "miller_group_additions": 6
+            },
+            "seconds": 3.089800020461553e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 0,
+            "pole_order": 19,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 25
+          },
+          "explicit_field_trace": 10,
+          "explicit_kernel_trace": 0
+        },
+        {
+          "reference_scalar": 8,
+          "target": [
+            3,
+            9
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 0,
+            "centered_correlation": 4,
+            "miller_steps": 6,
+            "line_kinds": {
+              "tangent": 4,
+              "secant": 1,
+              "vertical": 1
+            },
+            "group_additions": 20,
+            "operation_counts": {
+              "validation_group_additions": 14,
+              "miller_group_additions": 6
+            },
+            "seconds": 3.537600014169584e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 0,
+            "pole_order": 19,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 25
+          },
+          "explicit_field_trace": 4,
+          "explicit_kernel_trace": 0
+        },
+        {
+          "reference_scalar": 9,
+          "target": [
+            12,
+            1
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 11,
+            "centered_correlation": 3,
+            "miller_steps": 6,
+            "line_kinds": {
+              "tangent": 4,
+              "secant": 1,
+              "vertical": 1
+            },
+            "group_additions": 20,
+            "operation_counts": {
+              "validation_group_additions": 14,
+              "miller_group_additions": 6
+            },
+            "seconds": 3.455499972915277e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 11,
+            "pole_order": 19,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 26
+          },
+          "explicit_field_trace": 3,
+          "explicit_kernel_trace": 11
+        },
+        {
+          "reference_scalar": 10,
+          "target": [
+            12,
+            12
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 2,
+            "centered_correlation": 3,
+            "miller_steps": 6,
+            "line_kinds": {
+              "tangent": 4,
+              "secant": 1,
+              "vertical": 1
+            },
+            "group_additions": 20,
+            "operation_counts": {
+              "validation_group_additions": 14,
+              "miller_group_additions": 6
+            },
+            "seconds": 3.151900000375463e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 2,
+            "pole_order": 19,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 26
+          },
+          "explicit_field_trace": 3,
+          "explicit_kernel_trace": 2
+        },
+        {
+          "reference_scalar": 11,
+          "target": [
+            3,
+            4
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 0,
+            "centered_correlation": 4,
+            "miller_steps": 6,
+            "line_kinds": {
+              "tangent": 4,
+              "secant": 1,
+              "vertical": 1
+            },
+            "group_additions": 20,
+            "operation_counts": {
+              "validation_group_additions": 14,
+              "miller_group_additions": 6
+            },
+            "seconds": 5.232899957263726e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 0,
+            "pole_order": 19,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 25
+          },
+          "explicit_field_trace": 4,
+          "explicit_kernel_trace": 0
+        },
+        {
+          "reference_scalar": 12,
+          "target": [
+            9,
+            9
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 0,
+            "centered_correlation": 10,
+            "miller_steps": 6,
+            "line_kinds": {
+              "tangent": 4,
+              "secant": 1,
+              "vertical": 1
+            },
+            "group_additions": 20,
+            "operation_counts": {
+              "validation_group_additions": 14,
+              "miller_group_additions": 6
+            },
+            "seconds": 3.2730999919294845e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 0,
+            "pole_order": 19,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 25
+          },
+          "explicit_field_trace": 10,
+          "explicit_kernel_trace": 0
+        },
+        {
+          "reference_scalar": 13,
+          "target": [
+            4,
+            12
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 6,
+            "centered_correlation": 9,
+            "miller_steps": 6,
+            "line_kinds": {
+              "tangent": 4,
+              "secant": 1,
+              "vertical": 1
+            },
+            "group_additions": 20,
+            "operation_counts": {
+              "validation_group_additions": 14,
+              "miller_group_additions": 6
+            },
+            "seconds": 3.619799963416881e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 6,
+            "pole_order": 19,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 26
+          },
+          "explicit_field_trace": 9,
+          "explicit_kernel_trace": 6
+        },
+        {
+          "reference_scalar": 14,
+          "target": [
+            5,
+            7
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 3,
+            "centered_correlation": 11,
+            "miller_steps": 6,
+            "line_kinds": {
+              "tangent": 4,
+              "secant": 1,
+              "vertical": 1
+            },
+            "group_additions": 20,
+            "operation_counts": {
+              "validation_group_additions": 14,
+              "miller_group_additions": 6
+            },
+            "seconds": 3.151900000375463e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 3,
+            "pole_order": 19,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 26
+          },
+          "explicit_field_trace": 11,
+          "explicit_kernel_trace": 3
+        },
+        {
+          "reference_scalar": 15,
+          "target": [
+            10,
+            12
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 5,
+            "centered_correlation": 1,
+            "miller_steps": 6,
+            "line_kinds": {
+              "tangent": 4,
+              "secant": 1,
+              "vertical": 1
+            },
+            "group_additions": 20,
+            "operation_counts": {
+              "validation_group_additions": 14,
+              "miller_group_additions": 6
+            },
+            "seconds": 3.096900036325678e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 5,
+            "pole_order": 19,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 26
+          },
+          "explicit_field_trace": 1,
+          "explicit_kernel_trace": 5
+        },
+        {
+          "reference_scalar": 16,
+          "target": [
+            6,
+            6
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 4,
+            "centered_correlation": 7,
+            "miller_steps": 6,
+            "line_kinds": {
+              "tangent": 4,
+              "secant": 1,
+              "vertical": 1
+            },
+            "group_additions": 20,
+            "operation_counts": {
+              "validation_group_additions": 14,
+              "miller_group_additions": 6
+            },
+            "seconds": 3.449499990892946e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 4,
+            "pole_order": 19,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 26
+          },
+          "explicit_field_trace": 7,
+          "explicit_kernel_trace": 4
+        },
+        {
+          "reference_scalar": 17,
+          "target": [
+            2,
+            6
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 12,
+            "centered_correlation": 8,
+            "miller_steps": 6,
+            "line_kinds": {
+              "tangent": 4,
+              "secant": 1,
+              "vertical": 1
+            },
+            "group_additions": 20,
+            "operation_counts": {
+              "validation_group_additions": 14,
+              "miller_group_additions": 6
+            },
+            "seconds": 3.299200034234673e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 12,
+            "pole_order": 19,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 26
+          },
+          "explicit_field_trace": 8,
+          "explicit_kernel_trace": 12
+        },
+        {
+          "reference_scalar": 18,
+          "target": [
+            1,
+            9
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 0,
+            "centered_correlation": 12,
+            "miller_steps": 6,
+            "line_kinds": {
+              "tangent": 4,
+              "secant": 1,
+              "vertical": 1
+            },
+            "group_additions": 20,
+            "operation_counts": {
+              "validation_group_additions": 14,
+              "miller_group_additions": 6
+            },
+            "seconds": 3.1148999823926715e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 0,
+            "pole_order": 19,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 25
+          },
+          "explicit_field_trace": 12,
+          "explicit_kernel_trace": 0
+        }
+      ],
+      "cocycle_pairs": 361,
+      "nonzero_additivity_defects": 270,
+      "distinct_finite_coefficients": 13,
+      "anomalous_control_scalars": [],
+      "diagnostic_scope": "Explicit fields, linear chains, and full pair enumeration are correctness diagnostics only; excluded from public evaluator cost."
+    },
+    {
+      "curve": {
+        "p": 31,
+        "a": 0,
+        "b": 3,
+        "order": 43,
+        "generator": [
+          1,
+          2
+        ]
+      },
+      "rows": [
+        {
+          "reference_scalar": 1,
+          "target": [
+            1,
+            2
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 23,
+            "centered_correlation": 25,
+            "miller_steps": 8,
+            "line_kinds": {
+              "tangent": 5,
+              "secant": 2,
+              "vertical": 1
+            },
+            "group_additions": 26,
+            "operation_counts": {
+              "validation_group_additions": 18,
+              "miller_group_additions": 8
+            },
+            "seconds": 4.2379999740660423e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 23,
+            "pole_order": 43,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 62
+          },
+          "explicit_field_trace": 25,
+          "explicit_kernel_trace": 23
+        },
+        {
+          "reference_scalar": 2,
+          "target": [
+            16,
+            10
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 6,
+            "centered_correlation": 10,
+            "miller_steps": 8,
+            "line_kinds": {
+              "tangent": 5,
+              "secant": 2,
+              "vertical": 1
+            },
+            "group_additions": 26,
+            "operation_counts": {
+              "validation_group_additions": 18,
+              "miller_group_additions": 8
+            },
+            "seconds": 4.842099997404148e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 6,
+            "pole_order": 43,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 62
+          },
+          "explicit_field_trace": 10,
+          "explicit_kernel_trace": 6
+        },
+        {
+          "reference_scalar": 3,
+          "target": [
+            22,
+            24
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 4,
+            "centered_correlation": 16,
+            "miller_steps": 8,
+            "line_kinds": {
+              "tangent": 5,
+              "secant": 2,
+              "vertical": 1
+            },
+            "group_additions": 26,
+            "operation_counts": {
+              "validation_group_additions": 18,
+              "miller_group_additions": 8
+            },
+            "seconds": 4.568599979393184e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 4,
+            "pole_order": 43,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 62
+          },
+          "explicit_field_trace": 16,
+          "explicit_kernel_trace": 4
+        },
+        {
+          "reference_scalar": 4,
+          "target": [
+            24,
+            30
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 10,
+            "centered_correlation": 18,
+            "miller_steps": 8,
+            "line_kinds": {
+              "tangent": 5,
+              "secant": 2,
+              "vertical": 1
+            },
+            "group_additions": 26,
+            "operation_counts": {
+              "validation_group_additions": 18,
+              "miller_group_additions": 8
+            },
+            "seconds": 4.494499989959877e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 10,
+            "pole_order": 43,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 62
+          },
+          "explicit_field_trace": 18,
+          "explicit_kernel_trace": 10
+        },
+        {
+          "reference_scalar": 5,
+          "target": [
+            26,
+            8
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 13,
+            "centered_correlation": 20,
+            "miller_steps": 8,
+            "line_kinds": {
+              "tangent": 5,
+              "secant": 2,
+              "vertical": 1
+            },
+            "group_additions": 26,
+            "operation_counts": {
+              "validation_group_additions": 18,
+              "miller_group_additions": 8
+            },
+            "seconds": 5.1867999900423456e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 13,
+            "pole_order": 43,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 62
+          },
+          "explicit_field_trace": 20,
+          "explicit_kernel_trace": 13
+        },
+        {
+          "reference_scalar": 6,
+          "target": [
+            5,
+            2
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 17,
+            "centered_correlation": 5,
+            "miller_steps": 8,
+            "line_kinds": {
+              "tangent": 5,
+              "secant": 2,
+              "vertical": 1
+            },
+            "group_additions": 26,
+            "operation_counts": {
+              "validation_group_additions": 18,
+              "miller_group_additions": 8
+            },
+            "seconds": 7.38189996809524e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 17,
+            "pole_order": 43,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 62
+          },
+          "explicit_field_trace": 5,
+          "explicit_kernel_trace": 17
+        },
+        {
+          "reference_scalar": 7,
+          "target": [
+            25,
+            29
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 9,
+            "centered_correlation": 1,
+            "miller_steps": 8,
+            "line_kinds": {
+              "tangent": 5,
+              "secant": 2,
+              "vertical": 1
+            },
+            "group_additions": 26,
+            "operation_counts": {
+              "validation_group_additions": 18,
+              "miller_group_additions": 8
+            },
+            "seconds": 5.189700004848419e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 9,
+            "pole_order": 43,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 62
+          },
+          "explicit_field_trace": 1,
+          "explicit_kernel_trace": 9
+        },
+        {
+          "reference_scalar": 8,
+          "target": [
+            30,
+            8
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 3,
+            "centered_correlation": 7,
+            "miller_steps": 8,
+            "line_kinds": {
+              "tangent": 5,
+              "secant": 2,
+              "vertical": 1
+            },
+            "group_additions": 26,
+            "operation_counts": {
+              "validation_group_additions": 18,
+              "miller_group_additions": 8
+            },
+            "seconds": 4.661799994210014e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 3,
+            "pole_order": 43,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 62
+          },
+          "explicit_field_trace": 7,
+          "explicit_kernel_trace": 3
+        },
+        {
+          "reference_scalar": 9,
+          "target": [
+            9,
+            22
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 0,
+            "centered_correlation": 22,
+            "miller_steps": 8,
+            "line_kinds": {
+              "tangent": 5,
+              "secant": 2,
+              "vertical": 1
+            },
+            "group_additions": 26,
+            "operation_counts": {
+              "validation_group_additions": 18,
+              "miller_group_additions": 8
+            },
+            "seconds": 5.094599964650115e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 0,
+            "pole_order": 43,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 61
+          },
+          "explicit_field_trace": 22,
+          "explicit_kernel_trace": 0
+        },
+        {
+          "reference_scalar": 10,
+          "target": [
+            4,
+            6
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 24,
+            "centered_correlation": 3,
+            "miller_steps": 8,
+            "line_kinds": {
+              "tangent": 5,
+              "secant": 2,
+              "vertical": 1
+            },
+            "group_additions": 26,
+            "operation_counts": {
+              "validation_group_additions": 18,
+              "miller_group_additions": 8
+            },
+            "seconds": 4.516499984674738e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 24,
+            "pole_order": 43,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 62
+          },
+          "explicit_field_trace": 3,
+          "explicit_kernel_trace": 24
+        },
+        {
+          "reference_scalar": 11,
+          "target": [
+            14,
+            22
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 0,
+            "centered_correlation": 23,
+            "miller_steps": 8,
+            "line_kinds": {
+              "tangent": 5,
+              "secant": 2,
+              "vertical": 1
+            },
+            "group_additions": 26,
+            "operation_counts": {
+              "validation_group_additions": 18,
+              "miller_group_additions": 8
+            },
+            "seconds": 4.544600005829125e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 0,
+            "pole_order": 43,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 61
+          },
+          "explicit_field_trace": 23,
+          "explicit_kernel_trace": 0
+        },
+        {
+          "reference_scalar": 12,
+          "target": [
+            18,
+            10
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 26,
+            "centered_correlation": 2,
+            "miller_steps": 8,
+            "line_kinds": {
+              "tangent": 5,
+              "secant": 2,
+              "vertical": 1
+            },
+            "group_additions": 26,
+            "operation_counts": {
+              "validation_group_additions": 18,
+              "miller_group_additions": 8
+            },
+            "seconds": 4.302100023778621e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 26,
+            "pole_order": 43,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 62
+          },
+          "explicit_field_trace": 2,
+          "explicit_kernel_trace": 26
+        },
+        {
+          "reference_scalar": 13,
+          "target": [
+            6,
+            23
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 16,
+            "centered_correlation": 4,
+            "miller_steps": 8,
+            "line_kinds": {
+              "tangent": 5,
+              "secant": 2,
+              "vertical": 1
+            },
+            "group_additions": 26,
+            "operation_counts": {
+              "validation_group_additions": 18,
+              "miller_group_additions": 8
+            },
+            "seconds": 4.623699987860164e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 16,
+            "pole_order": 43,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 62
+          },
+          "explicit_field_trace": 4,
+          "explicit_kernel_trace": 16
+        },
+        {
+          "reference_scalar": 14,
+          "target": [
+            28,
+            21
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 1,
+            "centered_correlation": 19,
+            "miller_steps": 8,
+            "line_kinds": {
+              "tangent": 5,
+              "secant": 2,
+              "vertical": 1
+            },
+            "group_additions": 26,
+            "operation_counts": {
+              "validation_group_additions": 18,
+              "miller_group_additions": 8
+            },
+            "seconds": 0.00011226200012970367,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 1,
+            "pole_order": 43,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 62
+          },
+          "explicit_field_trace": 19,
+          "explicit_kernel_trace": 1
+        },
+        {
+          "reference_scalar": 15,
+          "target": [
+            11,
+            30
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 19,
+            "centered_correlation": 28,
+            "miller_steps": 8,
+            "line_kinds": {
+              "tangent": 5,
+              "secant": 2,
+              "vertical": 1
+            },
+            "group_additions": 26,
+            "operation_counts": {
+              "validation_group_additions": 18,
+              "miller_group_additions": 8
+            },
+            "seconds": 8.60820000525564e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 19,
+            "pole_order": 43,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 62
+          },
+          "explicit_field_trace": 28,
+          "explicit_kernel_trace": 19
+        },
+        {
+          "reference_scalar": 16,
+          "target": [
+            7,
+            6
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 27,
+            "centered_correlation": 15,
+            "miller_steps": 8,
+            "line_kinds": {
+              "tangent": 5,
+              "secant": 2,
+              "vertical": 1
+            },
+            "group_additions": 26,
+            "operation_counts": {
+              "validation_group_additions": 18,
+              "miller_group_additions": 8
+            },
+            "seconds": 6.192699993334827e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 27,
+            "pole_order": 43,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 62
+          },
+          "explicit_field_trace": 15,
+          "explicit_kernel_trace": 27
+        },
+        {
+          "reference_scalar": 17,
+          "target": [
+            20,
+            6
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 11,
+            "centered_correlation": 13,
+            "miller_steps": 8,
+            "line_kinds": {
+              "tangent": 5,
+              "secant": 2,
+              "vertical": 1
+            },
+            "group_additions": 26,
+            "operation_counts": {
+              "validation_group_additions": 18,
+              "miller_group_additions": 8
+            },
+            "seconds": 7.997099964995869e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 11,
+            "pole_order": 43,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 62
+          },
+          "explicit_field_trace": 13,
+          "explicit_kernel_trace": 11
+        },
+        {
+          "reference_scalar": 18,
+          "target": [
+            17,
+            24
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 7,
+            "centered_correlation": 28,
+            "miller_steps": 8,
+            "line_kinds": {
+              "tangent": 5,
+              "secant": 2,
+              "vertical": 1
+            },
+            "group_additions": 26,
+            "operation_counts": {
+              "validation_group_additions": 18,
+              "miller_group_additions": 8
+            },
+            "seconds": 4.913200018563657e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 7,
+            "pole_order": 43,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 62
+          },
+          "explicit_field_trace": 28,
+          "explicit_kernel_trace": 7
+        },
+        {
+          "reference_scalar": 19,
+          "target": [
+            27,
+            1
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 29,
+            "centered_correlation": 16,
+            "miller_steps": 8,
+            "line_kinds": {
+              "tangent": 5,
+              "secant": 2,
+              "vertical": 1
+            },
+            "group_additions": 26,
+            "operation_counts": {
+              "validation_group_additions": 18,
+              "miller_group_additions": 8
+            },
+            "seconds": 4.425300039656577e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 29,
+            "pole_order": 43,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 62
+          },
+          "explicit_field_trace": 16,
+          "explicit_kernel_trace": 29
+        },
+        {
+          "reference_scalar": 20,
+          "target": [
+            8,
+            9
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 0,
+            "centered_correlation": 17,
+            "miller_steps": 8,
+            "line_kinds": {
+              "tangent": 5,
+              "secant": 2,
+              "vertical": 1
+            },
+            "group_additions": 26,
+            "operation_counts": {
+              "validation_group_additions": 18,
+              "miller_group_additions": 8
+            },
+            "seconds": 6.565399962710217e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 0,
+            "pole_order": 43,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 61
+          },
+          "explicit_field_trace": 17,
+          "explicit_kernel_trace": 0
+        },
+        {
+          "reference_scalar": 21,
+          "target": [
+            23,
+            7
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 11,
+            "centered_correlation": 18,
+            "miller_steps": 8,
+            "line_kinds": {
+              "tangent": 5,
+              "secant": 2,
+              "vertical": 1
+            },
+            "group_additions": 26,
+            "operation_counts": {
+              "validation_group_additions": 18,
+              "miller_group_additions": 8
+            },
+            "seconds": 6.300899985944852e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 11,
+            "pole_order": 43,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 62
+          },
+          "explicit_field_trace": 18,
+          "explicit_kernel_trace": 11
+        },
+        {
+          "reference_scalar": 22,
+          "target": [
+            23,
+            24
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 20,
+            "centered_correlation": 18,
+            "miller_steps": 8,
+            "line_kinds": {
+              "tangent": 5,
+              "secant": 2,
+              "vertical": 1
+            },
+            "group_additions": 26,
+            "operation_counts": {
+              "validation_group_additions": 18,
+              "miller_group_additions": 8
+            },
+            "seconds": 5.476300020745839e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 20,
+            "pole_order": 43,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 62
+          },
+          "explicit_field_trace": 18,
+          "explicit_kernel_trace": 20
+        },
+        {
+          "reference_scalar": 23,
+          "target": [
+            8,
+            22
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 0,
+            "centered_correlation": 17,
+            "miller_steps": 8,
+            "line_kinds": {
+              "tangent": 5,
+              "secant": 2,
+              "vertical": 1
+            },
+            "group_additions": 26,
+            "operation_counts": {
+              "validation_group_additions": 18,
+              "miller_group_additions": 8
+            },
+            "seconds": 6.602399980693008e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 0,
+            "pole_order": 43,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 61
+          },
+          "explicit_field_trace": 17,
+          "explicit_kernel_trace": 0
+        },
+        {
+          "reference_scalar": 24,
+          "target": [
+            27,
+            30
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 2,
+            "centered_correlation": 16,
+            "miller_steps": 8,
+            "line_kinds": {
+              "tangent": 5,
+              "secant": 2,
+              "vertical": 1
+            },
+            "group_additions": 26,
+            "operation_counts": {
+              "validation_group_additions": 18,
+              "miller_group_additions": 8
+            },
+            "seconds": 8.001100013643736e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 2,
+            "pole_order": 43,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 62
+          },
+          "explicit_field_trace": 16,
+          "explicit_kernel_trace": 2
+        },
+        {
+          "reference_scalar": 25,
+          "target": [
+            17,
+            7
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 24,
+            "centered_correlation": 28,
+            "miller_steps": 8,
+            "line_kinds": {
+              "tangent": 5,
+              "secant": 2,
+              "vertical": 1
+            },
+            "group_additions": 26,
+            "operation_counts": {
+              "validation_group_additions": 18,
+              "miller_group_additions": 8
+            },
+            "seconds": 6.524299988086568e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 24,
+            "pole_order": 43,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 62
+          },
+          "explicit_field_trace": 28,
+          "explicit_kernel_trace": 24
+        },
+        {
+          "reference_scalar": 26,
+          "target": [
+            20,
+            25
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 20,
+            "centered_correlation": 13,
+            "miller_steps": 8,
+            "line_kinds": {
+              "tangent": 5,
+              "secant": 2,
+              "vertical": 1
+            },
+            "group_additions": 26,
+            "operation_counts": {
+              "validation_group_additions": 18,
+              "miller_group_additions": 8
+            },
+            "seconds": 4.8472000344190747e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 20,
+            "pole_order": 43,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 62
+          },
+          "explicit_field_trace": 13,
+          "explicit_kernel_trace": 20
+        },
+        {
+          "reference_scalar": 27,
+          "target": [
+            7,
+            25
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 4,
+            "centered_correlation": 15,
+            "miller_steps": 8,
+            "line_kinds": {
+              "tangent": 5,
+              "secant": 2,
+              "vertical": 1
+            },
+            "group_additions": 26,
+            "operation_counts": {
+              "validation_group_additions": 18,
+              "miller_group_additions": 8
+            },
+            "seconds": 6.336900014503044e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 4,
+            "pole_order": 43,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 62
+          },
+          "explicit_field_trace": 15,
+          "explicit_kernel_trace": 4
+        },
+        {
+          "reference_scalar": 28,
+          "target": [
+            11,
+            1
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 12,
+            "centered_correlation": 28,
+            "miller_steps": 8,
+            "line_kinds": {
+              "tangent": 5,
+              "secant": 2,
+              "vertical": 1
+            },
+            "group_additions": 26,
+            "operation_counts": {
+              "validation_group_additions": 18,
+              "miller_group_additions": 8
+            },
+            "seconds": 0.00011045800010833773,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 12,
+            "pole_order": 43,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 62
+          },
+          "explicit_field_trace": 28,
+          "explicit_kernel_trace": 12
+        },
+        {
+          "reference_scalar": 29,
+          "target": [
+            28,
+            10
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 30,
+            "centered_correlation": 19,
+            "miller_steps": 8,
+            "line_kinds": {
+              "tangent": 5,
+              "secant": 2,
+              "vertical": 1
+            },
+            "group_additions": 26,
+            "operation_counts": {
+              "validation_group_additions": 18,
+              "miller_group_additions": 8
+            },
+            "seconds": 7.431999983964488e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 30,
+            "pole_order": 43,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 62
+          },
+          "explicit_field_trace": 19,
+          "explicit_kernel_trace": 30
+        },
+        {
+          "reference_scalar": 30,
+          "target": [
+            6,
+            8
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 15,
+            "centered_correlation": 4,
+            "miller_steps": 8,
+            "line_kinds": {
+              "tangent": 5,
+              "secant": 2,
+              "vertical": 1
+            },
+            "group_additions": 26,
+            "operation_counts": {
+              "validation_group_additions": 18,
+              "miller_group_additions": 8
+            },
+            "seconds": 6.77779999023187e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 15,
+            "pole_order": 43,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 62
+          },
+          "explicit_field_trace": 4,
+          "explicit_kernel_trace": 15
+        },
+        {
+          "reference_scalar": 31,
+          "target": [
+            18,
+            21
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 5,
+            "centered_correlation": 2,
+            "miller_steps": 8,
+            "line_kinds": {
+              "tangent": 5,
+              "secant": 2,
+              "vertical": 1
+            },
+            "group_additions": 26,
+            "operation_counts": {
+              "validation_group_additions": 18,
+              "miller_group_additions": 8
+            },
+            "seconds": 4.7869999889371684e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 5,
+            "pole_order": 43,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 62
+          },
+          "explicit_field_trace": 2,
+          "explicit_kernel_trace": 5
+        },
+        {
+          "reference_scalar": 32,
+          "target": [
+            14,
+            9
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 0,
+            "centered_correlation": 23,
+            "miller_steps": 8,
+            "line_kinds": {
+              "tangent": 5,
+              "secant": 2,
+              "vertical": 1
+            },
+            "group_additions": 26,
+            "operation_counts": {
+              "validation_group_additions": 18,
+              "miller_group_additions": 8
+            },
+            "seconds": 4.7530000301776454e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 0,
+            "pole_order": 43,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 61
+          },
+          "explicit_field_trace": 23,
+          "explicit_kernel_trace": 0
+        },
+        {
+          "reference_scalar": 33,
+          "target": [
+            4,
+            25
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 7,
+            "centered_correlation": 3,
+            "miller_steps": 8,
+            "line_kinds": {
+              "tangent": 5,
+              "secant": 2,
+              "vertical": 1
+            },
+            "group_additions": 26,
+            "operation_counts": {
+              "validation_group_additions": 18,
+              "miller_group_additions": 8
+            },
+            "seconds": 6.372999996528961e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 7,
+            "pole_order": 43,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 62
+          },
+          "explicit_field_trace": 3,
+          "explicit_kernel_trace": 7
+        },
+        {
+          "reference_scalar": 34,
+          "target": [
+            9,
+            9
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 0,
+            "centered_correlation": 22,
+            "miller_steps": 8,
+            "line_kinds": {
+              "tangent": 5,
+              "secant": 2,
+              "vertical": 1
+            },
+            "group_additions": 26,
+            "operation_counts": {
+              "validation_group_additions": 18,
+              "miller_group_additions": 8
+            },
+            "seconds": 4.651700010072091e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 0,
+            "pole_order": 43,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 61
+          },
+          "explicit_field_trace": 22,
+          "explicit_kernel_trace": 0
+        },
+        {
+          "reference_scalar": 35,
+          "target": [
+            30,
+            23
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 28,
+            "centered_correlation": 7,
+            "miller_steps": 8,
+            "line_kinds": {
+              "tangent": 5,
+              "secant": 2,
+              "vertical": 1
+            },
+            "group_additions": 26,
+            "operation_counts": {
+              "validation_group_additions": 18,
+              "miller_group_additions": 8
+            },
+            "seconds": 4.307100016376353e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 28,
+            "pole_order": 43,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 62
+          },
+          "explicit_field_trace": 7,
+          "explicit_kernel_trace": 28
+        },
+        {
+          "reference_scalar": 36,
+          "target": [
+            25,
+            2
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 22,
+            "centered_correlation": 1,
+            "miller_steps": 8,
+            "line_kinds": {
+              "tangent": 5,
+              "secant": 2,
+              "vertical": 1
+            },
+            "group_additions": 26,
+            "operation_counts": {
+              "validation_group_additions": 18,
+              "miller_group_additions": 8
+            },
+            "seconds": 4.3201000153203495e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 22,
+            "pole_order": 43,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 62
+          },
+          "explicit_field_trace": 1,
+          "explicit_kernel_trace": 22
+        },
+        {
+          "reference_scalar": 37,
+          "target": [
+            5,
+            29
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 14,
+            "centered_correlation": 5,
+            "miller_steps": 8,
+            "line_kinds": {
+              "tangent": 5,
+              "secant": 2,
+              "vertical": 1
+            },
+            "group_additions": 26,
+            "operation_counts": {
+              "validation_group_additions": 18,
+              "miller_group_additions": 8
+            },
+            "seconds": 6.819800000812393e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 14,
+            "pole_order": 43,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 62
+          },
+          "explicit_field_trace": 5,
+          "explicit_kernel_trace": 14
+        },
+        {
+          "reference_scalar": 38,
+          "target": [
+            26,
+            23
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 18,
+            "centered_correlation": 20,
+            "miller_steps": 8,
+            "line_kinds": {
+              "tangent": 5,
+              "secant": 2,
+              "vertical": 1
+            },
+            "group_additions": 26,
+            "operation_counts": {
+              "validation_group_additions": 18,
+              "miller_group_additions": 8
+            },
+            "seconds": 4.477400034375023e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 18,
+            "pole_order": 43,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 62
+          },
+          "explicit_field_trace": 20,
+          "explicit_kernel_trace": 18
+        },
+        {
+          "reference_scalar": 39,
+          "target": [
+            24,
+            1
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 21,
+            "centered_correlation": 18,
+            "miller_steps": 8,
+            "line_kinds": {
+              "tangent": 5,
+              "secant": 2,
+              "vertical": 1
+            },
+            "group_additions": 26,
+            "operation_counts": {
+              "validation_group_additions": 18,
+              "miller_group_additions": 8
+            },
+            "seconds": 0.0001301150000472262,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 21,
+            "pole_order": 43,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 62
+          },
+          "explicit_field_trace": 18,
+          "explicit_kernel_trace": 21
+        },
+        {
+          "reference_scalar": 40,
+          "target": [
+            22,
+            7
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 27,
+            "centered_correlation": 16,
+            "miller_steps": 8,
+            "line_kinds": {
+              "tangent": 5,
+              "secant": 2,
+              "vertical": 1
+            },
+            "group_additions": 26,
+            "operation_counts": {
+              "validation_group_additions": 18,
+              "miller_group_additions": 8
+            },
+            "seconds": 5.093600020700251e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 27,
+            "pole_order": 43,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 62
+          },
+          "explicit_field_trace": 16,
+          "explicit_kernel_trace": 27
+        },
+        {
+          "reference_scalar": 41,
+          "target": [
+            16,
+            21
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 25,
+            "centered_correlation": 10,
+            "miller_steps": 8,
+            "line_kinds": {
+              "tangent": 5,
+              "secant": 2,
+              "vertical": 1
+            },
+            "group_additions": 26,
+            "operation_counts": {
+              "validation_group_additions": 18,
+              "miller_group_additions": 8
+            },
+            "seconds": 7.927900014692568e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 25,
+            "pole_order": 43,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 62
+          },
+          "explicit_field_trace": 10,
+          "explicit_kernel_trace": 25
+        },
+        {
+          "reference_scalar": 42,
+          "target": [
+            1,
+            29
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 8,
+            "centered_correlation": 25,
+            "miller_steps": 8,
+            "line_kinds": {
+              "tangent": 5,
+              "secant": 2,
+              "vertical": 1
+            },
+            "group_additions": 26,
+            "operation_counts": {
+              "validation_group_additions": 18,
+              "miller_group_additions": 8
+            },
+            "seconds": 4.253000042808708e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 8,
+            "pole_order": 43,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 62
+          },
+          "explicit_field_trace": 25,
+          "explicit_kernel_trace": 8
+        }
+      ],
+      "cocycle_pairs": 1849,
+      "nonzero_additivity_defects": 1638,
+      "distinct_finite_coefficients": 31,
+      "anomalous_control_scalars": [],
+      "diagnostic_scope": "Explicit fields, linear chains, and full pair enumeration are correctness diagnostics only; excluded from public evaluator cost."
+    },
+    {
+      "curve": {
+        "p": 7,
+        "a": 0,
+        "b": 5,
+        "order": 7,
+        "generator": [
+          3,
+          2
+        ]
+      },
+      "rows": [
+        {
+          "reference_scalar": 1,
+          "target": [
+            3,
+            2
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 4,
+            "centered_correlation": 5,
+            "miller_steps": 4,
+            "line_kinds": {
+              "tangent": 2,
+              "secant": 1,
+              "vertical": 1
+            },
+            "group_additions": 14,
+            "operation_counts": {
+              "validation_group_additions": 10,
+              "miller_group_additions": 4
+            },
+            "seconds": 2.8383999961079098e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 4,
+            "pole_order": 7,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 8
+          },
+          "explicit_field_trace": 5,
+          "explicit_kernel_trace": 4
+        },
+        {
+          "reference_scalar": 2,
+          "target": [
+            5,
+            2
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 1,
+            "centered_correlation": 3,
+            "miller_steps": 4,
+            "line_kinds": {
+              "tangent": 2,
+              "secant": 1,
+              "vertical": 1
+            },
+            "group_additions": 14,
+            "operation_counts": {
+              "validation_group_additions": 10,
+              "miller_group_additions": 4
+            },
+            "seconds": 2.597899992906605e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 1,
+            "pole_order": 7,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 8
+          },
+          "explicit_field_trace": 3,
+          "explicit_kernel_trace": 1
+        },
+        {
+          "reference_scalar": 3,
+          "target": [
+            6,
+            5
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 5,
+            "centered_correlation": 6,
+            "miller_steps": 4,
+            "line_kinds": {
+              "tangent": 2,
+              "secant": 1,
+              "vertical": 1
+            },
+            "group_additions": 14,
+            "operation_counts": {
+              "validation_group_additions": 10,
+              "miller_group_additions": 4
+            },
+            "seconds": 2.329400012968108e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 5,
+            "pole_order": 7,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 8
+          },
+          "explicit_field_trace": 6,
+          "explicit_kernel_trace": 5
+        },
+        {
+          "reference_scalar": 4,
+          "target": [
+            6,
+            2
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 2,
+            "centered_correlation": 6,
+            "miller_steps": 4,
+            "line_kinds": {
+              "tangent": 2,
+              "secant": 1,
+              "vertical": 1
+            },
+            "group_additions": 14,
+            "operation_counts": {
+              "validation_group_additions": 10,
+              "miller_group_additions": 4
+            },
+            "seconds": 2.2651999643130694e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 2,
+            "pole_order": 7,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 8
+          },
+          "explicit_field_trace": 6,
+          "explicit_kernel_trace": 2
+        },
+        {
+          "reference_scalar": 5,
+          "target": [
+            5,
+            5
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 6,
+            "centered_correlation": 3,
+            "miller_steps": 4,
+            "line_kinds": {
+              "tangent": 2,
+              "secant": 1,
+              "vertical": 1
+            },
+            "group_additions": 14,
+            "operation_counts": {
+              "validation_group_additions": 10,
+              "miller_group_additions": 4
+            },
+            "seconds": 2.2432000150729436e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 6,
+            "pole_order": 7,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 8
+          },
+          "explicit_field_trace": 3,
+          "explicit_kernel_trace": 6
+        },
+        {
+          "reference_scalar": 6,
+          "target": [
+            3,
+            5
+          ],
+          "result": {
+            "status": "feature_evaluated",
+            "certificate": null,
+            "first_laurent_coefficient": 3,
+            "centered_correlation": 5,
+            "miller_steps": 4,
+            "line_kinds": {
+              "tangent": 2,
+              "secant": 1,
+              "vertical": 1
+            },
+            "group_additions": 14,
+            "operation_counts": {
+              "validation_group_additions": 10,
+              "miller_group_additions": 4
+            },
+            "seconds": 2.2231000002648216e-05,
+            "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+            "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+          },
+          "expanded": {
+            "coefficient": 3,
+            "pole_order": 7,
+            "logarithmic_derivative_identity": true,
+            "max_polynomial_degree": 8
+          },
+          "explicit_field_trace": 5,
+          "explicit_kernel_trace": 3
+        }
+      ],
+      "cocycle_pairs": 49,
+      "nonzero_additivity_defects": 0,
+      "distinct_finite_coefficients": 6,
+      "anomalous_control_scalars": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "diagnostic_scope": "Explicit fields, linear chains, and full pair enumeration are correctness diagnostics only; excluded from public evaluator cost."
+    }
+  ],
+  "public_trials": [
+    {
+      "instance": {
+        "curve": {
+          "p": 509,
+          "a": 3,
+          "b": 3,
+          "order": 541,
+          "generator": [
+            2,
+            148
+          ]
+        },
+        "target": [
+          437,
+          271
+        ],
+        "trial": 0
+      },
+      "result": {
+        "status": "feature_evaluated",
+        "certificate": null,
+        "first_laurent_coefficient": 245,
+        "centered_correlation": 63,
+        "miller_steps": 13,
+        "line_kinds": {
+          "tangent": 9,
+          "secant": 3,
+          "vertical": 1
+        },
+        "group_additions": 41,
+        "operation_counts": {
+          "validation_group_additions": 28,
+          "miller_group_additions": 13
+        },
+        "seconds": 7.06440000612929e-05,
+        "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+        "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+      }
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 509,
+          "a": 3,
+          "b": 3,
+          "order": 541,
+          "generator": [
+            2,
+            148
+          ]
+        },
+        "target": [
+          381,
+          458
+        ],
+        "trial": 1
+      },
+      "result": {
+        "status": "feature_evaluated",
+        "certificate": null,
+        "first_laurent_coefficient": 13,
+        "centered_correlation": 440,
+        "miller_steps": 13,
+        "line_kinds": {
+          "tangent": 9,
+          "secant": 3,
+          "vertical": 1
+        },
+        "group_additions": 41,
+        "operation_counts": {
+          "validation_group_additions": 28,
+          "miller_group_additions": 13
+        },
+        "seconds": 6.076499994378537e-05,
+        "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+        "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+      }
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 2039,
+          "a": 1,
+          "b": 8,
+          "order": 2113,
+          "generator": [
+            0,
+            637
+          ]
+        },
+        "target": [
+          1764,
+          713
+        ],
+        "trial": 0
+      },
+      "result": {
+        "status": "feature_evaluated",
+        "certificate": null,
+        "first_laurent_coefficient": 1154,
+        "centered_correlation": 372,
+        "miller_steps": 13,
+        "line_kinds": {
+          "tangent": 11,
+          "secant": 1,
+          "vertical": 1
+        },
+        "group_additions": 41,
+        "operation_counts": {
+          "validation_group_additions": 28,
+          "miller_group_additions": 13
+        },
+        "seconds": 6.418100019800477e-05,
+        "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+        "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+      }
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 2039,
+          "a": 1,
+          "b": 8,
+          "order": 2113,
+          "generator": [
+            0,
+            637
+          ]
+        },
+        "target": [
+          1264,
+          1620
+        ],
+        "trial": 1
+      },
+      "result": {
+        "status": "feature_evaluated",
+        "certificate": null,
+        "first_laurent_coefficient": 651,
+        "centered_correlation": 1455,
+        "miller_steps": 13,
+        "line_kinds": {
+          "tangent": 11,
+          "secant": 1,
+          "vertical": 1
+        },
+        "group_additions": 41,
+        "operation_counts": {
+          "validation_group_additions": 28,
+          "miller_group_additions": 13
+        },
+        "seconds": 6.129500025053858e-05,
+        "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+        "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+      }
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 8191,
+          "a": 0,
+          "b": 7,
+          "order": 8011,
+          "generator": [
+            1,
+            256
+          ]
+        },
+        "target": [
+          1879,
+          1171
+        ],
+        "trial": 0
+      },
+      "result": {
+        "status": "feature_evaluated",
+        "certificate": null,
+        "first_laurent_coefficient": 8083,
+        "centered_correlation": 6680,
+        "miller_steps": 20,
+        "line_kinds": {
+          "tangent": 12,
+          "secant": 7,
+          "vertical": 1
+        },
+        "group_additions": 62,
+        "operation_counts": {
+          "validation_group_additions": 42,
+          "miller_group_additions": 20
+        },
+        "seconds": 9.07210001059866e-05,
+        "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+        "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+      }
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 8191,
+          "a": 0,
+          "b": 7,
+          "order": 8011,
+          "generator": [
+            1,
+            256
+          ]
+        },
+        "target": [
+          2034,
+          6153
+        ],
+        "trial": 1
+      },
+      "result": {
+        "status": "feature_evaluated",
+        "certificate": null,
+        "first_laurent_coefficient": 7124,
+        "centered_correlation": 1890,
+        "miller_steps": 20,
+        "line_kinds": {
+          "tangent": 12,
+          "secant": 7,
+          "vertical": 1
+        },
+        "group_additions": 62,
+        "operation_counts": {
+          "validation_group_additions": 42,
+          "miller_group_additions": 20
+        },
+        "seconds": 8.802499996818369e-05,
+        "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+        "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+      }
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 32749,
+          "a": 2,
+          "b": 7,
+          "order": 32707,
+          "generator": [
+            6,
+            5492
+          ]
+        },
+        "target": [
+          19405,
+          15886
+        ],
+        "trial": 0
+      },
+      "result": {
+        "status": "feature_evaluated",
+        "certificate": null,
+        "first_laurent_coefficient": 17072,
+        "centered_correlation": 28071,
+        "miller_steps": 24,
+        "line_kinds": {
+          "tangent": 14,
+          "secant": 9,
+          "vertical": 1
+        },
+        "group_additions": 74,
+        "operation_counts": {
+          "validation_group_additions": 50,
+          "miller_group_additions": 24
+        },
+        "seconds": 0.0001105890000872023,
+        "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+        "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+      }
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 32749,
+          "a": 2,
+          "b": 7,
+          "order": 32707,
+          "generator": [
+            6,
+            5492
+          ]
+        },
+        "target": [
+          24588,
+          6290
+        ],
+        "trial": 1
+      },
+      "result": {
+        "status": "feature_evaluated",
+        "certificate": null,
+        "first_laurent_coefficient": 885,
+        "centered_correlation": 17080,
+        "miller_steps": 24,
+        "line_kinds": {
+          "tangent": 14,
+          "secant": 9,
+          "vertical": 1
+        },
+        "group_additions": 74,
+        "operation_counts": {
+          "validation_group_additions": 50,
+          "miller_group_additions": 24
+        },
+        "seconds": 0.00011116899986518547,
+        "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+        "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+      }
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 131071,
+          "a": 3,
+          "b": 2,
+          "order": 131321,
+          "generator": [
+            0,
+            512
+          ]
+        },
+        "target": [
+          92408,
+          71960
+        ],
+        "trial": 0
+      },
+      "result": {
+        "status": "feature_evaluated",
+        "certificate": null,
+        "first_laurent_coefficient": 74019,
+        "centered_correlation": 877,
+        "miller_steps": 23,
+        "line_kinds": {
+          "tangent": 17,
+          "secant": 5,
+          "vertical": 1
+        },
+        "group_additions": 71,
+        "operation_counts": {
+          "validation_group_additions": 48,
+          "miller_group_additions": 23
+        },
+        "seconds": 0.00013039599980402272,
+        "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+        "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+      }
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 131071,
+          "a": 3,
+          "b": 2,
+          "order": 131321,
+          "generator": [
+            0,
+            512
+          ]
+        },
+        "target": [
+          7967,
+          29819
+        ],
+        "trial": 1
+      },
+      "result": {
+        "status": "feature_evaluated",
+        "certificate": null,
+        "first_laurent_coefficient": 41490,
+        "centered_correlation": 39596,
+        "miller_steps": 23,
+        "line_kinds": {
+          "tangent": 17,
+          "secant": 5,
+          "vertical": 1
+        },
+        "group_additions": 71,
+        "operation_counts": {
+          "validation_group_additions": 48,
+          "miller_group_additions": 23
+        },
+        "seconds": 0.0001237739998032339,
+        "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+        "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+      }
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 1048573,
+          "a": 1,
+          "b": 14,
+          "order": 1048193,
+          "generator": [
+            1,
+            1048569
+          ]
+        },
+        "target": [
+          714643,
+          725735
+        ],
+        "trial": 0
+      },
+      "result": {
+        "status": "feature_evaluated",
+        "certificate": null,
+        "first_laurent_coefficient": 756263,
+        "centered_correlation": 934657,
+        "miller_steps": 31,
+        "line_kinds": {
+          "tangent": 19,
+          "secant": 11,
+          "vertical": 1
+        },
+        "group_additions": 95,
+        "operation_counts": {
+          "validation_group_additions": 64,
+          "miller_group_additions": 31
+        },
+        "seconds": 0.00020414499977050582,
+        "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+        "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+      }
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 1048573,
+          "a": 1,
+          "b": 14,
+          "order": 1048193,
+          "generator": [
+            1,
+            1048569
+          ]
+        },
+        "target": [
+          901675,
+          290615
+        ],
+        "trial": 1
+      },
+      "result": {
+        "status": "feature_evaluated",
+        "certificate": null,
+        "first_laurent_coefficient": 1042583,
+        "centered_correlation": 387054,
+        "miller_steps": 31,
+        "line_kinds": {
+          "tangent": 19,
+          "secant": 11,
+          "vertical": 1
+        },
+        "group_additions": 95,
+        "operation_counts": {
+          "validation_group_additions": 64,
+          "miller_group_additions": 31
+        },
+        "seconds": 0.00020226200012984918,
+        "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+        "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+      }
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 8388593,
+          "a": 1,
+          "b": 11,
+          "order": 8386921,
+          "generator": [
+            0,
+            5427114
+          ]
+        },
+        "target": [
+          2117061,
+          6900202
+        ],
+        "trial": 0
+      },
+      "result": {
+        "status": "feature_evaluated",
+        "certificate": null,
+        "first_laurent_coefficient": 5208000,
+        "centered_correlation": 935455,
+        "miller_steps": 38,
+        "line_kinds": {
+          "tangent": 22,
+          "secant": 15,
+          "vertical": 1
+        },
+        "group_additions": 116,
+        "operation_counts": {
+          "validation_group_additions": 78,
+          "miller_group_additions": 38
+        },
+        "seconds": 0.0003532460000315041,
+        "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+        "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+      }
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 8388593,
+          "a": 1,
+          "b": 11,
+          "order": 8386921,
+          "generator": [
+            0,
+            5427114
+          ]
+        },
+        "target": [
+          1824357,
+          3424006
+        ],
+        "trial": 1
+      },
+      "result": {
+        "status": "feature_evaluated",
+        "certificate": null,
+        "first_laurent_coefficient": 2993894,
+        "centered_correlation": 691386,
+        "miller_steps": 38,
+        "line_kinds": {
+          "tangent": 22,
+          "secant": 15,
+          "vertical": 1
+        },
+        "group_additions": 116,
+        "operation_counts": {
+          "validation_group_additions": 78,
+          "miller_group_additions": 38
+        },
+        "seconds": 0.0003588760000639013,
+        "cost_scope": "Fresh curve and target validation, binary Miller coefficient, and centered correlation formula. No extension field, subgroup scan, or target logarithm. O(log r) field operations assumes validated input; prototype primality checks use trial division and are included in time.",
+        "limitation": "The coefficient obeys c(P+Q)=c(P)+c(Q)-r*slope(P,Q). It is not a general scalar-label homomorphism."
+      }
+    }
+  ],
+  "ratio_counterexample": {
+    "curve": {
+      "p": 31,
+      "a": 0,
+      "b": 3,
+      "order": 43,
+      "generator": [
+        1,
+        2
+      ]
+    },
+    "target": [
+      16,
+      10
+    ],
+    "true_scalar": 2,
+    "generator_coefficient": 23,
+    "target_coefficient": 6,
+    "incorrect_ratio": 7,
+    "point_verification_rejects_ratio": true
+  },
+  "oracle_sha256": "98bda6a57946ef0b8c2ad9eb4006b82225c4eeacdda4106f315b4281d52de4a8",
+  "fixtures_sha256": "de83591ca7a61cbe160689bcc9a2a8b60128c496c453c3b828cef5d500f00975",
+  "source": {
+    "url": "https://matwbn.icm.edu.pl/ksiazki/aa/aa79/aa7911.pdf",
+    "sha256": "651a755ce536807a0102bb826613d08a19f7f27e98f3f28dba27fcd034373628",
+    "local_copy_verified": true,
+    "scope": "Section 2, Proposition 2: zeta-type addition law with a slope term; Section 3: logarithmic-derivative description of characteristic-p quasi-periods. The Miller coefficient normalization and centered trace identity are derived and audited here."
+  },
+  "conclusion": "The centered two-point trace can be evaluated in O(log r) field operations on validated input without an extension or subgroup scan. Its first Laurent coefficient obeys a slope cocycle. Subtracting any exact correction with the same cocycle leaves a homomorphism into additive F_p, hence zero when r differs from p. The anomalous control has r=p and does recover scalars; it does not satisfy the general goal."
+}

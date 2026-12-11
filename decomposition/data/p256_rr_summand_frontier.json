@@ -1,0 +1,1405 @@
+{
+  "status": "summand_frontier_audit_solver_and_rank_open",
+  "curve": "NIST P-256 / secp256r1",
+  "target_log2_work": 85.0,
+  "subgroup_order_base": 1103806595329,
+  "candidate_multipliers": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    10
+  ],
+  "summand_domain": [
+    6,
+    10
+  ],
+  "rows_per_column_for_relation_margin": 2,
+  "model": "Expected signed m-sum decompositions 2^m*B^m/(m!*r), B=order/2, one target solver returning all roots, B^2 dense linear algebra, and the two preprocessing proxies from the existing subgroup frontier audit.",
+  "best_output_floor_candidate": {
+    "multiplier": 1,
+    "subgroup_order": 1103806595329,
+    "subgroup_factorization": {
+      "257": 1,
+      "641": 1,
+      "6700417": 1
+    },
+    "summands": 6,
+    "riemann_roch_unknown_count": 5,
+    "factor_base_log2": 39.005624549529784,
+    "expected_unordered_target_decompositions_log2": -25.45810579881507,
+    "expected_target_queries_for_two_rows_per_column_log2": 65.46373034834485,
+    "target_queries_are_at_least_one": true,
+    "expected_total_relation_output_log2": 40.005624549529784,
+    "dense_B_squared_linear_algebra_log2": 78.01124909905957,
+    "preprocessing": {
+      "legendre_power_quotient_multiplications": 381,
+      "quasilinear_model": "M(d)=O(d log d); omits constants and bit costs",
+      "quasilinear_power_log2_proxy": 53.90140268039201,
+      "fast_gcd_log2_proxy": 50.649886436267586,
+      "combined_quasilinear_log2_proxy": 54.0454511902062,
+      "explicit_direct_radix_plus_quadratic_gcd_log2_proxy": 80.0212257628318,
+      "mixed_radix_prime_factors": [
+        257,
+        641,
+        6700417
+      ],
+      "sum_of_prime_radices": 6701315
+    },
+    "max_all_roots_solver_cost_per_call_log2": {
+      "quasilinear_preprocessing_model": 19.524865413181203,
+      "explicit_radix_and_quadratic_gcd_model": 19.477996757065014
+    },
+    "output_only_total_work_floor_log2": {
+      "quasilinear_preprocessing_model": 78.01124918711908,
+      "explicit_radix_and_quadratic_gcd_model": 80.34116403666003
+    },
+    "one_target_yields_at_least_two_rows_per_column_in_mean": false,
+    "scope": "Relation counts use the random signed-support estimate and rho=1/2. The output-only floor assumes each returned root yields one row; it does not imply those rows are independent or full rank. All-roots solver cost is unknown."
+  },
+  "best_one_target_candidate_by_solver_budget": {
+    "multiplier": 1,
+    "subgroup_order": 1103806595329,
+    "subgroup_factorization": {
+      "257": 1,
+      "641": 1,
+      "6700417": 1
+    },
+    "summands": 8,
+    "riemann_roch_unknown_count": 7,
+    "factor_base_log2": 39.005624549529784,
+    "expected_unordered_target_decompositions_log2": 48.745788378186916,
+    "expected_target_queries_for_two_rows_per_column_log2": 0.0,
+    "target_queries_are_at_least_one": true,
+    "expected_total_relation_output_log2": 48.745788378186916,
+    "dense_B_squared_linear_algebra_log2": 78.01124909905957,
+    "preprocessing": {
+      "legendre_power_quotient_multiplications": 381,
+      "quasilinear_model": "M(d)=O(d log d); omits constants and bit costs",
+      "quasilinear_power_log2_proxy": 53.90140268039201,
+      "fast_gcd_log2_proxy": 50.649886436267586,
+      "combined_quasilinear_log2_proxy": 54.0454511902062,
+      "explicit_direct_radix_plus_quadratic_gcd_log2_proxy": 80.0212257628318,
+      "mixed_radix_prime_factors": [
+        257,
+        641,
+        6700417
+      ],
+      "sum_of_prime_radices": 6701315
+    },
+    "max_all_roots_solver_cost_per_call_log2": {
+      "quasilinear_preprocessing_model": 84.98859576152606,
+      "explicit_radix_and_quadratic_gcd_model": 84.94172710540987
+    },
+    "output_only_total_work_floor_log2": {
+      "quasilinear_preprocessing_model": 78.01124918934944,
+      "explicit_radix_and_quadratic_gcd_model": 80.34116403710364
+    },
+    "one_target_yields_at_least_two_rows_per_column_in_mean": true,
+    "scope": "Relation counts use the random signed-support estimate and rho=1/2. The output-only floor assumes each returned root yields one row; it does not imply those rows are independent or full rank. All-roots solver cost is unknown."
+  },
+  "candidates": [
+    {
+      "multiplier": 1,
+      "subgroup_order": 1103806595329,
+      "subgroup_factorization": {
+        "257": 1,
+        "641": 1,
+        "6700417": 1
+      },
+      "summands": 6,
+      "riemann_roch_unknown_count": 5,
+      "factor_base_log2": 39.005624549529784,
+      "expected_unordered_target_decompositions_log2": -25.45810579881507,
+      "expected_target_queries_for_two_rows_per_column_log2": 65.46373034834485,
+      "target_queries_are_at_least_one": true,
+      "expected_total_relation_output_log2": 40.005624549529784,
+      "dense_B_squared_linear_algebra_log2": 78.01124909905957,
+      "preprocessing": {
+        "legendre_power_quotient_multiplications": 381,
+        "quasilinear_model": "M(d)=O(d log d); omits constants and bit costs",
+        "quasilinear_power_log2_proxy": 53.90140268039201,
+        "fast_gcd_log2_proxy": 50.649886436267586,
+        "combined_quasilinear_log2_proxy": 54.0454511902062,
+        "explicit_direct_radix_plus_quadratic_gcd_log2_proxy": 80.0212257628318,
+        "mixed_radix_prime_factors": [
+          257,
+          641,
+          6700417
+        ],
+        "sum_of_prime_radices": 6701315
+      },
+      "max_all_roots_solver_cost_per_call_log2": {
+        "quasilinear_preprocessing_model": 19.524865413181203,
+        "explicit_radix_and_quadratic_gcd_model": 19.477996757065014
+      },
+      "output_only_total_work_floor_log2": {
+        "quasilinear_preprocessing_model": 78.01124918711908,
+        "explicit_radix_and_quadratic_gcd_model": 80.34116403666003
+      },
+      "one_target_yields_at_least_two_rows_per_column_in_mean": false,
+      "scope": "Relation counts use the random signed-support estimate and rho=1/2. The output-only floor assumes each returned root yields one row; it does not imply those rows are independent or full rank. All-roots solver cost is unknown."
+    },
+    {
+      "multiplier": 1,
+      "subgroup_order": 1103806595329,
+      "subgroup_factorization": {
+        "257": 1,
+        "641": 1,
+        "6700417": 1
+      },
+      "summands": 7,
+      "riemann_roch_unknown_count": 6,
+      "factor_base_log2": 39.005624549529784,
+      "expected_unordered_target_decompositions_log2": 11.740163828657131,
+      "expected_target_queries_for_two_rows_per_column_log2": 28.265460720872653,
+      "target_queries_are_at_least_one": true,
+      "expected_total_relation_output_log2": 40.005624549529784,
+      "dense_B_squared_linear_algebra_log2": 78.01124909905957,
+      "preprocessing": {
+        "legendre_power_quotient_multiplications": 381,
+        "quasilinear_model": "M(d)=O(d log d); omits constants and bit costs",
+        "quasilinear_power_log2_proxy": 53.90140268039201,
+        "fast_gcd_log2_proxy": 50.649886436267586,
+        "combined_quasilinear_log2_proxy": 54.0454511902062,
+        "explicit_direct_radix_plus_quadratic_gcd_log2_proxy": 80.0212257628318,
+        "mixed_radix_prime_factors": [
+          257,
+          641,
+          6700417
+        ],
+        "sum_of_prime_radices": 6701315
+      },
+      "max_all_roots_solver_cost_per_call_log2": {
+        "quasilinear_preprocessing_model": 56.7231350406534,
+        "explicit_radix_and_quadratic_gcd_model": 56.676266384537215
+      },
+      "output_only_total_work_floor_log2": {
+        "quasilinear_preprocessing_model": 78.01124918711908,
+        "explicit_radix_and_quadratic_gcd_model": 80.34116403666003
+      },
+      "one_target_yields_at_least_two_rows_per_column_in_mean": false,
+      "scope": "Relation counts use the random signed-support estimate and rho=1/2. The output-only floor assumes each returned root yields one row; it does not imply those rows are independent or full rank. All-roots solver cost is unknown."
+    },
+    {
+      "multiplier": 1,
+      "subgroup_order": 1103806595329,
+      "subgroup_factorization": {
+        "257": 1,
+        "641": 1,
+        "6700417": 1
+      },
+      "summands": 8,
+      "riemann_roch_unknown_count": 7,
+      "factor_base_log2": 39.005624549529784,
+      "expected_unordered_target_decompositions_log2": 48.745788378186916,
+      "expected_target_queries_for_two_rows_per_column_log2": 0.0,
+      "target_queries_are_at_least_one": true,
+      "expected_total_relation_output_log2": 48.745788378186916,
+      "dense_B_squared_linear_algebra_log2": 78.01124909905957,
+      "preprocessing": {
+        "legendre_power_quotient_multiplications": 381,
+        "quasilinear_model": "M(d)=O(d log d); omits constants and bit costs",
+        "quasilinear_power_log2_proxy": 53.90140268039201,
+        "fast_gcd_log2_proxy": 50.649886436267586,
+        "combined_quasilinear_log2_proxy": 54.0454511902062,
+        "explicit_direct_radix_plus_quadratic_gcd_log2_proxy": 80.0212257628318,
+        "mixed_radix_prime_factors": [
+          257,
+          641,
+          6700417
+        ],
+        "sum_of_prime_radices": 6701315
+      },
+      "max_all_roots_solver_cost_per_call_log2": {
+        "quasilinear_preprocessing_model": 84.98859576152606,
+        "explicit_radix_and_quadratic_gcd_model": 84.94172710540987
+      },
+      "output_only_total_work_floor_log2": {
+        "quasilinear_preprocessing_model": 78.01124918934944,
+        "explicit_radix_and_quadratic_gcd_model": 80.34116403710364
+      },
+      "one_target_yields_at_least_two_rows_per_column_in_mean": true,
+      "scope": "Relation counts use the random signed-support estimate and rho=1/2. The output-only floor assumes each returned root yields one row; it does not imply those rows are independent or full rank. All-roots solver cost is unknown."
+    },
+    {
+      "multiplier": 2,
+      "subgroup_order": 2207613190658,
+      "subgroup_factorization": {
+        "2": 1,
+        "257": 1,
+        "641": 1,
+        "6700417": 1
+      },
+      "summands": 6,
+      "riemann_roch_unknown_count": 5,
+      "factor_base_log2": 40.005624549529784,
+      "expected_unordered_target_decompositions_log2": -19.45810579881507,
+      "expected_target_queries_for_two_rows_per_column_log2": 60.46373034834485,
+      "target_queries_are_at_least_one": true,
+      "expected_total_relation_output_log2": 41.005624549529784,
+      "dense_B_squared_linear_algebra_log2": 80.01124909905957,
+      "preprocessing": {
+        "legendre_power_quotient_multiplications": 381,
+        "quasilinear_model": "M(d)=O(d log d); omits constants and bit costs",
+        "quasilinear_power_log2_proxy": 54.93702164293811,
+        "fast_gcd_log2_proxy": 51.72112436135979,
+        "combined_quasilinear_log2_proxy": 55.084492872719835,
+        "explicit_direct_radix_plus_quadratic_gcd_log2_proxy": 82.0162460563656,
+        "mixed_radix_prime_factors": [
+          2,
+          257,
+          641,
+          6700417
+        ],
+        "sum_of_prime_radices": 6701317
+      },
+      "max_all_roots_solver_cost_per_call_log2": {
+        "quasilinear_preprocessing_model": 24.490101622006506,
+        "explicit_radix_and_quadratic_gcd_model": 24.28831566989342
+      },
+      "output_only_total_work_floor_log2": {
+        "quasilinear_preprocessing_model": 80.01124914429704,
+        "explicit_radix_and_quadratic_gcd_model": 82.33717614344083
+      },
+      "one_target_yields_at_least_two_rows_per_column_in_mean": false,
+      "scope": "Relation counts use the random signed-support estimate and rho=1/2. The output-only floor assumes each returned root yields one row; it does not imply those rows are independent or full rank. All-roots solver cost is unknown."
+    },
+    {
+      "multiplier": 2,
+      "subgroup_order": 2207613190658,
+      "subgroup_factorization": {
+        "2": 1,
+        "257": 1,
+        "641": 1,
+        "6700417": 1
+      },
+      "summands": 7,
+      "riemann_roch_unknown_count": 6,
+      "factor_base_log2": 40.005624549529784,
+      "expected_unordered_target_decompositions_log2": 18.74016382865713,
+      "expected_target_queries_for_two_rows_per_column_log2": 22.265460720872653,
+      "target_queries_are_at_least_one": true,
+      "expected_total_relation_output_log2": 41.005624549529784,
+      "dense_B_squared_linear_algebra_log2": 80.01124909905957,
+      "preprocessing": {
+        "legendre_power_quotient_multiplications": 381,
+        "quasilinear_model": "M(d)=O(d log d); omits constants and bit costs",
+        "quasilinear_power_log2_proxy": 54.93702164293811,
+        "fast_gcd_log2_proxy": 51.72112436135979,
+        "combined_quasilinear_log2_proxy": 55.084492872719835,
+        "explicit_direct_radix_plus_quadratic_gcd_log2_proxy": 82.0162460563656,
+        "mixed_radix_prime_factors": [
+          2,
+          257,
+          641,
+          6700417
+        ],
+        "sum_of_prime_radices": 6701317
+      },
+      "max_all_roots_solver_cost_per_call_log2": {
+        "quasilinear_preprocessing_model": 62.688371249478706,
+        "explicit_radix_and_quadratic_gcd_model": 62.48658529736562
+      },
+      "output_only_total_work_floor_log2": {
+        "quasilinear_preprocessing_model": 80.01124914429704,
+        "explicit_radix_and_quadratic_gcd_model": 82.33717614344083
+      },
+      "one_target_yields_at_least_two_rows_per_column_in_mean": false,
+      "scope": "Relation counts use the random signed-support estimate and rho=1/2. The output-only floor assumes each returned root yields one row; it does not imply those rows are independent or full rank. All-roots solver cost is unknown."
+    },
+    {
+      "multiplier": 2,
+      "subgroup_order": 2207613190658,
+      "subgroup_factorization": {
+        "2": 1,
+        "257": 1,
+        "641": 1,
+        "6700417": 1
+      },
+      "summands": 8,
+      "riemann_roch_unknown_count": 7,
+      "factor_base_log2": 40.005624549529784,
+      "expected_unordered_target_decompositions_log2": 56.745788378186916,
+      "expected_target_queries_for_two_rows_per_column_log2": 0.0,
+      "target_queries_are_at_least_one": true,
+      "expected_total_relation_output_log2": 56.745788378186916,
+      "dense_B_squared_linear_algebra_log2": 80.01124909905957,
+      "preprocessing": {
+        "legendre_power_quotient_multiplications": 381,
+        "quasilinear_model": "M(d)=O(d log d); omits constants and bit costs",
+        "quasilinear_power_log2_proxy": 54.93702164293811,
+        "fast_gcd_log2_proxy": 51.72112436135979,
+        "combined_quasilinear_log2_proxy": 55.084492872719835,
+        "explicit_direct_radix_plus_quadratic_gcd_log2_proxy": 82.0162460563656,
+        "mixed_radix_prime_factors": [
+          2,
+          257,
+          641,
+          6700417
+        ],
+        "sum_of_prime_radices": 6701317
+      },
+      "max_all_roots_solver_cost_per_call_log2": {
+        "quasilinear_preprocessing_model": 84.95383197035136,
+        "explicit_radix_and_quadratic_gcd_model": 84.75204601823827
+      },
+      "output_only_total_work_floor_log2": {
+        "quasilinear_preprocessing_model": 80.01124928737246,
+        "explicit_radix_and_quadratic_gcd_model": 82.33717617197671
+      },
+      "one_target_yields_at_least_two_rows_per_column_in_mean": true,
+      "scope": "Relation counts use the random signed-support estimate and rho=1/2. The output-only floor assumes each returned root yields one row; it does not imply those rows are independent or full rank. All-roots solver cost is unknown."
+    },
+    {
+      "multiplier": 3,
+      "subgroup_order": 3311419785987,
+      "subgroup_factorization": {
+        "3": 1,
+        "257": 1,
+        "641": 1,
+        "6700417": 1
+      },
+      "summands": 6,
+      "riemann_roch_unknown_count": 5,
+      "factor_base_log2": 40.59058705025094,
+      "expected_unordered_target_decompositions_log2": -15.948330794488157,
+      "expected_target_queries_for_two_rows_per_column_log2": 57.538917844739096,
+      "target_queries_are_at_least_one": true,
+      "expected_total_relation_output_log2": 41.59058705025094,
+      "dense_B_squared_linear_algebra_log2": 81.18117410050188,
+      "preprocessing": {
+        "legendre_power_quotient_multiplications": 381,
+        "quasilinear_model": "M(d)=O(d log d); omits constants and bit costs",
+        "quasilinear_power_log2_proxy": 55.5424193813694,
+        "fast_gcd_log2_proxy": 52.34695733750122,
+        "combined_quasilinear_log2_proxy": 55.69188901612203,
+        "explicit_direct_radix_plus_quadratic_gcd_log2_proxy": 83.18450732819484,
+        "mixed_radix_prime_factors": [
+          3,
+          257,
+          641,
+          6700417
+        ],
+        "sum_of_prime_radices": 6701318
+      },
+      "max_all_roots_solver_cost_per_call_log2": {
+        "quasilinear_preprocessing_model": 27.35504556562301,
+        "explicit_radix_and_quadratic_gcd_model": 26.828520108657052
+      },
+      "output_only_total_work_floor_log2": {
+        "quasilinear_preprocessing_model": 81.18117413113279,
+        "explicit_radix_and_quadratic_gcd_model": 83.50576939335104
+      },
+      "one_target_yields_at_least_two_rows_per_column_in_mean": false,
+      "scope": "Relation counts use the random signed-support estimate and rho=1/2. The output-only floor assumes each returned root yields one row; it does not imply those rows are independent or full rank. All-roots solver cost is unknown."
+    },
+    {
+      "multiplier": 3,
+      "subgroup_order": 3311419785987,
+      "subgroup_factorization": {
+        "3": 1,
+        "257": 1,
+        "641": 1,
+        "6700417": 1
+      },
+      "summands": 7,
+      "riemann_roch_unknown_count": 6,
+      "factor_base_log2": 40.59058705025094,
+      "expected_unordered_target_decompositions_log2": 22.834901333705233,
+      "expected_target_queries_for_two_rows_per_column_log2": 18.755685716545706,
+      "target_queries_are_at_least_one": true,
+      "expected_total_relation_output_log2": 41.59058705025094,
+      "dense_B_squared_linear_algebra_log2": 81.18117410050188,
+      "preprocessing": {
+        "legendre_power_quotient_multiplications": 381,
+        "quasilinear_model": "M(d)=O(d log d); omits constants and bit costs",
+        "quasilinear_power_log2_proxy": 55.5424193813694,
+        "fast_gcd_log2_proxy": 52.34695733750122,
+        "combined_quasilinear_log2_proxy": 55.69188901612203,
+        "explicit_direct_radix_plus_quadratic_gcd_log2_proxy": 83.18450732819484,
+        "mixed_radix_prime_factors": [
+          3,
+          257,
+          641,
+          6700417
+        ],
+        "sum_of_prime_radices": 6701318
+      },
+      "max_all_roots_solver_cost_per_call_log2": {
+        "quasilinear_preprocessing_model": 66.1382776938164,
+        "explicit_radix_and_quadratic_gcd_model": 65.61175223685044
+      },
+      "output_only_total_work_floor_log2": {
+        "quasilinear_preprocessing_model": 81.18117413113279,
+        "explicit_radix_and_quadratic_gcd_model": 83.50576939335104
+      },
+      "one_target_yields_at_least_two_rows_per_column_in_mean": false,
+      "scope": "Relation counts use the random signed-support estimate and rho=1/2. The output-only floor assumes each returned root yields one row; it does not imply those rows are independent or full rank. All-roots solver cost is unknown."
+    },
+    {
+      "multiplier": 3,
+      "subgroup_order": 3311419785987,
+      "subgroup_factorization": {
+        "3": 1,
+        "257": 1,
+        "641": 1,
+        "6700417": 1
+      },
+      "summands": 8,
+      "riemann_roch_unknown_count": 7,
+      "factor_base_log2": 40.59058705025094,
+      "expected_unordered_target_decompositions_log2": 61.42548838395615,
+      "expected_target_queries_for_two_rows_per_column_log2": 0.0,
+      "target_queries_are_at_least_one": true,
+      "expected_total_relation_output_log2": 61.42548838395615,
+      "dense_B_squared_linear_algebra_log2": 81.18117410050188,
+      "preprocessing": {
+        "legendre_power_quotient_multiplications": 381,
+        "quasilinear_model": "M(d)=O(d log d); omits constants and bit costs",
+        "quasilinear_power_log2_proxy": 55.5424193813694,
+        "fast_gcd_log2_proxy": 52.34695733750122,
+        "combined_quasilinear_log2_proxy": 55.69188901612203,
+        "explicit_direct_radix_plus_quadratic_gcd_log2_proxy": 83.18450732819484,
+        "mixed_radix_prime_factors": [
+          3,
+          257,
+          641,
+          6700417
+        ],
+        "sum_of_prime_radices": 6701318
+      },
+      "max_all_roots_solver_cost_per_call_log2": {
+        "quasilinear_preprocessing_model": 84.8939634103621,
+        "explicit_radix_and_quadratic_gcd_model": 84.36743795339615
+      },
+      "output_only_total_work_floor_log2": {
+        "quasilinear_preprocessing_model": 81.18117576087845,
+        "explicit_radix_and_quadratic_gcd_model": 83.50576971869829
+      },
+      "one_target_yields_at_least_two_rows_per_column_in_mean": true,
+      "scope": "Relation counts use the random signed-support estimate and rho=1/2. The output-only floor assumes each returned root yields one row; it does not imply those rows are independent or full rank. All-roots solver cost is unknown."
+    },
+    {
+      "multiplier": 5,
+      "subgroup_order": 5519032976645,
+      "subgroup_factorization": {
+        "5": 1,
+        "257": 1,
+        "641": 1,
+        "6700417": 1
+      },
+      "summands": 6,
+      "riemann_roch_unknown_count": 5,
+      "factor_base_log2": 41.327552644417146,
+      "expected_unordered_target_decompositions_log2": -11.526537229490913,
+      "expected_target_queries_for_two_rows_per_column_log2": 53.85408987390806,
+      "target_queries_are_at_least_one": true,
+      "expected_total_relation_output_log2": 42.327552644417146,
+      "dense_B_squared_linear_algebra_log2": 82.65510528883429,
+      "preprocessing": {
+        "legendre_power_quotient_multiplications": 381,
+        "quasilinear_model": "M(d)=O(d log d); omits constants and bit costs",
+        "quasilinear_power_log2_proxy": 56.30472500203969,
+        "fast_gcd_log2_proxy": 53.13460298467558,
+        "combined_quasilinear_log2_proxy": 56.45670839510323,
+        "explicit_direct_radix_plus_quadratic_gcd_log2_proxy": 84.65710615004195,
+        "mixed_radix_prime_factors": [
+          5,
+          257,
+          641,
+          6700417
+        ],
+        "sum_of_prime_radices": 6701320
+      },
+      "max_all_roots_solver_cost_per_call_log2": {
+        "quasilinear_preprocessing_model": 30.82966700519855,
+        "explicit_radix_and_quadratic_gcd_model": 25.057914842201022
+      },
+      "output_only_total_work_floor_log2": {
+        "quasilinear_preprocessing_model": 82.6551053075711,
+        "explicit_radix_and_quadratic_gcd_model": 84.97863429462458
+      },
+      "one_target_yields_at_least_two_rows_per_column_in_mean": false,
+      "scope": "Relation counts use the random signed-support estimate and rho=1/2. The output-only floor assumes each returned root yields one row; it does not imply those rows are independent or full rank. All-roots solver cost is unknown."
+    },
+    {
+      "multiplier": 5,
+      "subgroup_order": 5519032976645,
+      "subgroup_factorization": {
+        "5": 1,
+        "257": 1,
+        "641": 1,
+        "6700417": 1
+      },
+      "summands": 7,
+      "riemann_roch_unknown_count": 6,
+      "factor_base_log2": 41.327552644417146,
+      "expected_unordered_target_decompositions_log2": 27.993660492868656,
+      "expected_target_queries_for_two_rows_per_column_log2": 14.33389215154849,
+      "target_queries_are_at_least_one": true,
+      "expected_total_relation_output_log2": 42.327552644417146,
+      "dense_B_squared_linear_algebra_log2": 82.65510528883429,
+      "preprocessing": {
+        "legendre_power_quotient_multiplications": 381,
+        "quasilinear_model": "M(d)=O(d log d); omits constants and bit costs",
+        "quasilinear_power_log2_proxy": 56.30472500203969,
+        "fast_gcd_log2_proxy": 53.13460298467558,
+        "combined_quasilinear_log2_proxy": 56.45670839510323,
+        "explicit_direct_radix_plus_quadratic_gcd_log2_proxy": 84.65710615004195,
+        "mixed_radix_prime_factors": [
+          5,
+          257,
+          641,
+          6700417
+        ],
+        "sum_of_prime_radices": 6701320
+      },
+      "max_all_roots_solver_cost_per_call_log2": {
+        "quasilinear_preprocessing_model": 70.34986472755813,
+        "explicit_radix_and_quadratic_gcd_model": 64.5781125645606
+      },
+      "output_only_total_work_floor_log2": {
+        "quasilinear_preprocessing_model": 82.6551053075711,
+        "explicit_radix_and_quadratic_gcd_model": 84.97863429462458
+      },
+      "one_target_yields_at_least_two_rows_per_column_in_mean": false,
+      "scope": "Relation counts use the random signed-support estimate and rho=1/2. The output-only floor assumes each returned root yields one row; it does not imply those rows are independent or full rank. All-roots solver cost is unknown."
+    },
+    {
+      "multiplier": 5,
+      "subgroup_order": 5519032976645,
+      "subgroup_factorization": {
+        "5": 1,
+        "257": 1,
+        "641": 1,
+        "6700417": 1
+      },
+      "summands": 8,
+      "riemann_roch_unknown_count": 7,
+      "factor_base_log2": 41.327552644417146,
+      "expected_unordered_target_decompositions_log2": 67.32121313728581,
+      "expected_target_queries_for_two_rows_per_column_log2": 0.0,
+      "target_queries_are_at_least_one": true,
+      "expected_total_relation_output_log2": 67.32121313728581,
+      "dense_B_squared_linear_algebra_log2": 82.65510528883429,
+      "preprocessing": {
+        "legendre_power_quotient_multiplications": 381,
+        "quasilinear_model": "M(d)=O(d log d); omits constants and bit costs",
+        "quasilinear_power_log2_proxy": 56.30472500203969,
+        "fast_gcd_log2_proxy": 53.13460298467558,
+        "combined_quasilinear_log2_proxy": 56.45670839510323,
+        "explicit_direct_radix_plus_quadratic_gcd_log2_proxy": 84.65710615004195,
+        "mixed_radix_prime_factors": [
+          5,
+          257,
+          641,
+          6700417
+        ],
+        "sum_of_prime_radices": 6701320
+      },
+      "max_all_roots_solver_cost_per_call_log2": {
+        "quasilinear_preprocessing_model": 84.68375687910661,
+        "explicit_radix_and_quadratic_gcd_model": 78.91200471610908
+      },
+      "output_only_total_work_floor_log2": {
+        "quasilinear_preprocessing_model": 82.65514023831018,
+        "explicit_radix_and_quadratic_gcd_model": 84.9786412730921
+      },
+      "one_target_yields_at_least_two_rows_per_column_in_mean": true,
+      "scope": "Relation counts use the random signed-support estimate and rho=1/2. The output-only floor assumes each returned root yields one row; it does not imply those rows are independent or full rank. All-roots solver cost is unknown."
+    },
+    {
+      "multiplier": 6,
+      "subgroup_order": 6622839571974,
+      "subgroup_factorization": {
+        "2": 1,
+        "3": 1,
+        "257": 1,
+        "641": 1,
+        "6700417": 1
+      },
+      "summands": 6,
+      "riemann_roch_unknown_count": 5,
+      "factor_base_log2": 41.59058705025094,
+      "expected_unordered_target_decompositions_log2": -9.948330794488157,
+      "expected_target_queries_for_two_rows_per_column_log2": 52.538917844739096,
+      "target_queries_are_at_least_one": true,
+      "expected_total_relation_output_log2": 42.59058705025094,
+      "dense_B_squared_linear_algebra_log2": 83.18117410050188,
+      "preprocessing": {
+        "legendre_power_quotient_multiplications": 381,
+        "quasilinear_model": "M(d)=O(d log d); omits constants and bit costs",
+        "quasilinear_power_log2_proxy": 56.57669694814206,
+        "fast_gcd_log2_proxy": 53.41551247104653,
+        "combined_quasilinear_log2_proxy": 56.729576480814124,
+        "explicit_direct_radix_plus_quadratic_gcd_log2_proxy": 85.18284167748894,
+        "mixed_radix_prime_factors": [
+          2,
+          3,
+          257,
+          641,
+          6700417
+        ],
+        "sum_of_prime_radices": 6701320
+      },
+      "max_all_roots_solver_cost_per_call_log2": {
+        "quasilinear_preprocessing_model": 31.980218296246086,
+        "explicit_radix_and_quadratic_gcd_model": null
+      },
+      "output_only_total_work_floor_log2": {
+        "quasilinear_preprocessing_model": 83.18117411622266,
+        "explicit_radix_and_quadratic_gcd_model": 85.50443641114443
+      },
+      "one_target_yields_at_least_two_rows_per_column_in_mean": false,
+      "scope": "Relation counts use the random signed-support estimate and rho=1/2. The output-only floor assumes each returned root yields one row; it does not imply those rows are independent or full rank. All-roots solver cost is unknown."
+    },
+    {
+      "multiplier": 6,
+      "subgroup_order": 6622839571974,
+      "subgroup_factorization": {
+        "2": 1,
+        "3": 1,
+        "257": 1,
+        "641": 1,
+        "6700417": 1
+      },
+      "summands": 7,
+      "riemann_roch_unknown_count": 6,
+      "factor_base_log2": 41.59058705025094,
+      "expected_unordered_target_decompositions_log2": 29.834901333705233,
+      "expected_target_queries_for_two_rows_per_column_log2": 12.755685716545706,
+      "target_queries_are_at_least_one": true,
+      "expected_total_relation_output_log2": 42.59058705025094,
+      "dense_B_squared_linear_algebra_log2": 83.18117410050188,
+      "preprocessing": {
+        "legendre_power_quotient_multiplications": 381,
+        "quasilinear_model": "M(d)=O(d log d); omits constants and bit costs",
+        "quasilinear_power_log2_proxy": 56.57669694814206,
+        "fast_gcd_log2_proxy": 53.41551247104653,
+        "combined_quasilinear_log2_proxy": 56.729576480814124,
+        "explicit_direct_radix_plus_quadratic_gcd_log2_proxy": 85.18284167748894,
+        "mixed_radix_prime_factors": [
+          2,
+          3,
+          257,
+          641,
+          6700417
+        ],
+        "sum_of_prime_radices": 6701320
+      },
+      "max_all_roots_solver_cost_per_call_log2": {
+        "quasilinear_preprocessing_model": 71.76345042443947,
+        "explicit_radix_and_quadratic_gcd_model": null
+      },
+      "output_only_total_work_floor_log2": {
+        "quasilinear_preprocessing_model": 83.18117411622266,
+        "explicit_radix_and_quadratic_gcd_model": 85.50443641114443
+      },
+      "one_target_yields_at_least_two_rows_per_column_in_mean": false,
+      "scope": "Relation counts use the random signed-support estimate and rho=1/2. The output-only floor assumes each returned root yields one row; it does not imply those rows are independent or full rank. All-roots solver cost is unknown."
+    },
+    {
+      "multiplier": 6,
+      "subgroup_order": 6622839571974,
+      "subgroup_factorization": {
+        "2": 1,
+        "3": 1,
+        "257": 1,
+        "641": 1,
+        "6700417": 1
+      },
+      "summands": 8,
+      "riemann_roch_unknown_count": 7,
+      "factor_base_log2": 41.59058705025094,
+      "expected_unordered_target_decompositions_log2": 69.42548838395615,
+      "expected_target_queries_for_two_rows_per_column_log2": 0.0,
+      "target_queries_are_at_least_one": true,
+      "expected_total_relation_output_log2": 69.42548838395615,
+      "dense_B_squared_linear_algebra_log2": 83.18117410050188,
+      "preprocessing": {
+        "legendre_power_quotient_multiplications": 381,
+        "quasilinear_model": "M(d)=O(d log d); omits constants and bit costs",
+        "quasilinear_power_log2_proxy": 56.57669694814206,
+        "fast_gcd_log2_proxy": 53.41551247104653,
+        "combined_quasilinear_log2_proxy": 56.729576480814124,
+        "explicit_direct_radix_plus_quadratic_gcd_log2_proxy": 85.18284167748894,
+        "mixed_radix_prime_factors": [
+          2,
+          3,
+          257,
+          641,
+          6700417
+        ],
+        "sum_of_prime_radices": 6701320
+      },
+      "max_all_roots_solver_cost_per_call_log2": {
+        "quasilinear_preprocessing_model": 84.51913614098518,
+        "explicit_radix_and_quadratic_gcd_model": null
+      },
+      "output_only_total_work_floor_log2": {
+        "quasilinear_preprocessing_model": 83.18127841634556,
+        "explicit_radix_and_quadratic_gcd_model": 85.50445725248946
+      },
+      "one_target_yields_at_least_two_rows_per_column_in_mean": true,
+      "scope": "Relation counts use the random signed-support estimate and rho=1/2. The output-only floor assumes each returned root yields one row; it does not imply those rows are independent or full rank. All-roots solver cost is unknown."
+    },
+    {
+      "multiplier": 10,
+      "subgroup_order": 11038065953290,
+      "subgroup_factorization": {
+        "2": 1,
+        "5": 1,
+        "257": 1,
+        "641": 1,
+        "6700417": 1
+      },
+      "summands": 6,
+      "riemann_roch_unknown_count": 5,
+      "factor_base_log2": 42.327552644417146,
+      "expected_unordered_target_decompositions_log2": -5.526537229490913,
+      "expected_target_queries_for_two_rows_per_column_log2": 48.85408987390806,
+      "target_queries_are_at_least_one": true,
+      "expected_total_relation_output_log2": 43.327552644417146,
+      "dense_B_squared_linear_algebra_log2": 84.65510528883429,
+      "preprocessing": {
+        "legendre_power_quotient_multiplications": 381,
+        "quasilinear_model": "M(d)=O(d log d); omits constants and bit costs",
+        "quasilinear_power_log2_proxy": 57.33841267512054,
+        "fast_gcd_log2_proxy": 54.20197833083728,
+        "combined_quasilinear_log2_proxy": 57.49380003685289,
+        "explicit_direct_radix_plus_quadratic_gcd_log2_proxy": 86.6561060666088,
+        "mixed_radix_prime_factors": [
+          2,
+          5,
+          257,
+          641,
+          6700417
+        ],
+        "sum_of_prime_radices": 6701322
+      },
+      "max_all_roots_solver_cost_per_call_log2": {
+        "quasilinear_preprocessing_model": 33.91235811708393,
+        "explicit_radix_and_quadratic_gcd_model": null
+      },
+      "output_only_total_work_floor_log2": {
+        "quasilinear_preprocessing_model": 84.65510529844667,
+        "explicit_radix_and_quadratic_gcd_model": 86.97783406147173
+      },
+      "one_target_yields_at_least_two_rows_per_column_in_mean": false,
+      "scope": "Relation counts use the random signed-support estimate and rho=1/2. The output-only floor assumes each returned root yields one row; it does not imply those rows are independent or full rank. All-roots solver cost is unknown."
+    },
+    {
+      "multiplier": 10,
+      "subgroup_order": 11038065953290,
+      "subgroup_factorization": {
+        "2": 1,
+        "5": 1,
+        "257": 1,
+        "641": 1,
+        "6700417": 1
+      },
+      "summands": 7,
+      "riemann_roch_unknown_count": 6,
+      "factor_base_log2": 42.327552644417146,
+      "expected_unordered_target_decompositions_log2": 34.993660492868656,
+      "expected_target_queries_for_two_rows_per_column_log2": 8.33389215154849,
+      "target_queries_are_at_least_one": true,
+      "expected_total_relation_output_log2": 43.327552644417146,
+      "dense_B_squared_linear_algebra_log2": 84.65510528883429,
+      "preprocessing": {
+        "legendre_power_quotient_multiplications": 381,
+        "quasilinear_model": "M(d)=O(d log d); omits constants and bit costs",
+        "quasilinear_power_log2_proxy": 57.33841267512054,
+        "fast_gcd_log2_proxy": 54.20197833083728,
+        "combined_quasilinear_log2_proxy": 57.49380003685289,
+        "explicit_direct_radix_plus_quadratic_gcd_log2_proxy": 86.6561060666088,
+        "mixed_radix_prime_factors": [
+          2,
+          5,
+          257,
+          641,
+          6700417
+        ],
+        "sum_of_prime_radices": 6701322
+      },
+      "max_all_roots_solver_cost_per_call_log2": {
+        "quasilinear_preprocessing_model": 74.4325558394435,
+        "explicit_radix_and_quadratic_gcd_model": null
+      },
+      "output_only_total_work_floor_log2": {
+        "quasilinear_preprocessing_model": 84.65510529844667,
+        "explicit_radix_and_quadratic_gcd_model": 86.97783406147173
+      },
+      "one_target_yields_at_least_two_rows_per_column_in_mean": false,
+      "scope": "Relation counts use the random signed-support estimate and rho=1/2. The output-only floor assumes each returned root yields one row; it does not imply those rows are independent or full rank. All-roots solver cost is unknown."
+    },
+    {
+      "multiplier": 10,
+      "subgroup_order": 11038065953290,
+      "subgroup_factorization": {
+        "2": 1,
+        "5": 1,
+        "257": 1,
+        "641": 1,
+        "6700417": 1
+      },
+      "summands": 8,
+      "riemann_roch_unknown_count": 7,
+      "factor_base_log2": 42.327552644417146,
+      "expected_unordered_target_decompositions_log2": 75.32121313728581,
+      "expected_target_queries_for_two_rows_per_column_log2": 0.0,
+      "target_queries_are_at_least_one": true,
+      "expected_total_relation_output_log2": 75.32121313728581,
+      "dense_B_squared_linear_algebra_log2": 84.65510528883429,
+      "preprocessing": {
+        "legendre_power_quotient_multiplications": 381,
+        "quasilinear_model": "M(d)=O(d log d); omits constants and bit costs",
+        "quasilinear_power_log2_proxy": 57.33841267512054,
+        "fast_gcd_log2_proxy": 54.20197833083728,
+        "combined_quasilinear_log2_proxy": 57.49380003685289,
+        "explicit_direct_radix_plus_quadratic_gcd_log2_proxy": 86.6561060666088,
+        "mixed_radix_prime_factors": [
+          2,
+          5,
+          257,
+          641,
+          6700417
+        ],
+        "sum_of_prime_radices": 6701322
+      },
+      "max_all_roots_solver_cost_per_call_log2": {
+        "quasilinear_preprocessing_model": 82.76644799099199,
+        "explicit_radix_and_quadratic_gcd_model": null
+      },
+      "output_only_total_work_floor_log2": {
+        "quasilinear_preprocessing_model": 84.65733916254614,
+        "explicit_radix_and_quadratic_gcd_model": 86.97828086309318
+      },
+      "one_target_yields_at_least_two_rows_per_column_in_mean": true,
+      "scope": "Relation counts use the random signed-support estimate and rho=1/2. The output-only floor assumes each returned root yields one row; it does not imply those rows are independent or full rank. All-roots solver cost is unknown."
+    },
+    {
+      "multiplier": 1,
+      "subgroup_order": 1103806595329,
+      "subgroup_factorization": {
+        "257": 1,
+        "641": 1,
+        "6700417": 1
+      },
+      "summands": 9,
+      "riemann_roch_unknown_count": 8,
+      "factor_base_log2": 39.005624549529784,
+      "expected_unordered_target_decompositions_log2": 85.58148792627438,
+      "expected_target_queries_for_two_rows_per_column_log2": 0.0,
+      "target_queries_are_at_least_one": true,
+      "expected_total_relation_output_log2": 85.58148792627438,
+      "dense_B_squared_linear_algebra_log2": 78.01124909905957,
+      "preprocessing": {
+        "legendre_power_quotient_multiplications": 381,
+        "quasilinear_model": "M(d)=O(d log d); omits constants and bit costs",
+        "quasilinear_power_log2_proxy": 53.90140268039201,
+        "fast_gcd_log2_proxy": 50.649886436267586,
+        "combined_quasilinear_log2_proxy": 54.0454511902062,
+        "explicit_direct_radix_plus_quadratic_gcd_log2_proxy": 80.0212257628318,
+        "mixed_radix_prime_factors": [
+          257,
+          641,
+          6700417
+        ],
+        "sum_of_prime_radices": 6701315
+      },
+      "max_all_roots_solver_cost_per_call_log2": {
+        "quasilinear_preprocessing_model": 84.98859576152606,
+        "explicit_radix_and_quadratic_gcd_model": 84.94172710540987
+      },
+      "output_only_total_work_floor_log2": {
+        "quasilinear_preprocessing_model": 85.58905914032354,
+        "explicit_radix_and_quadratic_gcd_model": 85.61915809784222
+      },
+      "one_target_yields_at_least_two_rows_per_column_in_mean": true,
+      "scope": "Relation counts use the random signed-support estimate and rho=1/2. The output-only floor assumes each returned root yields one row; it does not imply those rows are independent or full rank. All-roots solver cost is unknown."
+    },
+    {
+      "multiplier": 2,
+      "subgroup_order": 2207613190658,
+      "subgroup_factorization": {
+        "2": 1,
+        "257": 1,
+        "641": 1,
+        "6700417": 1
+      },
+      "summands": 9,
+      "riemann_roch_unknown_count": 8,
+      "factor_base_log2": 40.005624549529784,
+      "expected_unordered_target_decompositions_log2": 94.58148792627438,
+      "expected_target_queries_for_two_rows_per_column_log2": 0.0,
+      "target_queries_are_at_least_one": true,
+      "expected_total_relation_output_log2": 94.58148792627438,
+      "dense_B_squared_linear_algebra_log2": 80.01124909905957,
+      "preprocessing": {
+        "legendre_power_quotient_multiplications": 381,
+        "quasilinear_model": "M(d)=O(d log d); omits constants and bit costs",
+        "quasilinear_power_log2_proxy": 54.93702164293811,
+        "fast_gcd_log2_proxy": 51.72112436135979,
+        "combined_quasilinear_log2_proxy": 55.084492872719835,
+        "explicit_direct_radix_plus_quadratic_gcd_log2_proxy": 82.0162460563656,
+        "mixed_radix_prime_factors": [
+          2,
+          257,
+          641,
+          6700417
+        ],
+        "sum_of_prime_radices": 6701317
+      },
+      "max_all_roots_solver_cost_per_call_log2": {
+        "quasilinear_preprocessing_model": 84.95383197035136,
+        "explicit_radix_and_quadratic_gcd_model": 84.75204601823827
+      },
+      "output_only_total_work_floor_log2": {
+        "quasilinear_preprocessing_model": 94.58154723064419,
+        "explicit_radix_and_quadratic_gcd_model": 94.58178524664406
+      },
+      "one_target_yields_at_least_two_rows_per_column_in_mean": true,
+      "scope": "Relation counts use the random signed-support estimate and rho=1/2. The output-only floor assumes each returned root yields one row; it does not imply those rows are independent or full rank. All-roots solver cost is unknown."
+    },
+    {
+      "multiplier": 3,
+      "subgroup_order": 3311419785987,
+      "subgroup_factorization": {
+        "3": 1,
+        "257": 1,
+        "641": 1,
+        "6700417": 1
+      },
+      "summands": 9,
+      "riemann_roch_unknown_count": 8,
+      "factor_base_log2": 40.59058705025094,
+      "expected_unordered_target_decompositions_log2": 99.84615043276474,
+      "expected_target_queries_for_two_rows_per_column_log2": 0.0,
+      "target_queries_are_at_least_one": true,
+      "expected_total_relation_output_log2": 99.84615043276474,
+      "dense_B_squared_linear_algebra_log2": 81.18117410050188,
+      "preprocessing": {
+        "legendre_power_quotient_multiplications": 381,
+        "quasilinear_model": "M(d)=O(d log d); omits constants and bit costs",
+        "quasilinear_power_log2_proxy": 55.5424193813694,
+        "fast_gcd_log2_proxy": 52.34695733750122,
+        "combined_quasilinear_log2_proxy": 55.69188901612203,
+        "explicit_direct_radix_plus_quadratic_gcd_log2_proxy": 83.18450732819484,
+        "mixed_radix_prime_factors": [
+          3,
+          257,
+          641,
+          6700417
+        ],
+        "sum_of_prime_radices": 6701318
+      },
+      "max_all_roots_solver_cost_per_call_log2": {
+        "quasilinear_preprocessing_model": 84.8939634103621,
+        "explicit_radix_and_quadratic_gcd_model": 84.36743795339615
+      },
+      "output_only_total_work_floor_log2": {
+        "quasilinear_preprocessing_model": 99.84615390377807,
+        "explicit_radix_and_quadratic_gcd_model": 99.8461678198622
+      },
+      "one_target_yields_at_least_two_rows_per_column_in_mean": true,
+      "scope": "Relation counts use the random signed-support estimate and rho=1/2. The output-only floor assumes each returned root yields one row; it does not imply those rows are independent or full rank. All-roots solver cost is unknown."
+    },
+    {
+      "multiplier": 5,
+      "subgroup_order": 5519032976645,
+      "subgroup_factorization": {
+        "5": 1,
+        "257": 1,
+        "641": 1,
+        "6700417": 1
+      },
+      "summands": 9,
+      "riemann_roch_unknown_count": 8,
+      "factor_base_log2": 41.327552644417146,
+      "expected_unordered_target_decompositions_log2": 106.47884078026064,
+      "expected_target_queries_for_two_rows_per_column_log2": 0.0,
+      "target_queries_are_at_least_one": true,
+      "expected_total_relation_output_log2": 106.47884078026064,
+      "dense_B_squared_linear_algebra_log2": 82.65510528883429,
+      "preprocessing": {
+        "legendre_power_quotient_multiplications": 381,
+        "quasilinear_model": "M(d)=O(d log d); omits constants and bit costs",
+        "quasilinear_power_log2_proxy": 56.30472500203969,
+        "fast_gcd_log2_proxy": 53.13460298467558,
+        "combined_quasilinear_log2_proxy": 56.45670839510323,
+        "explicit_direct_radix_plus_quadratic_gcd_log2_proxy": 84.65710615004195,
+        "mixed_radix_prime_factors": [
+          5,
+          257,
+          641,
+          6700417
+        ],
+        "sum_of_prime_radices": 6701320
+      },
+      "max_all_roots_solver_cost_per_call_log2": {
+        "quasilinear_preprocessing_model": 84.68375687910661,
+        "explicit_radix_and_quadratic_gcd_model": 78.91200471610908
+      },
+      "output_only_total_work_floor_log2": {
+        "quasilinear_preprocessing_model": 106.4788408774269,
+        "explicit_radix_and_quadratic_gcd_model": 106.47884126663133
+      },
+      "one_target_yields_at_least_two_rows_per_column_in_mean": true,
+      "scope": "Relation counts use the random signed-support estimate and rho=1/2. The output-only floor assumes each returned root yields one row; it does not imply those rows are independent or full rank. All-roots solver cost is unknown."
+    },
+    {
+      "multiplier": 6,
+      "subgroup_order": 6622839571974,
+      "subgroup_factorization": {
+        "2": 1,
+        "3": 1,
+        "257": 1,
+        "641": 1,
+        "6700417": 1
+      },
+      "summands": 9,
+      "riemann_roch_unknown_count": 8,
+      "factor_base_log2": 41.59058705025094,
+      "expected_unordered_target_decompositions_log2": 108.84615043276474,
+      "expected_target_queries_for_two_rows_per_column_log2": 0.0,
+      "target_queries_are_at_least_one": true,
+      "expected_total_relation_output_log2": 108.84615043276474,
+      "dense_B_squared_linear_algebra_log2": 83.18117410050188,
+      "preprocessing": {
+        "legendre_power_quotient_multiplications": 381,
+        "quasilinear_model": "M(d)=O(d log d); omits constants and bit costs",
+        "quasilinear_power_log2_proxy": 56.57669694814206,
+        "fast_gcd_log2_proxy": 53.41551247104653,
+        "combined_quasilinear_log2_proxy": 56.729576480814124,
+        "explicit_direct_radix_plus_quadratic_gcd_log2_proxy": 85.18284167748894,
+        "mixed_radix_prime_factors": [
+          2,
+          3,
+          257,
+          641,
+          6700417
+        ],
+        "sum_of_prime_radices": 6701320
+      },
+      "max_all_roots_solver_cost_per_call_log2": {
+        "quasilinear_preprocessing_model": 84.51913614098518,
+        "explicit_radix_and_quadratic_gcd_model": null
+      },
+      "output_only_total_work_floor_log2": {
+        "quasilinear_preprocessing_model": 108.84615045988207,
+        "explicit_radix_and_quadratic_gcd_model": 108.8461505684768
+      },
+      "one_target_yields_at_least_two_rows_per_column_in_mean": true,
+      "scope": "Relation counts use the random signed-support estimate and rho=1/2. The output-only floor assumes each returned root yields one row; it does not imply those rows are independent or full rank. All-roots solver cost is unknown."
+    },
+    {
+      "multiplier": 10,
+      "subgroup_order": 11038065953290,
+      "subgroup_factorization": {
+        "2": 1,
+        "5": 1,
+        "257": 1,
+        "641": 1,
+        "6700417": 1
+      },
+      "summands": 9,
+      "riemann_roch_unknown_count": 8,
+      "factor_base_log2": 42.327552644417146,
+      "expected_unordered_target_decompositions_log2": 115.47884078026064,
+      "expected_target_queries_for_two_rows_per_column_log2": 0.0,
+      "target_queries_are_at_least_one": true,
+      "expected_total_relation_output_log2": 115.47884078026064,
+      "dense_B_squared_linear_algebra_log2": 84.65510528883429,
+      "preprocessing": {
+        "legendre_power_quotient_multiplications": 381,
+        "quasilinear_model": "M(d)=O(d log d); omits constants and bit costs",
+        "quasilinear_power_log2_proxy": 57.33841267512054,
+        "fast_gcd_log2_proxy": 54.20197833083728,
+        "combined_quasilinear_log2_proxy": 57.49380003685289,
+        "explicit_direct_radix_plus_quadratic_gcd_log2_proxy": 86.6561060666088,
+        "mixed_radix_prime_factors": [
+          2,
+          5,
+          257,
+          641,
+          6700417
+        ],
+        "sum_of_prime_radices": 6701322
+      },
+      "max_all_roots_solver_cost_per_call_log2": {
+        "quasilinear_preprocessing_model": 82.76644799099199,
+        "explicit_radix_and_quadratic_gcd_model": null
+      },
+      "output_only_total_work_floor_log2": {
+        "quasilinear_preprocessing_model": 115.47884078101976,
+        "explicit_radix_and_quadratic_gcd_model": 115.4788407840583
+      },
+      "one_target_yields_at_least_two_rows_per_column_in_mean": true,
+      "scope": "Relation counts use the random signed-support estimate and rho=1/2. The output-only floor assumes each returned root yields one row; it does not imply those rows are independent or full rank. All-roots solver cost is unknown."
+    },
+    {
+      "multiplier": 1,
+      "subgroup_order": 1103806595329,
+      "subgroup_factorization": {
+        "257": 1,
+        "641": 1,
+        "6700417": 1
+      },
+      "summands": 10,
+      "riemann_roch_unknown_count": 9,
+      "factor_base_log2": 39.005624549529784,
+      "expected_unordered_target_decompositions_log2": 122.26518438091679,
+      "expected_target_queries_for_two_rows_per_column_log2": 0.0,
+      "target_queries_are_at_least_one": true,
+      "expected_total_relation_output_log2": 122.26518438091679,
+      "dense_B_squared_linear_algebra_log2": 78.01124909905957,
+      "preprocessing": {
+        "legendre_power_quotient_multiplications": 381,
+        "quasilinear_model": "M(d)=O(d log d); omits constants and bit costs",
+        "quasilinear_power_log2_proxy": 53.90140268039201,
+        "fast_gcd_log2_proxy": 50.649886436267586,
+        "combined_quasilinear_log2_proxy": 54.0454511902062,
+        "explicit_direct_radix_plus_quadratic_gcd_log2_proxy": 80.0212257628318,
+        "mixed_radix_prime_factors": [
+          257,
+          641,
+          6700417
+        ],
+        "sum_of_prime_radices": 6701315
+      },
+      "max_all_roots_solver_cost_per_call_log2": {
+        "quasilinear_preprocessing_model": 84.98859576152606,
+        "explicit_radix_and_quadratic_gcd_model": 84.94172710540987
+      },
+      "output_only_total_work_floor_log2": {
+        "quasilinear_preprocessing_model": 122.26518438091686,
+        "explicit_radix_and_quadratic_gcd_model": 122.26518438091713
+      },
+      "one_target_yields_at_least_two_rows_per_column_in_mean": true,
+      "scope": "Relation counts use the random signed-support estimate and rho=1/2. The output-only floor assumes each returned root yields one row; it does not imply those rows are independent or full rank. All-roots solver cost is unknown."
+    },
+    {
+      "multiplier": 2,
+      "subgroup_order": 2207613190658,
+      "subgroup_factorization": {
+        "2": 1,
+        "257": 1,
+        "641": 1,
+        "6700417": 1
+      },
+      "summands": 10,
+      "riemann_roch_unknown_count": 9,
+      "factor_base_log2": 40.005624549529784,
+      "expected_unordered_target_decompositions_log2": 132.2651843809168,
+      "expected_target_queries_for_two_rows_per_column_log2": 0.0,
+      "target_queries_are_at_least_one": true,
+      "expected_total_relation_output_log2": 132.2651843809168,
+      "dense_B_squared_linear_algebra_log2": 80.01124909905957,
+      "preprocessing": {
+        "legendre_power_quotient_multiplications": 381,
+        "quasilinear_model": "M(d)=O(d log d); omits constants and bit costs",
+        "quasilinear_power_log2_proxy": 54.93702164293811,
+        "fast_gcd_log2_proxy": 51.72112436135979,
+        "combined_quasilinear_log2_proxy": 55.084492872719835,
+        "explicit_direct_radix_plus_quadratic_gcd_log2_proxy": 82.0162460563656,
+        "mixed_radix_prime_factors": [
+          2,
+          257,
+          641,
+          6700417
+        ],
+        "sum_of_prime_radices": 6701317
+      },
+      "max_all_roots_solver_cost_per_call_log2": {
+        "quasilinear_preprocessing_model": 84.95383197035136,
+        "explicit_radix_and_quadratic_gcd_model": 84.75204601823827
+      },
+      "output_only_total_work_floor_log2": {
+        "quasilinear_preprocessing_model": 132.2651843809168,
+        "explicit_radix_and_quadratic_gcd_model": 132.2651843809168
+      },
+      "one_target_yields_at_least_two_rows_per_column_in_mean": true,
+      "scope": "Relation counts use the random signed-support estimate and rho=1/2. The output-only floor assumes each returned root yields one row; it does not imply those rows are independent or full rank. All-roots solver cost is unknown."
+    },
+    {
+      "multiplier": 3,
+      "subgroup_order": 3311419785987,
+      "subgroup_factorization": {
+        "3": 1,
+        "257": 1,
+        "641": 1,
+        "6700417": 1
+      },
+      "summands": 10,
+      "riemann_roch_unknown_count": 9,
+      "factor_base_log2": 40.59058705025094,
+      "expected_unordered_target_decompositions_log2": 138.11480938812835,
+      "expected_target_queries_for_two_rows_per_column_log2": 0.0,
+      "target_queries_are_at_least_one": true,
+      "expected_total_relation_output_log2": 138.11480938812835,
+      "dense_B_squared_linear_algebra_log2": 81.18117410050188,
+      "preprocessing": {
+        "legendre_power_quotient_multiplications": 381,
+        "quasilinear_model": "M(d)=O(d log d); omits constants and bit costs",
+        "quasilinear_power_log2_proxy": 55.5424193813694,
+        "fast_gcd_log2_proxy": 52.34695733750122,
+        "combined_quasilinear_log2_proxy": 55.69188901612203,
+        "explicit_direct_radix_plus_quadratic_gcd_log2_proxy": 83.18450732819484,
+        "mixed_radix_prime_factors": [
+          3,
+          257,
+          641,
+          6700417
+        ],
+        "sum_of_prime_radices": 6701318
+      },
+      "max_all_roots_solver_cost_per_call_log2": {
+        "quasilinear_preprocessing_model": 84.8939634103621,
+        "explicit_radix_and_quadratic_gcd_model": 84.36743795339615
+      },
+      "output_only_total_work_floor_log2": {
+        "quasilinear_preprocessing_model": 138.11480938812835,
+        "explicit_radix_and_quadratic_gcd_model": 138.11480938812835
+      },
+      "one_target_yields_at_least_two_rows_per_column_in_mean": true,
+      "scope": "Relation counts use the random signed-support estimate and rho=1/2. The output-only floor assumes each returned root yields one row; it does not imply those rows are independent or full rank. All-roots solver cost is unknown."
+    },
+    {
+      "multiplier": 5,
+      "subgroup_order": 5519032976645,
+      "subgroup_factorization": {
+        "5": 1,
+        "257": 1,
+        "641": 1,
+        "6700417": 1
+      },
+      "summands": 10,
+      "riemann_roch_unknown_count": 9,
+      "factor_base_log2": 41.327552644417146,
+      "expected_unordered_target_decompositions_log2": 145.48446532979042,
+      "expected_target_queries_for_two_rows_per_column_log2": 0.0,
+      "target_queries_are_at_least_one": true,
+      "expected_total_relation_output_log2": 145.48446532979042,
+      "dense_B_squared_linear_algebra_log2": 82.65510528883429,
+      "preprocessing": {
+        "legendre_power_quotient_multiplications": 381,
+        "quasilinear_model": "M(d)=O(d log d); omits constants and bit costs",
+        "quasilinear_power_log2_proxy": 56.30472500203969,
+        "fast_gcd_log2_proxy": 53.13460298467558,
+        "combined_quasilinear_log2_proxy": 56.45670839510323,
+        "explicit_direct_radix_plus_quadratic_gcd_log2_proxy": 84.65710615004195,
+        "mixed_radix_prime_factors": [
+          5,
+          257,
+          641,
+          6700417
+        ],
+        "sum_of_prime_radices": 6701320
+      },
+      "max_all_roots_solver_cost_per_call_log2": {
+        "quasilinear_preprocessing_model": 84.68375687910661,
+        "explicit_radix_and_quadratic_gcd_model": 78.91200471610908
+      },
+      "output_only_total_work_floor_log2": {
+        "quasilinear_preprocessing_model": 145.48446532979042,
+        "explicit_radix_and_quadratic_gcd_model": 145.48446532979042
+      },
+      "one_target_yields_at_least_two_rows_per_column_in_mean": true,
+      "scope": "Relation counts use the random signed-support estimate and rho=1/2. The output-only floor assumes each returned root yields one row; it does not imply those rows are independent or full rank. All-roots solver cost is unknown."
+    },
+    {
+      "multiplier": 6,
+      "subgroup_order": 6622839571974,
+      "subgroup_factorization": {
+        "2": 1,
+        "3": 1,
+        "257": 1,
+        "641": 1,
+        "6700417": 1
+      },
+      "summands": 10,
+      "riemann_roch_unknown_count": 9,
+      "factor_base_log2": 41.59058705025094,
+      "expected_unordered_target_decompositions_log2": 148.11480938812835,
+      "expected_target_queries_for_two_rows_per_column_log2": 0.0,
+      "target_queries_are_at_least_one": true,
+      "expected_total_relation_output_log2": 148.11480938812835,
+      "dense_B_squared_linear_algebra_log2": 83.18117410050188,
+      "preprocessing": {
+        "legendre_power_quotient_multiplications": 381,
+        "quasilinear_model": "M(d)=O(d log d); omits constants and bit costs",
+        "quasilinear_power_log2_proxy": 56.57669694814206,
+        "fast_gcd_log2_proxy": 53.41551247104653,
+        "combined_quasilinear_log2_proxy": 56.729576480814124,
+        "explicit_direct_radix_plus_quadratic_gcd_log2_proxy": 85.18284167748894,
+        "mixed_radix_prime_factors": [
+          2,
+          3,
+          257,
+          641,
+          6700417
+        ],
+        "sum_of_prime_radices": 6701320
+      },
+      "max_all_roots_solver_cost_per_call_log2": {
+        "quasilinear_preprocessing_model": 84.51913614098518,
+        "explicit_radix_and_quadratic_gcd_model": null
+      },
+      "output_only_total_work_floor_log2": {
+        "quasilinear_preprocessing_model": 148.11480938812835,
+        "explicit_radix_and_quadratic_gcd_model": 148.11480938812835
+      },
+      "one_target_yields_at_least_two_rows_per_column_in_mean": true,
+      "scope": "Relation counts use the random signed-support estimate and rho=1/2. The output-only floor assumes each returned root yields one row; it does not imply those rows are independent or full rank. All-roots solver cost is unknown."
+    },
+    {
+      "multiplier": 10,
+      "subgroup_order": 11038065953290,
+      "subgroup_factorization": {
+        "2": 1,
+        "5": 1,
+        "257": 1,
+        "641": 1,
+        "6700417": 1
+      },
+      "summands": 10,
+      "riemann_roch_unknown_count": 9,
+      "factor_base_log2": 42.327552644417146,
+      "expected_unordered_target_decompositions_log2": 155.48446532979042,
+      "expected_target_queries_for_two_rows_per_column_log2": 0.0,
+      "target_queries_are_at_least_one": true,
+      "expected_total_relation_output_log2": 155.48446532979042,
+      "dense_B_squared_linear_algebra_log2": 84.65510528883429,
+      "preprocessing": {
+        "legendre_power_quotient_multiplications": 381,
+        "quasilinear_model": "M(d)=O(d log d); omits constants and bit costs",
+        "quasilinear_power_log2_proxy": 57.33841267512054,
+        "fast_gcd_log2_proxy": 54.20197833083728,
+        "combined_quasilinear_log2_proxy": 57.49380003685289,
+        "explicit_direct_radix_plus_quadratic_gcd_log2_proxy": 86.6561060666088,
+        "mixed_radix_prime_factors": [
+          2,
+          5,
+          257,
+          641,
+          6700417
+        ],
+        "sum_of_prime_radices": 6701322
+      },
+      "max_all_roots_solver_cost_per_call_log2": {
+        "quasilinear_preprocessing_model": 82.76644799099199,
+        "explicit_radix_and_quadratic_gcd_model": null
+      },
+      "output_only_total_work_floor_log2": {
+        "quasilinear_preprocessing_model": 155.48446532979042,
+        "explicit_radix_and_quadratic_gcd_model": 155.48446532979042
+      },
+      "one_target_yields_at_least_two_rows_per_column_in_mean": true,
+      "scope": "Relation counts use the random signed-support estimate and rho=1/2. The output-only floor assumes each returned root yields one row; it does not imply those rows are independent or full rank. All-roots solver cost is unknown."
+    }
+  ],
+  "claim_limit": "A low output-only work floor is conditional. It does not demonstrate a solver for the (m-1)-variable Riemann-Roch system, sufficient independent relation rank, or logarithm recovery."
+}

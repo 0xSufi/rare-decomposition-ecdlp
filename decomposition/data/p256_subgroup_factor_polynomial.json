@@ -1,0 +1,62 @@
+{
+  "status": "factor_base_polynomial_preprocessing_estimate_not_a_solver",
+  "curve": "NIST P-256 / secp256r1",
+  "subgroup": {
+    "order": 1092878103454,
+    "order_factorization": {
+      "2": 1,
+      "17": 1,
+      "65537": 1,
+      "490463": 1
+    },
+    "divides_p_minus_1": true,
+    "generator_search_base": 3,
+    "exact_order_generator_hex": "0xc713d481511369dbc9286025f0aa7e844ab52222ef77a944fd512d0d16384b27",
+    "exact_order_verified": true
+  },
+  "factor_base_polynomial": {
+    "curve_rhs": "f(X)=X^3-3X+b",
+    "subgroup_selector": "A(X)=X^d-1",
+    "construction": "G(X)=gcd(A(X), f(X)^((p-1)/2)-1) over F_p",
+    "validity": "A is squarefree and splits over F_p because d divides p-1. Its roots are H; Euler's criterion makes the gcd retain exactly those roots with nonzero square curve RHS. A zero curve RHS would give rational 2-torsion, impossible in the odd-order P-256 group, so this is the full valid factor base.",
+    "p256_group_order_is_odd": true,
+    "selector_degree": 1092878103454,
+    "expected_base_degree_at_density_1_over_2": 546439051727.0,
+    "polynomial_is_not_materialized_by_this_script": true
+  },
+  "construction_cost_proxy": {
+    "binary_multiplications_for_legendre_exponent": 381,
+    "quotient_ring": "F_p[X]/(X^1092878103454-1), cyclic convolution length d",
+    "multiplication_model": "M(d)=O(d log d) field operations",
+    "powering_log2_field_operation_proxy": 53.8865300011265,
+    "fast_gcd_log2_field_operation_proxy": 50.63449599277699,
+    "combined_log2_field_operation_proxy": 54.030529318918994,
+    "explicit_transform_model": {
+      "d_has_exact_order_d_root_in_Fp": true,
+      "mixed_radix_prime_factors": [
+        2,
+        17,
+        65537,
+        490463
+      ],
+      "sum_of_prime_radices": 556019,
+      "one_length_d_dft_ops_upper_proxy": 607660990204389626,
+      "one_cyclic_convolution_ops_upper_proxy": 1822984063491272332,
+      "powering_log2_field_operation_proxy": 69.23465484487218,
+      "classical_quadratic_gcd_ops_proxy": 1194382549009211926730116,
+      "gcd_log2_field_operation_proxy": 79.98253926897874,
+      "combined_log2_field_operation_proxy": 79.98337798066157,
+      "interpretation": "Cooley-Tukey uses each prime radix; direct q-point DFTs cost q^2, giving O(d*sum(q)) per length-d transform. This is an operation-count proxy, not an implementation or wall-clock estimate."
+    },
+    "asymptotic_caveat": "The proxy omits constants, extension-field/FFT details, field-operation bit cost, data movement, and the cost of allocating or writing the dense arrays."
+  },
+  "memory": {
+    "bytes_per_coefficient": 32,
+    "one_length_d_dense_array_bytes": 34972099310528,
+    "one_length_d_dense_array_TiB": 31.806939032801893,
+    "expected_degree_B_output_array_bytes": 17486049655264.0,
+    "expected_degree_B_output_array_TiB": 15.903469516400946,
+    "note": "A real fast multiplication/gcd implementation needs several working arrays."
+  },
+  "claim_limit": "This shows only that exact factor-base polynomial construction has a quasilinear-work formulation. It neither solves the S_8 restricted decomposition problem nor validates the fitted oracle cost or relation rank."
+}

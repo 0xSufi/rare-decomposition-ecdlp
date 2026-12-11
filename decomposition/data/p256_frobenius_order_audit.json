@@ -1,0 +1,20 @@
+{
+  "status": "exact_restricted_to_Z_pi_not_full_endomorphism_ring",
+  "curve": "NIST P-256 / secp256r1",
+  "trace": 89188191154553853111372247798585809583,
+  "trace_bits": 127,
+  "frobenius_discriminant": -455213823400003756884736869668539463648899917731097708475249543966132856781915,
+  "frobenius_discriminant_abs_bits": 258,
+  "minimum_degree_of_a_plus_b_pi_with_b_nonzero": 113803455850000939221184217417134865912224979432774427118812385991533214195479,
+  "minimum_degree_bits": 255.97500767470916,
+  "minimum_degree_over_field_size": 0.982825827101689,
+  "j_invariant": 7958909377132088453074743217357398615041065282494610304372115906626967530147,
+  "j_is_0_or_1728": false,
+  "interpretation": "Within Z[pi], every non-scalar Frobenius polynomial has degree at least about 0.983*p and acts on E(F_p) as an ordinary scalar. This rules out a low-degree map from this explicit order, not elements in a larger endomorphism order or other coordinate algorithms.",
+  "derivation": {
+    "degree_norm": "Norm(a+b*pi)=a^2+t*a*b+p*b^2",
+    "completed_square": "4*Norm=(2*a+t*b)^2+(4*p-t^2)*b^2",
+    "minimum_for_b_nonzero": "(4*p-t^2+1)/4, attained at b=+/-1 and nearest integer a",
+    "frobenius_action_on_rational_points": "pi(P)=P, hence (a+b*pi)(P)=[a+b]P"
+  }
+}

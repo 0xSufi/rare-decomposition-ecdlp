@@ -1,0 +1,180 @@
+{
+  "status": "six_parameter_encoding_conditional_solver_open",
+  "curve": "NIST P-256 / secp256r1",
+  "field_prime_hex": "0xffffffff00000001000000000000000000000000ffffffffffffffffffffffff",
+  "curve_order_hex": "0xffffffff00000000ffffffffffffffffbce6faada7179e84f3b9cac2fc632551",
+  "field_prime_log2": 255.99999999966408,
+  "curve_order_log2": 255.99999999966408,
+  "curve_model": "y^2 = x^3 - 3*x + b over F_p",
+  "subgroup_order": 1103806595329,
+  "sparse_order_selection": {
+    "small_prime_factors_used": [
+      2,
+      3,
+      5,
+      5,
+      17,
+      257,
+      641,
+      1531,
+      65537,
+      490463,
+      6700417
+    ],
+    "search_window_log2_d": [
+      39.5,
+      40.5
+    ],
+    "candidate_count_in_window": 29,
+    "selection_rule": "minimize direct binary quotient-ring multiplications, then distance from log2(d)=40",
+    "selected_order": 1103806595329,
+    "selected_direct_binary_multiplications": 43
+  },
+  "subgroup": {
+    "order": 1103806595329,
+    "order_hex": "0x10100000101",
+    "prime_factorization": {
+      "257": 1,
+      "641": 1,
+      "6700417": 1
+    },
+    "divides_p_minus_1": true,
+    "generator_search_base": 2,
+    "generator_hex": "0xc6bab7754dc731197a82fda8a3218f5c8815790ab9eef50b0a2e7e2bd2ec4351",
+    "exact_order_verified": true,
+    "curve_x_density_sample": {
+      "sample_size": 100000,
+      "seed": 20261208,
+      "valid_x_samples": 49858,
+      "zero_rhs_samples": 0,
+      "estimated_density": 0.49858,
+      "wilson_95_interval": [
+        0.4954811514031618,
+        0.5016789576900782
+      ],
+      "status": "sample_only_not_an_exact_subgroup_point_count"
+    }
+  },
+  "target_scope": "a fixed nonidentity point Q=(r,s); target identity is excluded",
+  "linear_system": {
+    "divisor_class": "D ~ 6*O + Q, equivalently sum(D)=Q",
+    "line_bundle_dimension": 7,
+    "basis": [
+      "1",
+      "x",
+      "y",
+      "x^2",
+      "x*y",
+      "x^3",
+      "h_Q=(y+s)/(x-r)"
+    ],
+    "normalized_section": "phi = A(x) + C(x)*y + c5*h_Q, where A(X)=X^3+c3*X^2+c1*X+c0 and C(X)=c4*X+c2",
+    "affine_unknowns": [
+      "c0",
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "c5"
+    ],
+    "unknown_count": 6,
+    "chart_condition": "The x^3 coefficient can be normalized to one for a zero divisor with seven finite leaves; a zero at O lies outside the nonzero-x factor base.",
+    "divisor_argument": "The zeros D of the section have degree seven and class 6*O+Q. Hence D-7*O is linearly equivalent to Q-O, so the elliptic-curve sum of the seven zeros is Q."
+  },
+  "norm_encoding": {
+    "cleared_denominator": "(X-r)*phi = U(X) + V(X)*y",
+    "U": "(X-r)*A(X) + c5*s",
+    "V": "(X-r)*C(X) + c5",
+    "norm": "N(X)=U(X)^2-(X^3-3*X+b)*V(X)^2",
+    "target_factor_identity": "N(r)=0 because s^2=r^3-3*r+b; therefore u(X)=N(X)/(X-r) is a polynomial.",
+    "support_polynomial": "u(X)=N(X)/(X-r), monic of degree 7",
+    "subgroup_condition": "u(X) divides X^d-1",
+    "unknown_equations": 7,
+    "equation_encoding": "Compute X^d modulo the monic degree-seven u in F_p[c0,c1,c2,c3,c4,c5][X]/(u); set its seven remainder coefficients equal to zero.",
+    "multiplication_count": {
+      "selected_quotient_ring_multiplications_for_X_to_d": 42,
+      "direct_binary_square_and_multiply": 43,
+      "width_three_sliding_window": {
+        "multiplications": 47,
+        "window_multiplications": 3,
+        "precomputation_multiplications": 4,
+        "squarings": 40
+      },
+      "factorwise_binary_powering": 52,
+      "structured_addition_chain": {
+        "factorization": [
+          257,
+          4294967297
+        ],
+        "identity": "d=(2^8+1)*(2^32+1)=257*4294967297",
+        "chain": [
+          "compute X^(2^8+1) by 8 squarings and 1 multiplication",
+          "raise that result to 2^32+1 by 32 squarings and 1 multiplication"
+        ],
+        "first_stage_multiplications": 9,
+        "second_stage_multiplications": 33,
+        "total_multiplications": 42,
+        "optimality_status": "explicit addition chain; not proven minimal"
+      },
+      "d_bit_length": 41,
+      "d_popcount": 4,
+      "interpretation": "These are arithmetic-circuit counts for quotient-ring powering. The selected chain exploits d=(2^8+1)(2^32+1). Coefficient polynomials in the six unknowns grow to very high degree; the count is not a root-solver runtime."
+    },
+    "validity_and_exceptions": [
+      "Since d divides p-1 and p does not divide d, X^d-1 is squarefree and splits over F_p; a degree-seven divisor u therefore has seven distinct roots in the subgroup.",
+      "At a root alpha other than r, N(alpha)=0. If V(alpha)=0 then U(alpha)=0 too, making alpha a repeated root; squarefreeness rules this out. Thus y=-U(alpha)/V(alpha) is a unique rational curve point and a zero of phi.",
+      "If r is a subgroup root, c5=0 represents the exceptional section whose divisor contains Q. For c5 nonzero, a root at r represents -Q. These signs are recoverable directly; if r is outside the subgroup, neither case passes divisibility.",
+      "Repeated x-coordinates are excluded by squarefreeness, matching a factor base indexed by distinct x values."
+    ]
+  },
+  "shared_work_gate": {
+    "curve_x_density_assumption": 0.5,
+    "factor_base_log2": 39.005624549529784,
+    "mean_unordered_decompositions_per_target_log2": 11.740163828657131,
+    "mean_unordered_decompositions_per_target": 3420.9085653084494,
+    "linear_algebra_log2": 78.01124909905957,
+    "conservative_factor_base_preprocessing_log2": 80.0212257628318,
+    "legendre_power_quotient_multiplications": 381,
+    "fitted_one_witness_t7_log2": 48.82283693721072,
+    "all_roots_calls_to_collect_one_row_per_column_log2": 27.265460720872653,
+    "max_symmetric_all_roots_call_log2_for_total_below_85": 57.676266384537215,
+    "conditional_total_if_fitted_t7_proxy_is_all_roots_log2": 80.41491807598754,
+    "interpretation": "This encoding replaces the seven elementary-symmetric unknowns plus the Legendre circuit with six section coefficients and a single subgroup-membership remainder. The subgroup order was selected among divisors of p-1 for a sparse exponent while keeping the factor-base size near 2^39. The explicit chain is not proven minimal. No all-roots solver cost has been established."
+  },
+  "previous_subgroup_comparison": {
+    "previous_order": 1092878103454,
+    "previous_factor_base_log2": 38.99126963448937,
+    "previous_selected_quotient_ring_multiplications": 53,
+    "new_selected_quotient_ring_multiplications": 42,
+    "multiplications_saved": 11,
+    "scope": "The new order keeps the factor-base size essentially fixed; this is a circuit-size refinement, not a solver-runtime result."
+  },
+  "toy_spot_check": {
+    "curve": "existing p=509, order-541 toy curve y^2=x^3+3*x+3",
+    "target": [
+      110,
+      200
+    ],
+    "section_coefficients_c0_to_c5": [
+      290,
+      223,
+      380,
+      117,
+      376,
+      121
+    ],
+    "seven_point_sum_verified": true,
+    "norm_roots_match_the_seven_x_coordinates": true,
+    "roots": [
+      8,
+      108,
+      113,
+      123,
+      163,
+      373,
+      389
+    ],
+    "scope": "single small-field identity check; no P-256 solver scaling evidence"
+  },
+  "claim_limit": "The divisor and norm identities give an exact compact parameterization on the stated chart. Solving the six-variable remainder system, enumerating its roots within the 2^57.676 call gate, checking relation rank, and recovering a logarithm remain open. This is not a demonstrated sub-85-bit P-256 attack."
+}

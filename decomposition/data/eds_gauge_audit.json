@@ -1,0 +1,329 @@
+{
+  "complete": true,
+  "status": "diagnostic_only",
+  "records": [
+    {
+      "curve": {
+        "p": 13,
+        "a": 0,
+        "b": 2,
+        "order": 19,
+        "generator": [
+          1,
+          4
+        ]
+      },
+      "reference_scalar": 14,
+      "target": [
+        5,
+        7
+      ],
+      "c": 7,
+      "actual_gauge": {
+        "A": 3,
+        "B": 3
+      },
+      "gauges_checked": 144,
+      "public_unit_gauge": {
+        "A": 6,
+        "B": 3
+      },
+      "all_gauges_checked": true,
+      "compatible_gauges_checked": 4,
+      "recurrence_checks": 3456,
+      "coordinate_checks": 1440,
+      "nontrivial_recurrence_checks": 3024,
+      "composition_checks": 3024,
+      "zero_checks": 1440,
+      "distinct_adjacent_ratios": 12,
+      "wrong_compatible_gauge": {
+        "A": 1,
+        "B": 1,
+        "predicted_ratio": 9,
+        "ordinary_ratio": 1
+      },
+      "constant_products_checked": 3,
+      "adjacent_ratio_is_public": false,
+      "public_phi_evaluations": 18,
+      "seconds": 0.12234009406529367
+    },
+    {
+      "curve": {
+        "p": 31,
+        "a": 0,
+        "b": 3,
+        "order": 43,
+        "generator": [
+          1,
+          2
+        ]
+      },
+      "reference_scalar": 37,
+      "target": [
+        5,
+        29
+      ],
+      "c": 21,
+      "actual_gauge": {
+        "A": 12,
+        "B": 10
+      },
+      "gauges_checked": 900,
+      "public_unit_gauge": {
+        "A": 18,
+        "B": 27
+      },
+      "all_gauges_checked": true,
+      "compatible_gauges_checked": 7,
+      "recurrence_checks": 21600,
+      "coordinate_checks": 9000,
+      "nontrivial_recurrence_checks": 21600,
+      "composition_checks": 18900,
+      "zero_checks": 9000,
+      "distinct_adjacent_ratios": 30,
+      "wrong_compatible_gauge": {
+        "A": 1,
+        "B": 1,
+        "predicted_ratio": 23,
+        "ordinary_ratio": 13
+      },
+      "constant_products_checked": 3,
+      "adjacent_ratio_is_public": false,
+      "public_phi_evaluations": 42,
+      "seconds": 0.705245957011357
+    },
+    {
+      "curve": {
+        "p": 509,
+        "a": 3,
+        "b": 3,
+        "order": 541,
+        "generator": [
+          2,
+          148
+        ]
+      },
+      "reference_scalar": 420,
+      "target": [
+        45,
+        297
+      ],
+      "c": 369,
+      "actual_gauge": {
+        "A": 389,
+        "B": 234
+      },
+      "gauges_checked": 8,
+      "public_unit_gauge": {
+        "A": 79,
+        "B": 434
+      },
+      "all_gauges_checked": false,
+      "compatible_gauges_checked": 8,
+      "recurrence_checks": 192,
+      "coordinate_checks": 80,
+      "nontrivial_recurrence_checks": 192,
+      "composition_checks": 168,
+      "zero_checks": 80,
+      "distinct_adjacent_ratios": 508,
+      "wrong_compatible_gauge": {
+        "A": 1,
+        "B": 1,
+        "predicted_ratio": 95,
+        "ordinary_ratio": 343
+      },
+      "constant_products_checked": 3,
+      "adjacent_ratio_is_public": false,
+      "public_phi_evaluations": 112,
+      "seconds": 0.02162322890944779
+    },
+    {
+      "curve": {
+        "p": 2039,
+        "a": 1,
+        "b": 8,
+        "order": 2113,
+        "generator": [
+          0,
+          637
+        ]
+      },
+      "reference_scalar": 681,
+      "target": [
+        868,
+        1514
+      ],
+      "c": 304,
+      "actual_gauge": {
+        "A": 1015,
+        "B": 18
+      },
+      "gauges_checked": 8,
+      "public_unit_gauge": {
+        "A": 897,
+        "B": 777
+      },
+      "all_gauges_checked": false,
+      "compatible_gauges_checked": 8,
+      "recurrence_checks": 192,
+      "coordinate_checks": 80,
+      "nontrivial_recurrence_checks": 192,
+      "composition_checks": 168,
+      "zero_checks": 80,
+      "distinct_adjacent_ratios": 2038,
+      "wrong_compatible_gauge": {
+        "A": 1,
+        "B": 1,
+        "predicted_ratio": 412,
+        "ordinary_ratio": 1299
+      },
+      "constant_products_checked": 3,
+      "adjacent_ratio_is_public": false,
+      "public_phi_evaluations": 112,
+      "seconds": 0.031385876005515456
+    },
+    {
+      "curve": {
+        "p": 8191,
+        "a": 0,
+        "b": 7,
+        "order": 8011,
+        "generator": [
+          1,
+          256
+        ]
+      },
+      "reference_scalar": 2884,
+      "target": [
+        97,
+        1502
+      ],
+      "c": 8091,
+      "actual_gauge": {
+        "A": 7482,
+        "B": 83
+      },
+      "gauges_checked": 8,
+      "public_unit_gauge": {
+        "A": 5997,
+        "B": 982
+      },
+      "all_gauges_checked": false,
+      "compatible_gauges_checked": 8,
+      "recurrence_checks": 192,
+      "coordinate_checks": 80,
+      "nontrivial_recurrence_checks": 192,
+      "composition_checks": 168,
+      "zero_checks": 80,
+      "distinct_adjacent_ratios": 8190,
+      "wrong_compatible_gauge": {
+        "A": 1,
+        "B": 1,
+        "predicted_ratio": 5697,
+        "ordinary_ratio": 5964
+      },
+      "constant_products_checked": 3,
+      "adjacent_ratio_is_public": false,
+      "public_phi_evaluations": 122,
+      "seconds": 0.05470567895099521
+    },
+    {
+      "curve": {
+        "p": 32749,
+        "a": 2,
+        "b": 7,
+        "order": 32707,
+        "generator": [
+          6,
+          5492
+        ]
+      },
+      "reference_scalar": 19407,
+      "target": [
+        4541,
+        19612
+      ],
+      "c": 27027,
+      "actual_gauge": {
+        "A": 30892,
+        "B": 22701
+      },
+      "gauges_checked": 8,
+      "public_unit_gauge": {
+        "A": 4763,
+        "B": 1907
+      },
+      "all_gauges_checked": false,
+      "compatible_gauges_checked": 8,
+      "recurrence_checks": 192,
+      "coordinate_checks": 80,
+      "nontrivial_recurrence_checks": 184,
+      "composition_checks": 168,
+      "zero_checks": 80,
+      "distinct_adjacent_ratios": 32748,
+      "wrong_compatible_gauge": {
+        "A": 1,
+        "B": 1,
+        "predicted_ratio": 11214,
+        "ordinary_ratio": 11037
+      },
+      "constant_products_checked": 3,
+      "adjacent_ratio_is_public": false,
+      "public_phi_evaluations": 118,
+      "seconds": 0.1375803891569376
+    },
+    {
+      "curve": {
+        "p": 131071,
+        "a": 3,
+        "b": 2,
+        "order": 131321,
+        "generator": [
+          0,
+          512
+        ]
+      },
+      "reference_scalar": 16200,
+      "target": [
+        61886,
+        39194
+      ],
+      "c": 36676,
+      "actual_gauge": {
+        "A": 37369,
+        "B": 55018
+      },
+      "gauges_checked": 8,
+      "public_unit_gauge": {
+        "A": 74362,
+        "B": 126666
+      },
+      "all_gauges_checked": false,
+      "compatible_gauges_checked": 8,
+      "recurrence_checks": 192,
+      "coordinate_checks": 80,
+      "nontrivial_recurrence_checks": 192,
+      "composition_checks": 168,
+      "zero_checks": 80,
+      "distinct_adjacent_ratios": 131070,
+      "wrong_compatible_gauge": {
+        "A": 1,
+        "B": 1,
+        "predicted_ratio": 11783,
+        "ordinary_ratio": 130999
+      },
+      "constant_products_checked": 3,
+      "adjacent_ratio_is_public": false,
+      "public_phi_evaluations": 122,
+      "seconds": 0.49685350409708917
+    }
+  ],
+  "source": {
+    "url": "https://arxiv.org/pdf/0803.0728v2",
+    "sha256": "1558b3075c7c58de774403aaf149a45feec1b1464605c20443c796bf1d97df69",
+    "local_copy_verified": true,
+    "scope": "Net recurrence and quadratic scaling, using the independently checked raw Phi normalization."
+  },
+  "cost_scope": "Enumerating gauge factors or ordinary indices is diagnostic work. PublicNet uses public points and chosen gauge factors; it does not derive the unknown ordinary-sequence normalization.",
+  "conclusion": "The quartic net recurrence, the known G row, coordinate formulas, and multiplication composition hold for arbitrary nonzero gauges. These equations alone cannot select the ordinary adjacent ratio. This is not a lower bound for other coordinate algorithms."
+}

@@ -1,0 +1,70 @@
+{
+  "status": "toy_s8_binary_tree_solver_diagnostic_not_p256",
+  "curve": {
+    "p": 509,
+    "a": 3,
+    "b": 3,
+    "group_order": 541
+  },
+  "leaf_count": 8,
+  "interval_width": 2,
+  "intervals": [
+    [
+      48,
+      50
+    ],
+    [
+      336,
+      338
+    ],
+    [
+      224,
+      226
+    ],
+    [
+      102,
+      104
+    ],
+    [
+      240,
+      242
+    ],
+    [
+      176,
+      178
+    ],
+    [
+      436,
+      438
+    ],
+    [
+      154,
+      156
+    ]
+  ],
+  "system_variables": 14,
+  "s3_equations": 7,
+  "target_models_found": 253,
+  "target_selection": "min",
+  "record": {
+    "status": "solved",
+    "target_x": 23,
+    "expected_tree_models": 1,
+    "algebraic_degree": 1,
+    "rational_roots_returned": 1,
+    "all_roots_match_exact_reference": true,
+    "all_roots_verified": true,
+    "msolve_seconds": 22.562238079000963,
+    "formula_bytes": 1084,
+    "solver_statistics": {
+      "pairs_reduced": 24282,
+      "rows_reduced": 48986,
+      "zero_reductions": 17460,
+      "basis_terms": 28,
+      "max_matrix_entries": 217246524,
+      "max_pair_degree": 7
+    },
+    "solver_reason": ""
+  },
+  "scope_limit": "The equations form a binary-tree S8 predicate only on a tiny p=509 curve and eight tiny intervals. One run does not measure the P-256 S8 oracle, doubled-base membership cost, target coverage, or relation-matrix rank."
+}

@@ -1,0 +1,19 @@
+{
+  "package": "python-sat",
+  "version": "1.9.dev26",
+  "solver": "MiniSat 2.2",
+  "wheel": "python_sat-1.9.dev26-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+  "wheel_url": "https://files.pythonhosted.org/packages/d3/3e/c682aba218e9a9312ed5062912c2e74eb5cde497103795d459273d2b2f32/python_sat-1.9.dev26-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+  "wheel_sha256": "7d4475f1e743364b5542dacf6f46d907f52acee04d2582a981a41fef87816b8e",
+  "extension_sha256": "56e3f4c8bb8e9acb0b4412aad91a59e4aca1479f11a8c091eb05680801fdeb0f",
+  "python": "3.10.4",
+  "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.39",
+  "z3_version": "4.16.0",
+  "documentation": "https://pysathq.github.io/docs/html/api/solvers.html",
+  "dependencies": "requirements-sat.txt",
+  "formula": "Original signed-power S3 tree, canonical field bits, full Boolean gate equivalences, and a symbolic target abscissa. A fresh Z3 context fixes Boolean ordering independently of earlier compilations.",
+  "query": "Unique signed literals bind all target-x bits via solve_limited assumptions. One satisfying assignment suffices. No model count or compiled DAG is required.",
+  "timeout": "A Timer requests cooperative MiniSat interruption; cancel and join precede clear_interrupt before reuse. This is not a process-level wall or memory limit.",
+  "validation": "Every returned Boolean assignment must satisfy all original CNF clauses and target assumptions; decoded coordinates are lifted to the full target point and the informative relation certificate is independently checked.",
+  "cost": "First-solve setup is fully charged. Shared batches report both online query time and an explicit share of the curve-specific setup; no cheap-general-oracle or below-square-root complexity claim is made."
+}

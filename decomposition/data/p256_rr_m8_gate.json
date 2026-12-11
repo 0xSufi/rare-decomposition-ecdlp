@@ -1,0 +1,92 @@
+{
+  "status": "conditional_m8_sub85_candidate_solver_and_rank_open",
+  "curve": "NIST P-256 / secp256r1",
+  "summands": 8,
+  "subgroup": {
+    "order": 1103806595329,
+    "prime_factorization": {
+      "257": 1,
+      "641": 1,
+      "6700417": 1
+    },
+    "generator_search_base": 2,
+    "exact_order_generator_hex": "0xc6bab7754dc731197a82fda8a3218f5c8815790ab9eef50b0a2e7e2bd2ec4351",
+    "subgroup_power_chain_quotient_ring_multiplications": 42,
+    "curve_x_density_assumption": 0.5,
+    "factor_base_log2": 39.005624549529784
+  },
+  "riemann_roch_parameterization": {
+    "divisor_class": "D ~ 7*O + Q; the eight zeros of the section sum to Q",
+    "line_bundle_dimension": 8,
+    "basis": [
+      "1",
+      "x",
+      "y",
+      "x^2",
+      "x*y",
+      "x^3",
+      "x^2*y",
+      "h_Q=(y+s)/(x-r)"
+    ],
+    "normalized_section": "phi=A(x)+C(x)*y+h*h_Q, with A degree <=3, C(x)=c0+c1*x+x^2",
+    "projective_normalization": "coefficient of x^2*y is one",
+    "affine_unknowns": [
+      "a0",
+      "a1",
+      "a2",
+      "a3",
+      "c0",
+      "c1",
+      "h"
+    ],
+    "unknown_count": 7,
+    "cleared_denominator": "(X-r)*phi=U(X)+V(X)*y",
+    "U": "U=(X-r)*A(X)+h*s",
+    "V": "V=(X-r)*C(X)+h",
+    "norm": "N(X)=U(X)^2-(X^3-3*X+b)*V(X)^2",
+    "target_factor": "N(r)=0; u(X)=-N(X)/(X-r) is monic of degree 8",
+    "subgroup_membership": "u(X) divides X^d-1",
+    "remainder_system": "Set the eight coefficients of X^d mod u to zero: eight equations in seven affine section coefficients.",
+    "quotient_ring_multiplication_count_for_X_to_d": 42
+  },
+  "relation_and_work_gate": {
+    "expected_unordered_decompositions_per_target_log2": 48.745788378186916,
+    "expected_unordered_decompositions_per_target": 472002679550617.56,
+    "rows_per_column_target": 2,
+    "expected_rows_per_column_from_one_target_log2": 9.740163828657131,
+    "one_target_exceeds_row_target_in_mean": true,
+    "dense_B_squared_linear_algebra_log2": 78.01124909905957,
+    "preprocessing": {
+      "legendre_power_quotient_multiplications": 381,
+      "quasilinear_model": "M(d)=O(d log d); omits constants and bit costs",
+      "quasilinear_power_log2_proxy": 53.90140268039201,
+      "fast_gcd_log2_proxy": 50.649886436267586,
+      "combined_quasilinear_log2_proxy": 54.0454511902062,
+      "explicit_direct_radix_plus_quadratic_gcd_log2_proxy": 80.0212257628318,
+      "mixed_radix_prime_factors": [
+        257,
+        641,
+        6700417
+      ],
+      "sum_of_prime_radices": 6701315
+    },
+    "max_one_target_all_roots_solver_cost_log2_under_85": 84.98859576152606,
+    "output_only_total_work_floor_log2": 78.01124918934944,
+    "materialized_unordered_support_bytes_log2": 56.745788378186916,
+    "materialized_output_memory_note": "The full root set is about 2^48.746 supports and cannot be materialized economically; a viable solver must stream roots or stop after enough independent rows."
+  },
+  "toy_spot_check": {
+    "curve": "repository p=509, order-541 toy curve",
+    "target": [
+      193,
+      280
+    ],
+    "eight_point_sum_verified": true,
+    "section_vanishes_on_all_eight_points": true,
+    "monic_norm_support_roots_match_eight_x_values": true,
+    "support_polynomial_degree": 8,
+    "scope": "small-field identity check only; no P-256 solver scaling evidence"
+  },
+  "rank_caveat": "The expected root count is not a rank proof. Supports from one target may be dependent; the relation matrix must achieve rank equal to the factor-base size, preferably before consuming the full expected root set.",
+  "claim_limit": "This candidate raises the per-target all-roots solver budget to about 2^84.989 operations under the quasilinear preprocessing model, while increasing the RR system to seven unknowns. No P-256 solver, relation-rank result, or logarithm recovery is provided; this is not a demonstrated sub-85-bit attack."
+}

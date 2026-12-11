@@ -1,0 +1,76 @@
+{
+  "status": "conditional_symmetric_all_roots_candidate_not_an_attack",
+  "curve": "NIST P-256 / secp256r1",
+  "subgroup": {
+    "order": 1092878103454,
+    "order_hex": "0xfe749c739e",
+    "order_factorization": {
+      "2": 1,
+      "17": 1,
+      "65537": 1,
+      "490463": 1
+    },
+    "divides_p_minus_1": true,
+    "selector_polynomial": "X^1092878103454-1",
+    "selector_monomials": 2,
+    "generator_search_base": 3,
+    "exact_order_generator_hex": "0xc713d481511369dbc9286025f0aa7e844ab52222ef77a944fd512d0d16384b27",
+    "exact_order_verified": true
+  },
+  "factor_base_density_sample": {
+    "method": "uniform exponents in the exact-order subgroup, sampled with replacement",
+    "seed": 20261208,
+    "sample_size": 100000,
+    "valid_x_samples": 50167,
+    "zero_curve_rhs_samples": 0,
+    "estimated_density": 0.50167,
+    "wilson_95_interval": [
+      0.4985710374943075,
+      0.5047688342058964
+    ],
+    "status": "sample_only_not_an_exact_subgroup_point_count"
+  },
+  "work_model": {
+    "curve_x_density_assumption": 0.5,
+    "factor_base_log2": 38.99126963448937,
+    "mean_distinct_decompositions_per_target_log2": 11.639679423374247,
+    "mean_distinct_decompositions_per_target": 3190.749033428384,
+    "linear_algebra_log2": 77.98253926897874,
+    "conservative_factor_base_preprocessing_log2": 79.98337798066157,
+    "fitted_one_witness_t7_log2": 48.82283693721072,
+    "max_symmetric_all_roots_call_log2_for_total_below_85": 57.59160268767853,
+    "all_roots_call_headroom_over_fitted_t7_factor": 436.17574933246294,
+    "conditional_total_if_symmetric_all_roots_costs_fitted_t7_log2": 78.34494111635017,
+    "conditional_total_including_preprocessing_log2": 80.38523155665969,
+    "ordered_solver_output_linear_cost_log2": 61.122044955598,
+    "conditional_total_if_ordered_solver_costs_7_factorial_per_witness_log2": 88.47463721616347,
+    "conditional_ordered_total_including_preprocessing_log2": 88.4786407921025,
+    "ordered_solver_fails_85_gate": true,
+    "interpretation": "The fitted t7 is only a per-relation proxy. Treating it as a symmetric all-roots solve is a counterfactual. The 85-bit cap includes a conservative one-time subgroup factor-base preprocessing estimate. Enumerating all 7! variable permutations at linear output cost exceeds the available overhead; a solver must quotient the symmetry."
+  },
+  "all_roots_output": {
+    "unordered_relation_supports_per_target": 3190.749033428384,
+    "ordered_tuple_count_log2": 23.938887441761526,
+    "ordered_tuple_count": 16081375.12847906,
+    "bytes_if_unordered_supports_are_streamed": 714727.783487958,
+    "bytes_if_ordered_tuples_are_materialized": 3602228028.7793093,
+    "permutation_factor_log2": 12.29920801838728
+  },
+  "symmetric_polynomial_encoding": {
+    "support_polynomial": "P(T)=T^7-e1*T^6+e2*T^5-...-e7",
+    "unknowns": "the seven elementary symmetric coefficients e1,...,e7",
+    "conditions": [
+      "P divides T^d-1, so every root lies in H.",
+      "P divides (T^3-3*T+b)^((p-1)/2)-1, so every root has a nonzero square curve RHS.",
+      "S_8(x_1,...,x_7,x_Q)=0, expressed as a symmetric polynomial in e1,...,e7."
+    ],
+    "exactness_note": "Since d divides p-1, T^d-1 splits over F_p. For squarefree P (automatically squarefree because p does not divide d), the two divisibility tests impose subgroup membership and quadratic-residue curve-point validity on each root without choosing an ordering. A returned support still needs a signed point-sum certificate.",
+    "quotient_ring_powering": {
+      "binary_multiplications_for_T_to_d": 63,
+      "binary_multiplications_for_curve_rhs_legendre_test": 381,
+      "total_degree_seven_quotient_multiplications": 444,
+      "limitation": "These are arithmetic-circuit counts, not a solving-time bound. Auxiliary-variable encoding yields a large sparse polynomial system whose finite-field solving cost is unknown."
+    }
+  },
+  "claim_limit": "The subgroup and generator are exact, while the density is sampled. No symmetric circuit solver, full-root P-256 solve, relation-rank measurement, or logarithm recovery has been demonstrated."
+}

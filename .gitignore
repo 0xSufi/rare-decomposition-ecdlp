@@ -1,0 +1,26 @@
+# ===== monorepo-wide ignores =====
+build/
+__pycache__/
+*.pyc
+.kharness/
+.venv*/
+data/**/*.bin
+*.o
+*.a
+*.so
+# compiled toolchains and scratch
+decomposition/build/
+compact-struct/build/
+compact-struct/cuda/dlp_collect
+compact-struct/cuda/dlp_collect_pinned
+compact-struct/fpga/_x/
+compact-struct/fpga/sieve_prj/
+compact-struct/fpga/*.log
+compact-struct/fpga/build/sieve_tb
+# LaTeX build scratch
+decomposition/*.aux
+decomposition/*.log
+decomposition/*.out
+decomposition/*.blg
+decomposition/*.fls
+decomposition/*.toc

@@ -1,0 +1,820 @@
+{
+  "status": "toy_rank_diagnostic_no_decomposition_oracle",
+  "group": "Z/1000003Z",
+  "group_order_is_prime": true,
+  "seed_log_columns": 64,
+  "doubling_chain_length": 8,
+  "summands_per_decomposition": 7,
+  "rows_per_seed_column": 2,
+  "expected_isolated_seed_columns_random_support": 5.3217838022628344e-05,
+  "trials": 100,
+  "seed": 854814,
+  "all_chain_orbits_distinct_by_rejection": true,
+  "full_rank_trials": 100,
+  "verified_full_log_recoveries": 100,
+  "verified_q_log_recoveries": 100,
+  "median_distinct_target_tags": 128.0,
+  "records": [
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 127,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    },
+    {
+      "rank": 64,
+      "full_rank": true,
+      "recovered_seed_logs": true,
+      "recovered_q_log": true,
+      "distinct_target_tags": 128,
+      "rows": 128
+    }
+  ],
+  "scope_limit": "Every row is generated from a sampled 7-point signed decomposition, not discovered by a solver. The experiment verifies that the compressed coefficients +/-2^j yield a full-rank system in the toy group. At 64 columns, the random-support model predicts only 5.3e-5 isolated columns; at the P-256 k=256 seed size it predicts about 660 isolated columns with this two-row reserve. This does not rule out target-log recovery from the nonisolated component, but target-specific identifiability is untested. The experiment gives no P-256 relation-search cost or rank proof."
+}

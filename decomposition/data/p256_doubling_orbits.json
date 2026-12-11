@@ -1,0 +1,8 @@
+{
+  "group_order_hex": "0xffffffff00000000ffffffffffffffffbce6faada7179e84f3b9cac2fc632551",
+  "levels_checked": 1048576,
+  "unique_x_orbits_up_to_sign": 1048576,
+  "first_collision": null,
+  "verified_unique": true,
+  "criterion": "For a nonidentity point in a prime-order group, x([a]A)=x([b]A) iff a = +/-b modulo the group order. The scan checks this exact scalar condition for every 0 <= j < levels."
+}

@@ -1,0 +1,2569 @@
+{
+  "status": "recovered",
+  "reason": "",
+  "certificate": {
+    "columns": [
+      [
+        3439,
+        3108
+      ],
+      [
+        3441,
+        67
+      ],
+      [
+        3442,
+        2687
+      ],
+      [
+        3443,
+        1883
+      ],
+      [
+        1500,
+        2527
+      ],
+      [
+        1501,
+        635
+      ],
+      [
+        1502,
+        394
+      ],
+      [
+        6170,
+        3777
+      ],
+      [
+        6173,
+        177
+      ],
+      [
+        5898,
+        546
+      ],
+      [
+        5899,
+        2364
+      ],
+      [
+        5901,
+        2107
+      ],
+      [
+        5903,
+        181
+      ]
+    ],
+    "U": 2573,
+    "V": 580,
+    "scalar": 37,
+    "terms": [
+      {
+        "weight": 8010,
+        "u": 4242,
+        "v": 4100,
+        "row": [
+          [
+            1,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            7,
+            8010
+          ],
+          [
+            9,
+            1
+          ]
+        ]
+      },
+      {
+        "weight": 8009,
+        "u": 1656,
+        "v": 3693,
+        "row": [
+          [
+            1,
+            1
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            12,
+            8010
+          ]
+        ]
+      },
+      {
+        "weight": 8007,
+        "u": 2863,
+        "v": 7244,
+        "row": [
+          [
+            1,
+            8010
+          ],
+          [
+            5,
+            8010
+          ],
+          [
+            7,
+            8010
+          ],
+          [
+            9,
+            8010
+          ]
+        ]
+      },
+      {
+        "weight": 8010,
+        "u": 196,
+        "v": 1780,
+        "row": [
+          [
+            3,
+            1
+          ],
+          [
+            5,
+            8010
+          ],
+          [
+            8,
+            8010
+          ],
+          [
+            10,
+            8010
+          ]
+        ]
+      },
+      {
+        "weight": 8008,
+        "u": 7109,
+        "v": 6576,
+        "row": [
+          [
+            0,
+            1
+          ],
+          [
+            6,
+            8010
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            10,
+            1
+          ]
+        ]
+      },
+      {
+        "weight": 3,
+        "u": 7427,
+        "v": 5025,
+        "row": [
+          [
+            0,
+            1
+          ],
+          [
+            6,
+            8010
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            9,
+            8010
+          ]
+        ]
+      },
+      {
+        "weight": 8010,
+        "u": 677,
+        "v": 6425,
+        "row": [
+          [
+            1,
+            1
+          ],
+          [
+            6,
+            8010
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            10,
+            8010
+          ]
+        ]
+      },
+      {
+        "weight": 2,
+        "u": 3597,
+        "v": 3786,
+        "row": [
+          [
+            3,
+            1
+          ],
+          [
+            5,
+            8010
+          ],
+          [
+            7,
+            8010
+          ],
+          [
+            12,
+            8010
+          ]
+        ]
+      },
+      {
+        "weight": 1,
+        "u": 6293,
+        "v": 6273,
+        "row": [
+          [
+            3,
+            8010
+          ],
+          [
+            5,
+            8010
+          ],
+          [
+            8,
+            8010
+          ],
+          [
+            10,
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  "queries": [
+    {
+      "status": "unsat",
+      "reason": "",
+      "points": null,
+      "abscissae": null,
+      "middle": null,
+      "formula_bytes": 570,
+      "statistics": {
+        "pairs_reduced": 2282,
+        "rows_reduced": 4599,
+        "zero_reductions": 987,
+        "basis_terms": 1,
+        "max_matrix_entries": 1854567,
+        "max_pair_degree": 10
+      },
+      "parametrization": null,
+      "algebraic_degree": 0,
+      "rational_roots": 0,
+      "seconds": 0.17179285595193505,
+      "target": [
+        6777,
+        7582
+      ],
+      "attempt": 1
+    },
+    {
+      "status": "unsat",
+      "reason": "",
+      "points": null,
+      "abscissae": null,
+      "middle": null,
+      "formula_bytes": 571,
+      "statistics": {
+        "pairs_reduced": 2282,
+        "rows_reduced": 4599,
+        "zero_reductions": 987,
+        "basis_terms": 1,
+        "max_matrix_entries": 1854567,
+        "max_pair_degree": 10
+      },
+      "parametrization": null,
+      "algebraic_degree": 0,
+      "rational_roots": 0,
+      "seconds": 0.17291796812787652,
+      "target": [
+        4646,
+        1
+      ],
+      "attempt": 2
+    },
+    {
+      "status": "unsat",
+      "reason": "",
+      "points": null,
+      "abscissae": null,
+      "middle": null,
+      "formula_bytes": 572,
+      "statistics": {
+        "pairs_reduced": 2282,
+        "rows_reduced": 4599,
+        "zero_reductions": 987,
+        "basis_terms": 1,
+        "max_matrix_entries": 1854567,
+        "max_pair_degree": 10
+      },
+      "parametrization": null,
+      "algebraic_degree": 0,
+      "rational_roots": 0,
+      "seconds": 0.17475424194708467,
+      "target": [
+        4689,
+        627
+      ],
+      "attempt": 3
+    },
+    {
+      "status": "unsat",
+      "reason": "",
+      "points": null,
+      "abscissae": null,
+      "middle": null,
+      "formula_bytes": 572,
+      "statistics": {
+        "pairs_reduced": 2282,
+        "rows_reduced": 4599,
+        "zero_reductions": 987,
+        "basis_terms": 1,
+        "max_matrix_entries": 1854567,
+        "max_pair_degree": 10
+      },
+      "parametrization": null,
+      "algebraic_degree": 0,
+      "rational_roots": 0,
+      "seconds": 0.1712138729635626,
+      "target": [
+        5321,
+        4124
+      ],
+      "attempt": 4
+    },
+    {
+      "status": "sat",
+      "reason": "",
+      "points": [
+        [
+          3441,
+          67
+        ],
+        [
+          1502,
+          394
+        ],
+        [
+          6170,
+          4414
+        ],
+        [
+          5898,
+          546
+        ]
+      ],
+      "abscissae": [
+        3441,
+        1502,
+        6170,
+        5898
+      ],
+      "middle": [
+        6722,
+        1457
+      ],
+      "formula_bytes": 570,
+      "statistics": {
+        "pairs_reduced": 3371,
+        "rows_reduced": 6782,
+        "zero_reductions": 2077,
+        "basis_terms": 12,
+        "max_matrix_entries": 1854567,
+        "max_pair_degree": 10
+      },
+      "parametrization": {
+        "names": [
+          "x0",
+          "x1",
+          "x2",
+          "x3",
+          "t0",
+          "t1"
+        ],
+        "degree": 1,
+        "eliminant": [
+          6734,
+          1
+        ],
+        "coordinates": [
+          [
+            4750
+          ],
+          [
+            6689
+          ],
+          [
+            2021
+          ],
+          [
+            2293
+          ],
+          [
+            1469
+          ]
+        ]
+      },
+      "algebraic_degree": 1,
+      "rational_roots": 1,
+      "representatives": [
+        [
+          3441,
+          67
+        ],
+        [
+          1502,
+          394
+        ],
+        [
+          6170,
+          3777
+        ],
+        [
+          5898,
+          546
+        ]
+      ],
+      "signs": [
+        1,
+        1,
+        -1,
+        1
+      ],
+      "lift_group_additions": 14,
+      "sqrt_calls": 4,
+      "model": {
+        "x0": 3441,
+        "x1": 1502,
+        "x2": 6170,
+        "x3": 5898,
+        "t0": 6722,
+        "t1": 1457
+      },
+      "verification_group_additions": 14,
+      "verification_sqrt_calls": 4,
+      "seconds": 0.17922627995721996,
+      "target": [
+        7020,
+        3464
+      ],
+      "attempt": 5
+    },
+    {
+      "status": "sat",
+      "reason": "",
+      "points": [
+        [
+          3441,
+          67
+        ],
+        [
+          1501,
+          635
+        ],
+        [
+          6170,
+          3777
+        ],
+        [
+          5903,
+          8010
+        ]
+      ],
+      "abscissae": [
+        3441,
+        1501,
+        6170,
+        5903
+      ],
+      "middle": [
+        989,
+        606
+      ],
+      "formula_bytes": 572,
+      "statistics": {
+        "pairs_reduced": 3371,
+        "rows_reduced": 6782,
+        "zero_reductions": 2077,
+        "basis_terms": 12,
+        "max_matrix_entries": 1854567,
+        "max_pair_degree": 10
+      },
+      "parametrization": {
+        "names": [
+          "x0",
+          "x1",
+          "x2",
+          "x3",
+          "t0",
+          "t1"
+        ],
+        "degree": 1,
+        "eliminant": [
+          7585,
+          1
+        ],
+        "coordinates": [
+          [
+            4750
+          ],
+          [
+            6690
+          ],
+          [
+            2021
+          ],
+          [
+            2288
+          ],
+          [
+            7202
+          ]
+        ]
+      },
+      "algebraic_degree": 1,
+      "rational_roots": 1,
+      "representatives": [
+        [
+          3441,
+          67
+        ],
+        [
+          1501,
+          635
+        ],
+        [
+          6170,
+          3777
+        ],
+        [
+          5903,
+          181
+        ]
+      ],
+      "signs": [
+        1,
+        1,
+        1,
+        -1
+      ],
+      "lift_group_additions": 13,
+      "sqrt_calls": 4,
+      "model": {
+        "x0": 3441,
+        "x1": 1501,
+        "x2": 6170,
+        "x3": 5903,
+        "t0": 989,
+        "t1": 606
+      },
+      "verification_group_additions": 13,
+      "verification_sqrt_calls": 4,
+      "seconds": 0.1745160559657961,
+      "target": [
+        1391,
+        6847
+      ],
+      "attempt": 6
+    },
+    {
+      "status": "unsat",
+      "reason": "",
+      "points": null,
+      "abscissae": null,
+      "middle": null,
+      "formula_bytes": 572,
+      "statistics": {
+        "pairs_reduced": 2282,
+        "rows_reduced": 4599,
+        "zero_reductions": 987,
+        "basis_terms": 1,
+        "max_matrix_entries": 1854567,
+        "max_pair_degree": 10
+      },
+      "parametrization": null,
+      "algebraic_degree": 0,
+      "rational_roots": 0,
+      "seconds": 0.17445618310011923,
+      "target": [
+        6596,
+        7645
+      ],
+      "attempt": 7
+    },
+    {
+      "status": "sat",
+      "reason": "",
+      "points": [
+        [
+          3442,
+          2687
+        ],
+        [
+          1502,
+          7797
+        ],
+        [
+          6173,
+          8014
+        ],
+        [
+          5903,
+          181
+        ]
+      ],
+      "abscissae": [
+        3442,
+        1502,
+        6173,
+        5903
+      ],
+      "middle": [
+        7808,
+        8150
+      ],
+      "formula_bytes": 571,
+      "statistics": {
+        "pairs_reduced": 3371,
+        "rows_reduced": 6782,
+        "zero_reductions": 2077,
+        "basis_terms": 12,
+        "max_matrix_entries": 1854567,
+        "max_pair_degree": 10
+      },
+      "parametrization": {
+        "names": [
+          "x0",
+          "x1",
+          "x2",
+          "x3",
+          "t0",
+          "t1"
+        ],
+        "degree": 1,
+        "eliminant": [
+          41,
+          1
+        ],
+        "coordinates": [
+          [
+            4749
+          ],
+          [
+            6689
+          ],
+          [
+            2018
+          ],
+          [
+            2288
+          ],
+          [
+            383
+          ]
+        ]
+      },
+      "algebraic_degree": 1,
+      "rational_roots": 1,
+      "representatives": [
+        [
+          3442,
+          2687
+        ],
+        [
+          1502,
+          394
+        ],
+        [
+          6173,
+          177
+        ],
+        [
+          5903,
+          181
+        ]
+      ],
+      "signs": [
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "lift_group_additions": 14,
+      "sqrt_calls": 4,
+      "model": {
+        "x0": 3442,
+        "x1": 1502,
+        "x2": 6173,
+        "x3": 5903,
+        "t0": 7808,
+        "t1": 8150
+      },
+      "verification_group_additions": 14,
+      "verification_sqrt_calls": 4,
+      "seconds": 0.1795731671154499,
+      "target": [
+        2831,
+        1845
+      ],
+      "attempt": 8
+    },
+    {
+      "status": "unsat",
+      "reason": "",
+      "points": null,
+      "abscissae": null,
+      "middle": null,
+      "formula_bytes": 572,
+      "statistics": {
+        "pairs_reduced": 2282,
+        "rows_reduced": 4599,
+        "zero_reductions": 987,
+        "basis_terms": 1,
+        "max_matrix_entries": 1854567,
+        "max_pair_degree": 10
+      },
+      "parametrization": null,
+      "algebraic_degree": 0,
+      "rational_roots": 0,
+      "seconds": 0.17705882294103503,
+      "target": [
+        399,
+        1
+      ],
+      "attempt": 9
+    },
+    {
+      "status": "unsat",
+      "reason": "",
+      "points": null,
+      "abscissae": null,
+      "middle": null,
+      "formula_bytes": 570,
+      "statistics": {
+        "pairs_reduced": 2282,
+        "rows_reduced": 4599,
+        "zero_reductions": 987,
+        "basis_terms": 1,
+        "max_matrix_entries": 1854567,
+        "max_pair_degree": 10
+      },
+      "parametrization": null,
+      "algebraic_degree": 0,
+      "rational_roots": 0,
+      "seconds": 0.17064662603661418,
+      "target": [
+        6145,
+        4279
+      ],
+      "attempt": 10
+    },
+    {
+      "status": "unsat",
+      "reason": "",
+      "points": null,
+      "abscissae": null,
+      "middle": null,
+      "formula_bytes": 570,
+      "statistics": {
+        "pairs_reduced": 2282,
+        "rows_reduced": 4599,
+        "zero_reductions": 987,
+        "basis_terms": 1,
+        "max_matrix_entries": 1854567,
+        "max_pair_degree": 10
+      },
+      "parametrization": null,
+      "algebraic_degree": 0,
+      "rational_roots": 0,
+      "seconds": 0.16822016914375126,
+      "target": [
+        3681,
+        741
+      ],
+      "attempt": 11
+    },
+    {
+      "status": "sat",
+      "reason": "",
+      "points": [
+        [
+          3443,
+          1883
+        ],
+        [
+          1502,
+          394
+        ],
+        [
+          6173,
+          177
+        ],
+        [
+          5898,
+          7645
+        ]
+      ],
+      "abscissae": [
+        3443,
+        1502,
+        6173,
+        5898
+      ],
+      "middle": [
+        465,
+        6214
+      ],
+      "formula_bytes": 572,
+      "statistics": {
+        "pairs_reduced": 3371,
+        "rows_reduced": 6782,
+        "zero_reductions": 2077,
+        "basis_terms": 12,
+        "max_matrix_entries": 1854567,
+        "max_pair_degree": 10
+      },
+      "parametrization": {
+        "names": [
+          "x0",
+          "x1",
+          "x2",
+          "x3",
+          "t0",
+          "t1"
+        ],
+        "degree": 1,
+        "eliminant": [
+          1977,
+          1
+        ],
+        "coordinates": [
+          [
+            4748
+          ],
+          [
+            6689
+          ],
+          [
+            2018
+          ],
+          [
+            2293
+          ],
+          [
+            7726
+          ]
+        ]
+      },
+      "algebraic_degree": 1,
+      "rational_roots": 1,
+      "representatives": [
+        [
+          3443,
+          1883
+        ],
+        [
+          1502,
+          394
+        ],
+        [
+          6173,
+          177
+        ],
+        [
+          5898,
+          546
+        ]
+      ],
+      "signs": [
+        1,
+        1,
+        1,
+        -1
+      ],
+      "lift_group_additions": 13,
+      "sqrt_calls": 4,
+      "model": {
+        "x0": 3443,
+        "x1": 1502,
+        "x2": 6173,
+        "x3": 5898,
+        "t0": 465,
+        "t1": 6214
+      },
+      "verification_group_additions": 13,
+      "verification_sqrt_calls": 4,
+      "seconds": 0.1749195409938693,
+      "target": [
+        6656,
+        1540
+      ],
+      "attempt": 12
+    },
+    {
+      "status": "sat",
+      "reason": "",
+      "points": [
+        [
+          3442,
+          2687
+        ],
+        [
+          1502,
+          7797
+        ],
+        [
+          6173,
+          8014
+        ],
+        [
+          5901,
+          6084
+        ]
+      ],
+      "abscissae": [
+        3442,
+        1502,
+        6173,
+        5901
+      ],
+      "middle": [
+        7808,
+        6155
+      ],
+      "formula_bytes": 572,
+      "statistics": {
+        "pairs_reduced": 3371,
+        "rows_reduced": 6782,
+        "zero_reductions": 2077,
+        "basis_terms": 12,
+        "max_matrix_entries": 1854567,
+        "max_pair_degree": 10
+      },
+      "parametrization": {
+        "names": [
+          "x0",
+          "x1",
+          "x2",
+          "x3",
+          "t0",
+          "t1"
+        ],
+        "degree": 1,
+        "eliminant": [
+          2036,
+          1
+        ],
+        "coordinates": [
+          [
+            4749
+          ],
+          [
+            6689
+          ],
+          [
+            2018
+          ],
+          [
+            2290
+          ],
+          [
+            383
+          ]
+        ]
+      },
+      "algebraic_degree": 1,
+      "rational_roots": 1,
+      "representatives": [
+        [
+          3442,
+          2687
+        ],
+        [
+          1502,
+          394
+        ],
+        [
+          6173,
+          177
+        ],
+        [
+          5901,
+          2107
+        ]
+      ],
+      "signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "lift_group_additions": 14,
+      "sqrt_calls": 4,
+      "model": {
+        "x0": 3442,
+        "x1": 1502,
+        "x2": 6173,
+        "x3": 5901,
+        "t0": 7808,
+        "t1": 6155
+      },
+      "verification_group_additions": 14,
+      "verification_sqrt_calls": 4,
+      "seconds": 0.17374352202750742,
+      "target": [
+        5130,
+        7114
+      ],
+      "attempt": 13
+    },
+    {
+      "status": "unsat",
+      "reason": "",
+      "points": null,
+      "abscissae": null,
+      "middle": null,
+      "formula_bytes": 572,
+      "statistics": {
+        "pairs_reduced": 2282,
+        "rows_reduced": 4599,
+        "zero_reductions": 987,
+        "basis_terms": 1,
+        "max_matrix_entries": 1854567,
+        "max_pair_degree": 10
+      },
+      "parametrization": null,
+      "algebraic_degree": 0,
+      "rational_roots": 0,
+      "seconds": 0.17461824207566679,
+      "target": [
+        4845,
+        4790
+      ],
+      "attempt": 14
+    },
+    {
+      "status": "unsat",
+      "reason": "",
+      "points": null,
+      "abscissae": null,
+      "middle": null,
+      "formula_bytes": 572,
+      "statistics": {
+        "pairs_reduced": 2282,
+        "rows_reduced": 4599,
+        "zero_reductions": 987,
+        "basis_terms": 1,
+        "max_matrix_entries": 1854567,
+        "max_pair_degree": 10
+      },
+      "parametrization": null,
+      "algebraic_degree": 0,
+      "rational_roots": 0,
+      "seconds": 0.1685204179957509,
+      "target": [
+        1379,
+        1832
+      ],
+      "attempt": 15
+    },
+    {
+      "status": "unsat",
+      "reason": "",
+      "points": null,
+      "abscissae": null,
+      "middle": null,
+      "formula_bytes": 568,
+      "statistics": {
+        "pairs_reduced": 2282,
+        "rows_reduced": 4599,
+        "zero_reductions": 987,
+        "basis_terms": 1,
+        "max_matrix_entries": 1854567,
+        "max_pair_degree": 10
+      },
+      "parametrization": null,
+      "algebraic_degree": 0,
+      "rational_roots": 0,
+      "seconds": 0.16483248001895845,
+      "target": [
+        5035,
+        5532
+      ],
+      "attempt": 16
+    },
+    {
+      "status": "unsat",
+      "reason": "",
+      "points": null,
+      "abscissae": null,
+      "middle": null,
+      "formula_bytes": 568,
+      "statistics": {
+        "pairs_reduced": 2282,
+        "rows_reduced": 4599,
+        "zero_reductions": 987,
+        "basis_terms": 1,
+        "max_matrix_entries": 1854567,
+        "max_pair_degree": 10
+      },
+      "parametrization": null,
+      "algebraic_degree": 0,
+      "rational_roots": 0,
+      "seconds": 0.17261998285539448,
+      "target": [
+        2046,
+        4912
+      ],
+      "attempt": 17
+    },
+    {
+      "status": "unsat",
+      "reason": "",
+      "points": null,
+      "abscissae": null,
+      "middle": null,
+      "formula_bytes": 570,
+      "statistics": {
+        "pairs_reduced": 2282,
+        "rows_reduced": 4599,
+        "zero_reductions": 987,
+        "basis_terms": 1,
+        "max_matrix_entries": 1854567,
+        "max_pair_degree": 10
+      },
+      "parametrization": null,
+      "algebraic_degree": 0,
+      "rational_roots": 0,
+      "seconds": 0.1701979860663414,
+      "target": [
+        4004,
+        2218
+      ],
+      "attempt": 18
+    },
+    {
+      "status": "unsat",
+      "reason": "",
+      "points": null,
+      "abscissae": null,
+      "middle": null,
+      "formula_bytes": 572,
+      "statistics": {
+        "pairs_reduced": 2282,
+        "rows_reduced": 4599,
+        "zero_reductions": 987,
+        "basis_terms": 1,
+        "max_matrix_entries": 1854567,
+        "max_pair_degree": 10
+      },
+      "parametrization": null,
+      "algebraic_degree": 0,
+      "rational_roots": 0,
+      "seconds": 0.16985432710498571,
+      "target": [
+        5204,
+        6048
+      ],
+      "attempt": 19
+    },
+    {
+      "status": "unsat",
+      "reason": "",
+      "points": null,
+      "abscissae": null,
+      "middle": null,
+      "formula_bytes": 568,
+      "statistics": {
+        "pairs_reduced": 2282,
+        "rows_reduced": 4599,
+        "zero_reductions": 987,
+        "basis_terms": 1,
+        "max_matrix_entries": 1854567,
+        "max_pair_degree": 10
+      },
+      "parametrization": null,
+      "algebraic_degree": 0,
+      "rational_roots": 0,
+      "seconds": 0.172801777953282,
+      "target": [
+        5225,
+        5192
+      ],
+      "attempt": 20
+    },
+    {
+      "status": "unsat",
+      "reason": "",
+      "points": null,
+      "abscissae": null,
+      "middle": null,
+      "formula_bytes": 571,
+      "statistics": {
+        "pairs_reduced": 2282,
+        "rows_reduced": 4599,
+        "zero_reductions": 987,
+        "basis_terms": 1,
+        "max_matrix_entries": 1854567,
+        "max_pair_degree": 10
+      },
+      "parametrization": null,
+      "algebraic_degree": 0,
+      "rational_roots": 0,
+      "seconds": 0.16530685708858073,
+      "target": [
+        3408,
+        3075
+      ],
+      "attempt": 21
+    },
+    {
+      "status": "sat",
+      "reason": "",
+      "points": [
+        [
+          3441,
+          8124
+        ],
+        [
+          1501,
+          7556
+        ],
+        [
+          6170,
+          4414
+        ],
+        [
+          5898,
+          7645
+        ]
+      ],
+      "abscissae": [
+        3441,
+        1501,
+        6170,
+        5898
+      ],
+      "middle": [
+        989,
+        3031
+      ],
+      "formula_bytes": 571,
+      "statistics": {
+        "pairs_reduced": 3371,
+        "rows_reduced": 6782,
+        "zero_reductions": 2077,
+        "basis_terms": 12,
+        "max_matrix_entries": 1854567,
+        "max_pair_degree": 10
+      },
+      "parametrization": {
+        "names": [
+          "x0",
+          "x1",
+          "x2",
+          "x3",
+          "t0",
+          "t1"
+        ],
+        "degree": 1,
+        "eliminant": [
+          5160,
+          1
+        ],
+        "coordinates": [
+          [
+            4750
+          ],
+          [
+            6690
+          ],
+          [
+            2021
+          ],
+          [
+            2293
+          ],
+          [
+            7202
+          ]
+        ]
+      },
+      "algebraic_degree": 1,
+      "rational_roots": 1,
+      "representatives": [
+        [
+          3441,
+          67
+        ],
+        [
+          1501,
+          635
+        ],
+        [
+          6170,
+          3777
+        ],
+        [
+          5898,
+          546
+        ]
+      ],
+      "signs": [
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      "lift_group_additions": 14,
+      "sqrt_calls": 4,
+      "model": {
+        "x0": 3441,
+        "x1": 1501,
+        "x2": 6170,
+        "x3": 5898,
+        "t0": 989,
+        "t1": 3031
+      },
+      "verification_group_additions": 14,
+      "verification_sqrt_calls": 4,
+      "seconds": 0.17613463615998626,
+      "target": [
+        6118,
+        6156
+      ],
+      "attempt": 22
+    },
+    {
+      "status": "unsat",
+      "reason": "",
+      "points": null,
+      "abscissae": null,
+      "middle": null,
+      "formula_bytes": 572,
+      "statistics": {
+        "pairs_reduced": 2282,
+        "rows_reduced": 4599,
+        "zero_reductions": 987,
+        "basis_terms": 1,
+        "max_matrix_entries": 1854567,
+        "max_pair_degree": 10
+      },
+      "parametrization": null,
+      "algebraic_degree": 0,
+      "rational_roots": 0,
+      "seconds": 0.17181481700390577,
+      "target": [
+        5441,
+        6655
+      ],
+      "attempt": 23
+    },
+    {
+      "status": "unsat",
+      "reason": "",
+      "points": null,
+      "abscissae": null,
+      "middle": null,
+      "formula_bytes": 572,
+      "statistics": {
+        "pairs_reduced": 2282,
+        "rows_reduced": 4599,
+        "zero_reductions": 987,
+        "basis_terms": 1,
+        "max_matrix_entries": 1854567,
+        "max_pair_degree": 10
+      },
+      "parametrization": null,
+      "algebraic_degree": 0,
+      "rational_roots": 0,
+      "seconds": 0.17221278906799853,
+      "target": [
+        6326,
+        5493
+      ],
+      "attempt": 24
+    },
+    {
+      "status": "sat",
+      "reason": "",
+      "points": [
+        [
+          3443,
+          1883
+        ],
+        [
+          1501,
+          7556
+        ],
+        [
+          6173,
+          8014
+        ],
+        [
+          5899,
+          5827
+        ]
+      ],
+      "abscissae": [
+        3443,
+        1501,
+        6173,
+        5899
+      ],
+      "middle": [
+        4991,
+        8058
+      ],
+      "formula_bytes": 570,
+      "statistics": {
+        "pairs_reduced": 3371,
+        "rows_reduced": 6782,
+        "zero_reductions": 2077,
+        "basis_terms": 12,
+        "max_matrix_entries": 1854567,
+        "max_pair_degree": 10
+      },
+      "parametrization": {
+        "names": [
+          "x0",
+          "x1",
+          "x2",
+          "x3",
+          "t0",
+          "t1"
+        ],
+        "degree": 1,
+        "eliminant": [
+          133,
+          1
+        ],
+        "coordinates": [
+          [
+            4748
+          ],
+          [
+            6690
+          ],
+          [
+            2018
+          ],
+          [
+            2292
+          ],
+          [
+            3200
+          ]
+        ]
+      },
+      "algebraic_degree": 1,
+      "rational_roots": 1,
+      "representatives": [
+        [
+          3443,
+          1883
+        ],
+        [
+          1501,
+          635
+        ],
+        [
+          6173,
+          177
+        ],
+        [
+          5899,
+          2364
+        ]
+      ],
+      "signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "lift_group_additions": 14,
+      "sqrt_calls": 4,
+      "model": {
+        "x0": 3443,
+        "x1": 1501,
+        "x2": 6173,
+        "x3": 5899,
+        "t0": 4991,
+        "t1": 8058
+      },
+      "verification_group_additions": 14,
+      "verification_sqrt_calls": 4,
+      "seconds": 0.18097616313025355,
+      "target": [
+        2437,
+        1448
+      ],
+      "attempt": 25
+    },
+    {
+      "status": "sat",
+      "reason": "",
+      "points": [
+        [
+          3439,
+          3108
+        ],
+        [
+          1502,
+          7797
+        ],
+        [
+          6173,
+          177
+        ],
+        [
+          5899,
+          2364
+        ]
+      ],
+      "abscissae": [
+        3439,
+        1502,
+        6173,
+        5899
+      ],
+      "middle": [
+        4789,
+        8058
+      ],
+      "formula_bytes": 570,
+      "statistics": {
+        "pairs_reduced": 3371,
+        "rows_reduced": 6782,
+        "zero_reductions": 2077,
+        "basis_terms": 12,
+        "max_matrix_entries": 1854567,
+        "max_pair_degree": 10
+      },
+      "parametrization": {
+        "names": [
+          "x0",
+          "x1",
+          "x2",
+          "x3",
+          "t0",
+          "t1"
+        ],
+        "degree": 1,
+        "eliminant": [
+          133,
+          1
+        ],
+        "coordinates": [
+          [
+            4752
+          ],
+          [
+            6689
+          ],
+          [
+            2018
+          ],
+          [
+            2292
+          ],
+          [
+            3402
+          ]
+        ]
+      },
+      "algebraic_degree": 1,
+      "rational_roots": 1,
+      "representatives": [
+        [
+          3439,
+          3108
+        ],
+        [
+          1502,
+          394
+        ],
+        [
+          6173,
+          177
+        ],
+        [
+          5899,
+          2364
+        ]
+      ],
+      "signs": [
+        1,
+        -1,
+        1,
+        1
+      ],
+      "lift_group_additions": 13,
+      "sqrt_calls": 4,
+      "model": {
+        "x0": 3439,
+        "x1": 1502,
+        "x2": 6173,
+        "x3": 5899,
+        "t0": 4789,
+        "t1": 8058
+      },
+      "verification_group_additions": 13,
+      "verification_sqrt_calls": 4,
+      "seconds": 0.1862072239164263,
+      "target": [
+        3833,
+        3713
+      ],
+      "attempt": 26
+    },
+    {
+      "status": "unsat",
+      "reason": "",
+      "points": null,
+      "abscissae": null,
+      "middle": null,
+      "formula_bytes": 572,
+      "statistics": {
+        "pairs_reduced": 2282,
+        "rows_reduced": 4599,
+        "zero_reductions": 987,
+        "basis_terms": 1,
+        "max_matrix_entries": 1854567,
+        "max_pair_degree": 10
+      },
+      "parametrization": null,
+      "algebraic_degree": 0,
+      "rational_roots": 0,
+      "seconds": 0.17264479398727417,
+      "target": [
+        6959,
+        8119
+      ],
+      "attempt": 27
+    },
+    {
+      "status": "unsat",
+      "reason": "",
+      "points": null,
+      "abscissae": null,
+      "middle": null,
+      "formula_bytes": 572,
+      "statistics": {
+        "pairs_reduced": 2282,
+        "rows_reduced": 4599,
+        "zero_reductions": 987,
+        "basis_terms": 1,
+        "max_matrix_entries": 1854567,
+        "max_pair_degree": 10
+      },
+      "parametrization": null,
+      "algebraic_degree": 0,
+      "rational_roots": 0,
+      "seconds": 0.17072404082864523,
+      "target": [
+        5615,
+        7939
+      ],
+      "attempt": 28
+    },
+    {
+      "status": "unsat",
+      "reason": "",
+      "points": null,
+      "abscissae": null,
+      "middle": null,
+      "formula_bytes": 572,
+      "statistics": {
+        "pairs_reduced": 2282,
+        "rows_reduced": 4599,
+        "zero_reductions": 987,
+        "basis_terms": 1,
+        "max_matrix_entries": 1854567,
+        "max_pair_degree": 10
+      },
+      "parametrization": null,
+      "algebraic_degree": 0,
+      "rational_roots": 0,
+      "seconds": 0.1751021440140903,
+      "target": [
+        5164,
+        5581
+      ],
+      "attempt": 29
+    },
+    {
+      "status": "unsat",
+      "reason": "",
+      "points": null,
+      "abscissae": null,
+      "middle": null,
+      "formula_bytes": 572,
+      "statistics": {
+        "pairs_reduced": 2282,
+        "rows_reduced": 4599,
+        "zero_reductions": 987,
+        "basis_terms": 1,
+        "max_matrix_entries": 1854567,
+        "max_pair_degree": 10
+      },
+      "parametrization": null,
+      "algebraic_degree": 0,
+      "rational_roots": 0,
+      "seconds": 0.16783406119793653,
+      "target": [
+        454,
+        7312
+      ],
+      "attempt": 30
+    },
+    {
+      "status": "unsat",
+      "reason": "",
+      "points": null,
+      "abscissae": null,
+      "middle": null,
+      "formula_bytes": 572,
+      "statistics": {
+        "pairs_reduced": 2282,
+        "rows_reduced": 4599,
+        "zero_reductions": 987,
+        "basis_terms": 1,
+        "max_matrix_entries": 1854567,
+        "max_pair_degree": 10
+      },
+      "parametrization": null,
+      "algebraic_degree": 0,
+      "rational_roots": 0,
+      "seconds": 0.16752518713474274,
+      "target": [
+        3439,
+        3108
+      ],
+      "attempt": 31
+    },
+    {
+      "status": "unsat",
+      "reason": "",
+      "points": null,
+      "abscissae": null,
+      "middle": null,
+      "formula_bytes": 572,
+      "statistics": {
+        "pairs_reduced": 2282,
+        "rows_reduced": 4599,
+        "zero_reductions": 987,
+        "basis_terms": 1,
+        "max_matrix_entries": 1854567,
+        "max_pair_degree": 10
+      },
+      "parametrization": null,
+      "algebraic_degree": 0,
+      "rational_roots": 0,
+      "seconds": 0.16643260698765516,
+      "target": [
+        4401,
+        4002
+      ],
+      "attempt": 32
+    },
+    {
+      "status": "sat",
+      "reason": "",
+      "points": [
+        [
+          3439,
+          3108
+        ],
+        [
+          1502,
+          7797
+        ],
+        [
+          6173,
+          177
+        ],
+        [
+          5898,
+          7645
+        ]
+      ],
+      "abscissae": [
+        3439,
+        1502,
+        6173,
+        5898
+      ],
+      "middle": [
+        4789,
+        6214
+      ],
+      "formula_bytes": 572,
+      "statistics": {
+        "pairs_reduced": 3371,
+        "rows_reduced": 6782,
+        "zero_reductions": 2077,
+        "basis_terms": 12,
+        "max_matrix_entries": 1854567,
+        "max_pair_degree": 10
+      },
+      "parametrization": {
+        "names": [
+          "x0",
+          "x1",
+          "x2",
+          "x3",
+          "t0",
+          "t1"
+        ],
+        "degree": 1,
+        "eliminant": [
+          1977,
+          1
+        ],
+        "coordinates": [
+          [
+            4752
+          ],
+          [
+            6689
+          ],
+          [
+            2018
+          ],
+          [
+            2293
+          ],
+          [
+            3402
+          ]
+        ]
+      },
+      "algebraic_degree": 1,
+      "rational_roots": 1,
+      "representatives": [
+        [
+          3439,
+          3108
+        ],
+        [
+          1502,
+          394
+        ],
+        [
+          6173,
+          177
+        ],
+        [
+          5898,
+          546
+        ]
+      ],
+      "signs": [
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "lift_group_additions": 13,
+      "sqrt_calls": 4,
+      "model": {
+        "x0": 3439,
+        "x1": 1502,
+        "x2": 6173,
+        "x3": 5898,
+        "t0": 4789,
+        "t1": 6214
+      },
+      "verification_group_additions": 13,
+      "verification_sqrt_calls": 4,
+      "seconds": 0.1791136220563203,
+      "target": [
+        1702,
+        4645
+      ],
+      "attempt": 33
+    },
+    {
+      "status": "unsat",
+      "reason": "",
+      "points": null,
+      "abscissae": null,
+      "middle": null,
+      "formula_bytes": 572,
+      "statistics": {
+        "pairs_reduced": 2282,
+        "rows_reduced": 4599,
+        "zero_reductions": 987,
+        "basis_terms": 1,
+        "max_matrix_entries": 1854567,
+        "max_pair_degree": 10
+      },
+      "parametrization": null,
+      "algebraic_degree": 0,
+      "rational_roots": 0,
+      "seconds": 0.16867657098919153,
+      "target": [
+        1651,
+        3106
+      ],
+      "attempt": 34
+    },
+    {
+      "status": "sat",
+      "reason": "",
+      "points": [
+        [
+          3441,
+          67
+        ],
+        [
+          1502,
+          7797
+        ],
+        [
+          6170,
+          3777
+        ],
+        [
+          5899,
+          5827
+        ]
+      ],
+      "abscissae": [
+        3441,
+        1502,
+        6170,
+        5899
+      ],
+      "middle": [
+        3712,
+        8112
+      ],
+      "formula_bytes": 570,
+      "statistics": {
+        "pairs_reduced": 3371,
+        "rows_reduced": 6782,
+        "zero_reductions": 2077,
+        "basis_terms": 12,
+        "max_matrix_entries": 1854567,
+        "max_pair_degree": 10
+      },
+      "parametrization": {
+        "names": [
+          "x0",
+          "x1",
+          "x2",
+          "x3",
+          "t0",
+          "t1"
+        ],
+        "degree": 1,
+        "eliminant": [
+          79,
+          1
+        ],
+        "coordinates": [
+          [
+            4750
+          ],
+          [
+            6689
+          ],
+          [
+            2021
+          ],
+          [
+            2292
+          ],
+          [
+            4479
+          ]
+        ]
+      },
+      "algebraic_degree": 1,
+      "rational_roots": 1,
+      "representatives": [
+        [
+          3441,
+          67
+        ],
+        [
+          1502,
+          394
+        ],
+        [
+          6170,
+          3777
+        ],
+        [
+          5899,
+          2364
+        ]
+      ],
+      "signs": [
+        1,
+        -1,
+        1,
+        -1
+      ],
+      "lift_group_additions": 13,
+      "sqrt_calls": 4,
+      "model": {
+        "x0": 3441,
+        "x1": 1502,
+        "x2": 6170,
+        "x3": 5899,
+        "t0": 3712,
+        "t1": 8112
+      },
+      "verification_group_additions": 13,
+      "verification_sqrt_calls": 4,
+      "seconds": 0.1742414329200983,
+      "target": [
+        2482,
+        6501
+      ],
+      "attempt": 35
+    },
+    {
+      "status": "unsat",
+      "reason": "",
+      "points": null,
+      "abscissae": null,
+      "middle": null,
+      "formula_bytes": 571,
+      "statistics": {
+        "pairs_reduced": 2282,
+        "rows_reduced": 4599,
+        "zero_reductions": 987,
+        "basis_terms": 1,
+        "max_matrix_entries": 1854567,
+        "max_pair_degree": 10
+      },
+      "parametrization": null,
+      "algebraic_degree": 0,
+      "rational_roots": 0,
+      "seconds": 0.17228310811333358,
+      "target": [
+        1456,
+        4711
+      ],
+      "attempt": 36
+    },
+    {
+      "status": "unsat",
+      "reason": "",
+      "points": null,
+      "abscissae": null,
+      "middle": null,
+      "formula_bytes": 571,
+      "statistics": {
+        "pairs_reduced": 2282,
+        "rows_reduced": 4599,
+        "zero_reductions": 987,
+        "basis_terms": 1,
+        "max_matrix_entries": 1854567,
+        "max_pair_degree": 10
+      },
+      "parametrization": null,
+      "algebraic_degree": 0,
+      "rational_roots": 0,
+      "seconds": 0.16945818811655045,
+      "target": [
+        5258,
+        4552
+      ],
+      "attempt": 37
+    },
+    {
+      "status": "unsat",
+      "reason": "",
+      "points": null,
+      "abscissae": null,
+      "middle": null,
+      "formula_bytes": 572,
+      "statistics": {
+        "pairs_reduced": 2282,
+        "rows_reduced": 4599,
+        "zero_reductions": 987,
+        "basis_terms": 1,
+        "max_matrix_entries": 1854567,
+        "max_pair_degree": 10
+      },
+      "parametrization": null,
+      "algebraic_degree": 0,
+      "rational_roots": 0,
+      "seconds": 0.16387047502212226,
+      "target": [
+        6515,
+        511
+      ],
+      "attempt": 38
+    },
+    {
+      "status": "sat",
+      "reason": "",
+      "points": [
+        [
+          3439,
+          5083
+        ],
+        [
+          1501,
+          7556
+        ],
+        [
+          6173,
+          177
+        ],
+        [
+          5898,
+          546
+        ]
+      ],
+      "abscissae": [
+        3439,
+        1501,
+        6173,
+        5898
+      ],
+      "middle": [
+        5708,
+        8031
+      ],
+      "formula_bytes": 572,
+      "statistics": {
+        "pairs_reduced": 3371,
+        "rows_reduced": 6782,
+        "zero_reductions": 2077,
+        "basis_terms": 12,
+        "max_matrix_entries": 1854567,
+        "max_pair_degree": 10
+      },
+      "parametrization": {
+        "names": [
+          "x0",
+          "x1",
+          "x2",
+          "x3",
+          "t0",
+          "t1"
+        ],
+        "degree": 1,
+        "eliminant": [
+          160,
+          1
+        ],
+        "coordinates": [
+          [
+            4752
+          ],
+          [
+            6690
+          ],
+          [
+            2018
+          ],
+          [
+            2293
+          ],
+          [
+            2483
+          ]
+        ]
+      },
+      "algebraic_degree": 1,
+      "rational_roots": 1,
+      "representatives": [
+        [
+          3439,
+          3108
+        ],
+        [
+          1501,
+          635
+        ],
+        [
+          6173,
+          177
+        ],
+        [
+          5898,
+          546
+        ]
+      ],
+      "signs": [
+        -1,
+        -1,
+        1,
+        1
+      ],
+      "lift_group_additions": 13,
+      "sqrt_calls": 4,
+      "model": {
+        "x0": 3439,
+        "x1": 1501,
+        "x2": 6173,
+        "x3": 5898,
+        "t0": 5708,
+        "t1": 8031
+      },
+      "verification_group_additions": 13,
+      "verification_sqrt_calls": 4,
+      "seconds": 0.1774106330703944,
+      "target": [
+        1508,
+        1942
+      ],
+      "attempt": 39
+    },
+    {
+      "status": "sat",
+      "reason": "",
+      "points": [
+        [
+          3443,
+          1883
+        ],
+        [
+          1501,
+          7556
+        ],
+        [
+          6170,
+          4414
+        ],
+        [
+          5903,
+          8010
+        ]
+      ],
+      "abscissae": [
+        3443,
+        1501,
+        6170,
+        5903
+      ],
+      "middle": [
+        4991,
+        3592
+      ],
+      "formula_bytes": 572,
+      "statistics": {
+        "pairs_reduced": 3371,
+        "rows_reduced": 6782,
+        "zero_reductions": 2077,
+        "basis_terms": 12,
+        "max_matrix_entries": 1854567,
+        "max_pair_degree": 10
+      },
+      "parametrization": {
+        "names": [
+          "x0",
+          "x1",
+          "x2",
+          "x3",
+          "t0",
+          "t1"
+        ],
+        "degree": 1,
+        "eliminant": [
+          4599,
+          1
+        ],
+        "coordinates": [
+          [
+            4748
+          ],
+          [
+            6690
+          ],
+          [
+            2021
+          ],
+          [
+            2288
+          ],
+          [
+            3200
+          ]
+        ]
+      },
+      "algebraic_degree": 1,
+      "rational_roots": 1,
+      "representatives": [
+        [
+          3443,
+          1883
+        ],
+        [
+          1501,
+          635
+        ],
+        [
+          6170,
+          3777
+        ],
+        [
+          5903,
+          181
+        ]
+      ],
+      "signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "lift_group_additions": 14,
+      "sqrt_calls": 4,
+      "model": {
+        "x0": 3443,
+        "x1": 1501,
+        "x2": 6170,
+        "x3": 5903,
+        "t0": 4991,
+        "t1": 3592
+      },
+      "verification_group_additions": 14,
+      "verification_sqrt_calls": 4,
+      "seconds": 0.17507485602982342,
+      "target": [
+        5886,
+        2271
+      ],
+      "attempt": 40
+    },
+    {
+      "status": "sat",
+      "reason": "",
+      "points": [
+        [
+          3443,
+          6308
+        ],
+        [
+          1501,
+          7556
+        ],
+        [
+          6173,
+          8014
+        ],
+        [
+          5899,
+          2364
+        ]
+      ],
+      "abscissae": [
+        3443,
+        1501,
+        6173,
+        5899
+      ],
+      "middle": [
+        1784,
+        32
+      ],
+      "formula_bytes": 572,
+      "statistics": {
+        "pairs_reduced": 3371,
+        "rows_reduced": 6782,
+        "zero_reductions": 2077,
+        "basis_terms": 12,
+        "max_matrix_entries": 1854567,
+        "max_pair_degree": 10
+      },
+      "parametrization": {
+        "names": [
+          "x0",
+          "x1",
+          "x2",
+          "x3",
+          "t0",
+          "t1"
+        ],
+        "degree": 1,
+        "eliminant": [
+          8159,
+          1
+        ],
+        "coordinates": [
+          [
+            4748
+          ],
+          [
+            6690
+          ],
+          [
+            2018
+          ],
+          [
+            2292
+          ],
+          [
+            6407
+          ]
+        ]
+      },
+      "algebraic_degree": 1,
+      "rational_roots": 1,
+      "representatives": [
+        [
+          3443,
+          1883
+        ],
+        [
+          1501,
+          635
+        ],
+        [
+          6173,
+          177
+        ],
+        [
+          5899,
+          2364
+        ]
+      ],
+      "signs": [
+        -1,
+        -1,
+        -1,
+        1
+      ],
+      "lift_group_additions": 14,
+      "sqrt_calls": 4,
+      "model": {
+        "x0": 3443,
+        "x1": 1501,
+        "x2": 6173,
+        "x3": 5899,
+        "t0": 1784,
+        "t1": 32
+      },
+      "verification_group_additions": 14,
+      "verification_sqrt_calls": 4,
+      "seconds": 0.17321393708698452,
+      "target": [
+        140,
+        2966
+      ],
+      "attempt": 41
+    }
+  ],
+  "seed_attempts": 1,
+  "base_sqrt_calls": 24,
+  "unknown_queries": 0,
+  "unsat_queries": 28,
+  "relations": 13,
+  "rank": 12,
+  "information_rank_gain": 1,
+  "s3_hits": 13,
+  "identity_relations": 0,
+  "recovery_source": "s3_dependency",
+  "intervals": [
+    {
+      "lower": 3438,
+      "upper": 3444
+    },
+    {
+      "lower": 1500,
+      "upper": 1506
+    },
+    {
+      "lower": 6168,
+      "upper": 6174
+    },
+    {
+      "lower": 5898,
+      "upper": 5904
+    }
+  ],
+  "base_columns": [
+    4,
+    3,
+    2,
+    4
+  ],
+  "engine": "msolve-f4",
+  "msolve_version": "0.11.0",
+  "flint_version": "0.6.0",
+  "query_ms_budget": 2000,
+  "leaf_degrees": [
+    6,
+    6,
+    6,
+    6
+  ],
+  "s3_equations": 3,
+  "threads": 1,
+  "linear_algebra": "exact-sparse",
+  "membership_setup": "quadratic arithmetic, linear coefficients",
+  "build_seconds": 0.0009358760435134172,
+  "zero_denominators": 0,
+  "seconds": 7.090349433012307,
+  "wrapper_group_additions": 2592,
+  "counts": {
+    "setup_group_additions": 42,
+    "targets_group_additions": 1462,
+    "elimination_field_inversions": 12,
+    "elimination_field_multiplies": 71,
+    "elimination_field_multiply_subtracts": 151,
+    "certificate_group_additions": 1088
+  },
+  "curve": {
+    "p": 8191,
+    "a": 0,
+    "b": 7,
+    "order": 8011,
+    "generator": [
+      1,
+      256
+    ]
+  },
+  "target": [
+    7001,
+    5491
+  ]
+}

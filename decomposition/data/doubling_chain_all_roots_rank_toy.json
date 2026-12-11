@@ -1,0 +1,2734 @@
+{
+  "status": "toy_doubled_chain_rank_diagnostic_no_s8_oracle",
+  "group": "Z/541Z",
+  "group_order_is_prime": true,
+  "seed_log_columns": 7,
+  "doubling_chain_length": 2,
+  "effective_x_orbits": 14,
+  "summands": 7,
+  "trials": 100,
+  "seed": 56021090902,
+  "all_chain_orbits_distinct": true,
+  "mean_all_roots_per_target": 30.284658040665434,
+  "all_roots_per_target": {
+    "trials": 100,
+    "all_recoveries_verified": true,
+    "median_target_solves": 2.0,
+    "mean_target_solves": 2.01,
+    "median_rows_at_recovery": 60.0,
+    "mean_rows_at_recovery": 60.29,
+    "median_roots_returned": 60.0
+  },
+  "one_root_per_target": {
+    "trials": 100,
+    "all_recoveries_verified": true,
+    "median_target_solves": 8.0,
+    "mean_target_solves": 8,
+    "median_rows_at_recovery": 8.0,
+    "mean_rows_at_recovery": 8,
+    "median_roots_returned": 8.0
+  },
+  "trial_records": [
+    {
+      "seed_logs": [
+        479,
+        452,
+        146,
+        535,
+        253,
+        235,
+        165
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 55,
+        "roots_returned": 55,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        55,
+        517,
+        227,
+        353,
+        163,
+        146,
+        489
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 59,
+        "roots_returned": 59,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        307,
+        115,
+        40,
+        306,
+        518,
+        222,
+        400
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 67,
+        "roots_returned": 67,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        51,
+        350,
+        113,
+        270,
+        147,
+        407,
+        194
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 58,
+        "roots_returned": 58,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        203,
+        72,
+        540,
+        281,
+        404,
+        66,
+        425
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 51,
+        "roots_returned": 51,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        298,
+        491,
+        525,
+        231,
+        20,
+        439,
+        470
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 61,
+        "roots_returned": 61,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        11,
+        58,
+        244,
+        534,
+        88,
+        269,
+        443
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 65,
+        "roots_returned": 65,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        262,
+        498,
+        114,
+        345,
+        94,
+        237,
+        520
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 60,
+        "roots_returned": 60,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        228,
+        122,
+        389,
+        127,
+        145,
+        455,
+        315
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 60,
+        "roots_returned": 60,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        80,
+        243,
+        95,
+        72,
+        490,
+        375,
+        508
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 60,
+        "roots_returned": 60,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        262,
+        127,
+        353,
+        29,
+        216,
+        126,
+        112
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 55,
+        "roots_returned": 55,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        401,
+        173,
+        501,
+        43,
+        448,
+        532,
+        33
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 59,
+        "roots_returned": 59,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        481,
+        178,
+        488,
+        522,
+        350,
+        4,
+        50
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 70,
+        "roots_returned": 70,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        223,
+        161,
+        515,
+        182,
+        393,
+        21,
+        210
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 68,
+        "roots_returned": 68,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        494,
+        434,
+        61,
+        103,
+        102,
+        203,
+        212
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 58,
+        "roots_returned": 58,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        490,
+        502,
+        355,
+        263,
+        53,
+        442,
+        507
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 65,
+        "roots_returned": 65,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        251,
+        284,
+        51,
+        507,
+        449,
+        445,
+        2
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 69,
+        "roots_returned": 69,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        54,
+        166,
+        250,
+        177,
+        491,
+        530,
+        117
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 53,
+        "roots_returned": 53,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        30,
+        377,
+        204,
+        250,
+        55,
+        479,
+        458
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 54,
+        "roots_returned": 54,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        123,
+        420,
+        321,
+        112,
+        255,
+        29,
+        389
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 68,
+        "roots_returned": 68,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        313,
+        33,
+        158,
+        258,
+        539,
+        491,
+        233
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 64,
+        "roots_returned": 64,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        330,
+        138,
+        81,
+        170,
+        437,
+        219,
+        154
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 59,
+        "roots_returned": 59,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        131,
+        169,
+        377,
+        214,
+        310,
+        514,
+        167
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 64,
+        "roots_returned": 64,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        496,
+        61,
+        247,
+        106,
+        387,
+        462,
+        4
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 65,
+        "roots_returned": 65,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        162,
+        283,
+        471,
+        371,
+        247,
+        363,
+        329
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 58,
+        "roots_returned": 58,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        245,
+        359,
+        18,
+        181,
+        156,
+        162,
+        400
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 60,
+        "roots_returned": 60,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        422,
+        344,
+        166,
+        78,
+        511,
+        387,
+        475
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 64,
+        "roots_returned": 64,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        465,
+        498,
+        277,
+        515,
+        37,
+        229,
+        36
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 58,
+        "roots_returned": 58,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        516,
+        195,
+        240,
+        244,
+        260,
+        415,
+        347
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 47,
+        "roots_returned": 47,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        294,
+        9,
+        451,
+        231,
+        142,
+        297,
+        5
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 49,
+        "roots_returned": 49,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        449,
+        12,
+        248,
+        366,
+        362,
+        146,
+        117
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 70,
+        "roots_returned": 70,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        404,
+        391,
+        265,
+        505,
+        246,
+        511,
+        124
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 58,
+        "roots_returned": 58,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        2,
+        420,
+        508,
+        234,
+        298,
+        31,
+        82
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 46,
+        "roots_returned": 46,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        395,
+        461,
+        101,
+        28,
+        200,
+        451,
+        13
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 63,
+        "roots_returned": 63,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        150,
+        434,
+        39,
+        40,
+        97,
+        2,
+        205
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 60,
+        "roots_returned": 60,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        55,
+        189,
+        38,
+        13,
+        497,
+        510,
+        97
+      ],
+      "all_roots": {
+        "queries": 3,
+        "rows": 61,
+        "roots_returned": 61,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        121,
+        282,
+        407,
+        33,
+        348,
+        454,
+        158
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 63,
+        "roots_returned": 63,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        45,
+        280,
+        107,
+        193,
+        41,
+        305,
+        286
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 67,
+        "roots_returned": 67,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        451,
+        524,
+        304,
+        139,
+        529,
+        338,
+        25
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 58,
+        "roots_returned": 58,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        389,
+        65,
+        539,
+        69,
+        53,
+        363,
+        14
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 65,
+        "roots_returned": 65,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        388,
+        303,
+        94,
+        275,
+        305,
+        115,
+        258
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 66,
+        "roots_returned": 66,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        225,
+        134,
+        456,
+        61,
+        518,
+        45,
+        442
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 67,
+        "roots_returned": 67,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        24,
+        176,
+        117,
+        354,
+        363,
+        477,
+        43
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 59,
+        "roots_returned": 59,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        179,
+        48,
+        38,
+        378,
+        99,
+        472,
+        18
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 54,
+        "roots_returned": 54,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        357,
+        171,
+        452,
+        42,
+        335,
+        358,
+        249
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 68,
+        "roots_returned": 68,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        254,
+        359,
+        486,
+        459,
+        534,
+        234,
+        395
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 54,
+        "roots_returned": 54,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        45,
+        210,
+        297,
+        479,
+        391,
+        49,
+        177
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 71,
+        "roots_returned": 71,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        254,
+        335,
+        311,
+        227,
+        242,
+        150,
+        29
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 58,
+        "roots_returned": 58,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        274,
+        230,
+        146,
+        447,
+        324,
+        319,
+        482
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 62,
+        "roots_returned": 62,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        396,
+        313,
+        282,
+        248,
+        8,
+        332,
+        120
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 55,
+        "roots_returned": 55,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        166,
+        52,
+        176,
+        464,
+        197,
+        200,
+        429
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 66,
+        "roots_returned": 66,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        68,
+        409,
+        49,
+        186,
+        333,
+        29,
+        101
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 67,
+        "roots_returned": 67,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        519,
+        231,
+        256,
+        184,
+        424,
+        506,
+        432
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 65,
+        "roots_returned": 65,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        215,
+        327,
+        49,
+        408,
+        162,
+        188,
+        412
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 63,
+        "roots_returned": 63,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        165,
+        18,
+        520,
+        46,
+        77,
+        370,
+        438
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 63,
+        "roots_returned": 63,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        478,
+        30,
+        456,
+        438,
+        6,
+        184,
+        503
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 67,
+        "roots_returned": 67,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        46,
+        79,
+        283,
+        247,
+        156,
+        170,
+        423
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 71,
+        "roots_returned": 71,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        395,
+        388,
+        94,
+        278,
+        417,
+        1,
+        419
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 59,
+        "roots_returned": 59,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        375,
+        288,
+        217,
+        365,
+        271,
+        118,
+        136
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 56,
+        "roots_returned": 56,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        490,
+        189,
+        489,
+        108,
+        404,
+        426,
+        374
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 49,
+        "roots_returned": 49,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        172,
+        244,
+        141,
+        4,
+        378,
+        228,
+        472
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 31,
+        "roots_returned": 31,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        50,
+        517,
+        310,
+        133,
+        84,
+        385,
+        394
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 64,
+        "roots_returned": 64,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        453,
+        80,
+        311,
+        225,
+        190,
+        378,
+        181
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 61,
+        "roots_returned": 61,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        240,
+        400,
+        3,
+        130,
+        285,
+        342,
+        196
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 58,
+        "roots_returned": 58,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        505,
+        359,
+        229,
+        345,
+        220,
+        253,
+        411
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 62,
+        "roots_returned": 62,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        481,
+        512,
+        152,
+        327,
+        496,
+        33,
+        350
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 56,
+        "roots_returned": 56,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        262,
+        511,
+        472,
+        61,
+        36,
+        434,
+        337
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 61,
+        "roots_returned": 61,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        463,
+        179,
+        480,
+        123,
+        390,
+        125,
+        185
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 57,
+        "roots_returned": 57,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        474,
+        332,
+        302,
+        451,
+        182,
+        328,
+        439
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 62,
+        "roots_returned": 62,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        162,
+        130,
+        506,
+        524,
+        97,
+        461,
+        131
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 48,
+        "roots_returned": 48,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        446,
+        488,
+        449,
+        310,
+        261,
+        384,
+        57
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 54,
+        "roots_returned": 54,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        311,
+        478,
+        86,
+        291,
+        205,
+        271,
+        323
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 63,
+        "roots_returned": 63,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        466,
+        446,
+        280,
+        295,
+        473,
+        490,
+        80
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 63,
+        "roots_returned": 63,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        339,
+        455,
+        431,
+        50,
+        67,
+        2,
+        258
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 56,
+        "roots_returned": 56,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        57,
+        295,
+        166,
+        507,
+        244,
+        476,
+        48
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 66,
+        "roots_returned": 66,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        149,
+        168,
+        278,
+        453,
+        389,
+        455,
+        406
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 58,
+        "roots_returned": 58,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        252,
+        48,
+        369,
+        476,
+        167,
+        503,
+        71
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 91,
+        "roots_returned": 91,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        174,
+        468,
+        334,
+        300,
+        368,
+        261,
+        210
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 61,
+        "roots_returned": 61,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        214,
+        472,
+        282,
+        2,
+        393,
+        458,
+        431
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 66,
+        "roots_returned": 66,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        537,
+        40,
+        325,
+        162,
+        132,
+        308,
+        38
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 46,
+        "roots_returned": 46,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        227,
+        118,
+        518,
+        173,
+        397,
+        317,
+        324
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 69,
+        "roots_returned": 69,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        441,
+        519,
+        292,
+        370,
+        162,
+        176,
+        457
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 60,
+        "roots_returned": 60,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        481,
+        413,
+        453,
+        437,
+        265,
+        140,
+        125
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 55,
+        "roots_returned": 55,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        385,
+        131,
+        383,
+        377,
+        477,
+        181,
+        270
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 59,
+        "roots_returned": 59,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        309,
+        16,
+        274,
+        405,
+        244,
+        310,
+        378
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 50,
+        "roots_returned": 50,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        468,
+        183,
+        182,
+        77,
+        187,
+        17,
+        265
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 54,
+        "roots_returned": 54,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        318,
+        24,
+        473,
+        277,
+        58,
+        435,
+        205
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 54,
+        "roots_returned": 54,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        122,
+        468,
+        229,
+        63,
+        515,
+        355,
+        271
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 59,
+        "roots_returned": 59,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        460,
+        298,
+        250,
+        369,
+        540,
+        374,
+        34
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 60,
+        "roots_returned": 60,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        352,
+        113,
+        131,
+        56,
+        216,
+        240,
+        105
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 58,
+        "roots_returned": 58,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        465,
+        268,
+        424,
+        492,
+        357,
+        235,
+        359
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 66,
+        "roots_returned": 66,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        452,
+        220,
+        150,
+        351,
+        511,
+        92,
+        366
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 51,
+        "roots_returned": 51,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        19,
+        447,
+        308,
+        202,
+        355,
+        263,
+        112
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 62,
+        "roots_returned": 62,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        482,
+        466,
+        490,
+        289,
+        356,
+        6,
+        136
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 62,
+        "roots_returned": 62,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        160,
+        382,
+        207,
+        365,
+        332,
+        47,
+        3
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 68,
+        "roots_returned": 68,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        307,
+        71,
+        332,
+        18,
+        516,
+        131,
+        43
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 62,
+        "roots_returned": 62,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        241,
+        20,
+        520,
+        303,
+        231,
+        222,
+        508
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 59,
+        "roots_returned": 59,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        374,
+        432,
+        99,
+        91,
+        517,
+        164,
+        181
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 67,
+        "roots_returned": 67,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        112,
+        483,
+        218,
+        180,
+        420,
+        490,
+        410
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 58,
+        "roots_returned": 58,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    },
+    {
+      "seed_logs": [
+        508,
+        233,
+        460,
+        23,
+        525,
+        455,
+        224
+      ],
+      "all_roots": {
+        "queries": 2,
+        "rows": 58,
+        "roots_returned": 58,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      },
+      "one_root": {
+        "queries": 8,
+        "rows": 8,
+        "roots_returned": 8,
+        "matrix_rank": 7,
+        "augmented_rank": 8,
+        "recovery_verified": true
+      }
+    }
+  ],
+  "scope_limit": "The cyclic group is enumerated exactly and rows are compressed to signed powers of two on seed logs. This verifies toy recovery when all roots for each target are returned; it performs no S8 solve and gives no P-256 cost, coverage, or rank proof."
+}

@@ -1,0 +1,34 @@
+{
+  "method": "MOV reduced Tate pairing, embedding degree 2",
+  "p": 163,
+  "order": 41,
+  "field_modulus": [
+    1,
+    0,
+    1
+  ],
+  "embedding_degree": 2,
+  "generator_pairing": [
+    146,
+    53
+  ],
+  "target_pairing": [
+    47,
+    143
+  ],
+  "pairing_order_check": true,
+  "target_pairing_order_check": true,
+  "field_bits": 15,
+  "bsgs_entries_cap": 2000000,
+  "status": "recovered",
+  "scalar": 17,
+  "certificate": {
+    "scalar": 17
+  },
+  "finite_field_solver": "baby-step giant-step",
+  "solver_cost": {
+    "baby_steps": 7,
+    "giant_steps": 3
+  },
+  "relation_verified": true
+}

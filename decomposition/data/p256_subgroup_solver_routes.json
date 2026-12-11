@@ -1,0 +1,37 @@
+{
+  "status": "generic_routes_do_not_close_sub85_gate",
+  "curve": "NIST P-256 / secp256r1",
+  "domain": {
+    "field_prime_bits": 255.99999999966408,
+    "curve_group_order_bits": 255.99999999966408,
+    "multiplicative_subgroup_order": 578943015663,
+    "subgroup_order_bits": 39.0746303970425,
+    "summands": 7,
+    "signed_support_model": "2B ~= |H|, with B ~= |H|/2 valid curve x-orbits"
+  },
+  "target_decomposition_model": {
+    "expected_distinct_decompositions_log2": 5.223204761246137,
+    "expected_distinct_decompositions": 37.354360574434665,
+    "k_sum_density": 1.0204031435986445,
+    "density_definition": "log2(binomial(|H|,7))/log2(|E(F_p)|), up to negligible finite-size correction"
+  },
+  "generic_k_sum": {
+    "standard_mitm_three_sum_work_log2": 114.63892869039884,
+    "standard_mitm_four_sum_work_log2": 151.71355908743388,
+    "wagner_k_tree_required_list_log2": 85.33333333322136,
+    "candidate_pool_log2": 39.0746303970425,
+    "wagner_list_shortfall_bits": 46.258702936178864,
+    "wagner_partial_group_filter_available": false,
+    "interpretation": "The ordinary 3-vs-4 meet-in-the-middle scale is far above 85. The K=7 Wagner tree requires lists much larger than the finite signed subgroup pool, and its partial-sum filtering requires quotient maps from a subgroup chain. P-256's prime-order curve group has no nontrivial subgroup chain. This is not a lower bound against Semaev-specific algebra."
+  },
+  "sparse_polynomial_theorem": {
+    "source_theorem": "Aichinger-Grunbacher-Hametner, Theorem 3.1",
+    "domain_ratio_order_bound": 578943015663,
+    "t": "d/(d-1)",
+    "minimum_radius_if_indicator_is_nonconstant": 401292889071.2657,
+    "variables": 7,
+    "search_ball_covers_entire_domain": true,
+    "interpretation": "Apply the theorem to the nonzero indicator for S_8=0. It guarantees proximity in Hamming distance, not a fast witness. For this subgroup its radius already exceeds all seven coordinates when the indicator is nonconstant; the resulting test set is the full H^7 domain. The paper's quasi-polynomial statement fixes the field and does not give a finite P-256 bound."
+  },
+  "claim_limit": "These checks rule out only direct use of the cited generic algorithms/theorem as a sub-85 solver. A successful route still could exploit the specific Semaev polynomial, subgroup encoding, or a new relation-collection method."
+}

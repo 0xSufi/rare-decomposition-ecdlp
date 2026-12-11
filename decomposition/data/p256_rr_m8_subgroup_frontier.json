@@ -1,0 +1,257 @@
+{
+  "status": "conditional_m8_sub85_frontier_solver_and_rank_open",
+  "curve": "NIST P-256 / secp256r1",
+  "search_scope": {
+    "known_small_prime_factors_used": [
+      2,
+      3,
+      5,
+      5,
+      17,
+      257,
+      641,
+      1531,
+      65537,
+      490463,
+      6700417
+    ],
+    "candidate_orders": "products of the listed factors, with their listed multiplicities",
+    "strict_upper_bound_log2_order": 43.5,
+    "candidate_count_meeting_two_rows_per_column_mean": 133,
+    "candidate_count_meeting_no_isolate_probability_threshold": 129,
+    "no_isolated_column_probability_threshold": 0.999,
+    "selection_rule": "smallest candidate order whose random-support model gives at least 99.9% probability of no isolated factor-base columns",
+    "scope_caveat": "This enumerates the documented small-factor products below the bound; it does not claim an exhaustive divisor search beyond that factor list."
+  },
+  "frontier_by_minimum_expected_rows_per_column": [
+    {
+      "minimum_expected_rows_per_column": 2,
+      "smallest_order": 481326164773,
+      "log2_order": 38.8082238937462,
+      "factorization": {
+        "641": 1,
+        "1531": 1,
+        "490463": 1
+      },
+      "expected_rows_per_column": 2.5639342010868895
+    },
+    {
+      "minimum_expected_rows_per_column": 4,
+      "smallest_order": 512916921350,
+      "log2_order": 38.899934210991674,
+      "factorization": {
+        "2": 1,
+        "5": 2,
+        "1531": 1,
+        "6700417": 1
+      },
+      "expected_rows_per_column": 4.000919104759315
+    },
+    {
+      "minimum_expected_rows_per_column": 4.25,
+      "smallest_order": 523175259777,
+      "log2_order": 38.92850336318845,
+      "factorization": {
+        "3": 1,
+        "17": 1,
+        "1531": 1,
+        "6700417": 1
+      },
+      "expected_rows_per_column": 4.59579843306127
+    },
+    {
+      "minimum_expected_rows_per_column": 4.5,
+      "smallest_order": 523175259777,
+      "log2_order": 38.92850336318845,
+      "factorization": {
+        "3": 1,
+        "17": 1,
+        "1531": 1,
+        "6700417": 1
+      },
+      "expected_rows_per_column": 4.59579843306127
+    },
+    {
+      "minimum_expected_rows_per_column": 8,
+      "smallest_order": 578943015663,
+      "log2_order": 39.0746303970425,
+      "factorization": {
+        "3": 1,
+        "257": 1,
+        "1531": 1,
+        "490463": 1
+      },
+      "expected_rows_per_column": 9.338590143608576
+    },
+    {
+      "minimum_expected_rows_per_column": 16,
+      "smallest_order": 638264025050,
+      "log2_order": 39.21536237815253,
+      "factorization": {
+        "2": 1,
+        "5": 2,
+        "17": 1,
+        "1531": 1,
+        "490463": 1
+      },
+      "expected_rows_per_column": 18.48558287236397
+    }
+  ],
+  "selected_candidate": {
+    "order": 523175259777,
+    "order_hex": "0x79cfacee81",
+    "prime_factorization": {
+      "3": 1,
+      "17": 1,
+      "1531": 1,
+      "6700417": 1
+    },
+    "divides_p_minus_1": true,
+    "generator_search_base": 2,
+    "exact_order_generator_hex": "0xaab0b579ab6f1587f666741d5ec095f85fb5f292ab5851be8c922602cd426cd9",
+    "exact_order_verified": true,
+    "subgroup_power_chain": {
+      "quotient_ring_multiplications": 52,
+      "stage_exponents": [
+        78081,
+        6700417
+      ],
+      "stage_binary_multiplications": [
+        20,
+        32
+      ],
+      "method": "successive binary exponentiation by grouped prime-factor products; an explicit upper bound, not a minimal addition-chain proof"
+    },
+    "factor_base_model": {
+      "curve_x_density_assumption": 0.5,
+      "factor_base_log2": 37.92850336318845,
+      "sample": {
+        "sample_size": 100000,
+        "seed": 20261208,
+        "valid_x_samples": 50089,
+        "zero_rhs_samples": 0,
+        "estimated_density": 0.50089,
+        "wilson_95_interval": [
+          0.49779105508113686,
+          0.5039888765435225
+        ],
+        "status": "sample_only_not_an_exact_subgroup_point_count"
+      }
+    },
+    "relation_model": {
+      "summands": 8,
+      "expected_factor_base_only_decompositions_per_target_log2": 40.12881888745622,
+      "expected_known_generator_anchor_decompositions_log2": 5.200315524267779,
+      "expected_known_generator_anchor_decompositions": 36.76638746449034,
+      "expected_total_decompositions_per_target_log2": 40.12881888750034,
+      "expected_total_decompositions_per_target": 1202204019586.5444,
+      "expected_rows_per_column_from_one_target_log2": 2.200315524267772,
+      "expected_rows_per_column_from_one_target": 4.59579843306127,
+      "at_least_two_rows_per_column_in_mean": true,
+      "formula": "2^m * binom(B,m) / r; unordered supports deduplicate m! permutations",
+      "known_log_anchor": {
+        "point": "standard P-256 generator P",
+        "known_log": 1,
+        "x_coordinate_hex": "0x6b17d1f2e12c4247f8bce6e563a440f277037d812deb33a0f4a13945d898c296",
+        "x_coordinate_is_in_H": false,
+        "extended_selector": "(X^d-1)*(X-x_P)",
+        "selector_evaluation": "Compute X^d mod u with the listed 52-multiplication chain, subtract 1, then multiply/reduce by the fixed linear factor X-x_P.",
+        "purpose": "Q-only decompositions give a homogeneous scale ambiguity; a support containing known +/-P contributes a known +/-1 offset and can normalize the target logarithm.",
+        "anchor_probability_model": "Poisson with the expected fixed-P support count",
+        "expected_anchor_count": 36.76638746449034,
+        "poisson_probability_of_no_anchor": 1.077856151498372e-16
+      },
+      "caveat": "Counts and the anchor probability are heuristic; expected rows do not establish full rank."
+    },
+    "work_gate": {
+      "dense_B_squared_diagnostic_log2": 75.8570067263769,
+      "sparse_wiedemann_proxy": {
+        "unknown_columns": "B+1 (factor-base logarithms plus target logarithm)",
+        "nonzero_count_model": "9 per ordinary row (8 support entries plus target coefficient), 8 per known-P anchor row",
+        "estimated_nonzeros_log2": 43.29874388893775,
+        "rectangular_system_method": "Random diagonal normal equations A^T D A x=A^T D b; for full-column-rank A, det(A^T D A) is a nonzero polynomial in D's diagonal entries.",
+        "operator_application": "Apply A and A^T as two sparse matrix-vector products; do not materialize A^T D A.",
+        "operation_model": "3N scalar Wiedemann applications of A^T D A, each using one sparse A and one sparse A^T pass, plus O(N^2) Wiedemann scalar work",
+        "normal_operator_products_log2_proxy": 83.81220975285288,
+        "wiedemann_scalar_overhead_log2_proxy": 75.85700672638792,
+        "operation_log2": 83.81801133290226,
+        "scope": "Field operations conditional on full column rank; excludes block factors, constants, bit costs, and matrix construction."
+      },
+      "random_support_isolation_diagnostic": {
+        "expected_isolated_factor_base_columns": 2.819538360312517e-05,
+        "modeled_probability_of_no_isolated_columns": 0.9999718050138829,
+        "approximation": "B*exp(-8R/B) isolated columns, with R the factor-base-only row count",
+        "scope": "Random signed-support model only; no isolates does not imply full rank."
+      },
+      "preprocessing": {
+        "legendre_power_quotient_multiplications": 381,
+        "quasilinear_model": "M(d)=O(d log d); omits constants and bit costs",
+        "quasilinear_power_log2_proxy": 52.78490552577934,
+        "fast_gcd_log2_proxy": 49.49401331338358,
+        "combined_quasilinear_log2_proxy": 52.925258244943095,
+        "explicit_direct_radix_plus_quadratic_gcd_log2_proxy": 77.87797755995632,
+        "mixed_radix_prime_factors": [
+          3,
+          17,
+          1531,
+          6700417
+        ],
+        "sum_of_prime_radices": 6701968
+      },
+      "max_one_target_all_roots_solver_cost_log2_under_85": {
+        "quasilinear_preprocessing_model": 84.16158191761807,
+        "explicit_radix_quadratic_gcd_model": 84.14294287643798
+      },
+      "output_only_total_work_floor_log2": {
+        "quasilinear_preprocessing_model": 83.818011333626,
+        "explicit_radix_quadratic_gcd_model": 83.84132083754135
+      },
+      "materialized_support_storage_bytes_log2": 48.12881888750034,
+      "packed_sparse_matrix_storage_estimate": {
+        "ordinary_row_bytes": 39.0,
+        "all_rows_bytes_log2": 45.41422110635707,
+        "note": "Bit-packed x-orbit indices and signs only; excludes row offsets and runtime metadata. The matrix must support repeated A/A^T products."
+      },
+      "solver_cap_interpretation": "One target solver call must return ordinary factor-base roots and the rare known-P anchor roots; its actual cost is unknown and the output must be streamed or sparsely stored."
+    }
+  },
+  "riemann_roch_parameterization": {
+    "divisor_class": "D ~ 7*O + Q; the eight zeros sum to Q",
+    "basis": [
+      "1",
+      "x",
+      "y",
+      "x^2",
+      "x*y",
+      "x^3",
+      "x^2*y",
+      "h_Q=(y+s)/(x-r)"
+    ],
+    "normalized_section": "phi=A(x)+C(x)*y+h*h_Q, deg(A)<=3, C=c0+c1*x+x^2",
+    "affine_unknowns": [
+      "a0",
+      "a1",
+      "a2",
+      "a3",
+      "c0",
+      "c1",
+      "h"
+    ],
+    "cleared_norm": "N=U^2-(X^3-3X+b)V^2; u=-N/(X-r) is monic degree 8",
+    "membership_condition": "u divides (X^d-1)*(X-x_P); this adds the known-log generator orbit as one exceptional support root, and the selector is squarefree",
+    "system": "The eight coefficients of (X^d-1)*(X-x_P) mod u vanish; these give eight equations in seven affine section coefficients."
+  },
+  "toy_spot_check": {
+    "curve": "repository p=509, order-541 toy curve",
+    "target": [
+      193,
+      280
+    ],
+    "eight_point_sum_verified": true,
+    "section_vanishes_on_all_eight_points": true,
+    "monic_norm_support_roots_match_eight_x_values": true,
+    "support_polynomial_degree": 8,
+    "scope": "small-field identity check only; no P-256 solver scaling evidence"
+  },
+  "claim_limit": "The selected subgroup is the smallest documented small-factor candidate meeting the modeled 99.9% no-isolated-column threshold. The random-sum model and anchor count are heuristic. The all-roots solver and full matrix rank are unmeasured; this is a conditional gate, not a demonstrated P-256 attack or a sub-85-bit key-recovery method."
+}

@@ -1,0 +1,52 @@
+{
+  "status": "recovered",
+  "certificate": {
+    "columns": [],
+    "U": 124,
+    "V": 1,
+    "scalar": 1989,
+    "terms": [
+      {
+        "weight": 1,
+        "u": 124,
+        "v": 1,
+        "row": []
+      }
+    ]
+  },
+  "seconds": 0.0004513969979598187,
+  "setup_seconds": 6.290899909799919e-05,
+  "preference": "eds",
+  "character_backend": "coordinate",
+  "max_nodes": 46,
+  "nodes": 17,
+  "phi_calls": 0,
+  "character_calls": 15,
+  "decision_sha256": "b21bb57914f05b8d8cd222e8886605b8372d9a5b46b3982b894871eab9dcaa64",
+  "cached_points": 14,
+  "peak_frontier": 12,
+  "frontier_remaining": 10,
+  "group_additions": 295,
+  "counts": {
+    "validation_group_additions": 28,
+    "setup_group_additions": 13,
+    "search_group_additions": 196,
+    "certificate_group_additions": 58
+  },
+  "depth_limit": 12,
+  "cost_scope": "Validation, normalization character, halving, all failed branches, caches, and final certificate verification are included. Node limit counts popped states, including rejected terminal states; it is not a group-operation or wall-time budget.",
+  "curve": {
+    "p": 2039,
+    "a": 1,
+    "b": 8,
+    "order": 2113,
+    "generator": [
+      0,
+      637
+    ]
+  },
+  "target": [
+    453,
+    594
+  ]
+}

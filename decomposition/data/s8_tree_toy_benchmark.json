@@ -1,0 +1,63 @@
+{
+  "status": "toy_s8_binary_tree_solver_diagnostic_not_p256",
+  "curve": {
+    "p": 509,
+    "a": 3,
+    "b": 3,
+    "group_order": 541
+  },
+  "leaf_count": 8,
+  "interval_width": 2,
+  "intervals": [
+    [
+      48,
+      50
+    ],
+    [
+      336,
+      338
+    ],
+    [
+      224,
+      226
+    ],
+    [
+      102,
+      104
+    ],
+    [
+      240,
+      242
+    ],
+    [
+      176,
+      178
+    ],
+    [
+      436,
+      438
+    ],
+    [
+      154,
+      156
+    ]
+  ],
+  "system_variables": 14,
+  "s3_equations": 7,
+  "target_models_found": 253,
+  "record": {
+    "status": "unknown",
+    "target_x": 30,
+    "expected_tree_models": 8,
+    "algebraic_degree": 0,
+    "rational_roots_returned": 0,
+    "all_roots_match_exact_reference": null,
+    "all_roots_verified": null,
+    "msolve_seconds": 30.013555116000134,
+    "formula_bytes": 1086,
+    "solver_statistics": {},
+    "solver_reason": "wall_timeout"
+  },
+  "scope_limit": "The equations form a binary-tree S8 predicate only on a tiny p=509 curve and eight tiny intervals. One run does not measure the P-256 S8 oracle, doubled-base membership cost, target coverage, or relation-matrix rank.",
+  "target_selection": "max"
+}

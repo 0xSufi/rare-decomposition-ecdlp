@@ -1,0 +1,49 @@
+{
+  "status": "finite_threshold_audit_not_an_attack",
+  "source": "Liu, Zhang, Ren, A Deterministic Subexponential-time Algorithm for the Discrete Logarithm Problem, 2026, ePrint 2026/3020",
+  "source_url": "https://opencryptology.org/2026/3020.pdf",
+  "curve": "NIST P-256 / secp256r1",
+  "input": {
+    "p": 115792089210356248762697446949407573530086143415290314195533631308867097853951,
+    "group_order": 115792089210356248762697446949407573529996955224135760342422259061068512044369,
+    "b": 256
+  },
+  "published_parameter_schedule": {
+    "inner_ceil_log2_b_plus_2": 9,
+    "m": 2,
+    "tuple_length_w": 4,
+    "q_star": 1361129467525297528852639870653770498048,
+    "q_star_bits": 130,
+    "n_group_order_minus_one": 115792089210356248762697446949407573529996955224135760342422259061068512044368,
+    "T": 1361129467525297528852639870653770498049,
+    "T_bits": 130,
+    "k_floor_from_table_2": 130,
+    "k_ceil_from_section_3_1": 131,
+    "beta_if_floor_k": 1040,
+    "beta_if_ceil_k": 1048,
+    "partial_core_depth_d_star": 0
+  },
+  "explicit_factor_base_output_lower_bound": {
+    "coverage": "|F_1+F_2| >= 7r/8",
+    "pair_count_inequality": "|F_1|*|F_2| >= 7r/8",
+    "N0_lower_bound_formula": "|F_1|+|F_2| >= ceil(sqrt(7r/2))",
+    "N0_lower_bound": 636610015815213883341803371354205848513,
+    "log2_N0_lower_bound": 128.90367746086085,
+    "consequence": "Because Theorem 3.1 explicitly enumerates every F_i element, this schedule must emit at least N0 point records before its log-recovery stage; that output alone exceeds 2^85."
+  },
+  "finite_contraction_observation": {
+    "partial_core_expansion_levels": 0,
+    "residual_scalar_contraction_rho_claim": "Theta(log m) = Theta(1) because m=2",
+    "bound_is_finite_for_b_256": false,
+    "reason": "The explicit schedule has d_*=0, so Lemma 5.3 performs no core-unrolling level. The remaining scalar-contraction theorem hides constants and its rho is only Theta(log m); it supplies no evaluated <2^85 bit-operation bound at this input size."
+  },
+  "asymptotic_threshold": {
+    "epsilon": "1/131072",
+    "proof_condition": "u_0=floor(epsilon*lambda) >= lambda^(4/5)",
+    "minimum_lambda_satisfying_condition": 38685626227668133590597632,
+    "minimum_lambda_bits": 86,
+    "interpretation": "For any positive partial-contraction depth, the proof's stated u_0 inequality requires lambda >= (1/epsilon)^5 = 2^85. The preprint leaves the finite b_0 and hidden constants unspecified."
+  },
+  "notation_discrepancy": "Table 2 defines lambda=floor(log2 S), while Lemmas 5.2/5.3 use ceil(log2 S); Table 2 gives k=floor(log2(2T)), while Section 3.1 gives k=ceil(log2(2T)). This audit reports both k values.",
+  "claim_limit": "This shows the preprint's asymptotic result is not a concrete sub-85 P-256 cost estimate under its displayed schedule. It does not refute the conditional asymptotic theorem or establish a lower bound for other algorithms."
+}

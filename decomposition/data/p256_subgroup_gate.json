@@ -1,0 +1,66 @@
+{
+  "status": "conditional_sub85_gate_candidate_not_an_attack",
+  "curve": "NIST P-256 / secp256r1",
+  "field_prime_hex": "0xffffffff00000001000000000000000000000000ffffffffffffffffffffffff",
+  "summands": 7,
+  "subgroup": {
+    "order": 578943015663,
+    "order_hex": "0x86cbb15aef",
+    "prime_factorization": {
+      "3": 1,
+      "257": 1,
+      "1531": 1,
+      "490463": 1
+    },
+    "factorization_primes_trial_division_verified": true,
+    "p_minus_1_divisible_by_order": true,
+    "selector_polynomial": "X^578943015663-1",
+    "selector_monomial_count": 2,
+    "generator_witness_base": 2,
+    "exact_order_generator_hex": "0x8268e7d7263baeb4694741960727f0a2ee2ca1f36cc0b539d64900bb78818472",
+    "exact_order_verified": true
+  },
+  "factor_base_model": {
+    "candidate": "x in H with x^3-3*x+b a square in F_p",
+    "assumed_curve_point_density": 0.5,
+    "exact_valid_x_count_computed": false,
+    "factor_base_log2": 38.0746303970425,
+    "signed_group_support_log2": 39.0746303970425
+  },
+  "relation_model": {
+    "polynomial": "S_8(x_1,...,x_7,x_Q)",
+    "sign_choices_included": true,
+    "distinct_relation_row_formula": "2^m * binom(B,m+1) / n; summand permutations are deduplicated",
+    "expected_distinct_relation_rows_per_variable_log2": 2.223204761246137,
+    "expected_distinct_relation_rows_per_variable": 4.669295071804333,
+    "curve_x_density_needed_for_two_rows_per_variable": 0.4890702472186814,
+    "distinct_decompositions_for_fixed_target_log2": 5.223204761246137,
+    "distinct_decompositions_for_fixed_target": 37.354360574434665,
+    "expected_total_relation_rows_log2": 40.297835158288635,
+    "interpretation": "Heuristic random-sum count after removing permutation duplicates. Rows may still be dependent; rank is unmeasured."
+  },
+  "work_gate": {
+    "formula": "T = B*t_7 + B^2",
+    "linear_algebra_log2": 76.149260794085,
+    "max_oracle_log2_for_total_below_85": 46.92224131066975,
+    "public_fitted_t7_log2": 48.82283693721072,
+    "public_fitted_relation_collection_log2": 86.89746733425321,
+    "public_fitted_total_log2": 86.89830585874897,
+    "full_coordinate_basis_proxy_t7_log2": 52.203945481834296,
+    "full_coordinate_basis_relation_collection_log2": 90.2785758788768,
+    "full_coordinate_basis_total_log2": 90.27865638237695,
+    "interpretation": "This base has several expected distinct relation rows per unknown under the random-sum model. The public fitted t7 proxy does not meet the sub-85 gate; an actual restricted-input solver must beat the reported oracle threshold. Neither proxy measures that solver, so this is a research gate, not an attack."
+  },
+  "target_tagged_work_gate": {
+    "factor_base_columns_are_x_orbits": true,
+    "mean_distinct_decompositions_per_target_log2": 5.223204761246137,
+    "mean_distinct_decompositions_per_target": 37.354360574434665,
+    "poisson_success_probability": 0.9999999999999999,
+    "relation_collection_log2": 86.89746733425321,
+    "linear_algebra_log2": 76.149260794085,
+    "total_work_log2": 86.89830585874897,
+    "oracle_log2_cap_for_total_below_85": 46.92224131066975,
+    "interpretation": "For a shared base, the target mean includes the m! support permutation correction. The public fitted t7 does not meet this sub-85 gate."
+  },
+  "claim_limit": "The subgroup order, generator, and sparse selector are exact. The subgroup's valid curve-x count, relation rank, restricted-input S_8 solver, verified relation collection, and logarithm recovery are not established. The homogeneous zero-sum row count is not a target-tagged DLP row-count criterion."
+}

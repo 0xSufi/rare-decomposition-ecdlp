@@ -1,0 +1,2 @@
+# Optional coordinate and S3 constraint experiments; baselines use only stdlib.
+z3-solver==4.16.0

@@ -1,0 +1,4217 @@
+{
+  "audit_complete": true,
+  "status": "exact_labels_with_charged_dense_setup",
+  "censuses": [
+    {
+      "curve": {
+        "p": 5,
+        "a": 2,
+        "b": 1,
+        "order": 7,
+        "generator": [
+          0,
+          1
+        ]
+      },
+      "label_matrix_rank": 7,
+      "centered_label_matrix_rank": 6,
+      "half_interval_matrix_rank": 7,
+      "trace_weight_orbit_rank": 7,
+      "functional": [
+        2,
+        0,
+        3,
+        0,
+        3,
+        1,
+        1
+      ],
+      "trace_weight": [
+        1,
+        0,
+        0,
+        3,
+        0,
+        4
+      ],
+      "metadata": {
+        "setup_complete": true,
+        "extension_degree": 7,
+        "orbit_rank": 7,
+        "orbit_matrix_entries": 49,
+        "orbit_coefficient_visits": 49,
+        "setup_frobenius_steps": 7,
+        "modulus_coefficient_slots": 8,
+        "seed_offset": 0,
+        "functional_coefficients": 7,
+        "trace_weight_slots": 6,
+        "setup_seconds": 0.00021518599987757625,
+        "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies."
+      },
+      "rows": [
+        {
+          "reference_scalar": 0,
+          "target": null,
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 7,
+            "orbit_rank": 7,
+            "orbit_matrix_entries": 49,
+            "orbit_coefficient_visits": 49,
+            "setup_frobenius_steps": 7,
+            "modulus_coefficient_slots": 8,
+            "seed_offset": 0,
+            "functional_coefficients": 7,
+            "trace_weight_slots": 6,
+            "setup_seconds": 0.00021518599987757625,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 0,
+              "V": 1,
+              "scalar": 0,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 0,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              0,
+              5
+            ],
+            "label_residue": 0,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 7,
+            "query_seconds": 4.8040000365290325e-05,
+            "query_group_additions": 17
+          }
+        },
+        {
+          "reference_scalar": 1,
+          "target": [
+            0,
+            1
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 7,
+            "orbit_rank": 7,
+            "orbit_matrix_entries": 49,
+            "orbit_coefficient_visits": 49,
+            "setup_frobenius_steps": 7,
+            "modulus_coefficient_slots": 8,
+            "seed_offset": 0,
+            "functional_coefficients": 7,
+            "trace_weight_slots": 6,
+            "setup_seconds": 0.00021518599987757625,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 6,
+              "V": 1,
+              "scalar": 1,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 6,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              1,
+              6
+            ],
+            "label_residue": 1,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 7,
+            "query_seconds": 4.359200011094799e-05,
+            "query_group_additions": 23
+          }
+        },
+        {
+          "reference_scalar": 2,
+          "target": [
+            1,
+            3
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 7,
+            "orbit_rank": 7,
+            "orbit_matrix_entries": 49,
+            "orbit_coefficient_visits": 49,
+            "setup_frobenius_steps": 7,
+            "modulus_coefficient_slots": 8,
+            "seed_offset": 0,
+            "functional_coefficients": 7,
+            "trace_weight_slots": 6,
+            "setup_seconds": 0.00021518599987757625,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 5,
+              "V": 1,
+              "scalar": 2,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 5,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              2
+            ],
+            "label_residue": 2,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 7,
+            "query_seconds": 4.2640999708964955e-05,
+            "query_group_additions": 25
+          }
+        },
+        {
+          "reference_scalar": 3,
+          "target": [
+            3,
+            3
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 7,
+            "orbit_rank": 7,
+            "orbit_matrix_entries": 49,
+            "orbit_coefficient_visits": 49,
+            "setup_frobenius_steps": 7,
+            "modulus_coefficient_slots": 8,
+            "seed_offset": 0,
+            "functional_coefficients": 7,
+            "trace_weight_slots": 6,
+            "setup_seconds": 0.00021518599987757625,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 4,
+              "V": 1,
+              "scalar": 3,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 4,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              3
+            ],
+            "label_residue": 3,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 7,
+            "query_seconds": 4.218000003675115e-05,
+            "query_group_additions": 26
+          }
+        },
+        {
+          "reference_scalar": 4,
+          "target": [
+            3,
+            2
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 7,
+            "orbit_rank": 7,
+            "orbit_matrix_entries": 49,
+            "orbit_coefficient_visits": 49,
+            "setup_frobenius_steps": 7,
+            "modulus_coefficient_slots": 8,
+            "seed_offset": 0,
+            "functional_coefficients": 7,
+            "trace_weight_slots": 6,
+            "setup_seconds": 0.00021518599987757625,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 3,
+              "V": 1,
+              "scalar": 4,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 3,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              4
+            ],
+            "label_residue": 4,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 7,
+            "query_seconds": 3.9495000237366185e-05,
+            "query_group_additions": 26
+          }
+        },
+        {
+          "reference_scalar": 5,
+          "target": [
+            1,
+            2
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 7,
+            "orbit_rank": 7,
+            "orbit_matrix_entries": 49,
+            "orbit_coefficient_visits": 49,
+            "setup_frobenius_steps": 7,
+            "modulus_coefficient_slots": 8,
+            "seed_offset": 0,
+            "functional_coefficients": 7,
+            "trace_weight_slots": 6,
+            "setup_seconds": 0.00021518599987757625,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 2,
+              "V": 1,
+              "scalar": 5,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 2,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              0,
+              5
+            ],
+            "label_residue": 0,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 7,
+            "query_seconds": 4.0826999793353025e-05,
+            "query_group_additions": 27
+          }
+        },
+        {
+          "reference_scalar": 6,
+          "target": [
+            0,
+            4
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 7,
+            "orbit_rank": 7,
+            "orbit_matrix_entries": 49,
+            "orbit_coefficient_visits": 49,
+            "setup_frobenius_steps": 7,
+            "modulus_coefficient_slots": 8,
+            "seed_offset": 0,
+            "functional_coefficients": 7,
+            "trace_weight_slots": 6,
+            "setup_seconds": 0.00021518599987757625,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 1,
+              "V": 1,
+              "scalar": 6,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 1,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              1,
+              6
+            ],
+            "label_residue": 1,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 7,
+            "query_seconds": 4.0084999909595354e-05,
+            "query_group_additions": 27
+          }
+        }
+      ],
+      "timing_scope": "One setup reused only for the exhaustive correctness diagnostic."
+    },
+    {
+      "curve": {
+        "p": 13,
+        "a": 0,
+        "b": 2,
+        "order": 19,
+        "generator": [
+          1,
+          4
+        ]
+      },
+      "label_matrix_rank": 19,
+      "centered_label_matrix_rank": 18,
+      "half_interval_matrix_rank": 19,
+      "trace_weight_orbit_rank": 19,
+      "functional": [
+        2,
+        0,
+        1,
+        3,
+        9,
+        1,
+        9,
+        1,
+        3,
+        7,
+        8,
+        11,
+        9,
+        1,
+        4,
+        0,
+        11,
+        0,
+        12
+      ],
+      "trace_weight": [
+        0,
+        7,
+        9,
+        11,
+        12,
+        8,
+        12,
+        11,
+        1,
+        10,
+        10,
+        9,
+        9,
+        1,
+        4,
+        7,
+        2,
+        1,
+        1
+      ],
+      "metadata": {
+        "setup_complete": true,
+        "extension_degree": 19,
+        "orbit_rank": 19,
+        "orbit_matrix_entries": 361,
+        "orbit_coefficient_visits": 361,
+        "setup_frobenius_steps": 19,
+        "modulus_coefficient_slots": 20,
+        "seed_offset": 0,
+        "functional_coefficients": 19,
+        "trace_weight_slots": 19,
+        "setup_seconds": 0.0002737060003710212,
+        "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies."
+      },
+      "rows": [
+        {
+          "reference_scalar": 0,
+          "target": null,
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 19,
+            "orbit_rank": 19,
+            "orbit_matrix_entries": 361,
+            "orbit_coefficient_visits": 361,
+            "setup_frobenius_steps": 19,
+            "modulus_coefficient_slots": 20,
+            "seed_offset": 0,
+            "functional_coefficients": 19,
+            "trace_weight_slots": 19,
+            "setup_seconds": 0.0002737060003710212,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 0,
+              "V": 1,
+              "scalar": 0,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 0,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              0,
+              13
+            ],
+            "label_residue": 0,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 19,
+            "query_seconds": 3.835300003629527e-05,
+            "query_group_additions": 23
+          }
+        },
+        {
+          "reference_scalar": 1,
+          "target": [
+            1,
+            4
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 19,
+            "orbit_rank": 19,
+            "orbit_matrix_entries": 361,
+            "orbit_coefficient_visits": 361,
+            "setup_frobenius_steps": 19,
+            "modulus_coefficient_slots": 20,
+            "seed_offset": 0,
+            "functional_coefficients": 19,
+            "trace_weight_slots": 19,
+            "setup_seconds": 0.0002737060003710212,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 18,
+              "V": 1,
+              "scalar": 1,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 18,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              1,
+              14
+            ],
+            "label_residue": 1,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 19,
+            "query_seconds": 5.4612999974779086e-05,
+            "query_group_additions": 31
+          }
+        },
+        {
+          "reference_scalar": 2,
+          "target": [
+            2,
+            7
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 19,
+            "orbit_rank": 19,
+            "orbit_matrix_entries": 361,
+            "orbit_coefficient_visits": 361,
+            "setup_frobenius_steps": 19,
+            "modulus_coefficient_slots": 20,
+            "seed_offset": 0,
+            "functional_coefficients": 19,
+            "trace_weight_slots": 19,
+            "setup_seconds": 0.0002737060003710212,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 17,
+              "V": 1,
+              "scalar": 2,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 17,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              2,
+              15
+            ],
+            "label_residue": 2,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 19,
+            "query_seconds": 5.5995999900915194e-05,
+            "query_group_additions": 33
+          }
+        },
+        {
+          "reference_scalar": 3,
+          "target": [
+            6,
+            7
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 19,
+            "orbit_rank": 19,
+            "orbit_matrix_entries": 361,
+            "orbit_coefficient_visits": 361,
+            "setup_frobenius_steps": 19,
+            "modulus_coefficient_slots": 20,
+            "seed_offset": 0,
+            "functional_coefficients": 19,
+            "trace_weight_slots": 19,
+            "setup_seconds": 0.0002737060003710212,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 16,
+              "V": 1,
+              "scalar": 3,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 16,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              3,
+              16
+            ],
+            "label_residue": 3,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 19,
+            "query_seconds": 5.606600007013185e-05,
+            "query_group_additions": 34
+          }
+        },
+        {
+          "reference_scalar": 4,
+          "target": [
+            10,
+            1
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 19,
+            "orbit_rank": 19,
+            "orbit_matrix_entries": 361,
+            "orbit_coefficient_visits": 361,
+            "setup_frobenius_steps": 19,
+            "modulus_coefficient_slots": 20,
+            "seed_offset": 0,
+            "functional_coefficients": 19,
+            "trace_weight_slots": 19,
+            "setup_seconds": 0.0002737060003710212,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 15,
+              "V": 1,
+              "scalar": 4,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 15,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              4,
+              17
+            ],
+            "label_residue": 4,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 19,
+            "query_seconds": 5.839000004925765e-05,
+            "query_group_additions": 36
+          }
+        },
+        {
+          "reference_scalar": 5,
+          "target": [
+            5,
+            6
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 19,
+            "orbit_rank": 19,
+            "orbit_matrix_entries": 361,
+            "orbit_coefficient_visits": 361,
+            "setup_frobenius_steps": 19,
+            "modulus_coefficient_slots": 20,
+            "seed_offset": 0,
+            "functional_coefficients": 19,
+            "trace_weight_slots": 19,
+            "setup_seconds": 0.0002737060003710212,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 14,
+              "V": 1,
+              "scalar": 5,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 14,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              5,
+              18
+            ],
+            "label_residue": 5,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 19,
+            "query_seconds": 5.796000004920643e-05,
+            "query_group_additions": 37
+          }
+        },
+        {
+          "reference_scalar": 6,
+          "target": [
+            4,
+            1
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 19,
+            "orbit_rank": 19,
+            "orbit_matrix_entries": 361,
+            "orbit_coefficient_visits": 361,
+            "setup_frobenius_steps": 19,
+            "modulus_coefficient_slots": 20,
+            "seed_offset": 0,
+            "functional_coefficients": 19,
+            "trace_weight_slots": 19,
+            "setup_seconds": 0.0002737060003710212,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 13,
+              "V": 1,
+              "scalar": 6,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 13,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              6
+            ],
+            "label_residue": 6,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 19,
+            "query_seconds": 5.835000001752633e-05,
+            "query_group_additions": 37
+          }
+        },
+        {
+          "reference_scalar": 7,
+          "target": [
+            9,
+            4
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 19,
+            "orbit_rank": 19,
+            "orbit_matrix_entries": 361,
+            "orbit_coefficient_visits": 361,
+            "setup_frobenius_steps": 19,
+            "modulus_coefficient_slots": 20,
+            "seed_offset": 0,
+            "functional_coefficients": 19,
+            "trace_weight_slots": 19,
+            "setup_seconds": 0.0002737060003710212,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 12,
+              "V": 1,
+              "scalar": 7,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 12,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              7
+            ],
+            "label_residue": 7,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 19,
+            "query_seconds": 6.347899989123107e-05,
+            "query_group_additions": 38
+          }
+        },
+        {
+          "reference_scalar": 8,
+          "target": [
+            3,
+            9
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 19,
+            "orbit_rank": 19,
+            "orbit_matrix_entries": 361,
+            "orbit_coefficient_visits": 361,
+            "setup_frobenius_steps": 19,
+            "modulus_coefficient_slots": 20,
+            "seed_offset": 0,
+            "functional_coefficients": 19,
+            "trace_weight_slots": 19,
+            "setup_seconds": 0.0002737060003710212,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 11,
+              "V": 1,
+              "scalar": 8,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 11,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              8
+            ],
+            "label_residue": 8,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 19,
+            "query_seconds": 6.0184000176377594e-05,
+            "query_group_additions": 37
+          }
+        },
+        {
+          "reference_scalar": 9,
+          "target": [
+            12,
+            1
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 19,
+            "orbit_rank": 19,
+            "orbit_matrix_entries": 361,
+            "orbit_coefficient_visits": 361,
+            "setup_frobenius_steps": 19,
+            "modulus_coefficient_slots": 20,
+            "seed_offset": 0,
+            "functional_coefficients": 19,
+            "trace_weight_slots": 19,
+            "setup_seconds": 0.0002737060003710212,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 10,
+              "V": 1,
+              "scalar": 9,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 10,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              9
+            ],
+            "label_residue": 9,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 19,
+            "query_seconds": 5.866999981662957e-05,
+            "query_group_additions": 38
+          }
+        },
+        {
+          "reference_scalar": 10,
+          "target": [
+            12,
+            12
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 19,
+            "orbit_rank": 19,
+            "orbit_matrix_entries": 361,
+            "orbit_coefficient_visits": 361,
+            "setup_frobenius_steps": 19,
+            "modulus_coefficient_slots": 20,
+            "seed_offset": 0,
+            "functional_coefficients": 19,
+            "trace_weight_slots": 19,
+            "setup_seconds": 0.0002737060003710212,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 9,
+              "V": 1,
+              "scalar": 10,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 9,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              10
+            ],
+            "label_residue": 10,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 19,
+            "query_seconds": 5.858000031366828e-05,
+            "query_group_additions": 38
+          }
+        },
+        {
+          "reference_scalar": 11,
+          "target": [
+            3,
+            4
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 19,
+            "orbit_rank": 19,
+            "orbit_matrix_entries": 361,
+            "orbit_coefficient_visits": 361,
+            "setup_frobenius_steps": 19,
+            "modulus_coefficient_slots": 20,
+            "seed_offset": 0,
+            "functional_coefficients": 19,
+            "trace_weight_slots": 19,
+            "setup_seconds": 0.0002737060003710212,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 8,
+              "V": 1,
+              "scalar": 11,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 8,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              11
+            ],
+            "label_residue": 11,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 19,
+            "query_seconds": 6.718699978591758e-05,
+            "query_group_additions": 39
+          }
+        },
+        {
+          "reference_scalar": 12,
+          "target": [
+            9,
+            9
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 19,
+            "orbit_rank": 19,
+            "orbit_matrix_entries": 361,
+            "orbit_coefficient_visits": 361,
+            "setup_frobenius_steps": 19,
+            "modulus_coefficient_slots": 20,
+            "seed_offset": 0,
+            "functional_coefficients": 19,
+            "trace_weight_slots": 19,
+            "setup_seconds": 0.0002737060003710212,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 7,
+              "V": 1,
+              "scalar": 12,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 7,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              12
+            ],
+            "label_residue": 12,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 19,
+            "query_seconds": 5.809999993289239e-05,
+            "query_group_additions": 38
+          }
+        },
+        {
+          "reference_scalar": 13,
+          "target": [
+            4,
+            12
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 19,
+            "orbit_rank": 19,
+            "orbit_matrix_entries": 361,
+            "orbit_coefficient_visits": 361,
+            "setup_frobenius_steps": 19,
+            "modulus_coefficient_slots": 20,
+            "seed_offset": 0,
+            "functional_coefficients": 19,
+            "trace_weight_slots": 19,
+            "setup_seconds": 0.0002737060003710212,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 6,
+              "V": 1,
+              "scalar": 13,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 6,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              0,
+              13
+            ],
+            "label_residue": 0,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 19,
+            "query_seconds": 5.9472000430105254e-05,
+            "query_group_additions": 39
+          }
+        },
+        {
+          "reference_scalar": 14,
+          "target": [
+            5,
+            7
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 19,
+            "orbit_rank": 19,
+            "orbit_matrix_entries": 361,
+            "orbit_coefficient_visits": 361,
+            "setup_frobenius_steps": 19,
+            "modulus_coefficient_slots": 20,
+            "seed_offset": 0,
+            "functional_coefficients": 19,
+            "trace_weight_slots": 19,
+            "setup_seconds": 0.0002737060003710212,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 5,
+              "V": 1,
+              "scalar": 14,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 5,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              1,
+              14
+            ],
+            "label_residue": 1,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 19,
+            "query_seconds": 6.18059998487297e-05,
+            "query_group_additions": 40
+          }
+        },
+        {
+          "reference_scalar": 15,
+          "target": [
+            10,
+            12
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 19,
+            "orbit_rank": 19,
+            "orbit_matrix_entries": 361,
+            "orbit_coefficient_visits": 361,
+            "setup_frobenius_steps": 19,
+            "modulus_coefficient_slots": 20,
+            "seed_offset": 0,
+            "functional_coefficients": 19,
+            "trace_weight_slots": 19,
+            "setup_seconds": 0.0002737060003710212,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 4,
+              "V": 1,
+              "scalar": 15,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 4,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              2,
+              15
+            ],
+            "label_residue": 2,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 19,
+            "query_seconds": 6.162600038805977e-05,
+            "query_group_additions": 42
+          }
+        },
+        {
+          "reference_scalar": 16,
+          "target": [
+            6,
+            6
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 19,
+            "orbit_rank": 19,
+            "orbit_matrix_entries": 361,
+            "orbit_coefficient_visits": 361,
+            "setup_frobenius_steps": 19,
+            "modulus_coefficient_slots": 20,
+            "seed_offset": 0,
+            "functional_coefficients": 19,
+            "trace_weight_slots": 19,
+            "setup_seconds": 0.0002737060003710212,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 3,
+              "V": 1,
+              "scalar": 16,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 3,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              3,
+              16
+            ],
+            "label_residue": 3,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 19,
+            "query_seconds": 5.8941000133927446e-05,
+            "query_group_additions": 39
+          }
+        },
+        {
+          "reference_scalar": 17,
+          "target": [
+            2,
+            6
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 19,
+            "orbit_rank": 19,
+            "orbit_matrix_entries": 361,
+            "orbit_coefficient_visits": 361,
+            "setup_frobenius_steps": 19,
+            "modulus_coefficient_slots": 20,
+            "seed_offset": 0,
+            "functional_coefficients": 19,
+            "trace_weight_slots": 19,
+            "setup_seconds": 0.0002737060003710212,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 2,
+              "V": 1,
+              "scalar": 17,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 2,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              4,
+              17
+            ],
+            "label_residue": 4,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 19,
+            "query_seconds": 5.983299979561707e-05,
+            "query_group_additions": 40
+          }
+        },
+        {
+          "reference_scalar": 18,
+          "target": [
+            1,
+            9
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 19,
+            "orbit_rank": 19,
+            "orbit_matrix_entries": 361,
+            "orbit_coefficient_visits": 361,
+            "setup_frobenius_steps": 19,
+            "modulus_coefficient_slots": 20,
+            "seed_offset": 0,
+            "functional_coefficients": 19,
+            "trace_weight_slots": 19,
+            "setup_seconds": 0.0002737060003710212,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 1,
+              "V": 1,
+              "scalar": 18,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 1,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              5,
+              18
+            ],
+            "label_residue": 5,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 19,
+            "query_seconds": 5.931200030317996e-05,
+            "query_group_additions": 40
+          }
+        }
+      ],
+      "timing_scope": "One setup reused only for the exhaustive correctness diagnostic."
+    },
+    {
+      "curve": {
+        "p": 31,
+        "a": 0,
+        "b": 3,
+        "order": 43,
+        "generator": [
+          1,
+          2
+        ]
+      },
+      "label_matrix_rank": 43,
+      "centered_label_matrix_rank": 42,
+      "half_interval_matrix_rank": 43,
+      "trace_weight_orbit_rank": 43,
+      "functional": [
+        4,
+        0,
+        20,
+        17,
+        20,
+        9,
+        9,
+        11,
+        23,
+        11,
+        27,
+        20,
+        7,
+        22,
+        22,
+        5,
+        9,
+        9,
+        3,
+        8,
+        24,
+        2,
+        20,
+        15,
+        21,
+        12,
+        7,
+        28,
+        17,
+        22,
+        9,
+        1,
+        20,
+        25,
+        1,
+        7,
+        26,
+        0,
+        6,
+        22,
+        11,
+        1,
+        20
+      ],
+      "trace_weight": [
+        0,
+        26,
+        29,
+        13,
+        10,
+        25,
+        14,
+        22,
+        8,
+        0,
+        9,
+        5,
+        29,
+        14,
+        15,
+        6,
+        19,
+        17,
+        11,
+        21,
+        2,
+        5,
+        26,
+        18,
+        26,
+        3,
+        7,
+        6,
+        20,
+        19,
+        23,
+        29,
+        16,
+        15,
+        6,
+        27,
+        16,
+        29,
+        15,
+        14,
+        18,
+        15,
+        24
+      ],
+      "metadata": {
+        "setup_complete": true,
+        "extension_degree": 43,
+        "orbit_rank": 43,
+        "orbit_matrix_entries": 1849,
+        "orbit_coefficient_visits": 1849,
+        "setup_frobenius_steps": 43,
+        "modulus_coefficient_slots": 44,
+        "seed_offset": 0,
+        "functional_coefficients": 43,
+        "trace_weight_slots": 43,
+        "setup_seconds": 0.0012131769999541575,
+        "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies."
+      },
+      "rows": [
+        {
+          "reference_scalar": 0,
+          "target": null,
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 43,
+            "orbit_rank": 43,
+            "orbit_matrix_entries": 1849,
+            "orbit_coefficient_visits": 1849,
+            "setup_frobenius_steps": 43,
+            "modulus_coefficient_slots": 44,
+            "seed_offset": 0,
+            "functional_coefficients": 43,
+            "trace_weight_slots": 43,
+            "setup_seconds": 0.0012131769999541575,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 0,
+              "V": 1,
+              "scalar": 0,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 0,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              0,
+              31
+            ],
+            "label_residue": 0,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 43,
+            "query_seconds": 5.130699992150767e-05,
+            "query_group_additions": 29
+          }
+        },
+        {
+          "reference_scalar": 1,
+          "target": [
+            1,
+            2
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 43,
+            "orbit_rank": 43,
+            "orbit_matrix_entries": 1849,
+            "orbit_coefficient_visits": 1849,
+            "setup_frobenius_steps": 43,
+            "modulus_coefficient_slots": 44,
+            "seed_offset": 0,
+            "functional_coefficients": 43,
+            "trace_weight_slots": 43,
+            "setup_seconds": 0.0012131769999541575,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 42,
+              "V": 1,
+              "scalar": 1,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 42,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              1,
+              32
+            ],
+            "label_residue": 1,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 43,
+            "query_seconds": 7.48310003473307e-05,
+            "query_group_additions": 39
+          }
+        },
+        {
+          "reference_scalar": 2,
+          "target": [
+            16,
+            10
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 43,
+            "orbit_rank": 43,
+            "orbit_matrix_entries": 1849,
+            "orbit_coefficient_visits": 1849,
+            "setup_frobenius_steps": 43,
+            "modulus_coefficient_slots": 44,
+            "seed_offset": 0,
+            "functional_coefficients": 43,
+            "trace_weight_slots": 43,
+            "setup_seconds": 0.0012131769999541575,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 41,
+              "V": 1,
+              "scalar": 2,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 41,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              2,
+              33
+            ],
+            "label_residue": 2,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 43,
+            "query_seconds": 7.52920000195445e-05,
+            "query_group_additions": 41
+          }
+        },
+        {
+          "reference_scalar": 3,
+          "target": [
+            22,
+            24
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 43,
+            "orbit_rank": 43,
+            "orbit_matrix_entries": 1849,
+            "orbit_coefficient_visits": 1849,
+            "setup_frobenius_steps": 43,
+            "modulus_coefficient_slots": 44,
+            "seed_offset": 0,
+            "functional_coefficients": 43,
+            "trace_weight_slots": 43,
+            "setup_seconds": 0.0012131769999541575,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 40,
+              "V": 1,
+              "scalar": 3,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 40,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              3,
+              34
+            ],
+            "label_residue": 3,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 43,
+            "query_seconds": 7.62330000725342e-05,
+            "query_group_additions": 42
+          }
+        },
+        {
+          "reference_scalar": 4,
+          "target": [
+            24,
+            30
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 43,
+            "orbit_rank": 43,
+            "orbit_matrix_entries": 1849,
+            "orbit_coefficient_visits": 1849,
+            "setup_frobenius_steps": 43,
+            "modulus_coefficient_slots": 44,
+            "seed_offset": 0,
+            "functional_coefficients": 43,
+            "trace_weight_slots": 43,
+            "setup_seconds": 0.0012131769999541575,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 39,
+              "V": 1,
+              "scalar": 4,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 39,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              4,
+              35
+            ],
+            "label_residue": 4,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 43,
+            "query_seconds": 7.48410002415767e-05,
+            "query_group_additions": 44
+          }
+        },
+        {
+          "reference_scalar": 5,
+          "target": [
+            26,
+            8
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 43,
+            "orbit_rank": 43,
+            "orbit_matrix_entries": 1849,
+            "orbit_coefficient_visits": 1849,
+            "setup_frobenius_steps": 43,
+            "modulus_coefficient_slots": 44,
+            "seed_offset": 0,
+            "functional_coefficients": 43,
+            "trace_weight_slots": 43,
+            "setup_seconds": 0.0012131769999541575,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 38,
+              "V": 1,
+              "scalar": 5,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 38,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              5,
+              36
+            ],
+            "label_residue": 5,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 43,
+            "query_seconds": 7.473000005120412e-05,
+            "query_group_additions": 45
+          }
+        },
+        {
+          "reference_scalar": 6,
+          "target": [
+            5,
+            2
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 43,
+            "orbit_rank": 43,
+            "orbit_matrix_entries": 1849,
+            "orbit_coefficient_visits": 1849,
+            "setup_frobenius_steps": 43,
+            "modulus_coefficient_slots": 44,
+            "seed_offset": 0,
+            "functional_coefficients": 43,
+            "trace_weight_slots": 43,
+            "setup_seconds": 0.0012131769999541575,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 37,
+              "V": 1,
+              "scalar": 6,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 37,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              6,
+              37
+            ],
+            "label_residue": 6,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 43,
+            "query_seconds": 8.021100029509398e-05,
+            "query_group_additions": 45
+          }
+        },
+        {
+          "reference_scalar": 7,
+          "target": [
+            25,
+            29
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 43,
+            "orbit_rank": 43,
+            "orbit_matrix_entries": 1849,
+            "orbit_coefficient_visits": 1849,
+            "setup_frobenius_steps": 43,
+            "modulus_coefficient_slots": 44,
+            "seed_offset": 0,
+            "functional_coefficients": 43,
+            "trace_weight_slots": 43,
+            "setup_seconds": 0.0012131769999541575,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 36,
+              "V": 1,
+              "scalar": 7,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 36,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              7,
+              38
+            ],
+            "label_residue": 7,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 43,
+            "query_seconds": 0.0005106829999022011,
+            "query_group_additions": 46
+          }
+        },
+        {
+          "reference_scalar": 8,
+          "target": [
+            30,
+            8
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 43,
+            "orbit_rank": 43,
+            "orbit_matrix_entries": 1849,
+            "orbit_coefficient_visits": 1849,
+            "setup_frobenius_steps": 43,
+            "modulus_coefficient_slots": 44,
+            "seed_offset": 0,
+            "functional_coefficients": 43,
+            "trace_weight_slots": 43,
+            "setup_seconds": 0.0012131769999541575,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 35,
+              "V": 1,
+              "scalar": 8,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 35,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              8,
+              39
+            ],
+            "label_residue": 8,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 43,
+            "query_seconds": 9.418700028618332e-05,
+            "query_group_additions": 45
+          }
+        },
+        {
+          "reference_scalar": 9,
+          "target": [
+            9,
+            22
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 43,
+            "orbit_rank": 43,
+            "orbit_matrix_entries": 1849,
+            "orbit_coefficient_visits": 1849,
+            "setup_frobenius_steps": 43,
+            "modulus_coefficient_slots": 44,
+            "seed_offset": 0,
+            "functional_coefficients": 43,
+            "trace_weight_slots": 43,
+            "setup_seconds": 0.0012131769999541575,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 34,
+              "V": 1,
+              "scalar": 9,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 34,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              9,
+              40
+            ],
+            "label_residue": 9,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 43,
+            "query_seconds": 7.737599980828236e-05,
+            "query_group_additions": 46
+          }
+        },
+        {
+          "reference_scalar": 10,
+          "target": [
+            4,
+            6
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 43,
+            "orbit_rank": 43,
+            "orbit_matrix_entries": 1849,
+            "orbit_coefficient_visits": 1849,
+            "setup_frobenius_steps": 43,
+            "modulus_coefficient_slots": 44,
+            "seed_offset": 0,
+            "functional_coefficients": 43,
+            "trace_weight_slots": 43,
+            "setup_seconds": 0.0012131769999541575,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 33,
+              "V": 1,
+              "scalar": 10,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 33,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              10,
+              41
+            ],
+            "label_residue": 10,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 43,
+            "query_seconds": 7.599299988214625e-05,
+            "query_group_additions": 46
+          }
+        },
+        {
+          "reference_scalar": 11,
+          "target": [
+            14,
+            22
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 43,
+            "orbit_rank": 43,
+            "orbit_matrix_entries": 1849,
+            "orbit_coefficient_visits": 1849,
+            "setup_frobenius_steps": 43,
+            "modulus_coefficient_slots": 44,
+            "seed_offset": 0,
+            "functional_coefficients": 43,
+            "trace_weight_slots": 43,
+            "setup_seconds": 0.0012131769999541575,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 32,
+              "V": 1,
+              "scalar": 11,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 32,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              11,
+              42
+            ],
+            "label_residue": 11,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 43,
+            "query_seconds": 7.559300001958036e-05,
+            "query_group_additions": 47
+          }
+        },
+        {
+          "reference_scalar": 12,
+          "target": [
+            18,
+            10
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 43,
+            "orbit_rank": 43,
+            "orbit_matrix_entries": 1849,
+            "orbit_coefficient_visits": 1849,
+            "setup_frobenius_steps": 43,
+            "modulus_coefficient_slots": 44,
+            "seed_offset": 0,
+            "functional_coefficients": 43,
+            "trace_weight_slots": 43,
+            "setup_seconds": 0.0012131769999541575,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 31,
+              "V": 1,
+              "scalar": 12,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 31,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              12
+            ],
+            "label_residue": 12,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 43,
+            "query_seconds": 7.660399978703936e-05,
+            "query_group_additions": 48
+          }
+        },
+        {
+          "reference_scalar": 13,
+          "target": [
+            6,
+            23
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 43,
+            "orbit_rank": 43,
+            "orbit_matrix_entries": 1849,
+            "orbit_coefficient_visits": 1849,
+            "setup_frobenius_steps": 43,
+            "modulus_coefficient_slots": 44,
+            "seed_offset": 0,
+            "functional_coefficients": 43,
+            "trace_weight_slots": 43,
+            "setup_seconds": 0.0012131769999541575,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 30,
+              "V": 1,
+              "scalar": 13,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 30,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              13
+            ],
+            "label_residue": 13,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 43,
+            "query_seconds": 8.196499993573525e-05,
+            "query_group_additions": 49
+          }
+        },
+        {
+          "reference_scalar": 14,
+          "target": [
+            28,
+            21
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 43,
+            "orbit_rank": 43,
+            "orbit_matrix_entries": 1849,
+            "orbit_coefficient_visits": 1849,
+            "setup_frobenius_steps": 43,
+            "modulus_coefficient_slots": 44,
+            "seed_offset": 0,
+            "functional_coefficients": 43,
+            "trace_weight_slots": 43,
+            "setup_seconds": 0.0012131769999541575,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 29,
+              "V": 1,
+              "scalar": 14,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 29,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              14
+            ],
+            "label_residue": 14,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 43,
+            "query_seconds": 7.773700008328888e-05,
+            "query_group_additions": 49
+          }
+        },
+        {
+          "reference_scalar": 15,
+          "target": [
+            11,
+            30
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 43,
+            "orbit_rank": 43,
+            "orbit_matrix_entries": 1849,
+            "orbit_coefficient_visits": 1849,
+            "setup_frobenius_steps": 43,
+            "modulus_coefficient_slots": 44,
+            "seed_offset": 0,
+            "functional_coefficients": 43,
+            "trace_weight_slots": 43,
+            "setup_seconds": 0.0012131769999541575,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 28,
+              "V": 1,
+              "scalar": 15,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 28,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              15
+            ],
+            "label_residue": 15,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 43,
+            "query_seconds": 7.949999962875154e-05,
+            "query_group_additions": 50
+          }
+        },
+        {
+          "reference_scalar": 16,
+          "target": [
+            7,
+            6
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 43,
+            "orbit_rank": 43,
+            "orbit_matrix_entries": 1849,
+            "orbit_coefficient_visits": 1849,
+            "setup_frobenius_steps": 43,
+            "modulus_coefficient_slots": 44,
+            "seed_offset": 0,
+            "functional_coefficients": 43,
+            "trace_weight_slots": 43,
+            "setup_seconds": 0.0012131769999541575,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 27,
+              "V": 1,
+              "scalar": 16,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 27,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              16
+            ],
+            "label_residue": 16,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 43,
+            "query_seconds": 7.610300008309423e-05,
+            "query_group_additions": 47
+          }
+        },
+        {
+          "reference_scalar": 17,
+          "target": [
+            20,
+            6
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 43,
+            "orbit_rank": 43,
+            "orbit_matrix_entries": 1849,
+            "orbit_coefficient_visits": 1849,
+            "setup_frobenius_steps": 43,
+            "modulus_coefficient_slots": 44,
+            "seed_offset": 0,
+            "functional_coefficients": 43,
+            "trace_weight_slots": 43,
+            "setup_seconds": 0.0012131769999541575,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 26,
+              "V": 1,
+              "scalar": 17,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 26,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              17
+            ],
+            "label_residue": 17,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 43,
+            "query_seconds": 7.639399973413674e-05,
+            "query_group_additions": 48
+          }
+        },
+        {
+          "reference_scalar": 18,
+          "target": [
+            17,
+            24
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 43,
+            "orbit_rank": 43,
+            "orbit_matrix_entries": 1849,
+            "orbit_coefficient_visits": 1849,
+            "setup_frobenius_steps": 43,
+            "modulus_coefficient_slots": 44,
+            "seed_offset": 0,
+            "functional_coefficients": 43,
+            "trace_weight_slots": 43,
+            "setup_seconds": 0.0012131769999541575,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 25,
+              "V": 1,
+              "scalar": 18,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 25,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              18
+            ],
+            "label_residue": 18,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 43,
+            "query_seconds": 7.62939998821821e-05,
+            "query_group_additions": 48
+          }
+        },
+        {
+          "reference_scalar": 19,
+          "target": [
+            27,
+            1
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 43,
+            "orbit_rank": 43,
+            "orbit_matrix_entries": 1849,
+            "orbit_coefficient_visits": 1849,
+            "setup_frobenius_steps": 43,
+            "modulus_coefficient_slots": 44,
+            "seed_offset": 0,
+            "functional_coefficients": 43,
+            "trace_weight_slots": 43,
+            "setup_seconds": 0.0012131769999541575,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 24,
+              "V": 1,
+              "scalar": 19,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 24,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              19
+            ],
+            "label_residue": 19,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 43,
+            "query_seconds": 7.712499973422382e-05,
+            "query_group_additions": 49
+          }
+        },
+        {
+          "reference_scalar": 20,
+          "target": [
+            8,
+            9
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 43,
+            "orbit_rank": 43,
+            "orbit_matrix_entries": 1849,
+            "orbit_coefficient_visits": 1849,
+            "setup_frobenius_steps": 43,
+            "modulus_coefficient_slots": 44,
+            "seed_offset": 0,
+            "functional_coefficients": 43,
+            "trace_weight_slots": 43,
+            "setup_seconds": 0.0012131769999541575,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 23,
+              "V": 1,
+              "scalar": 20,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 23,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              20
+            ],
+            "label_residue": 20,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 43,
+            "query_seconds": 7.704500012550852e-05,
+            "query_group_additions": 49
+          }
+        },
+        {
+          "reference_scalar": 21,
+          "target": [
+            23,
+            7
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 43,
+            "orbit_rank": 43,
+            "orbit_matrix_entries": 1849,
+            "orbit_coefficient_visits": 1849,
+            "setup_frobenius_steps": 43,
+            "modulus_coefficient_slots": 44,
+            "seed_offset": 0,
+            "functional_coefficients": 43,
+            "trace_weight_slots": 43,
+            "setup_seconds": 0.0012131769999541575,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 22,
+              "V": 1,
+              "scalar": 21,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 22,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              21
+            ],
+            "label_residue": 21,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 43,
+            "query_seconds": 7.983999967109412e-05,
+            "query_group_additions": 50
+          }
+        },
+        {
+          "reference_scalar": 22,
+          "target": [
+            23,
+            24
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 43,
+            "orbit_rank": 43,
+            "orbit_matrix_entries": 1849,
+            "orbit_coefficient_visits": 1849,
+            "setup_frobenius_steps": 43,
+            "modulus_coefficient_slots": 44,
+            "seed_offset": 0,
+            "functional_coefficients": 43,
+            "trace_weight_slots": 43,
+            "setup_seconds": 0.0012131769999541575,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 21,
+              "V": 1,
+              "scalar": 22,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 21,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              22
+            ],
+            "label_residue": 22,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 43,
+            "query_seconds": 7.859799961806857e-05,
+            "query_group_additions": 50
+          }
+        },
+        {
+          "reference_scalar": 23,
+          "target": [
+            8,
+            22
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 43,
+            "orbit_rank": 43,
+            "orbit_matrix_entries": 1849,
+            "orbit_coefficient_visits": 1849,
+            "setup_frobenius_steps": 43,
+            "modulus_coefficient_slots": 44,
+            "seed_offset": 0,
+            "functional_coefficients": 43,
+            "trace_weight_slots": 43,
+            "setup_seconds": 0.0012131769999541575,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 20,
+              "V": 1,
+              "scalar": 23,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 20,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              23
+            ],
+            "label_residue": 23,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 43,
+            "query_seconds": 7.899899992480641e-05,
+            "query_group_additions": 51
+          }
+        },
+        {
+          "reference_scalar": 24,
+          "target": [
+            27,
+            30
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 43,
+            "orbit_rank": 43,
+            "orbit_matrix_entries": 1849,
+            "orbit_coefficient_visits": 1849,
+            "setup_frobenius_steps": 43,
+            "modulus_coefficient_slots": 44,
+            "seed_offset": 0,
+            "functional_coefficients": 43,
+            "trace_weight_slots": 43,
+            "setup_seconds": 0.0012131769999541575,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 19,
+              "V": 1,
+              "scalar": 24,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 19,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              24
+            ],
+            "label_residue": 24,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 43,
+            "query_seconds": 7.81670000833401e-05,
+            "query_group_additions": 48
+          }
+        },
+        {
+          "reference_scalar": 25,
+          "target": [
+            17,
+            7
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 43,
+            "orbit_rank": 43,
+            "orbit_matrix_entries": 1849,
+            "orbit_coefficient_visits": 1849,
+            "setup_frobenius_steps": 43,
+            "modulus_coefficient_slots": 44,
+            "seed_offset": 0,
+            "functional_coefficients": 43,
+            "trace_weight_slots": 43,
+            "setup_seconds": 0.0012131769999541575,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 18,
+              "V": 1,
+              "scalar": 25,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 18,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              25
+            ],
+            "label_residue": 25,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 43,
+            "query_seconds": 8.548100004190928e-05,
+            "query_group_additions": 49
+          }
+        },
+        {
+          "reference_scalar": 26,
+          "target": [
+            20,
+            25
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 43,
+            "orbit_rank": 43,
+            "orbit_matrix_entries": 1849,
+            "orbit_coefficient_visits": 1849,
+            "setup_frobenius_steps": 43,
+            "modulus_coefficient_slots": 44,
+            "seed_offset": 0,
+            "functional_coefficients": 43,
+            "trace_weight_slots": 43,
+            "setup_seconds": 0.0012131769999541575,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 17,
+              "V": 1,
+              "scalar": 26,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 17,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              26
+            ],
+            "label_residue": 26,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 43,
+            "query_seconds": 7.936900010463432e-05,
+            "query_group_additions": 49
+          }
+        },
+        {
+          "reference_scalar": 27,
+          "target": [
+            7,
+            25
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 43,
+            "orbit_rank": 43,
+            "orbit_matrix_entries": 1849,
+            "orbit_coefficient_visits": 1849,
+            "setup_frobenius_steps": 43,
+            "modulus_coefficient_slots": 44,
+            "seed_offset": 0,
+            "functional_coefficients": 43,
+            "trace_weight_slots": 43,
+            "setup_seconds": 0.0012131769999541575,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 16,
+              "V": 1,
+              "scalar": 27,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 16,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              27
+            ],
+            "label_residue": 27,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 43,
+            "query_seconds": 7.928000013635028e-05,
+            "query_group_additions": 50
+          }
+        },
+        {
+          "reference_scalar": 28,
+          "target": [
+            11,
+            1
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 43,
+            "orbit_rank": 43,
+            "orbit_matrix_entries": 1849,
+            "orbit_coefficient_visits": 1849,
+            "setup_frobenius_steps": 43,
+            "modulus_coefficient_slots": 44,
+            "seed_offset": 0,
+            "functional_coefficients": 43,
+            "trace_weight_slots": 43,
+            "setup_seconds": 0.0012131769999541575,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 15,
+              "V": 1,
+              "scalar": 28,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 15,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              28
+            ],
+            "label_residue": 28,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 43,
+            "query_seconds": 7.844799984013662e-05,
+            "query_group_additions": 50
+          }
+        },
+        {
+          "reference_scalar": 29,
+          "target": [
+            28,
+            10
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 43,
+            "orbit_rank": 43,
+            "orbit_matrix_entries": 1849,
+            "orbit_coefficient_visits": 1849,
+            "setup_frobenius_steps": 43,
+            "modulus_coefficient_slots": 44,
+            "seed_offset": 0,
+            "functional_coefficients": 43,
+            "trace_weight_slots": 43,
+            "setup_seconds": 0.0012131769999541575,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 14,
+              "V": 1,
+              "scalar": 29,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 14,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              29
+            ],
+            "label_residue": 29,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 43,
+            "query_seconds": 7.890899996709777e-05,
+            "query_group_additions": 51
+          }
+        },
+        {
+          "reference_scalar": 30,
+          "target": [
+            6,
+            8
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 43,
+            "orbit_rank": 43,
+            "orbit_matrix_entries": 1849,
+            "orbit_coefficient_visits": 1849,
+            "setup_frobenius_steps": 43,
+            "modulus_coefficient_slots": 44,
+            "seed_offset": 0,
+            "functional_coefficients": 43,
+            "trace_weight_slots": 43,
+            "setup_seconds": 0.0012131769999541575,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 13,
+              "V": 1,
+              "scalar": 30,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 13,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              30
+            ],
+            "label_residue": 30,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 43,
+            "query_seconds": 7.942899992485764e-05,
+            "query_group_additions": 51
+          }
+        },
+        {
+          "reference_scalar": 31,
+          "target": [
+            18,
+            21
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 43,
+            "orbit_rank": 43,
+            "orbit_matrix_entries": 1849,
+            "orbit_coefficient_visits": 1849,
+            "setup_frobenius_steps": 43,
+            "modulus_coefficient_slots": 44,
+            "seed_offset": 0,
+            "functional_coefficients": 43,
+            "trace_weight_slots": 43,
+            "setup_seconds": 0.0012131769999541575,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 12,
+              "V": 1,
+              "scalar": 31,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 12,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              0,
+              31
+            ],
+            "label_residue": 0,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 43,
+            "query_seconds": 8.020099994610064e-05,
+            "query_group_additions": 52
+          }
+        },
+        {
+          "reference_scalar": 32,
+          "target": [
+            14,
+            9
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 43,
+            "orbit_rank": 43,
+            "orbit_matrix_entries": 1849,
+            "orbit_coefficient_visits": 1849,
+            "setup_frobenius_steps": 43,
+            "modulus_coefficient_slots": 44,
+            "seed_offset": 0,
+            "functional_coefficients": 43,
+            "trace_weight_slots": 43,
+            "setup_seconds": 0.0012131769999541575,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 11,
+              "V": 1,
+              "scalar": 32,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 11,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              1,
+              32
+            ],
+            "label_residue": 1,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 43,
+            "query_seconds": 7.5682999977289e-05,
+            "query_group_additions": 48
+          }
+        },
+        {
+          "reference_scalar": 33,
+          "target": [
+            4,
+            25
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 43,
+            "orbit_rank": 43,
+            "orbit_matrix_entries": 1849,
+            "orbit_coefficient_visits": 1849,
+            "setup_frobenius_steps": 43,
+            "modulus_coefficient_slots": 44,
+            "seed_offset": 0,
+            "functional_coefficients": 43,
+            "trace_weight_slots": 43,
+            "setup_seconds": 0.0012131769999541575,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 10,
+              "V": 1,
+              "scalar": 33,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 10,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              2,
+              33
+            ],
+            "label_residue": 2,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 43,
+            "query_seconds": 8.638300005259225e-05,
+            "query_group_additions": 50
+          }
+        },
+        {
+          "reference_scalar": 34,
+          "target": [
+            9,
+            9
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 43,
+            "orbit_rank": 43,
+            "orbit_matrix_entries": 1849,
+            "orbit_coefficient_visits": 1849,
+            "setup_frobenius_steps": 43,
+            "modulus_coefficient_slots": 44,
+            "seed_offset": 0,
+            "functional_coefficients": 43,
+            "trace_weight_slots": 43,
+            "setup_seconds": 0.0012131769999541575,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 9,
+              "V": 1,
+              "scalar": 34,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 9,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              3,
+              34
+            ],
+            "label_residue": 3,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 43,
+            "query_seconds": 7.803700009390013e-05,
+            "query_group_additions": 51
+          }
+        },
+        {
+          "reference_scalar": 35,
+          "target": [
+            30,
+            23
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 43,
+            "orbit_rank": 43,
+            "orbit_matrix_entries": 1849,
+            "orbit_coefficient_visits": 1849,
+            "setup_frobenius_steps": 43,
+            "modulus_coefficient_slots": 44,
+            "seed_offset": 0,
+            "functional_coefficients": 43,
+            "trace_weight_slots": 43,
+            "setup_seconds": 0.0012131769999541575,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 8,
+              "V": 1,
+              "scalar": 35,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 8,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              4,
+              35
+            ],
+            "label_residue": 4,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 43,
+            "query_seconds": 7.967100009409478e-05,
+            "query_group_additions": 52
+          }
+        },
+        {
+          "reference_scalar": 36,
+          "target": [
+            25,
+            2
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 43,
+            "orbit_rank": 43,
+            "orbit_matrix_entries": 1849,
+            "orbit_coefficient_visits": 1849,
+            "setup_frobenius_steps": 43,
+            "modulus_coefficient_slots": 44,
+            "seed_offset": 0,
+            "functional_coefficients": 43,
+            "trace_weight_slots": 43,
+            "setup_seconds": 0.0012131769999541575,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 7,
+              "V": 1,
+              "scalar": 36,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 7,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              5,
+              36
+            ],
+            "label_residue": 5,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 43,
+            "query_seconds": 8.764499989410979e-05,
+            "query_group_additions": 52
+          }
+        },
+        {
+          "reference_scalar": 37,
+          "target": [
+            5,
+            29
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 43,
+            "orbit_rank": 43,
+            "orbit_matrix_entries": 1849,
+            "orbit_coefficient_visits": 1849,
+            "setup_frobenius_steps": 43,
+            "modulus_coefficient_slots": 44,
+            "seed_offset": 0,
+            "functional_coefficients": 43,
+            "trace_weight_slots": 43,
+            "setup_seconds": 0.0012131769999541575,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 6,
+              "V": 1,
+              "scalar": 37,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 6,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              6,
+              37
+            ],
+            "label_residue": 6,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 43,
+            "query_seconds": 8.120299980873824e-05,
+            "query_group_additions": 53
+          }
+        },
+        {
+          "reference_scalar": 38,
+          "target": [
+            26,
+            23
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 43,
+            "orbit_rank": 43,
+            "orbit_matrix_entries": 1849,
+            "orbit_coefficient_visits": 1849,
+            "setup_frobenius_steps": 43,
+            "modulus_coefficient_slots": 44,
+            "seed_offset": 0,
+            "functional_coefficients": 43,
+            "trace_weight_slots": 43,
+            "setup_seconds": 0.0012131769999541575,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 5,
+              "V": 1,
+              "scalar": 38,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 5,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              7,
+              38
+            ],
+            "label_residue": 7,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 43,
+            "query_seconds": 8.239500039053382e-05,
+            "query_group_additions": 54
+          }
+        },
+        {
+          "reference_scalar": 39,
+          "target": [
+            24,
+            1
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 43,
+            "orbit_rank": 43,
+            "orbit_matrix_entries": 1849,
+            "orbit_coefficient_visits": 1849,
+            "setup_frobenius_steps": 43,
+            "modulus_coefficient_slots": 44,
+            "seed_offset": 0,
+            "functional_coefficients": 43,
+            "trace_weight_slots": 43,
+            "setup_seconds": 0.0012131769999541575,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 4,
+              "V": 1,
+              "scalar": 39,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 4,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              8,
+              39
+            ],
+            "label_residue": 8,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 43,
+            "query_seconds": 8.811599991531693e-05,
+            "query_group_additions": 54
+          }
+        },
+        {
+          "reference_scalar": 40,
+          "target": [
+            22,
+            7
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 43,
+            "orbit_rank": 43,
+            "orbit_matrix_entries": 1849,
+            "orbit_coefficient_visits": 1849,
+            "setup_frobenius_steps": 43,
+            "modulus_coefficient_slots": 44,
+            "seed_offset": 0,
+            "functional_coefficients": 43,
+            "trace_weight_slots": 43,
+            "setup_seconds": 0.0012131769999541575,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 3,
+              "V": 1,
+              "scalar": 40,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 3,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              9,
+              40
+            ],
+            "label_residue": 9,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 43,
+            "query_seconds": 7.844799984013662e-05,
+            "query_group_additions": 51
+          }
+        },
+        {
+          "reference_scalar": 41,
+          "target": [
+            16,
+            21
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 43,
+            "orbit_rank": 43,
+            "orbit_matrix_entries": 1849,
+            "orbit_coefficient_visits": 1849,
+            "setup_frobenius_steps": 43,
+            "modulus_coefficient_slots": 44,
+            "seed_offset": 0,
+            "functional_coefficients": 43,
+            "trace_weight_slots": 43,
+            "setup_seconds": 0.0012131769999541575,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 2,
+              "V": 1,
+              "scalar": 41,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 2,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              10,
+              41
+            ],
+            "label_residue": 10,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 43,
+            "query_seconds": 7.950999997774488e-05,
+            "query_group_additions": 52
+          }
+        },
+        {
+          "reference_scalar": 42,
+          "target": [
+            1,
+            29
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 43,
+            "orbit_rank": 43,
+            "orbit_matrix_entries": 1849,
+            "orbit_coefficient_visits": 1849,
+            "setup_frobenius_steps": 43,
+            "modulus_coefficient_slots": 44,
+            "seed_offset": 0,
+            "functional_coefficients": 43,
+            "trace_weight_slots": 43,
+            "setup_seconds": 0.0012131769999541575,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 1,
+              "V": 1,
+              "scalar": 42,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 1,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              11,
+              42
+            ],
+            "label_residue": 11,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 43,
+            "query_seconds": 7.913899980849237e-05,
+            "query_group_additions": 52
+          }
+        }
+      ],
+      "timing_scope": "One setup reused only for the exhaustive correctness diagnostic."
+    },
+    {
+      "curve": {
+        "p": 7,
+        "a": 0,
+        "b": 5,
+        "order": 7,
+        "generator": [
+          3,
+          2
+        ]
+      },
+      "label_matrix_rank": 2,
+      "centered_label_matrix_rank": 2,
+      "half_interval_matrix_rank": 7,
+      "trace_weight_orbit_rank": 2,
+      "functional": [
+        0,
+        0,
+        0,
+        4,
+        5,
+        1,
+        6
+      ],
+      "trace_weight": [
+        2,
+        6,
+        6,
+        3,
+        3,
+        1
+      ],
+      "metadata": {
+        "setup_complete": true,
+        "extension_degree": 7,
+        "orbit_rank": 7,
+        "orbit_matrix_entries": 49,
+        "orbit_coefficient_visits": 49,
+        "setup_frobenius_steps": 7,
+        "modulus_coefficient_slots": 8,
+        "seed_offset": 0,
+        "functional_coefficients": 7,
+        "trace_weight_slots": 6,
+        "setup_seconds": 9.254399992641993e-05,
+        "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies."
+      },
+      "rows": [
+        {
+          "reference_scalar": 0,
+          "target": null,
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 7,
+            "orbit_rank": 7,
+            "orbit_matrix_entries": 49,
+            "orbit_coefficient_visits": 49,
+            "setup_frobenius_steps": 7,
+            "modulus_coefficient_slots": 8,
+            "seed_offset": 0,
+            "functional_coefficients": 7,
+            "trace_weight_slots": 6,
+            "setup_seconds": 9.254399992641993e-05,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 0,
+              "V": 1,
+              "scalar": 0,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 0,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              0
+            ],
+            "label_residue": 0,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 7,
+            "query_seconds": 2.7631999728328083e-05,
+            "query_group_additions": 17
+          }
+        },
+        {
+          "reference_scalar": 1,
+          "target": [
+            3,
+            2
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 7,
+            "orbit_rank": 7,
+            "orbit_matrix_entries": 49,
+            "orbit_coefficient_visits": 49,
+            "setup_frobenius_steps": 7,
+            "modulus_coefficient_slots": 8,
+            "seed_offset": 0,
+            "functional_coefficients": 7,
+            "trace_weight_slots": 6,
+            "setup_seconds": 9.254399992641993e-05,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 6,
+              "V": 1,
+              "scalar": 1,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 6,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              1
+            ],
+            "label_residue": 1,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 7,
+            "query_seconds": 3.773099979298422e-05,
+            "query_group_additions": 23
+          }
+        },
+        {
+          "reference_scalar": 2,
+          "target": [
+            5,
+            2
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 7,
+            "orbit_rank": 7,
+            "orbit_matrix_entries": 49,
+            "orbit_coefficient_visits": 49,
+            "setup_frobenius_steps": 7,
+            "modulus_coefficient_slots": 8,
+            "seed_offset": 0,
+            "functional_coefficients": 7,
+            "trace_weight_slots": 6,
+            "setup_seconds": 9.254399992641993e-05,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 5,
+              "V": 1,
+              "scalar": 2,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 5,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              2
+            ],
+            "label_residue": 2,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 7,
+            "query_seconds": 3.817200013145339e-05,
+            "query_group_additions": 25
+          }
+        },
+        {
+          "reference_scalar": 3,
+          "target": [
+            6,
+            5
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 7,
+            "orbit_rank": 7,
+            "orbit_matrix_entries": 49,
+            "orbit_coefficient_visits": 49,
+            "setup_frobenius_steps": 7,
+            "modulus_coefficient_slots": 8,
+            "seed_offset": 0,
+            "functional_coefficients": 7,
+            "trace_weight_slots": 6,
+            "setup_seconds": 9.254399992641993e-05,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 4,
+              "V": 1,
+              "scalar": 3,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 4,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              3
+            ],
+            "label_residue": 3,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 7,
+            "query_seconds": 3.739099975064164e-05,
+            "query_group_additions": 26
+          }
+        },
+        {
+          "reference_scalar": 4,
+          "target": [
+            6,
+            2
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 7,
+            "orbit_rank": 7,
+            "orbit_matrix_entries": 49,
+            "orbit_coefficient_visits": 49,
+            "setup_frobenius_steps": 7,
+            "modulus_coefficient_slots": 8,
+            "seed_offset": 0,
+            "functional_coefficients": 7,
+            "trace_weight_slots": 6,
+            "setup_seconds": 9.254399992641993e-05,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 3,
+              "V": 1,
+              "scalar": 4,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 3,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              4
+            ],
+            "label_residue": 4,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 7,
+            "query_seconds": 3.6518999877444e-05,
+            "query_group_additions": 26
+          }
+        },
+        {
+          "reference_scalar": 5,
+          "target": [
+            5,
+            5
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 7,
+            "orbit_rank": 7,
+            "orbit_matrix_entries": 49,
+            "orbit_coefficient_visits": 49,
+            "setup_frobenius_steps": 7,
+            "modulus_coefficient_slots": 8,
+            "seed_offset": 0,
+            "functional_coefficients": 7,
+            "trace_weight_slots": 6,
+            "setup_seconds": 9.254399992641993e-05,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 2,
+              "V": 1,
+              "scalar": 5,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 2,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              5
+            ],
+            "label_residue": 5,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 7,
+            "query_seconds": 3.7520999740081606e-05,
+            "query_group_additions": 27
+          }
+        },
+        {
+          "reference_scalar": 6,
+          "target": [
+            3,
+            5
+          ],
+          "result": {
+            "setup_complete": true,
+            "extension_degree": 7,
+            "orbit_rank": 7,
+            "orbit_matrix_entries": 49,
+            "orbit_coefficient_visits": 49,
+            "setup_frobenius_steps": 7,
+            "modulus_coefficient_slots": 8,
+            "seed_offset": 0,
+            "functional_coefficients": 7,
+            "trace_weight_slots": 6,
+            "setup_seconds": 9.254399992641993e-05,
+            "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 1,
+              "V": 1,
+              "scalar": 6,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 1,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "scalar_candidates": [
+              6
+            ],
+            "label_residue": 6,
+            "query_frobenius_steps": 0,
+            "query_coefficient_visits": 7,
+            "query_seconds": 3.627800015237881e-05,
+            "query_group_additions": 26
+          }
+        }
+      ],
+      "timing_scope": "One setup reused only for the exhaustive correctness diagnostic."
+    }
+  ],
+  "public_trials": [
+    {
+      "instance": {
+        "curve": {
+          "p": 509,
+          "a": 3,
+          "b": 3,
+          "order": 541,
+          "generator": [
+            2,
+            148
+          ]
+        },
+        "target": [
+          437,
+          271
+        ],
+        "trial": 0
+      },
+      "result": {
+        "setup_complete": true,
+        "extension_degree": 541,
+        "orbit_rank": 541,
+        "orbit_matrix_entries": 292681,
+        "orbit_coefficient_visits": 292681,
+        "setup_frobenius_steps": 541,
+        "modulus_coefficient_slots": 542,
+        "seed_offset": 0,
+        "functional_coefficients": 541,
+        "trace_weight_slots": 541,
+        "setup_seconds": 0.5937234889997853,
+        "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [],
+          "U": 187,
+          "V": 1,
+          "scalar": 354,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 187,
+              "v": 1,
+              "row": []
+            }
+          ]
+        },
+        "scalar_candidates": [
+          354
+        ],
+        "label_residue": 354,
+        "query_frobenius_steps": 0,
+        "query_coefficient_visits": 541,
+        "query_seconds": 0.0006663469998784421,
+        "query_group_additions": 81,
+        "seconds": 0.5963695359996564,
+        "max_degree": 541
+      }
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 509,
+          "a": 3,
+          "b": 3,
+          "order": 541,
+          "generator": [
+            2,
+            148
+          ]
+        },
+        "target": [
+          381,
+          458
+        ],
+        "trial": 1
+      },
+      "result": {
+        "setup_complete": true,
+        "extension_degree": 541,
+        "orbit_rank": 541,
+        "orbit_matrix_entries": 292681,
+        "orbit_coefficient_visits": 292681,
+        "setup_frobenius_steps": 541,
+        "modulus_coefficient_slots": 542,
+        "seed_offset": 0,
+        "functional_coefficients": 541,
+        "trace_weight_slots": 541,
+        "setup_seconds": 0.590872422999837,
+        "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [],
+          "U": 199,
+          "V": 1,
+          "scalar": 342,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 199,
+              "v": 1,
+              "row": []
+            }
+          ]
+        },
+        "scalar_candidates": [
+          342
+        ],
+        "label_residue": 342,
+        "query_frobenius_steps": 0,
+        "query_coefficient_visits": 541,
+        "query_seconds": 0.0006245479999051895,
+        "query_group_additions": 82,
+        "seconds": 0.593335677000141,
+        "max_degree": 541
+      }
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 2039,
+          "a": 1,
+          "b": 8,
+          "order": 2113,
+          "generator": [
+            0,
+            637
+          ]
+        },
+        "target": [
+          1764,
+          713
+        ],
+        "trial": 0
+      },
+      "result": {
+        "status": "unknown",
+        "reason": "explicit_representation_limit",
+        "certificate": null,
+        "required_extension_degree": 2113,
+        "required_matrix_entries": 4464769,
+        "max_degree": 541,
+        "seconds": 6.710001798637677e-07
+      }
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 2039,
+          "a": 1,
+          "b": 8,
+          "order": 2113,
+          "generator": [
+            0,
+            637
+          ]
+        },
+        "target": [
+          1264,
+          1620
+        ],
+        "trial": 1
+      },
+      "result": {
+        "status": "unknown",
+        "reason": "explicit_representation_limit",
+        "certificate": null,
+        "required_extension_degree": 2113,
+        "required_matrix_entries": 4464769,
+        "max_degree": 541,
+        "seconds": 3.299996933492366e-07
+      }
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 8191,
+          "a": 0,
+          "b": 7,
+          "order": 8011,
+          "generator": [
+            1,
+            256
+          ]
+        },
+        "target": [
+          1879,
+          1171
+        ],
+        "trial": 0
+      },
+      "result": {
+        "status": "unknown",
+        "reason": "explicit_representation_limit",
+        "certificate": null,
+        "required_extension_degree": 8011,
+        "required_matrix_entries": 64176121,
+        "max_degree": 541,
+        "seconds": 3.000000106112566e-07
+      }
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 8191,
+          "a": 0,
+          "b": 7,
+          "order": 8011,
+          "generator": [
+            1,
+            256
+          ]
+        },
+        "target": [
+          2034,
+          6153
+        ],
+        "trial": 1
+      },
+      "result": {
+        "status": "unknown",
+        "reason": "explicit_representation_limit",
+        "certificate": null,
+        "required_extension_degree": 8011,
+        "required_matrix_entries": 64176121,
+        "max_degree": 541,
+        "seconds": 2.9000011636526324e-07
+      }
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 32749,
+          "a": 2,
+          "b": 7,
+          "order": 32707,
+          "generator": [
+            6,
+            5492
+          ]
+        },
+        "target": [
+          19405,
+          15886
+        ],
+        "trial": 0
+      },
+      "result": {
+        "status": "unknown",
+        "reason": "explicit_representation_limit",
+        "certificate": null,
+        "required_extension_degree": 32707,
+        "required_matrix_entries": 1069747849,
+        "max_degree": 541,
+        "seconds": 2.8099975679651834e-07
+      }
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 32749,
+          "a": 2,
+          "b": 7,
+          "order": 32707,
+          "generator": [
+            6,
+            5492
+          ]
+        },
+        "target": [
+          24588,
+          6290
+        ],
+        "trial": 1
+      },
+      "result": {
+        "status": "unknown",
+        "reason": "explicit_representation_limit",
+        "certificate": null,
+        "required_extension_degree": 32707,
+        "required_matrix_entries": 1069747849,
+        "max_degree": 541,
+        "seconds": 2.70999862550525e-07
+      }
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 131071,
+          "a": 3,
+          "b": 2,
+          "order": 131321,
+          "generator": [
+            0,
+            512
+          ]
+        },
+        "target": [
+          92408,
+          71960
+        ],
+        "trial": 0
+      },
+      "result": {
+        "status": "unknown",
+        "reason": "explicit_representation_limit",
+        "certificate": null,
+        "required_extension_degree": 131321,
+        "required_matrix_entries": 17245205041,
+        "max_degree": 541,
+        "seconds": 3.010000000358559e-07
+      }
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 131071,
+          "a": 3,
+          "b": 2,
+          "order": 131321,
+          "generator": [
+            0,
+            512
+          ]
+        },
+        "target": [
+          7967,
+          29819
+        ],
+        "trial": 1
+      },
+      "result": {
+        "status": "unknown",
+        "reason": "explicit_representation_limit",
+        "certificate": null,
+        "required_extension_degree": 131321,
+        "required_matrix_entries": 17245205041,
+        "max_degree": 541,
+        "seconds": 2.9100010578986257e-07
+      }
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 1048573,
+          "a": 1,
+          "b": 14,
+          "order": 1048193,
+          "generator": [
+            1,
+            1048569
+          ]
+        },
+        "target": [
+          714643,
+          725735
+        ],
+        "trial": 0
+      },
+      "result": {
+        "status": "unknown",
+        "reason": "explicit_representation_limit",
+        "certificate": null,
+        "required_extension_degree": 1048193,
+        "required_matrix_entries": 1098708565249,
+        "max_degree": 541,
+        "seconds": 2.6099996830453165e-07
+      }
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 1048573,
+          "a": 1,
+          "b": 14,
+          "order": 1048193,
+          "generator": [
+            1,
+            1048569
+          ]
+        },
+        "target": [
+          901675,
+          290615
+        ],
+        "trial": 1
+      },
+      "result": {
+        "status": "unknown",
+        "reason": "explicit_representation_limit",
+        "certificate": null,
+        "required_extension_degree": 1048193,
+        "required_matrix_entries": 1098708565249,
+        "max_degree": 541,
+        "seconds": 2.6099996830453165e-07
+      }
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 8388593,
+          "a": 1,
+          "b": 11,
+          "order": 8386921,
+          "generator": [
+            0,
+            5427114
+          ]
+        },
+        "target": [
+          2117061,
+          6900202
+        ],
+        "trial": 0
+      },
+      "result": {
+        "status": "unknown",
+        "reason": "explicit_representation_limit",
+        "certificate": null,
+        "required_extension_degree": 8386921,
+        "required_matrix_entries": 70340443860241,
+        "max_degree": 541,
+        "seconds": 2.599999788799323e-07
+      }
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 8388593,
+          "a": 1,
+          "b": 11,
+          "order": 8386921,
+          "generator": [
+            0,
+            5427114
+          ]
+        },
+        "target": [
+          1824357,
+          3424006
+        ],
+        "trial": 1
+      },
+      "result": {
+        "status": "unknown",
+        "reason": "explicit_representation_limit",
+        "certificate": null,
+        "required_extension_degree": 8386921,
+        "required_matrix_entries": 70340443860241,
+        "max_degree": 541,
+        "seconds": 2.599999788799323e-07
+      }
+    }
+  ],
+  "fixtures_sha256": "de83591ca7a61cbe160689bcc9a2a8b60128c496c453c3b828cef5d500f00975",
+  "implementation_sha256": "8e13576482d17175069c16420f67030f2c527e99a27978c60414772eccc8e2ea",
+  "source": {
+    "url": "https://www.math.u-bordeaux.fr/~jcouveig/publi/ellbasisrev.pdf",
+    "sha256": "56db33adae92ad142679a6db35144aceb3c62dc74bfcfd060fc667afc3848979",
+    "local_copy_verified": true,
+    "scope": "Introduction and Sections 4.3.3--4.3.4: Frobenius shifts and degree-sized vector arithmetic in elliptic normal bases. The scalar-label rank proof and diagnostic are supplied here."
+  },
+  "conclusion": "The unsigned scalar-label circulant has full rank r in the nonanomalous cofactor-one domain; centered labels have rank r-1, and the proper half-interval indicator has rank r. A trace correlation giving the unsigned labels therefore requires normal Frobenius orbits for both factors. The implementation constructs an r by r matrix and an explicit degree-r field; its query returns a checked relation with at most two scalar candidates but is not a below-square-root total-work oracle. The rank statement is not a general arithmetic-circuit lower bound."
+}

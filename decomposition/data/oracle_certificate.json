@@ -1,0 +1,188 @@
+{
+  "certificate": {
+    "columns": [
+      [
+        26,
+        472
+      ],
+      [
+        387,
+        374
+      ],
+      [
+        422,
+        251
+      ],
+      [
+        33,
+        465
+      ],
+      [
+        375,
+        502
+      ],
+      [
+        453,
+        329
+      ],
+      [
+        80,
+        303
+      ],
+      [
+        149,
+        310
+      ],
+      [
+        403,
+        211
+      ],
+      [
+        231,
+        312
+      ],
+      [
+        194,
+        378
+      ],
+      [
+        265,
+        49
+      ]
+    ],
+    "U": 412,
+    "V": 98,
+    "scalar": 51,
+    "terms": [
+      {
+        "weight": 540,
+        "u": 341,
+        "v": 431,
+        "row": [
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            10,
+            1
+          ]
+        ]
+      },
+      {
+        "weight": 540,
+        "u": 342,
+        "v": 482,
+        "row": [
+          [
+            2,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            11,
+            1
+          ]
+        ]
+      },
+      {
+        "weight": 1,
+        "u": 430,
+        "v": 299,
+        "row": [
+          [
+            0,
+            1
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            8,
+            1
+          ],
+          [
+            11,
+            1
+          ]
+        ]
+      },
+      {
+        "weight": 1,
+        "u": 124,
+        "v": 171,
+        "row": [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            6,
+            1
+          ],
+          [
+            10,
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  "attempts": 67,
+  "relations": 8,
+  "rank": 7,
+  "information_rank_gain": 1,
+  "zero_denominators": 0,
+  "oracle_peak_point_records": 39,
+  "group_additions": 2883,
+  "counts": {
+    "input_validation_group_additions": 28,
+    "factor_base_sqrt_calls": 20,
+    "factor_base_group_additions": 168,
+    "preprocessing_group_additions": 186,
+    "preprocessing_hash_probes": 9,
+    "targets_group_additions": 1555,
+    "query_calls": 67,
+    "query_group_additions": 569,
+    "query_hash_probes": 569,
+    "witness_group_additions": 32,
+    "elimination_field_inversions": 7,
+    "elimination_field_multiplies": 39,
+    "elimination_field_multiply_subtracts": 43,
+    "certificate_group_additions": 345
+  },
+  "curve": {
+    "p": 509,
+    "a": 3,
+    "b": 3,
+    "order": 541,
+    "generator": [
+      2,
+      148
+    ]
+  },
+  "target": [
+    133,
+    488
+  ]
+}

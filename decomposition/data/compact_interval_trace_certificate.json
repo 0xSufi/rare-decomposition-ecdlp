@@ -1,0 +1,211 @@
+{
+  "status": "recovered",
+  "reason": "",
+  "certificate": {
+    "columns": [],
+    "U": 199,
+    "V": 1,
+    "scalar": 342,
+    "terms": [
+      {
+        "weight": 1,
+        "u": 199,
+        "v": 1,
+        "row": []
+      }
+    ]
+  },
+  "half_bit_queries": 12,
+  "queries": [
+    {
+      "target": [
+        381,
+        458
+      ],
+      "bit": 0
+    },
+    {
+      "target": [
+        158,
+        327
+      ],
+      "bit": 0
+    },
+    {
+      "target": [
+        249,
+        198
+      ],
+      "bit": 1
+    },
+    {
+      "target": [
+        287,
+        184
+      ],
+      "bit": 1
+    },
+    {
+      "target": [
+        193,
+        229
+      ],
+      "bit": 0
+    },
+    {
+      "target": [
+        244,
+        349
+      ],
+      "bit": 0
+    },
+    {
+      "target": [
+        335,
+        25
+      ],
+      "bit": 0
+    },
+    {
+      "target": [
+        2,
+        148
+      ],
+      "bit": 1
+    },
+    {
+      "target": [
+        287,
+        184
+      ],
+      "bit": 1
+    },
+    {
+      "target": [
+        2,
+        361
+      ],
+      "bit": 0
+    },
+    {
+      "target": null,
+      "bit": 1
+    },
+    {
+      "target": [
+        287,
+        184
+      ],
+      "bit": 1
+    }
+  ],
+  "comparisons": [
+    {
+      "lower": 0,
+      "upper": 541,
+      "middle": 270,
+      "less_than": false
+    },
+    {
+      "lower": 270,
+      "upper": 541,
+      "middle": 405,
+      "less_than": true
+    },
+    {
+      "lower": 270,
+      "upper": 405,
+      "middle": 337,
+      "less_than": false
+    },
+    {
+      "lower": 337,
+      "upper": 405,
+      "middle": 371,
+      "less_than": true
+    },
+    {
+      "lower": 337,
+      "upper": 371,
+      "middle": 354,
+      "less_than": true
+    },
+    {
+      "lower": 337,
+      "upper": 354,
+      "middle": 345,
+      "less_than": true
+    },
+    {
+      "lower": 337,
+      "upper": 345,
+      "middle": 341,
+      "less_than": false
+    },
+    {
+      "lower": 341,
+      "upper": 345,
+      "middle": 343,
+      "less_than": true
+    },
+    {
+      "lower": 341,
+      "upper": 343,
+      "middle": 342,
+      "less_than": false
+    }
+  ],
+  "remaining_interval": [
+    342,
+    343
+  ],
+  "group_additions": 238,
+  "seconds": 0.5924291070004983,
+  "conditional_cost": "At most 2*ceil(log2(r)) bit queries plus polylogarithmic group work. The backend construction and bit-evaluation costs must also be charged.",
+  "extension_degree": 541,
+  "orbit_rank": 541,
+  "orbit_matrix_entries": 292681,
+  "setup_frobenius_steps": 541,
+  "modulus_coefficient_slots": 542,
+  "dual_weight_slots": 541,
+  "normalization": {
+    "a": 1,
+    "b": 127,
+    "order_coefficient": 500,
+    "miller_steps": 13
+  },
+  "half_recipe": {
+    "length": 270,
+    "scale": 1,
+    "left": [
+      2,
+      148
+    ],
+    "right": [
+      361,
+      383
+    ],
+    "constant": 172,
+    "prefix_miller_steps": 11,
+    "expected_pole_degree": 2
+  },
+  "setup_seconds": 0.5499964239998008,
+  "cost_scope": "Fresh Lang field, r conjugates, a dense r by r dual-basis solve, trace-weight conversion, each degree-r field operation, and the explicit coordinate checks are charged. The interval recipe alone has logarithmic construction cost on validated input.",
+  "query_seconds": 0.04075143600039155,
+  "query_coefficient_visits": 6492,
+  "max_degree": 541,
+  "curve": {
+    "p": 509,
+    "a": 3,
+    "b": 3,
+    "order": 541,
+    "generator": [
+      2,
+      148
+    ]
+  },
+  "target": [
+    381,
+    458
+  ]
+}

@@ -1,0 +1,7142 @@
+{
+  "complete": true,
+  "status": "diagnostic_only",
+  "records": [
+    {
+      "original_curve": {
+        "p": 13,
+        "a": 0,
+        "b": 2,
+        "order": 19,
+        "generator": [
+          1,
+          4
+        ]
+      },
+      "normalized_curve": {
+        "p": 13,
+        "a": 0,
+        "b": 2,
+        "order": 19,
+        "generator": [
+          1,
+          4
+        ]
+      },
+      "scale": 1,
+      "base_phi": 7,
+      "exhaustive": true,
+      "targets": 18,
+      "public_products_verified": 69,
+      "zero_products_excluded": 3,
+      "normalization_counterexample": {
+        "n": 1,
+        "psi_n": 1,
+        "phi_nP": 7,
+        "printed_n_squared_minus_one_rhs": 1,
+        "corrected_n_squared_rhs": 7
+      },
+      "naive_parity_correct": 9,
+      "first_counterexample": {
+        "scalar": 2,
+        "target": [
+          2,
+          7
+        ],
+        "perfect_value": 7,
+        "ordinary_value": 8,
+        "ordinary_character": -1,
+        "guessed_parity": 1,
+        "true_parity": 0
+      },
+      "rows": [
+        {
+          "reference_scalar": 1,
+          "target": [
+            1,
+            4
+          ],
+          "perfect_value": 7,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 2,
+          "target": [
+            2,
+            7
+          ],
+          "perfect_value": 7,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 3,
+          "target": [
+            6,
+            7
+          ],
+          "perfect_value": 8,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 4,
+          "target": [
+            10,
+            1
+          ],
+          "perfect_value": 9,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 5,
+          "target": [
+            5,
+            6
+          ],
+          "perfect_value": 2,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 6,
+          "target": [
+            4,
+            1
+          ],
+          "perfect_value": 1,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 7,
+          "target": [
+            9,
+            4
+          ],
+          "perfect_value": 11,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 8,
+          "target": [
+            3,
+            9
+          ],
+          "perfect_value": 5,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 9,
+          "target": [
+            12,
+            1
+          ],
+          "perfect_value": 3,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 10,
+          "target": [
+            12,
+            12
+          ],
+          "perfect_value": 10,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 11,
+          "target": [
+            3,
+            4
+          ],
+          "perfect_value": 8,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 12,
+          "target": [
+            9,
+            9
+          ],
+          "perfect_value": 2,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 13,
+          "target": [
+            4,
+            12
+          ],
+          "perfect_value": 12,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 14,
+          "target": [
+            5,
+            7
+          ],
+          "perfect_value": 11,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 15,
+          "target": [
+            10,
+            12
+          ],
+          "perfect_value": 4,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 16,
+          "target": [
+            6,
+            6
+          ],
+          "perfect_value": 5,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 17,
+          "target": [
+            2,
+            6
+          ],
+          "perfect_value": 6,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 18,
+          "target": [
+            1,
+            9
+          ],
+          "perfect_value": 6,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        }
+      ]
+    },
+    {
+      "original_curve": {
+        "p": 31,
+        "a": 0,
+        "b": 3,
+        "order": 43,
+        "generator": [
+          1,
+          2
+        ]
+      },
+      "normalized_curve": {
+        "p": 31,
+        "a": 0,
+        "b": 3,
+        "order": 43,
+        "generator": [
+          1,
+          2
+        ]
+      },
+      "scale": 1,
+      "base_phi": 21,
+      "exhaustive": true,
+      "targets": 42,
+      "public_products_verified": 165,
+      "zero_products_excluded": 3,
+      "normalization_counterexample": {
+        "n": 1,
+        "psi_n": 1,
+        "phi_nP": 21,
+        "printed_n_squared_minus_one_rhs": 1,
+        "corrected_n_squared_rhs": 21
+      },
+      "naive_parity_correct": 18,
+      "first_counterexample": {
+        "scalar": 6,
+        "target": [
+          5,
+          2
+        ],
+        "perfect_value": 12,
+        "ordinary_value": 6,
+        "ordinary_character": -1,
+        "guessed_parity": 1,
+        "true_parity": 0
+      },
+      "rows": [
+        {
+          "reference_scalar": 1,
+          "target": [
+            1,
+            2
+          ],
+          "perfect_value": 21,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 2,
+          "target": [
+            16,
+            10
+          ],
+          "perfect_value": 10,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 3,
+          "target": [
+            22,
+            24
+          ],
+          "perfect_value": 27,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 4,
+          "target": [
+            24,
+            30
+          ],
+          "perfect_value": 19,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 5,
+          "target": [
+            26,
+            8
+          ],
+          "perfect_value": 30,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 6,
+          "target": [
+            5,
+            2
+          ],
+          "perfect_value": 12,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 7,
+          "target": [
+            25,
+            29
+          ],
+          "perfect_value": 2,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 8,
+          "target": [
+            30,
+            8
+          ],
+          "perfect_value": 6,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 9,
+          "target": [
+            9,
+            22
+          ],
+          "perfect_value": 4,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 10,
+          "target": [
+            4,
+            6
+          ],
+          "perfect_value": 16,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 11,
+          "target": [
+            14,
+            22
+          ],
+          "perfect_value": 20,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 12,
+          "target": [
+            18,
+            10
+          ],
+          "perfect_value": 19,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 13,
+          "target": [
+            6,
+            23
+          ],
+          "perfect_value": 5,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 14,
+          "target": [
+            28,
+            21
+          ],
+          "perfect_value": 29,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 15,
+          "target": [
+            11,
+            30
+          ],
+          "perfect_value": 10,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 16,
+          "target": [
+            7,
+            6
+          ],
+          "perfect_value": 28,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 17,
+          "target": [
+            20,
+            6
+          ],
+          "perfect_value": 18,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 18,
+          "target": [
+            17,
+            24
+          ],
+          "perfect_value": 11,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 19,
+          "target": [
+            27,
+            1
+          ],
+          "perfect_value": 29,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 20,
+          "target": [
+            8,
+            9
+          ],
+          "perfect_value": 24,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 21,
+          "target": [
+            23,
+            7
+          ],
+          "perfect_value": 7,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 22,
+          "target": [
+            23,
+            24
+          ],
+          "perfect_value": 24,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 23,
+          "target": [
+            8,
+            22
+          ],
+          "perfect_value": 7,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 24,
+          "target": [
+            27,
+            30
+          ],
+          "perfect_value": 2,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 25,
+          "target": [
+            17,
+            7
+          ],
+          "perfect_value": 20,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 26,
+          "target": [
+            20,
+            25
+          ],
+          "perfect_value": 13,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 27,
+          "target": [
+            7,
+            25
+          ],
+          "perfect_value": 3,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 28,
+          "target": [
+            11,
+            1
+          ],
+          "perfect_value": 21,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 29,
+          "target": [
+            28,
+            10
+          ],
+          "perfect_value": 2,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 30,
+          "target": [
+            6,
+            8
+          ],
+          "perfect_value": 26,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 31,
+          "target": [
+            18,
+            21
+          ],
+          "perfect_value": 12,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 32,
+          "target": [
+            14,
+            9
+          ],
+          "perfect_value": 11,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 33,
+          "target": [
+            4,
+            25
+          ],
+          "perfect_value": 15,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 34,
+          "target": [
+            9,
+            9
+          ],
+          "perfect_value": 27,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 35,
+          "target": [
+            30,
+            23
+          ],
+          "perfect_value": 25,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 36,
+          "target": [
+            25,
+            2
+          ],
+          "perfect_value": 29,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 37,
+          "target": [
+            5,
+            29
+          ],
+          "perfect_value": 19,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 38,
+          "target": [
+            26,
+            23
+          ],
+          "perfect_value": 1,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 39,
+          "target": [
+            24,
+            1
+          ],
+          "perfect_value": 12,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 40,
+          "target": [
+            22,
+            7
+          ],
+          "perfect_value": 4,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 41,
+          "target": [
+            16,
+            21
+          ],
+          "perfect_value": 21,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 42,
+          "target": [
+            1,
+            29
+          ],
+          "perfect_value": 10,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        }
+      ]
+    },
+    {
+      "original_curve": {
+        "p": 509,
+        "a": 3,
+        "b": 3,
+        "order": 541,
+        "generator": [
+          2,
+          148
+        ]
+      },
+      "normalized_curve": {
+        "p": 509,
+        "a": 3,
+        "b": 3,
+        "order": 541,
+        "generator": [
+          2,
+          148
+        ]
+      },
+      "scale": 1,
+      "base_phi": 369,
+      "exhaustive": true,
+      "targets": 540,
+      "public_products_verified": 2157,
+      "zero_products_excluded": 3,
+      "normalization_counterexample": {
+        "n": 1,
+        "psi_n": 1,
+        "phi_nP": 369,
+        "printed_n_squared_minus_one_rhs": 1,
+        "corrected_n_squared_rhs": 369
+      },
+      "naive_parity_correct": 270,
+      "first_counterexample": {
+        "scalar": 2,
+        "target": [
+          411,
+          483
+        ],
+        "perfect_value": 63,
+        "ordinary_value": 296,
+        "ordinary_character": -1,
+        "guessed_parity": 1,
+        "true_parity": 0
+      },
+      "rows": [
+        {
+          "reference_scalar": 1,
+          "target": [
+            2,
+            148
+          ],
+          "perfect_value": 369,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 2,
+          "target": [
+            411,
+            483
+          ],
+          "perfect_value": 63,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 3,
+          "target": [
+            335,
+            484
+          ],
+          "perfect_value": 3,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 4,
+          "target": [
+            20,
+            164
+          ],
+          "perfect_value": 88,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 5,
+          "target": [
+            249,
+            198
+          ],
+          "perfect_value": 256,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 6,
+          "target": [
+            359,
+            196
+          ],
+          "perfect_value": 22,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 7,
+          "target": [
+            134,
+            108
+          ],
+          "perfect_value": 465,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 8,
+          "target": [
+            145,
+            65
+          ],
+          "perfect_value": 64,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 9,
+          "target": [
+            468,
+            94
+          ],
+          "perfect_value": 273,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 10,
+          "target": [
+            184,
+            310
+          ],
+          "perfect_value": 96,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 11,
+          "target": [
+            252,
+            200
+          ],
+          "perfect_value": 383,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 12,
+          "target": [
+            244,
+            160
+          ],
+          "perfect_value": 171,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 13,
+          "target": [
+            110,
+            200
+          ],
+          "perfect_value": 345,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 14,
+          "target": [
+            488,
+            127
+          ],
+          "perfect_value": 313,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 15,
+          "target": [
+            321,
+            114
+          ],
+          "perfect_value": 175,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 16,
+          "target": [
+            65,
+            264
+          ],
+          "perfect_value": 57,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 17,
+          "target": [
+            257,
+            352
+          ],
+          "perfect_value": 416,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 18,
+          "target": [
+            271,
+            44
+          ],
+          "perfect_value": 143,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 19,
+          "target": [
+            213,
+            49
+          ],
+          "perfect_value": 444,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 20,
+          "target": [
+            209,
+            434
+          ],
+          "perfect_value": 461,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 21,
+          "target": [
+            165,
+            303
+          ],
+          "perfect_value": 450,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 22,
+          "target": [
+            469,
+            148
+          ],
+          "perfect_value": 54,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 23,
+          "target": [
+            38,
+            361
+          ],
+          "perfect_value": 16,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 24,
+          "target": [
+            147,
+            309
+          ],
+          "perfect_value": 251,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 25,
+          "target": [
+            40,
+            45
+          ],
+          "perfect_value": 196,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 26,
+          "target": [
+            192,
+            367
+          ],
+          "perfect_value": 505,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 27,
+          "target": [
+            299,
+            91
+          ],
+          "perfect_value": 382,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 28,
+          "target": [
+            293,
+            386
+          ],
+          "perfect_value": 227,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 29,
+          "target": [
+            193,
+            280
+          ],
+          "perfect_value": 269,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 30,
+          "target": [
+            231,
+            312
+          ],
+          "perfect_value": 176,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 31,
+          "target": [
+            452,
+            261
+          ],
+          "perfect_value": 86,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 32,
+          "target": [
+            340,
+            68
+          ],
+          "perfect_value": 204,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 33,
+          "target": [
+            204,
+            457
+          ],
+          "perfect_value": 21,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 34,
+          "target": [
+            149,
+            310
+          ],
+          "perfect_value": 66,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 35,
+          "target": [
+            465,
+            152
+          ],
+          "perfect_value": 168,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 36,
+          "target": [
+            144,
+            484
+          ],
+          "perfect_value": 227,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 37,
+          "target": [
+            296,
+            160
+          ],
+          "perfect_value": 154,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 38,
+          "target": [
+            112,
+            450
+          ],
+          "perfect_value": 19,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 39,
+          "target": [
+            30,
+            25
+          ],
+          "perfect_value": 370,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 40,
+          "target": [
+            197,
+            36
+          ],
+          "perfect_value": 403,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 41,
+          "target": [
+            111,
+            66
+          ],
+          "perfect_value": 377,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 42,
+          "target": [
+            499,
+            394
+          ],
+          "perfect_value": 199,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 43,
+          "target": [
+            301,
+            128
+          ],
+          "perfect_value": 9,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 44,
+          "target": [
+            176,
+            199
+          ],
+          "perfect_value": 358,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 45,
+          "target": [
+            84,
+            179
+          ],
+          "perfect_value": 81,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 46,
+          "target": [
+            275,
+            264
+          ],
+          "perfect_value": 352,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 47,
+          "target": [
+            439,
+            386
+          ],
+          "perfect_value": 202,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 48,
+          "target": [
+            454,
+            215
+          ],
+          "perfect_value": 37,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 49,
+          "target": [
+            478,
+            349
+          ],
+          "perfect_value": 295,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 50,
+          "target": [
+            3,
+            182
+          ],
+          "perfect_value": 369,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 51,
+          "target": [
+            133,
+            488
+          ],
+          "perfect_value": 449,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 52,
+          "target": [
+            507,
+            45
+          ],
+          "perfect_value": 83,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 53,
+          "target": [
+            504,
+            414
+          ],
+          "perfect_value": 208,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 54,
+          "target": [
+            429,
+            299
+          ],
+          "perfect_value": 291,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 55,
+          "target": [
+            58,
+            191
+          ],
+          "perfect_value": 236,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 56,
+          "target": [
+            6,
+            467
+          ],
+          "perfect_value": 240,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 57,
+          "target": [
+            85,
+            486
+          ],
+          "perfect_value": 448,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 58,
+          "target": [
+            86,
+            485
+          ],
+          "perfect_value": 129,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 59,
+          "target": [
+            42,
+            249
+          ],
+          "perfect_value": 166,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 60,
+          "target": [
+            284,
+            387
+          ],
+          "perfect_value": 508,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 61,
+          "target": [
+            67,
+            120
+          ],
+          "perfect_value": 408,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 62,
+          "target": [
+            169,
+            245
+          ],
+          "perfect_value": 451,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 63,
+          "target": [
+            158,
+            182
+          ],
+          "perfect_value": 393,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 64,
+          "target": [
+            443,
+            167
+          ],
+          "perfect_value": 440,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 65,
+          "target": [
+            392,
+            455
+          ],
+          "perfect_value": 245,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 66,
+          "target": [
+            349,
+            50
+          ],
+          "perfect_value": 109,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 67,
+          "target": [
+            306,
+            20
+          ],
+          "perfect_value": 170,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 68,
+          "target": [
+            63,
+            92
+          ],
+          "perfect_value": 15,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 69,
+          "target": [
+            277,
+            263
+          ],
+          "perfect_value": 189,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 70,
+          "target": [
+            124,
+            347
+          ],
+          "perfect_value": 184,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 71,
+          "target": [
+            287,
+            184
+          ],
+          "perfect_value": 181,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 72,
+          "target": [
+            401,
+            107
+          ],
+          "perfect_value": 235,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 73,
+          "target": [
+            131,
+            225
+          ],
+          "perfect_value": 226,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 74,
+          "target": [
+            276,
+            12
+          ],
+          "perfect_value": 238,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 75,
+          "target": [
+            286,
+            123
+          ],
+          "perfect_value": 441,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 76,
+          "target": [
+            265,
+            49
+          ],
+          "perfect_value": 30,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 77,
+          "target": [
+            471,
+            464
+          ],
+          "perfect_value": 12,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 78,
+          "target": [
+            358,
+            323
+          ],
+          "perfect_value": 163,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 79,
+          "target": [
+            132,
+            14
+          ],
+          "perfect_value": 117,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 80,
+          "target": [
+            238,
+            385
+          ],
+          "perfect_value": 132,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 81,
+          "target": [
+            374,
+            298
+          ],
+          "perfect_value": 285,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 82,
+          "target": [
+            195,
+            472
+          ],
+          "perfect_value": 478,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 83,
+          "target": [
+            258,
+            282
+          ],
+          "perfect_value": 186,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 84,
+          "target": [
+            142,
+            240
+          ],
+          "perfect_value": 260,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 85,
+          "target": [
+            311,
+            347
+          ],
+          "perfect_value": 365,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 86,
+          "target": [
+            416,
+            381
+          ],
+          "perfect_value": 425,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 87,
+          "target": [
+            148,
+            119
+          ],
+          "perfect_value": 250,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 88,
+          "target": [
+            485,
+            314
+          ],
+          "perfect_value": 155,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 89,
+          "target": [
+            123,
+            233
+          ],
+          "perfect_value": 143,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 90,
+          "target": [
+            345,
+            343
+          ],
+          "perfect_value": 343,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 91,
+          "target": [
+            378,
+            447
+          ],
+          "perfect_value": 320,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 92,
+          "target": [
+            288,
+            472
+          ],
+          "perfect_value": 378,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 93,
+          "target": [
+            491,
+            494
+          ],
+          "perfect_value": 382,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 94,
+          "target": [
+            412,
+            328
+          ],
+          "perfect_value": 423,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 95,
+          "target": [
+            31,
+            460
+          ],
+          "perfect_value": 105,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 96,
+          "target": [
+            297,
+            171
+          ],
+          "perfect_value": 219,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 97,
+          "target": [
+            354,
+            4
+          ],
+          "perfect_value": 481,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 98,
+          "target": [
+            333,
+            427
+          ],
+          "perfect_value": 396,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 99,
+          "target": [
+            101,
+            479
+          ],
+          "perfect_value": 39,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 100,
+          "target": [
+            313,
+            5
+          ],
+          "perfect_value": 387,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 101,
+          "target": [
+            17,
+            435
+          ],
+          "perfect_value": 502,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 102,
+          "target": [
+            424,
+            295
+          ],
+          "perfect_value": 19,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 103,
+          "target": [
+            334,
+            255
+          ],
+          "perfect_value": 330,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 104,
+          "target": [
+            103,
+            192
+          ],
+          "perfect_value": 331,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 105,
+          "target": [
+            375,
+            7
+          ],
+          "perfect_value": 64,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 106,
+          "target": [
+            363,
+            230
+          ],
+          "perfect_value": 319,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 107,
+          "target": [
+            300,
+            306
+          ],
+          "perfect_value": 82,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 108,
+          "target": [
+            329,
+            437
+          ],
+          "perfect_value": 215,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 109,
+          "target": [
+            140,
+            183
+          ],
+          "perfect_value": 474,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 110,
+          "target": [
+            450,
+            240
+          ],
+          "perfect_value": 231,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 111,
+          "target": [
+            175,
+            430
+          ],
+          "perfect_value": 207,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 112,
+          "target": [
+            241,
+            298
+          ],
+          "perfect_value": 57,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 113,
+          "target": [
+            348,
+            327
+          ],
+          "perfect_value": 5,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 114,
+          "target": [
+            446,
+            452
+          ],
+          "perfect_value": 469,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 115,
+          "target": [
+            339,
+            277
+          ],
+          "perfect_value": 13,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 116,
+          "target": [
+            264,
+            303
+          ],
+          "perfect_value": 27,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 117,
+          "target": [
+            48,
+            89
+          ],
+          "perfect_value": 378,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 118,
+          "target": [
+            318,
+            36
+          ],
+          "perfect_value": 54,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 119,
+          "target": [
+            436,
+            212
+          ],
+          "perfect_value": 121,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 120,
+          "target": [
+            346,
+            322
+          ],
+          "perfect_value": 265,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 121,
+          "target": [
+            45,
+            212
+          ],
+          "perfect_value": 451,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 122,
+          "target": [
+            304,
+            385
+          ],
+          "perfect_value": 477,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 123,
+          "target": [
+            495,
+            114
+          ],
+          "perfect_value": 162,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 124,
+          "target": [
+            104,
+            17
+          ],
+          "perfect_value": 392,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 125,
+          "target": [
+            341,
+            482
+          ],
+          "perfect_value": 119,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 126,
+          "target": [
+            422,
+            258
+          ],
+          "perfect_value": 180,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 127,
+          "target": [
+            49,
+            482
+          ],
+          "perfect_value": 198,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 128,
+          "target": [
+            229,
+            329
+          ],
+          "perfect_value": 260,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 129,
+          "target": [
+            428,
+            407
+          ],
+          "perfect_value": 172,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 130,
+          "target": [
+            451,
+            462
+          ],
+          "perfect_value": 267,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 131,
+          "target": [
+            162,
+            350
+          ],
+          "perfect_value": 65,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 132,
+          "target": [
+            427,
+            238
+          ],
+          "perfect_value": 68,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 133,
+          "target": [
+            37,
+            144
+          ],
+          "perfect_value": 171,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 134,
+          "target": [
+            325,
+            427
+          ],
+          "perfect_value": 233,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 135,
+          "target": [
+            57,
+            189
+          ],
+          "perfect_value": 302,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 136,
+          "target": [
+            41,
+            480
+          ],
+          "perfect_value": 300,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 137,
+          "target": [
+            80,
+            206
+          ],
+          "perfect_value": 503,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 138,
+          "target": [
+            202,
+            395
+          ],
+          "perfect_value": 293,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 139,
+          "target": [
+            122,
+            111
+          ],
+          "perfect_value": 463,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 140,
+          "target": [
+            267,
+            167
+          ],
+          "perfect_value": 99,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 141,
+          "target": [
+            99,
+            137
+          ],
+          "perfect_value": 43,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 142,
+          "target": [
+            324,
+            429
+          ],
+          "perfect_value": 104,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 143,
+          "target": [
+            350,
+            247
+          ],
+          "perfect_value": 483,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 144,
+          "target": [
+            100,
+            377
+          ],
+          "perfect_value": 227,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 145,
+          "target": [
+            384,
+            289
+          ],
+          "perfect_value": 291,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 146,
+          "target": [
+            94,
+            391
+          ],
+          "perfect_value": 235,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 147,
+          "target": [
+            246,
+            137
+          ],
+          "perfect_value": 327,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 148,
+          "target": [
+            194,
+            378
+          ],
+          "perfect_value": 181,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 149,
+          "target": [
+            228,
+            419
+          ],
+          "perfect_value": 409,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 150,
+          "target": [
+            34,
+            192
+          ],
+          "perfect_value": 317,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 151,
+          "target": [
+            117,
+            12
+          ],
+          "perfect_value": 303,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 152,
+          "target": [
+            484,
+            453
+          ],
+          "perfect_value": 432,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 153,
+          "target": [
+            388,
+            442
+          ],
+          "perfect_value": 113,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 154,
+          "target": [
+            459,
+            485
+          ],
+          "perfect_value": 263,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 155,
+          "target": [
+            74,
+            162
+          ],
+          "perfect_value": 506,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 156,
+          "target": [
+            186,
+            99
+          ],
+          "perfect_value": 332,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 157,
+          "target": [
+            200,
+            375
+          ],
+          "perfect_value": 384,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 158,
+          "target": [
+            503,
+            473
+          ],
+          "perfect_value": 208,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 159,
+          "target": [
+            24,
+            364
+          ],
+          "perfect_value": 440,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 160,
+          "target": [
+            327,
+            39
+          ],
+          "perfect_value": 413,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 161,
+          "target": [
+            305,
+            223
+          ],
+          "perfect_value": 5,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 162,
+          "target": [
+            256,
+            409
+          ],
+          "perfect_value": 475,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 163,
+          "target": [
+            420,
+            196
+          ],
+          "perfect_value": 201,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 164,
+          "target": [
+            245,
+            299
+          ],
+          "perfect_value": 331,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 165,
+          "target": [
+            343,
+            346
+          ],
+          "perfect_value": 105,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 166,
+          "target": [
+            453,
+            329
+          ],
+          "perfect_value": 337,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 167,
+          "target": [
+            227,
+            247
+          ],
+          "perfect_value": 52,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 168,
+          "target": [
+            224,
+            19
+          ],
+          "perfect_value": 472,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 169,
+          "target": [
+            239,
+            313
+          ],
+          "perfect_value": 227,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 170,
+          "target": [
+            440,
+            346
+          ],
+          "perfect_value": 104,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 171,
+          "target": [
+            46,
+            369
+          ],
+          "perfect_value": 111,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 172,
+          "target": [
+            222,
+            274
+          ],
+          "perfect_value": 285,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 173,
+          "target": [
+            27,
+            231
+          ],
+          "perfect_value": 423,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 174,
+          "target": [
+            26,
+            37
+          ],
+          "perfect_value": 185,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 175,
+          "target": [
+            399,
+            352
+          ],
+          "perfect_value": 131,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 176,
+          "target": [
+            508,
+            301
+          ],
+          "perfect_value": 188,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 177,
+          "target": [
+            55,
+            10
+          ],
+          "perfect_value": 319,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 178,
+          "target": [
+            501,
+            431
+          ],
+          "perfect_value": 427,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 179,
+          "target": [
+            191,
+            467
+          ],
+          "perfect_value": 208,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 180,
+          "target": [
+            461,
+            168
+          ],
+          "perfect_value": 473,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 181,
+          "target": [
+            433,
+            228
+          ],
+          "perfect_value": 229,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 182,
+          "target": [
+            486,
+            244
+          ],
+          "perfect_value": 318,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 183,
+          "target": [
+            118,
+            216
+          ],
+          "perfect_value": 84,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 184,
+          "target": [
+            419,
+            99
+          ],
+          "perfect_value": 163,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 185,
+          "target": [
+            113,
+            407
+          ],
+          "perfect_value": 472,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 186,
+          "target": [
+            456,
+            150
+          ],
+          "perfect_value": 489,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 187,
+          "target": [
+            437,
+            238
+          ],
+          "perfect_value": 120,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 188,
+          "target": [
+            389,
+            474
+          ],
+          "perfect_value": 323,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 189,
+          "target": [
+            502,
+            120
+          ],
+          "perfect_value": 486,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 190,
+          "target": [
+            398,
+            147
+          ],
+          "perfect_value": 325,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 191,
+          "target": [
+            190,
+            17
+          ],
+          "perfect_value": 120,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 192,
+          "target": [
+            362,
+            157
+          ],
+          "perfect_value": 485,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 193,
+          "target": [
+            403,
+            211
+          ],
+          "perfect_value": 60,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 194,
+          "target": [
+            426,
+            269
+          ],
+          "perfect_value": 308,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 195,
+          "target": [
+            342,
+            336
+          ],
+          "perfect_value": 221,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 196,
+          "target": [
+            285,
+            468
+          ],
+          "perfect_value": 112,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 197,
+          "target": [
+            156,
+            16
+          ],
+          "perfect_value": 103,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 198,
+          "target": [
+            466,
+            177
+          ],
+          "perfect_value": 385,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 199,
+          "target": [
+            381,
+            51
+          ],
+          "perfect_value": 424,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 200,
+          "target": [
+            247,
+            2
+          ],
+          "perfect_value": 117,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 201,
+          "target": [
+            413,
+            99
+          ],
+          "perfect_value": 84,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 202,
+          "target": [
+            476,
+            124
+          ],
+          "perfect_value": 443,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 203,
+          "target": [
+            410,
+            343
+          ],
+          "perfect_value": 499,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 204,
+          "target": [
+            308,
+            342
+          ],
+          "perfect_value": 359,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 205,
+          "target": [
+            455,
+            483
+          ],
+          "perfect_value": 144,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 206,
+          "target": [
+            235,
+            346
+          ],
+          "perfect_value": 167,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 207,
+          "target": [
+            152,
+            26
+          ],
+          "perfect_value": 10,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 208,
+          "target": [
+            87,
+            498
+          ],
+          "perfect_value": 91,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 209,
+          "target": [
+            444,
+            68
+          ],
+          "perfect_value": 378,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 210,
+          "target": [
+            259,
+            396
+          ],
+          "perfect_value": 429,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 211,
+          "target": [
+            438,
+            273
+          ],
+          "perfect_value": 342,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 212,
+          "target": [
+            473,
+            24
+          ],
+          "perfect_value": 294,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 213,
+          "target": [
+            462,
+            253
+          ],
+          "perfect_value": 20,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 214,
+          "target": [
+            382,
+            230
+          ],
+          "perfect_value": 403,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 215,
+          "target": [
+            108,
+            456
+          ],
+          "perfect_value": 18,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 216,
+          "target": [
+            404,
+            403
+          ],
+          "perfect_value": 116,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 217,
+          "target": [
+            212,
+            205
+          ],
+          "perfect_value": 462,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 218,
+          "target": [
+            344,
+            210
+          ],
+          "perfect_value": 444,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 219,
+          "target": [
+            290,
+            282
+          ],
+          "perfect_value": 182,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 220,
+          "target": [
+            233,
+            455
+          ],
+          "perfect_value": 503,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 221,
+          "target": [
+            273,
+            230
+          ],
+          "perfect_value": 75,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 222,
+          "target": [
+            154,
+            238
+          ],
+          "perfect_value": 123,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 223,
+          "target": [
+            97,
+            432
+          ],
+          "perfect_value": 369,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 224,
+          "target": [
+            386,
+            440
+          ],
+          "perfect_value": 184,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 225,
+          "target": [
+            116,
+            497
+          ],
+          "perfect_value": 72,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 226,
+          "target": [
+            215,
+            17
+          ],
+          "perfect_value": 23,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 227,
+          "target": [
+            477,
+            407
+          ],
+          "perfect_value": 5,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 228,
+          "target": [
+            387,
+            135
+          ],
+          "perfect_value": 240,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 229,
+          "target": [
+            136,
+            388
+          ],
+          "perfect_value": 282,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 230,
+          "target": [
+            303,
+            65
+          ],
+          "perfect_value": 20,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 231,
+          "target": [
+            441,
+            247
+          ],
+          "perfect_value": 224,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 232,
+          "target": [
+            360,
+            82
+          ],
+          "perfect_value": 293,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 233,
+          "target": [
+            203,
+            290
+          ],
+          "perfect_value": 135,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 234,
+          "target": [
+            19,
+            154
+          ],
+          "perfect_value": 282,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 235,
+          "target": [
+            312,
+            42
+          ],
+          "perfect_value": 343,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 236,
+          "target": [
+            497,
+            481
+          ],
+          "perfect_value": 431,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 237,
+          "target": [
+            33,
+            44
+          ],
+          "perfect_value": 142,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 238,
+          "target": [
+            61,
+            444
+          ],
+          "perfect_value": 145,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 239,
+          "target": [
+            470,
+            282
+          ],
+          "perfect_value": 361,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 240,
+          "target": [
+            28,
+            297
+          ],
+          "perfect_value": 331,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 241,
+          "target": [
+            234,
+            441
+          ],
+          "perfect_value": 387,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 242,
+          "target": [
+            243,
+            287
+          ],
+          "perfect_value": 441,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 243,
+          "target": [
+            23,
+            351
+          ],
+          "perfect_value": 387,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 244,
+          "target": [
+            125,
+            190
+          ],
+          "perfect_value": 234,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 245,
+          "target": [
+            337,
+            408
+          ],
+          "perfect_value": 406,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 246,
+          "target": [
+            207,
+            445
+          ],
+          "perfect_value": 353,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 247,
+          "target": [
+            336,
+            329
+          ],
+          "perfect_value": 117,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 248,
+          "target": [
+            263,
+            343
+          ],
+          "perfect_value": 398,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 249,
+          "target": [
+            126,
+            204
+          ],
+          "perfect_value": 22,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 250,
+          "target": [
+            449,
+            389
+          ],
+          "perfect_value": 237,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 251,
+          "target": [
+            377,
+            70
+          ],
+          "perfect_value": 308,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 252,
+          "target": [
+            119,
+            27
+          ],
+          "perfect_value": 507,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 253,
+          "target": [
+            164,
+            137
+          ],
+          "perfect_value": 388,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 254,
+          "target": [
+            372,
+            317
+          ],
+          "perfect_value": 83,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 255,
+          "target": [
+            205,
+            465
+          ],
+          "perfect_value": 446,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 256,
+          "target": [
+            393,
+            455
+          ],
+          "perfect_value": 155,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 257,
+          "target": [
+            331,
+            117
+          ],
+          "perfect_value": 10,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 258,
+          "target": [
+            185,
+            321
+          ],
+          "perfect_value": 193,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 259,
+          "target": [
+            163,
+            448
+          ],
+          "perfect_value": 419,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 260,
+          "target": [
+            467,
+            130
+          ],
+          "perfect_value": 350,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 261,
+          "target": [
+            220,
+            133
+          ],
+          "perfect_value": 210,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 262,
+          "target": [
+            114,
+            308
+          ],
+          "perfect_value": 63,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 263,
+          "target": [
+            260,
+            356
+          ],
+          "perfect_value": 328,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 264,
+          "target": [
+            8,
+            368
+          ],
+          "perfect_value": 63,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 265,
+          "target": [
+            373,
+            331
+          ],
+          "perfect_value": 393,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 266,
+          "target": [
+            505,
+            176
+          ],
+          "perfect_value": 175,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 267,
+          "target": [
+            250,
+            161
+          ],
+          "perfect_value": 498,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 268,
+          "target": [
+            261,
+            370
+          ],
+          "perfect_value": 31,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 269,
+          "target": [
+            361,
+            126
+          ],
+          "perfect_value": 277,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 270,
+          "target": [
+            366,
+            9
+          ],
+          "perfect_value": 15,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 271,
+          "target": [
+            366,
+            500
+          ],
+          "perfect_value": 494,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 272,
+          "target": [
+            361,
+            383
+          ],
+          "perfect_value": 232,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 273,
+          "target": [
+            261,
+            139
+          ],
+          "perfect_value": 478,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 274,
+          "target": [
+            250,
+            348
+          ],
+          "perfect_value": 11,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 275,
+          "target": [
+            505,
+            333
+          ],
+          "perfect_value": 334,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 276,
+          "target": [
+            373,
+            178
+          ],
+          "perfect_value": 116,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 277,
+          "target": [
+            8,
+            141
+          ],
+          "perfect_value": 446,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 278,
+          "target": [
+            260,
+            153
+          ],
+          "perfect_value": 181,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 279,
+          "target": [
+            114,
+            201
+          ],
+          "perfect_value": 446,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 280,
+          "target": [
+            220,
+            376
+          ],
+          "perfect_value": 299,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 281,
+          "target": [
+            467,
+            379
+          ],
+          "perfect_value": 159,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 282,
+          "target": [
+            163,
+            61
+          ],
+          "perfect_value": 90,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 283,
+          "target": [
+            185,
+            188
+          ],
+          "perfect_value": 316,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 284,
+          "target": [
+            331,
+            392
+          ],
+          "perfect_value": 499,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 285,
+          "target": [
+            393,
+            54
+          ],
+          "perfect_value": 354,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 286,
+          "target": [
+            205,
+            44
+          ],
+          "perfect_value": 63,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 287,
+          "target": [
+            372,
+            192
+          ],
+          "perfect_value": 426,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 288,
+          "target": [
+            164,
+            372
+          ],
+          "perfect_value": 121,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 289,
+          "target": [
+            119,
+            482
+          ],
+          "perfect_value": 2,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 290,
+          "target": [
+            377,
+            439
+          ],
+          "perfect_value": 201,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 291,
+          "target": [
+            449,
+            120
+          ],
+          "perfect_value": 272,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 292,
+          "target": [
+            126,
+            305
+          ],
+          "perfect_value": 487,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 293,
+          "target": [
+            263,
+            166
+          ],
+          "perfect_value": 111,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 294,
+          "target": [
+            336,
+            180
+          ],
+          "perfect_value": 392,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 295,
+          "target": [
+            207,
+            64
+          ],
+          "perfect_value": 156,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 296,
+          "target": [
+            337,
+            101
+          ],
+          "perfect_value": 103,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 297,
+          "target": [
+            125,
+            319
+          ],
+          "perfect_value": 275,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 298,
+          "target": [
+            23,
+            158
+          ],
+          "perfect_value": 122,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 299,
+          "target": [
+            243,
+            222
+          ],
+          "perfect_value": 68,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 300,
+          "target": [
+            234,
+            68
+          ],
+          "perfect_value": 122,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 301,
+          "target": [
+            28,
+            212
+          ],
+          "perfect_value": 178,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 302,
+          "target": [
+            470,
+            227
+          ],
+          "perfect_value": 148,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 303,
+          "target": [
+            61,
+            65
+          ],
+          "perfect_value": 364,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 304,
+          "target": [
+            33,
+            465
+          ],
+          "perfect_value": 367,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 305,
+          "target": [
+            497,
+            28
+          ],
+          "perfect_value": 78,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 306,
+          "target": [
+            312,
+            467
+          ],
+          "perfect_value": 166,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 307,
+          "target": [
+            19,
+            355
+          ],
+          "perfect_value": 227,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 308,
+          "target": [
+            203,
+            219
+          ],
+          "perfect_value": 374,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 309,
+          "target": [
+            360,
+            427
+          ],
+          "perfect_value": 216,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 310,
+          "target": [
+            441,
+            262
+          ],
+          "perfect_value": 285,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 311,
+          "target": [
+            303,
+            444
+          ],
+          "perfect_value": 489,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 312,
+          "target": [
+            136,
+            121
+          ],
+          "perfect_value": 227,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 313,
+          "target": [
+            387,
+            374
+          ],
+          "perfect_value": 269,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 314,
+          "target": [
+            477,
+            102
+          ],
+          "perfect_value": 504,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 315,
+          "target": [
+            215,
+            492
+          ],
+          "perfect_value": 486,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 316,
+          "target": [
+            116,
+            12
+          ],
+          "perfect_value": 437,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 317,
+          "target": [
+            386,
+            69
+          ],
+          "perfect_value": 325,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 318,
+          "target": [
+            97,
+            77
+          ],
+          "perfect_value": 140,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 319,
+          "target": [
+            154,
+            271
+          ],
+          "perfect_value": 386,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 320,
+          "target": [
+            273,
+            279
+          ],
+          "perfect_value": 434,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 321,
+          "target": [
+            233,
+            54
+          ],
+          "perfect_value": 6,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 322,
+          "target": [
+            290,
+            227
+          ],
+          "perfect_value": 327,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 323,
+          "target": [
+            344,
+            299
+          ],
+          "perfect_value": 65,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 324,
+          "target": [
+            212,
+            304
+          ],
+          "perfect_value": 47,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 325,
+          "target": [
+            404,
+            106
+          ],
+          "perfect_value": 393,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 326,
+          "target": [
+            108,
+            53
+          ],
+          "perfect_value": 491,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 327,
+          "target": [
+            382,
+            279
+          ],
+          "perfect_value": 106,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 328,
+          "target": [
+            462,
+            256
+          ],
+          "perfect_value": 489,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 329,
+          "target": [
+            473,
+            485
+          ],
+          "perfect_value": 215,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 330,
+          "target": [
+            438,
+            236
+          ],
+          "perfect_value": 167,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 331,
+          "target": [
+            259,
+            113
+          ],
+          "perfect_value": 80,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 332,
+          "target": [
+            444,
+            441
+          ],
+          "perfect_value": 131,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 333,
+          "target": [
+            87,
+            11
+          ],
+          "perfect_value": 418,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 334,
+          "target": [
+            152,
+            483
+          ],
+          "perfect_value": 499,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 335,
+          "target": [
+            235,
+            163
+          ],
+          "perfect_value": 342,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 336,
+          "target": [
+            455,
+            26
+          ],
+          "perfect_value": 365,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 337,
+          "target": [
+            308,
+            167
+          ],
+          "perfect_value": 150,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 338,
+          "target": [
+            410,
+            166
+          ],
+          "perfect_value": 10,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 339,
+          "target": [
+            476,
+            385
+          ],
+          "perfect_value": 66,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 340,
+          "target": [
+            413,
+            410
+          ],
+          "perfect_value": 425,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 341,
+          "target": [
+            247,
+            507
+          ],
+          "perfect_value": 392,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 342,
+          "target": [
+            381,
+            458
+          ],
+          "perfect_value": 85,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 343,
+          "target": [
+            466,
+            332
+          ],
+          "perfect_value": 124,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 344,
+          "target": [
+            156,
+            493
+          ],
+          "perfect_value": 406,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 345,
+          "target": [
+            285,
+            41
+          ],
+          "perfect_value": 397,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 346,
+          "target": [
+            342,
+            173
+          ],
+          "perfect_value": 288,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 347,
+          "target": [
+            426,
+            240
+          ],
+          "perfect_value": 201,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 348,
+          "target": [
+            403,
+            298
+          ],
+          "perfect_value": 449,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 349,
+          "target": [
+            362,
+            352
+          ],
+          "perfect_value": 24,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 350,
+          "target": [
+            190,
+            492
+          ],
+          "perfect_value": 389,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 351,
+          "target": [
+            398,
+            362
+          ],
+          "perfect_value": 184,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 352,
+          "target": [
+            502,
+            389
+          ],
+          "perfect_value": 23,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 353,
+          "target": [
+            389,
+            35
+          ],
+          "perfect_value": 186,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 354,
+          "target": [
+            437,
+            271
+          ],
+          "perfect_value": 389,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 355,
+          "target": [
+            456,
+            359
+          ],
+          "perfect_value": 20,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 356,
+          "target": [
+            113,
+            102
+          ],
+          "perfect_value": 37,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 357,
+          "target": [
+            419,
+            410
+          ],
+          "perfect_value": 346,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 358,
+          "target": [
+            118,
+            293
+          ],
+          "perfect_value": 425,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 359,
+          "target": [
+            486,
+            265
+          ],
+          "perfect_value": 191,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 360,
+          "target": [
+            433,
+            281
+          ],
+          "perfect_value": 280,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 361,
+          "target": [
+            461,
+            341
+          ],
+          "perfect_value": 36,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 362,
+          "target": [
+            191,
+            42
+          ],
+          "perfect_value": 301,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 363,
+          "target": [
+            501,
+            78
+          ],
+          "perfect_value": 82,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 364,
+          "target": [
+            55,
+            499
+          ],
+          "perfect_value": 190,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 365,
+          "target": [
+            508,
+            208
+          ],
+          "perfect_value": 321,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 366,
+          "target": [
+            399,
+            157
+          ],
+          "perfect_value": 378,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 367,
+          "target": [
+            26,
+            472
+          ],
+          "perfect_value": 324,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 368,
+          "target": [
+            27,
+            278
+          ],
+          "perfect_value": 86,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 369,
+          "target": [
+            222,
+            235
+          ],
+          "perfect_value": 224,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 370,
+          "target": [
+            46,
+            140
+          ],
+          "perfect_value": 398,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 371,
+          "target": [
+            440,
+            163
+          ],
+          "perfect_value": 405,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 372,
+          "target": [
+            239,
+            196
+          ],
+          "perfect_value": 282,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 373,
+          "target": [
+            224,
+            490
+          ],
+          "perfect_value": 37,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 374,
+          "target": [
+            227,
+            262
+          ],
+          "perfect_value": 457,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 375,
+          "target": [
+            453,
+            180
+          ],
+          "perfect_value": 172,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 376,
+          "target": [
+            343,
+            163
+          ],
+          "perfect_value": 404,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 377,
+          "target": [
+            245,
+            210
+          ],
+          "perfect_value": 178,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 378,
+          "target": [
+            420,
+            313
+          ],
+          "perfect_value": 308,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 379,
+          "target": [
+            256,
+            100
+          ],
+          "perfect_value": 34,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 380,
+          "target": [
+            305,
+            286
+          ],
+          "perfect_value": 504,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 381,
+          "target": [
+            327,
+            470
+          ],
+          "perfect_value": 96,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 382,
+          "target": [
+            24,
+            145
+          ],
+          "perfect_value": 69,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 383,
+          "target": [
+            503,
+            36
+          ],
+          "perfect_value": 301,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 384,
+          "target": [
+            200,
+            134
+          ],
+          "perfect_value": 125,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 385,
+          "target": [
+            186,
+            410
+          ],
+          "perfect_value": 177,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 386,
+          "target": [
+            74,
+            347
+          ],
+          "perfect_value": 3,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 387,
+          "target": [
+            459,
+            24
+          ],
+          "perfect_value": 246,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 388,
+          "target": [
+            388,
+            67
+          ],
+          "perfect_value": 396,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 389,
+          "target": [
+            484,
+            56
+          ],
+          "perfect_value": 77,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 390,
+          "target": [
+            117,
+            497
+          ],
+          "perfect_value": 206,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 391,
+          "target": [
+            34,
+            317
+          ],
+          "perfect_value": 192,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 392,
+          "target": [
+            228,
+            90
+          ],
+          "perfect_value": 100,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 393,
+          "target": [
+            194,
+            131
+          ],
+          "perfect_value": 328,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 394,
+          "target": [
+            246,
+            372
+          ],
+          "perfect_value": 182,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 395,
+          "target": [
+            94,
+            118
+          ],
+          "perfect_value": 274,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 396,
+          "target": [
+            384,
+            220
+          ],
+          "perfect_value": 218,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 397,
+          "target": [
+            100,
+            132
+          ],
+          "perfect_value": 282,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 398,
+          "target": [
+            350,
+            262
+          ],
+          "perfect_value": 26,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 399,
+          "target": [
+            324,
+            80
+          ],
+          "perfect_value": 405,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 400,
+          "target": [
+            99,
+            372
+          ],
+          "perfect_value": 466,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 401,
+          "target": [
+            267,
+            342
+          ],
+          "perfect_value": 410,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 402,
+          "target": [
+            122,
+            398
+          ],
+          "perfect_value": 46,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 403,
+          "target": [
+            202,
+            114
+          ],
+          "perfect_value": 216,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 404,
+          "target": [
+            80,
+            303
+          ],
+          "perfect_value": 6,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 405,
+          "target": [
+            41,
+            29
+          ],
+          "perfect_value": 209,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 406,
+          "target": [
+            57,
+            320
+          ],
+          "perfect_value": 207,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 407,
+          "target": [
+            325,
+            82
+          ],
+          "perfect_value": 276,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 408,
+          "target": [
+            37,
+            365
+          ],
+          "perfect_value": 338,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 409,
+          "target": [
+            427,
+            271
+          ],
+          "perfect_value": 441,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 410,
+          "target": [
+            162,
+            159
+          ],
+          "perfect_value": 444,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 411,
+          "target": [
+            451,
+            47
+          ],
+          "perfect_value": 242,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 412,
+          "target": [
+            428,
+            102
+          ],
+          "perfect_value": 337,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 413,
+          "target": [
+            229,
+            180
+          ],
+          "perfect_value": 249,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 414,
+          "target": [
+            49,
+            27
+          ],
+          "perfect_value": 311,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 415,
+          "target": [
+            422,
+            251
+          ],
+          "perfect_value": 329,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 416,
+          "target": [
+            341,
+            27
+          ],
+          "perfect_value": 390,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 417,
+          "target": [
+            104,
+            492
+          ],
+          "perfect_value": 117,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 418,
+          "target": [
+            495,
+            395
+          ],
+          "perfect_value": 347,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 419,
+          "target": [
+            304,
+            124
+          ],
+          "perfect_value": 32,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 420,
+          "target": [
+            45,
+            297
+          ],
+          "perfect_value": 58,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 421,
+          "target": [
+            346,
+            187
+          ],
+          "perfect_value": 244,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 422,
+          "target": [
+            436,
+            297
+          ],
+          "perfect_value": 388,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 423,
+          "target": [
+            318,
+            473
+          ],
+          "perfect_value": 455,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 424,
+          "target": [
+            48,
+            420
+          ],
+          "perfect_value": 131,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 425,
+          "target": [
+            264,
+            206
+          ],
+          "perfect_value": 482,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 426,
+          "target": [
+            339,
+            232
+          ],
+          "perfect_value": 496,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 427,
+          "target": [
+            446,
+            57
+          ],
+          "perfect_value": 40,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 428,
+          "target": [
+            348,
+            182
+          ],
+          "perfect_value": 504,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 429,
+          "target": [
+            241,
+            211
+          ],
+          "perfect_value": 452,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 430,
+          "target": [
+            175,
+            79
+          ],
+          "perfect_value": 302,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 431,
+          "target": [
+            450,
+            269
+          ],
+          "perfect_value": 278,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 432,
+          "target": [
+            140,
+            326
+          ],
+          "perfect_value": 35,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 433,
+          "target": [
+            329,
+            72
+          ],
+          "perfect_value": 294,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 434,
+          "target": [
+            300,
+            203
+          ],
+          "perfect_value": 427,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 435,
+          "target": [
+            363,
+            279
+          ],
+          "perfect_value": 190,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 436,
+          "target": [
+            375,
+            502
+          ],
+          "perfect_value": 445,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 437,
+          "target": [
+            103,
+            317
+          ],
+          "perfect_value": 178,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 438,
+          "target": [
+            334,
+            254
+          ],
+          "perfect_value": 179,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 439,
+          "target": [
+            424,
+            214
+          ],
+          "perfect_value": 490,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 440,
+          "target": [
+            17,
+            74
+          ],
+          "perfect_value": 7,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 441,
+          "target": [
+            313,
+            504
+          ],
+          "perfect_value": 122,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 442,
+          "target": [
+            101,
+            30
+          ],
+          "perfect_value": 470,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 443,
+          "target": [
+            333,
+            82
+          ],
+          "perfect_value": 113,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 444,
+          "target": [
+            354,
+            505
+          ],
+          "perfect_value": 28,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 445,
+          "target": [
+            297,
+            338
+          ],
+          "perfect_value": 290,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 446,
+          "target": [
+            31,
+            49
+          ],
+          "perfect_value": 404,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 447,
+          "target": [
+            412,
+            181
+          ],
+          "perfect_value": 86,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 448,
+          "target": [
+            491,
+            15
+          ],
+          "perfect_value": 127,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 449,
+          "target": [
+            288,
+            37
+          ],
+          "perfect_value": 131,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 450,
+          "target": [
+            378,
+            62
+          ],
+          "perfect_value": 189,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 451,
+          "target": [
+            345,
+            166
+          ],
+          "perfect_value": 166,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 452,
+          "target": [
+            123,
+            276
+          ],
+          "perfect_value": 366,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 453,
+          "target": [
+            485,
+            195
+          ],
+          "perfect_value": 354,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 454,
+          "target": [
+            148,
+            390
+          ],
+          "perfect_value": 259,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 455,
+          "target": [
+            416,
+            128
+          ],
+          "perfect_value": 84,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 456,
+          "target": [
+            311,
+            162
+          ],
+          "perfect_value": 144,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 457,
+          "target": [
+            142,
+            269
+          ],
+          "perfect_value": 249,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 458,
+          "target": [
+            258,
+            227
+          ],
+          "perfect_value": 323,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 459,
+          "target": [
+            195,
+            37
+          ],
+          "perfect_value": 31,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 460,
+          "target": [
+            374,
+            211
+          ],
+          "perfect_value": 224,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 461,
+          "target": [
+            238,
+            124
+          ],
+          "perfect_value": 377,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 462,
+          "target": [
+            132,
+            495
+          ],
+          "perfect_value": 392,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 463,
+          "target": [
+            358,
+            186
+          ],
+          "perfect_value": 346,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 464,
+          "target": [
+            471,
+            45
+          ],
+          "perfect_value": 497,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 465,
+          "target": [
+            265,
+            460
+          ],
+          "perfect_value": 479,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 466,
+          "target": [
+            286,
+            386
+          ],
+          "perfect_value": 68,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 467,
+          "target": [
+            276,
+            497
+          ],
+          "perfect_value": 271,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 468,
+          "target": [
+            131,
+            284
+          ],
+          "perfect_value": 283,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 469,
+          "target": [
+            401,
+            402
+          ],
+          "perfect_value": 274,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 470,
+          "target": [
+            287,
+            325
+          ],
+          "perfect_value": 328,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 471,
+          "target": [
+            124,
+            162
+          ],
+          "perfect_value": 325,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 472,
+          "target": [
+            277,
+            246
+          ],
+          "perfect_value": 320,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 473,
+          "target": [
+            63,
+            417
+          ],
+          "perfect_value": 494,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 474,
+          "target": [
+            306,
+            489
+          ],
+          "perfect_value": 339,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 475,
+          "target": [
+            349,
+            459
+          ],
+          "perfect_value": 400,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 476,
+          "target": [
+            392,
+            54
+          ],
+          "perfect_value": 264,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 477,
+          "target": [
+            443,
+            342
+          ],
+          "perfect_value": 69,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 478,
+          "target": [
+            158,
+            327
+          ],
+          "perfect_value": 116,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 479,
+          "target": [
+            169,
+            264
+          ],
+          "perfect_value": 58,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 480,
+          "target": [
+            67,
+            389
+          ],
+          "perfect_value": 101,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 481,
+          "target": [
+            284,
+            122
+          ],
+          "perfect_value": 1,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 482,
+          "target": [
+            42,
+            260
+          ],
+          "perfect_value": 343,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 483,
+          "target": [
+            86,
+            24
+          ],
+          "perfect_value": 380,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 484,
+          "target": [
+            85,
+            23
+          ],
+          "perfect_value": 61,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 485,
+          "target": [
+            6,
+            42
+          ],
+          "perfect_value": 269,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 486,
+          "target": [
+            58,
+            318
+          ],
+          "perfect_value": 273,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 487,
+          "target": [
+            429,
+            210
+          ],
+          "perfect_value": 218,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 488,
+          "target": [
+            504,
+            95
+          ],
+          "perfect_value": 301,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 489,
+          "target": [
+            507,
+            464
+          ],
+          "perfect_value": 426,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 490,
+          "target": [
+            133,
+            21
+          ],
+          "perfect_value": 60,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 491,
+          "target": [
+            3,
+            327
+          ],
+          "perfect_value": 140,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 492,
+          "target": [
+            478,
+            160
+          ],
+          "perfect_value": 214,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 493,
+          "target": [
+            454,
+            294
+          ],
+          "perfect_value": 472,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 494,
+          "target": [
+            439,
+            123
+          ],
+          "perfect_value": 307,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 495,
+          "target": [
+            275,
+            245
+          ],
+          "perfect_value": 157,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 496,
+          "target": [
+            84,
+            330
+          ],
+          "perfect_value": 428,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 497,
+          "target": [
+            176,
+            310
+          ],
+          "perfect_value": 151,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 498,
+          "target": [
+            301,
+            381
+          ],
+          "perfect_value": 500,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 499,
+          "target": [
+            499,
+            115
+          ],
+          "perfect_value": 310,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 500,
+          "target": [
+            111,
+            443
+          ],
+          "perfect_value": 132,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 501,
+          "target": [
+            197,
+            473
+          ],
+          "perfect_value": 106,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 502,
+          "target": [
+            30,
+            484
+          ],
+          "perfect_value": 139,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 503,
+          "target": [
+            112,
+            59
+          ],
+          "perfect_value": 490,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 504,
+          "target": [
+            296,
+            349
+          ],
+          "perfect_value": 355,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 505,
+          "target": [
+            144,
+            25
+          ],
+          "perfect_value": 282,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 506,
+          "target": [
+            465,
+            357
+          ],
+          "perfect_value": 341,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 507,
+          "target": [
+            149,
+            199
+          ],
+          "perfect_value": 443,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 508,
+          "target": [
+            204,
+            52
+          ],
+          "perfect_value": 488,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 509,
+          "target": [
+            340,
+            441
+          ],
+          "perfect_value": 305,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 510,
+          "target": [
+            452,
+            248
+          ],
+          "perfect_value": 423,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 511,
+          "target": [
+            231,
+            197
+          ],
+          "perfect_value": 333,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 512,
+          "target": [
+            193,
+            229
+          ],
+          "perfect_value": 240,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 513,
+          "target": [
+            293,
+            123
+          ],
+          "perfect_value": 282,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 514,
+          "target": [
+            299,
+            418
+          ],
+          "perfect_value": 127,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 515,
+          "target": [
+            192,
+            142
+          ],
+          "perfect_value": 4,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 516,
+          "target": [
+            40,
+            464
+          ],
+          "perfect_value": 313,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 517,
+          "target": [
+            147,
+            200
+          ],
+          "perfect_value": 258,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 518,
+          "target": [
+            38,
+            148
+          ],
+          "perfect_value": 493,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 519,
+          "target": [
+            469,
+            361
+          ],
+          "perfect_value": 455,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 520,
+          "target": [
+            165,
+            206
+          ],
+          "perfect_value": 59,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 521,
+          "target": [
+            209,
+            75
+          ],
+          "perfect_value": 48,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 522,
+          "target": [
+            213,
+            460
+          ],
+          "perfect_value": 65,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 523,
+          "target": [
+            271,
+            465
+          ],
+          "perfect_value": 366,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 524,
+          "target": [
+            257,
+            157
+          ],
+          "perfect_value": 93,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 525,
+          "target": [
+            65,
+            245
+          ],
+          "perfect_value": 452,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 526,
+          "target": [
+            321,
+            395
+          ],
+          "perfect_value": 334,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 527,
+          "target": [
+            488,
+            382
+          ],
+          "perfect_value": 196,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 528,
+          "target": [
+            110,
+            309
+          ],
+          "perfect_value": 164,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 529,
+          "target": [
+            244,
+            349
+          ],
+          "perfect_value": 338,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 530,
+          "target": [
+            252,
+            309
+          ],
+          "perfect_value": 126,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 531,
+          "target": [
+            184,
+            199
+          ],
+          "perfect_value": 413,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 532,
+          "target": [
+            468,
+            415
+          ],
+          "perfect_value": 236,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 533,
+          "target": [
+            145,
+            444
+          ],
+          "perfect_value": 445,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 534,
+          "target": [
+            134,
+            401
+          ],
+          "perfect_value": 44,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 535,
+          "target": [
+            359,
+            313
+          ],
+          "perfect_value": 487,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 536,
+          "target": [
+            249,
+            311
+          ],
+          "perfect_value": 253,
+          "ordinary_character": 1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 537,
+          "target": [
+            20,
+            345
+          ],
+          "perfect_value": 421,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 538,
+          "target": [
+            335,
+            25
+          ],
+          "perfect_value": 506,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 539,
+          "target": [
+            411,
+            26
+          ],
+          "perfect_value": 446,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 540,
+          "target": [
+            2,
+            361
+          ],
+          "perfect_value": 140,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        }
+      ]
+    },
+    {
+      "original_curve": {
+        "p": 2039,
+        "a": 1,
+        "b": 8,
+        "order": 2113,
+        "generator": [
+          0,
+          637
+        ]
+      },
+      "normalized_curve": {
+        "p": 2039,
+        "a": 1,
+        "b": 8,
+        "order": 2113,
+        "generator": [
+          0,
+          637
+        ]
+      },
+      "scale": 1,
+      "base_phi": 304,
+      "exhaustive": false,
+      "targets": 4,
+      "public_products_verified": 15,
+      "zero_products_excluded": 1,
+      "normalization_counterexample": {
+        "n": 1,
+        "psi_n": 1,
+        "phi_nP": 304,
+        "printed_n_squared_minus_one_rhs": 1,
+        "corrected_n_squared_rhs": 304
+      },
+      "naive_parity_correct": 2,
+      "first_counterexample": {
+        "scalar": 1056,
+        "target": [
+          444,
+          69
+        ],
+        "perfect_value": 1979,
+        "ordinary_value": 1986,
+        "ordinary_character": -1,
+        "guessed_parity": 1,
+        "true_parity": 0
+      },
+      "rows": [
+        {
+          "reference_scalar": 7,
+          "target": [
+            129,
+            1823
+          ],
+          "perfect_value": 76,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 37,
+          "target": [
+            829,
+            1155
+          ],
+          "perfect_value": 130,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 1056,
+          "target": [
+            444,
+            69
+          ],
+          "perfect_value": 1979,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 2111,
+          "target": [
+            1593,
+            467
+          ],
+          "perfect_value": 1490,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        }
+      ]
+    },
+    {
+      "original_curve": {
+        "p": 8191,
+        "a": 0,
+        "b": 7,
+        "order": 8011,
+        "generator": [
+          1,
+          256
+        ]
+      },
+      "normalized_curve": {
+        "p": 8191,
+        "a": 0,
+        "b": 7,
+        "order": 8011,
+        "generator": [
+          1,
+          256
+        ]
+      },
+      "scale": 1,
+      "base_phi": 8091,
+      "exhaustive": false,
+      "targets": 4,
+      "public_products_verified": 15,
+      "zero_products_excluded": 1,
+      "normalization_counterexample": {
+        "n": 1,
+        "psi_n": 1,
+        "phi_nP": 8091,
+        "printed_n_squared_minus_one_rhs": 1,
+        "corrected_n_squared_rhs": 8091
+      },
+      "naive_parity_correct": 3,
+      "first_counterexample": {
+        "scalar": 37,
+        "target": [
+          7001,
+          5491
+        ],
+        "perfect_value": 3645,
+        "ordinary_value": 281,
+        "ordinary_character": -1,
+        "guessed_parity": 0,
+        "true_parity": 1
+      },
+      "rows": [
+        {
+          "reference_scalar": 7,
+          "target": [
+            2837,
+            6966
+          ],
+          "perfect_value": 2447,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 37,
+          "target": [
+            7001,
+            5491
+          ],
+          "perfect_value": 3645,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 4005,
+          "target": [
+            5703,
+            1490
+          ],
+          "perfect_value": 8061,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 8009,
+          "target": [
+            2302,
+            4221
+          ],
+          "perfect_value": 7924,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        }
+      ]
+    },
+    {
+      "original_curve": {
+        "p": 32749,
+        "a": 2,
+        "b": 7,
+        "order": 32707,
+        "generator": [
+          6,
+          5492
+        ]
+      },
+      "normalized_curve": {
+        "p": 32749,
+        "a": 2,
+        "b": 7,
+        "order": 32707,
+        "generator": [
+          6,
+          5492
+        ]
+      },
+      "scale": 1,
+      "base_phi": 27027,
+      "exhaustive": false,
+      "targets": 4,
+      "public_products_verified": 15,
+      "zero_products_excluded": 1,
+      "normalization_counterexample": {
+        "n": 1,
+        "psi_n": 1,
+        "phi_nP": 27027,
+        "printed_n_squared_minus_one_rhs": 1,
+        "corrected_n_squared_rhs": 27027
+      },
+      "naive_parity_correct": 3,
+      "first_counterexample": {
+        "scalar": 32705,
+        "target": [
+          25782,
+          18678
+        ],
+        "perfect_value": 3928,
+        "ordinary_value": 29387,
+        "ordinary_character": -1,
+        "guessed_parity": 0,
+        "true_parity": 1
+      },
+      "rows": [
+        {
+          "reference_scalar": 7,
+          "target": [
+            9432,
+            27285
+          ],
+          "perfect_value": 621,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 37,
+          "target": [
+            21282,
+            23232
+          ],
+          "perfect_value": 16919,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 16353,
+          "target": [
+            26683,
+            13840
+          ],
+          "perfect_value": 6409,
+          "ordinary_character": 1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 32705,
+          "target": [
+            25782,
+            18678
+          ],
+          "perfect_value": 3928,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        }
+      ]
+    },
+    {
+      "original_curve": {
+        "p": 131071,
+        "a": 3,
+        "b": 2,
+        "order": 131321,
+        "generator": [
+          0,
+          512
+        ]
+      },
+      "normalized_curve": {
+        "p": 131071,
+        "a": 95205,
+        "b": 67179,
+        "order": 131321,
+        "generator": [
+          0,
+          85560
+        ]
+      },
+      "scale": 11281,
+      "base_phi": 63337,
+      "exhaustive": false,
+      "targets": 4,
+      "public_products_verified": 15,
+      "zero_products_excluded": 1,
+      "normalization_counterexample": {
+        "n": 1,
+        "psi_n": 1,
+        "phi_nP": 63337,
+        "printed_n_squared_minus_one_rhs": 1,
+        "corrected_n_squared_rhs": 63337
+      },
+      "naive_parity_correct": 0,
+      "first_counterexample": {
+        "scalar": 7,
+        "target": [
+          3798,
+          99495
+        ],
+        "perfect_value": 88923,
+        "ordinary_value": 102655,
+        "ordinary_character": -1,
+        "guessed_parity": 0,
+        "true_parity": 1
+      },
+      "rows": [
+        {
+          "reference_scalar": 7,
+          "target": [
+            3798,
+            99495
+          ],
+          "perfect_value": 88923,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 37,
+          "target": [
+            8033,
+            2806
+          ],
+          "perfect_value": 49165,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 65660,
+          "target": [
+            93684,
+            113627
+          ],
+          "perfect_value": 54780,
+          "ordinary_character": -1,
+          "naive_parity": 1,
+          "both_halving_branches_rational": true
+        },
+        {
+          "reference_scalar": 131319,
+          "target": [
+            55433,
+            59448
+          ],
+          "perfect_value": 88472,
+          "ordinary_character": -1,
+          "naive_parity": 0,
+          "both_halving_branches_rational": true
+        }
+      ]
+    }
+  ],
+  "seconds": 0.5764908900018781,
+  "source": {
+    "url": "https://arxiv.org/pdf/0803.0728v2",
+    "sha256": "1558b3075c7c58de774403aaf149a45feec1b1464605c20443c796bf1d97df69",
+    "local_copy_verified": true,
+    "scope": "Definition (3), known-index evaluation, and Section 7; affine index arguments only.",
+    "normalization_note": "For phi defined by (3), the correct identity is phi(nP)=phi(P)^(n^2)*psi_n(P). The exponent n^2-1 printed in v2 (4) belongs to phi(nP)/phi(P), and fails already at n=1 for phi(P)!=1. The audit uses the composition-derived n^2 identity."
+  },
+  "cost_scope": "Reference scalar enumeration and ordinary-index evaluation are diagnostic work; neither is an unknown-scalar recovery procedure. Public phi and product functions receive only public points and known integer indices.",
+  "conclusion": "Halving rationality accepts both bit choices. Public even-A characters do not supply the odd-A character needed for parity. No cheap scalar oracle established."
+}

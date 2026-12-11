@@ -1,0 +1,7277 @@
+{
+  "complete": true,
+  "seed": 20261206,
+  "query_ms": 2000,
+  "memory_mb": 2048,
+  "records": [
+    {
+      "curve": {
+        "p": 5,
+        "a": 2,
+        "b": 1,
+        "order": 7,
+        "generator": [
+          0,
+          1
+        ]
+      },
+      "target": [
+        1,
+        3
+      ],
+      "measurement": {
+        "order": 7,
+        "p": 5,
+        "trial": 0,
+        "method": "bsgs",
+        "status": "recovered",
+        "verified": 1,
+        "seconds": 9.665312245488167e-05,
+        "group_additions": 15
+      },
+      "result": {
+        "scalar": 2,
+        "group_additions": 15,
+        "counts": {
+          "input_validation_group_additions": 10,
+          "preprocessing_hash_probes": 3,
+          "preprocessing_group_additions": 3,
+          "query_hash_probes": 1,
+          "certificate_group_additions": 2
+        },
+        "oracle_peak_point_records": 3
+      }
+    },
+    {
+      "curve": {
+        "p": 5,
+        "a": 2,
+        "b": 1,
+        "order": 7,
+        "generator": [
+          0,
+          1
+        ]
+      },
+      "target": [
+        1,
+        3
+      ],
+      "measurement": {
+        "order": 7,
+        "p": 5,
+        "trial": 0,
+        "method": "rho",
+        "status": "recovered",
+        "verified": 1,
+        "seconds": 0.00033745099790394306,
+        "group_additions": 77
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            null
+          ],
+          "U": 3,
+          "V": 2,
+          "scalar": 2,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 3,
+              "v": 2,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 6,
+              "u": 0,
+              "v": 0,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "seed": 20268206,
+        "partitions": 16,
+        "max_steps": 1200,
+        "max_restarts": 32,
+        "timeout_seconds": null,
+        "walk_steps": 0,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "setup_draws": 16,
+        "search_state_point_records": 18,
+        "information_rank_gain": 1,
+        "recovery_source": "setup_identity",
+        "seconds": 0.0003285929560661316,
+        "group_additions": 77,
+        "counts": {
+          "input_validation_group_additions": 10,
+          "walk_setup_group_additions": 39,
+          "certificate_group_additions": 28
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 5,
+        "a": 2,
+        "b": 1,
+        "order": 7,
+        "generator": [
+          0,
+          1
+        ]
+      },
+      "target": [
+        1,
+        3
+      ],
+      "measurement": {
+        "order": 7,
+        "p": 5,
+        "trial": 0,
+        "method": "d4",
+        "shape": "balanced",
+        "status": "recovered",
+        "verified": 1,
+        "reason": "",
+        "seconds": 0.06912774592638016,
+        "setup_seconds": 0.046288843965157866,
+        "query_seconds": 0.021461668889969587,
+        "decode_seconds": 0.0011542499996721745,
+        "input_bits": 3,
+        "cnf_variables": 446,
+        "cnf_clauses": 1633,
+        "cnf_bytes": 22160,
+        "model_count": 1,
+        "dnnf_nodes": 2,
+        "dnnf_bytes": 1916,
+        "group_additions": 75
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          "U": 5,
+          "V": 1,
+          "scalar": 2,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 0,
+              "v": 1,
+              "row": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  -1
+                ],
+                [
+                  2,
+                  -1
+                ]
+              ]
+            },
+            {
+              "weight": 6,
+              "u": 1,
+              "v": 0,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 1,
+              "u": 2,
+              "v": 0,
+              "row": [
+                [
+                  1,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 1,
+              "u": 4,
+              "v": 0,
+              "row": [
+                [
+                  2,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "information_rank_gain": 1,
+        "recovery_source": "counted_boolean_tree",
+        "shape": "balanced",
+        "query_ms_budget": 2000,
+        "address_space_mb": 2048,
+        "z3_version": "4.16.0",
+        "encoding": "remainder",
+        "field_products": 6,
+        "field_variables": 1,
+        "s3_equations": 2,
+        "input_bits": 3,
+        "cnf_variables": 446,
+        "cnf_clauses": 1633,
+        "cnf_bytes": 22160,
+        "cnf_sha256": "dca05ee2238efa884b64123c5c0197415d31dc99b155aabc66c9c837da2f11d8",
+        "input_mapping": {
+          "t0": [
+            1,
+            2,
+            3
+          ]
+        },
+        "points": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "setup_seconds": 0.046288843965157866,
+        "backend_options": [
+          "--preproc.auto-config=false",
+          "--dpll.cache.bucket.sizeFirstPage=67108864",
+          "--dpll.cache.bucket.sizeAdditionalPage=67108864"
+        ],
+        "query_seconds": 0.021461668889969587,
+        "model": {
+          "t0": 0
+        },
+        "signs": [
+          1,
+          -1,
+          -1
+        ],
+        "model_count": 1,
+        "dnnf_nodes": 2,
+        "dnnf_bytes": 1916,
+        "dnnf_sha256": "fd4ada4668383e3477ecdd6bb9e38be7662981eb4dfeaa145a646023446becaf",
+        "decode_seconds": 0.0011542499996721745,
+        "seconds": 0.06912774592638016,
+        "group_additions": 75,
+        "counts": {
+          "input_validation_group_additions": 10,
+          "power_setup_group_additions": 2,
+          "model_verification_sqrt_calls": 1,
+          "model_verification_group_additions": 7,
+          "certificate_group_additions": 56
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 5,
+        "a": 2,
+        "b": 1,
+        "order": 7,
+        "generator": [
+          0,
+          1
+        ]
+      },
+      "target": [
+        1,
+        3
+      ],
+      "measurement": {
+        "order": 7,
+        "p": 5,
+        "trial": 0,
+        "method": "d4",
+        "shape": "chain",
+        "status": "recovered",
+        "verified": 1,
+        "reason": "",
+        "seconds": 0.06501116580329835,
+        "setup_seconds": 0.039294603979215026,
+        "query_seconds": 0.023964206920936704,
+        "decode_seconds": 0.0014188119675964117,
+        "input_bits": 3,
+        "cnf_variables": 451,
+        "cnf_clauses": 1647,
+        "cnf_bytes": 22349,
+        "model_count": 1,
+        "dnnf_nodes": 2,
+        "dnnf_bytes": 1933,
+        "group_additions": 76
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          "U": 5,
+          "V": 1,
+          "scalar": 2,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 0,
+              "v": 1,
+              "row": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  -1
+                ],
+                [
+                  2,
+                  -1
+                ]
+              ]
+            },
+            {
+              "weight": 6,
+              "u": 1,
+              "v": 0,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 1,
+              "u": 2,
+              "v": 0,
+              "row": [
+                [
+                  1,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 1,
+              "u": 4,
+              "v": 0,
+              "row": [
+                [
+                  2,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "information_rank_gain": 1,
+        "recovery_source": "counted_boolean_tree",
+        "shape": "chain",
+        "query_ms_budget": 2000,
+        "address_space_mb": 2048,
+        "z3_version": "4.16.0",
+        "encoding": "remainder",
+        "field_products": 6,
+        "field_variables": 1,
+        "s3_equations": 2,
+        "input_bits": 3,
+        "cnf_variables": 451,
+        "cnf_clauses": 1647,
+        "cnf_bytes": 22349,
+        "cnf_sha256": "1d83a5461fffd6622c796c5fa27c612e71fc3bc182470ee4b1440ab852b1d50a",
+        "input_mapping": {
+          "t0": [
+            1,
+            2,
+            3
+          ]
+        },
+        "points": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "setup_seconds": 0.039294603979215026,
+        "backend_options": [
+          "--preproc.auto-config=false",
+          "--dpll.cache.bucket.sizeFirstPage=67108864",
+          "--dpll.cache.bucket.sizeAdditionalPage=67108864"
+        ],
+        "query_seconds": 0.023964206920936704,
+        "model": {
+          "t0": 0
+        },
+        "signs": [
+          1,
+          -1,
+          -1
+        ],
+        "model_count": 1,
+        "dnnf_nodes": 2,
+        "dnnf_bytes": 1933,
+        "dnnf_sha256": "a5cfc8b51ec89b331ae156b2949d15ad027be859a8ec2b155474739c2fd78bd7",
+        "decode_seconds": 0.0014188119675964117,
+        "seconds": 0.06501116580329835,
+        "group_additions": 76,
+        "counts": {
+          "input_validation_group_additions": 10,
+          "power_setup_group_additions": 2,
+          "model_verification_sqrt_calls": 1,
+          "model_verification_group_additions": 8,
+          "certificate_group_additions": 56
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 5,
+        "a": 2,
+        "b": 1,
+        "order": 7,
+        "generator": [
+          0,
+          1
+        ]
+      },
+      "target": [
+        1,
+        3
+      ],
+      "measurement": {
+        "order": 7,
+        "p": 5,
+        "trial": 1,
+        "method": "bsgs",
+        "status": "recovered",
+        "verified": 1,
+        "seconds": 5.765003152191639e-05,
+        "group_additions": 15
+      },
+      "result": {
+        "scalar": 2,
+        "group_additions": 15,
+        "counts": {
+          "input_validation_group_additions": 10,
+          "preprocessing_hash_probes": 3,
+          "preprocessing_group_additions": 3,
+          "query_hash_probes": 1,
+          "certificate_group_additions": 2
+        },
+        "oracle_peak_point_records": 3
+      }
+    },
+    {
+      "curve": {
+        "p": 5,
+        "a": 2,
+        "b": 1,
+        "order": 7,
+        "generator": [
+          0,
+          1
+        ]
+      },
+      "target": [
+        1,
+        3
+      ],
+      "measurement": {
+        "order": 7,
+        "p": 5,
+        "trial": 1,
+        "method": "rho",
+        "status": "recovered",
+        "verified": 1,
+        "seconds": 0.00019814609549939632,
+        "group_additions": 85
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            null
+          ],
+          "U": 2,
+          "V": 6,
+          "scalar": 2,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 2,
+              "v": 6,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 6,
+              "u": 0,
+              "v": 0,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "seed": 20268207,
+        "partitions": 16,
+        "max_steps": 1200,
+        "max_restarts": 32,
+        "timeout_seconds": null,
+        "walk_steps": 0,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "setup_draws": 16,
+        "search_state_point_records": 18,
+        "information_rank_gain": 1,
+        "recovery_source": "setup_identity",
+        "seconds": 0.00018067192286252975,
+        "group_additions": 85,
+        "counts": {
+          "input_validation_group_additions": 10,
+          "walk_setup_group_additions": 46,
+          "certificate_group_additions": 29
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 5,
+        "a": 2,
+        "b": 1,
+        "order": 7,
+        "generator": [
+          0,
+          1
+        ]
+      },
+      "target": [
+        1,
+        3
+      ],
+      "measurement": {
+        "order": 7,
+        "p": 5,
+        "trial": 1,
+        "method": "d4",
+        "shape": "balanced",
+        "status": "recovered",
+        "verified": 1,
+        "reason": "",
+        "seconds": 0.06770112994126976,
+        "setup_seconds": 0.042029493022710085,
+        "query_seconds": 0.023604966001585126,
+        "decode_seconds": 0.001770959934219718,
+        "input_bits": 3,
+        "cnf_variables": 446,
+        "cnf_clauses": 1633,
+        "cnf_bytes": 22160,
+        "model_count": 1,
+        "dnnf_nodes": 2,
+        "dnnf_bytes": 1916,
+        "group_additions": 75
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          "U": 5,
+          "V": 1,
+          "scalar": 2,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 0,
+              "v": 1,
+              "row": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  -1
+                ],
+                [
+                  2,
+                  -1
+                ]
+              ]
+            },
+            {
+              "weight": 6,
+              "u": 1,
+              "v": 0,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 1,
+              "u": 2,
+              "v": 0,
+              "row": [
+                [
+                  1,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 1,
+              "u": 4,
+              "v": 0,
+              "row": [
+                [
+                  2,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "information_rank_gain": 1,
+        "recovery_source": "counted_boolean_tree",
+        "shape": "balanced",
+        "query_ms_budget": 2000,
+        "address_space_mb": 2048,
+        "z3_version": "4.16.0",
+        "encoding": "remainder",
+        "field_products": 6,
+        "field_variables": 1,
+        "s3_equations": 2,
+        "input_bits": 3,
+        "cnf_variables": 446,
+        "cnf_clauses": 1633,
+        "cnf_bytes": 22160,
+        "cnf_sha256": "afa9d1feaabcd75aa925e41c524593498adf25e53dac8bcf01b5de6e4de16f8c",
+        "input_mapping": {
+          "t0": [
+            1,
+            2,
+            3
+          ]
+        },
+        "points": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "setup_seconds": 0.042029493022710085,
+        "backend_options": [
+          "--preproc.auto-config=false",
+          "--dpll.cache.bucket.sizeFirstPage=67108864",
+          "--dpll.cache.bucket.sizeAdditionalPage=67108864"
+        ],
+        "query_seconds": 0.023604966001585126,
+        "model": {
+          "t0": 0
+        },
+        "signs": [
+          1,
+          -1,
+          -1
+        ],
+        "model_count": 1,
+        "dnnf_nodes": 2,
+        "dnnf_bytes": 1916,
+        "dnnf_sha256": "cbca8c7855c1b995431263f5fc411196252a447d75b480864247a72156f1195d",
+        "decode_seconds": 0.001770959934219718,
+        "seconds": 0.06770112994126976,
+        "group_additions": 75,
+        "counts": {
+          "input_validation_group_additions": 10,
+          "power_setup_group_additions": 2,
+          "model_verification_sqrt_calls": 1,
+          "model_verification_group_additions": 7,
+          "certificate_group_additions": 56
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 5,
+        "a": 2,
+        "b": 1,
+        "order": 7,
+        "generator": [
+          0,
+          1
+        ]
+      },
+      "target": [
+        1,
+        3
+      ],
+      "measurement": {
+        "order": 7,
+        "p": 5,
+        "trial": 1,
+        "method": "d4",
+        "shape": "chain",
+        "status": "recovered",
+        "verified": 1,
+        "reason": "",
+        "seconds": 0.07001154287718236,
+        "setup_seconds": 0.04123866185545921,
+        "query_seconds": 0.02723120618611574,
+        "decode_seconds": 0.0012830940540879965,
+        "input_bits": 3,
+        "cnf_variables": 451,
+        "cnf_clauses": 1647,
+        "cnf_bytes": 22348,
+        "model_count": 1,
+        "dnnf_nodes": 2,
+        "dnnf_bytes": 1933,
+        "group_additions": 76
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              3
+            ],
+            [
+              3,
+              2
+            ]
+          ],
+          "U": 5,
+          "V": 1,
+          "scalar": 2,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 0,
+              "v": 1,
+              "row": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  -1
+                ],
+                [
+                  2,
+                  -1
+                ]
+              ]
+            },
+            {
+              "weight": 6,
+              "u": 1,
+              "v": 0,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 1,
+              "u": 2,
+              "v": 0,
+              "row": [
+                [
+                  1,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 1,
+              "u": 4,
+              "v": 0,
+              "row": [
+                [
+                  2,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "information_rank_gain": 1,
+        "recovery_source": "counted_boolean_tree",
+        "shape": "chain",
+        "query_ms_budget": 2000,
+        "address_space_mb": 2048,
+        "z3_version": "4.16.0",
+        "encoding": "remainder",
+        "field_products": 6,
+        "field_variables": 1,
+        "s3_equations": 2,
+        "input_bits": 3,
+        "cnf_variables": 451,
+        "cnf_clauses": 1647,
+        "cnf_bytes": 22348,
+        "cnf_sha256": "728929c9db96791b307bd3b38b2841b4b1dc1c5f575aa22149c26fefc7659aea",
+        "input_mapping": {
+          "t0": [
+            1,
+            2,
+            3
+          ]
+        },
+        "points": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "setup_seconds": 0.04123866185545921,
+        "backend_options": [
+          "--preproc.auto-config=false",
+          "--dpll.cache.bucket.sizeFirstPage=67108864",
+          "--dpll.cache.bucket.sizeAdditionalPage=67108864"
+        ],
+        "query_seconds": 0.02723120618611574,
+        "model": {
+          "t0": 0
+        },
+        "signs": [
+          1,
+          -1,
+          -1
+        ],
+        "model_count": 1,
+        "dnnf_nodes": 2,
+        "dnnf_bytes": 1933,
+        "dnnf_sha256": "9b738d8134d05ad08aa89745a078fb5a57a500b2243d12efdbf7ed8c10560243",
+        "decode_seconds": 0.0012830940540879965,
+        "seconds": 0.07001154287718236,
+        "group_additions": 76,
+        "counts": {
+          "input_validation_group_additions": 10,
+          "power_setup_group_additions": 2,
+          "model_verification_sqrt_calls": 1,
+          "model_verification_group_additions": 8,
+          "certificate_group_additions": 56
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 13,
+        "a": 0,
+        "b": 2,
+        "order": 19,
+        "generator": [
+          1,
+          4
+        ]
+      },
+      "target": [
+        1,
+        9
+      ],
+      "measurement": {
+        "order": 19,
+        "p": 13,
+        "trial": 0,
+        "method": "bsgs",
+        "status": "recovered",
+        "verified": 1,
+        "seconds": 8.829706348478794e-05,
+        "group_additions": 28
+      },
+      "result": {
+        "scalar": 18,
+        "group_additions": 28,
+        "counts": {
+          "input_validation_group_additions": 14,
+          "preprocessing_hash_probes": 5,
+          "preprocessing_group_additions": 5,
+          "query_hash_probes": 4,
+          "query_group_additions": 3,
+          "certificate_group_additions": 6
+        },
+        "oracle_peak_point_records": 5
+      }
+    },
+    {
+      "curve": {
+        "p": 13,
+        "a": 0,
+        "b": 2,
+        "order": 19,
+        "generator": [
+          1,
+          4
+        ]
+      },
+      "target": [
+        1,
+        9
+      ],
+      "measurement": {
+        "order": 19,
+        "p": 13,
+        "trial": 0,
+        "method": "rho",
+        "status": "recovered",
+        "verified": 1,
+        "seconds": 0.00020905700512230396,
+        "group_additions": 130
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            null
+          ],
+          "U": 9,
+          "V": 9,
+          "scalar": 18,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 9,
+              "v": 9,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 18,
+              "u": 0,
+              "v": 0,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "seed": 20280206,
+        "partitions": 16,
+        "max_steps": 1400,
+        "max_restarts": 32,
+        "timeout_seconds": null,
+        "walk_steps": 0,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "setup_draws": 16,
+        "search_state_point_records": 18,
+        "information_rank_gain": 1,
+        "recovery_source": "setup_identity",
+        "seconds": 0.00020159222185611725,
+        "group_additions": 130,
+        "counts": {
+          "input_validation_group_additions": 14,
+          "walk_setup_group_additions": 73,
+          "certificate_group_additions": 43
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 13,
+        "a": 0,
+        "b": 2,
+        "order": 19,
+        "generator": [
+          1,
+          4
+        ]
+      },
+      "target": [
+        1,
+        9
+      ],
+      "measurement": {
+        "order": 19,
+        "p": 13,
+        "trial": 0,
+        "method": "d4",
+        "shape": "balanced",
+        "status": "recovered",
+        "verified": 1,
+        "reason": "",
+        "seconds": 0.4937919850926846,
+        "setup_seconds": 0.29008179414086044,
+        "query_seconds": 0.19618830899707973,
+        "decode_seconds": 0.007246949942782521,
+        "input_bits": 12,
+        "cnf_variables": 3372,
+        "cnf_clauses": 12154,
+        "cnf_bytes": 193266,
+        "model_count": 1,
+        "dnnf_nodes": 2,
+        "dnnf_bytes": 17154,
+        "group_additions": 134
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              10,
+              1
+            ],
+            [
+              3,
+              9
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "U": 1,
+          "V": 1,
+          "scalar": 18,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 0,
+              "v": 1,
+              "row": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  4,
+                  -1
+                ]
+              ]
+            },
+            {
+              "weight": 18,
+              "u": 1,
+              "v": 0,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 18,
+              "u": 2,
+              "v": 0,
+              "row": [
+                [
+                  1,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 18,
+              "u": 4,
+              "v": 0,
+              "row": [
+                [
+                  2,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 18,
+              "u": 8,
+              "v": 0,
+              "row": [
+                [
+                  3,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 1,
+              "u": 16,
+              "v": 0,
+              "row": [
+                [
+                  4,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "information_rank_gain": 1,
+        "recovery_source": "counted_boolean_tree",
+        "shape": "balanced",
+        "query_ms_budget": 2000,
+        "address_space_mb": 2048,
+        "z3_version": "4.16.0",
+        "encoding": "fold",
+        "field_products": 17,
+        "field_variables": 3,
+        "s3_equations": 4,
+        "input_bits": 12,
+        "cnf_variables": 3372,
+        "cnf_clauses": 12154,
+        "cnf_bytes": 193266,
+        "cnf_sha256": "16fc571cd6115996b3505ddf67ec3be6887dda4ba3205ec6d701fb9ddba34e7d",
+        "input_mapping": {
+          "t0": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "t1": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "t2": [
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "points": [
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            10,
+            1
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            6,
+            6
+          ]
+        ],
+        "setup_seconds": 0.29008179414086044,
+        "backend_options": [
+          "--preproc.auto-config=false",
+          "--dpll.cache.bucket.sizeFirstPage=67108864",
+          "--dpll.cache.bucket.sizeAdditionalPage=67108864"
+        ],
+        "query_seconds": 0.19618830899707973,
+        "model": {
+          "t0": 6,
+          "t1": 3,
+          "t2": 10
+        },
+        "signs": [
+          1,
+          1,
+          1,
+          1,
+          -1
+        ],
+        "model_count": 1,
+        "dnnf_nodes": 2,
+        "dnnf_bytes": 17154,
+        "dnnf_sha256": "5da998fbf2b6cb73bfcc152bef30dadc758161fd1b0caa4ebfa7f8944bee1f8d",
+        "decode_seconds": 0.007246949942782521,
+        "seconds": 0.4937919850926846,
+        "group_additions": 134,
+        "counts": {
+          "input_validation_group_additions": 14,
+          "power_setup_group_additions": 4,
+          "model_verification_sqrt_calls": 3,
+          "model_verification_group_additions": 14,
+          "certificate_group_additions": 102
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 13,
+        "a": 0,
+        "b": 2,
+        "order": 19,
+        "generator": [
+          1,
+          4
+        ]
+      },
+      "target": [
+        1,
+        9
+      ],
+      "measurement": {
+        "order": 19,
+        "p": 13,
+        "trial": 0,
+        "method": "d4",
+        "shape": "chain",
+        "status": "recovered",
+        "verified": 1,
+        "reason": "",
+        "seconds": 0.5327869090251625,
+        "setup_seconds": 0.28986199712380767,
+        "query_seconds": 0.23464410100132227,
+        "decode_seconds": 0.008041758090257645,
+        "input_bits": 12,
+        "cnf_variables": 3656,
+        "cnf_clauses": 13178,
+        "cnf_bytes": 210849,
+        "model_count": 1,
+        "dnnf_nodes": 2,
+        "dnnf_bytes": 18689,
+        "group_additions": 135
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              10,
+              1
+            ],
+            [
+              3,
+              9
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "U": 1,
+          "V": 1,
+          "scalar": 18,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 0,
+              "v": 1,
+              "row": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  4,
+                  -1
+                ]
+              ]
+            },
+            {
+              "weight": 18,
+              "u": 1,
+              "v": 0,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 18,
+              "u": 2,
+              "v": 0,
+              "row": [
+                [
+                  1,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 18,
+              "u": 4,
+              "v": 0,
+              "row": [
+                [
+                  2,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 18,
+              "u": 8,
+              "v": 0,
+              "row": [
+                [
+                  3,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 1,
+              "u": 16,
+              "v": 0,
+              "row": [
+                [
+                  4,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "information_rank_gain": 1,
+        "recovery_source": "counted_boolean_tree",
+        "shape": "chain",
+        "query_ms_budget": 2000,
+        "address_space_mb": 2048,
+        "z3_version": "4.16.0",
+        "encoding": "fold",
+        "field_products": 17,
+        "field_variables": 3,
+        "s3_equations": 4,
+        "input_bits": 12,
+        "cnf_variables": 3656,
+        "cnf_clauses": 13178,
+        "cnf_bytes": 210849,
+        "cnf_sha256": "ba76a77eb6b62475a6d513f4083257370fec69e5651b5bee2ecaab2fce752cb4",
+        "input_mapping": {
+          "t0": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "t1": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "t2": [
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "points": [
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            10,
+            1
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            6,
+            6
+          ]
+        ],
+        "setup_seconds": 0.28986199712380767,
+        "backend_options": [
+          "--preproc.auto-config=false",
+          "--dpll.cache.bucket.sizeFirstPage=67108864",
+          "--dpll.cache.bucket.sizeAdditionalPage=67108864"
+        ],
+        "query_seconds": 0.23464410100132227,
+        "model": {
+          "t0": 6,
+          "t1": 9,
+          "t2": 10
+        },
+        "signs": [
+          1,
+          1,
+          1,
+          1,
+          -1
+        ],
+        "model_count": 1,
+        "dnnf_nodes": 2,
+        "dnnf_bytes": 18689,
+        "dnnf_sha256": "0dba98f77ddf900788d189cc857c1f08f8b66a4429ecdcedf3ccaddeb85a4157",
+        "decode_seconds": 0.008041758090257645,
+        "seconds": 0.5327869090251625,
+        "group_additions": 135,
+        "counts": {
+          "input_validation_group_additions": 14,
+          "power_setup_group_additions": 4,
+          "model_verification_sqrt_calls": 3,
+          "model_verification_group_additions": 15,
+          "certificate_group_additions": 102
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 13,
+        "a": 0,
+        "b": 2,
+        "order": 19,
+        "generator": [
+          1,
+          4
+        ]
+      },
+      "target": [
+        5,
+        7
+      ],
+      "measurement": {
+        "order": 19,
+        "p": 13,
+        "trial": 1,
+        "method": "bsgs",
+        "status": "recovered",
+        "verified": 1,
+        "seconds": 5.571614019572735e-05,
+        "group_additions": 27
+      },
+      "result": {
+        "scalar": 14,
+        "group_additions": 27,
+        "counts": {
+          "input_validation_group_additions": 14,
+          "preprocessing_hash_probes": 5,
+          "preprocessing_group_additions": 5,
+          "query_hash_probes": 3,
+          "query_group_additions": 2,
+          "certificate_group_additions": 6
+        },
+        "oracle_peak_point_records": 5
+      }
+    },
+    {
+      "curve": {
+        "p": 13,
+        "a": 0,
+        "b": 2,
+        "order": 19,
+        "generator": [
+          1,
+          4
+        ]
+      },
+      "target": [
+        5,
+        7
+      ],
+      "measurement": {
+        "order": 19,
+        "p": 13,
+        "trial": 1,
+        "method": "rho",
+        "status": "recovered",
+        "verified": 1,
+        "seconds": 0.00027284794487059116,
+        "group_additions": 146
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            [
+              2,
+              6
+            ]
+          ],
+          "U": 5,
+          "V": 1,
+          "scalar": 14,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 4,
+              "v": 5,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 18,
+              "u": 18,
+              "v": 4,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "seed": 20280207,
+        "partitions": 16,
+        "max_steps": 1400,
+        "max_restarts": 32,
+        "timeout_seconds": null,
+        "walk_steps": 5,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "setup_draws": 17,
+        "search_state_point_records": 18,
+        "information_rank_gain": 1,
+        "recovery_source": "walk_collision",
+        "seconds": 0.0002663948107510805,
+        "group_additions": 146,
+        "counts": {
+          "input_validation_group_additions": 14,
+          "walk_setup_group_additions": 78,
+          "walk_partition_hashes": 5,
+          "walk_group_additions": 5,
+          "certificate_group_additions": 49
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 13,
+        "a": 0,
+        "b": 2,
+        "order": 19,
+        "generator": [
+          1,
+          4
+        ]
+      },
+      "target": [
+        5,
+        7
+      ],
+      "measurement": {
+        "order": 19,
+        "p": 13,
+        "trial": 1,
+        "method": "d4",
+        "shape": "balanced",
+        "status": "recovered",
+        "verified": 1,
+        "reason": "",
+        "seconds": 0.5023396799806505,
+        "setup_seconds": 0.26683028787374496,
+        "query_seconds": 0.22159332898445427,
+        "decode_seconds": 0.013458323897793889,
+        "input_bits": 12,
+        "cnf_variables": 3593,
+        "cnf_clauses": 12941,
+        "cnf_bytes": 206522,
+        "model_count": 1,
+        "dnnf_nodes": 2,
+        "dnnf_bytes": 18398,
+        "group_additions": 140
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              10,
+              1
+            ],
+            [
+              3,
+              9
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "U": 5,
+          "V": 1,
+          "scalar": 14,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 0,
+              "v": 1,
+              "row": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  -1
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  4,
+                  -1
+                ]
+              ]
+            },
+            {
+              "weight": 18,
+              "u": 1,
+              "v": 0,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 1,
+              "u": 2,
+              "v": 0,
+              "row": [
+                [
+                  1,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 18,
+              "u": 4,
+              "v": 0,
+              "row": [
+                [
+                  2,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 18,
+              "u": 8,
+              "v": 0,
+              "row": [
+                [
+                  3,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 1,
+              "u": 16,
+              "v": 0,
+              "row": [
+                [
+                  4,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "information_rank_gain": 1,
+        "recovery_source": "counted_boolean_tree",
+        "shape": "balanced",
+        "query_ms_budget": 2000,
+        "address_space_mb": 2048,
+        "z3_version": "4.16.0",
+        "encoding": "fold",
+        "field_products": 19,
+        "field_variables": 3,
+        "s3_equations": 4,
+        "input_bits": 12,
+        "cnf_variables": 3593,
+        "cnf_clauses": 12941,
+        "cnf_bytes": 206522,
+        "cnf_sha256": "a5ec085e21f0b3138a9de733a60621c04dff3764194fd5793fd545e3928b3bf7",
+        "input_mapping": {
+          "t0": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "t1": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "t2": [
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "points": [
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            10,
+            1
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            6,
+            6
+          ]
+        ],
+        "setup_seconds": 0.26683028787374496,
+        "backend_options": [
+          "--preproc.auto-config=false",
+          "--dpll.cache.bucket.sizeFirstPage=67108864",
+          "--dpll.cache.bucket.sizeAdditionalPage=67108864"
+        ],
+        "query_seconds": 0.22159332898445427,
+        "model": {
+          "t0": 1,
+          "t1": 3,
+          "t2": 10
+        },
+        "signs": [
+          1,
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "model_count": 1,
+        "dnnf_nodes": 2,
+        "dnnf_bytes": 18398,
+        "dnnf_sha256": "685701a911dd04fabe6e5074391866da39442cba7cca460e3a4eef0824df4608",
+        "decode_seconds": 0.013458323897793889,
+        "seconds": 0.5023396799806505,
+        "group_additions": 140,
+        "counts": {
+          "input_validation_group_additions": 14,
+          "power_setup_group_additions": 4,
+          "model_verification_sqrt_calls": 3,
+          "model_verification_group_additions": 15,
+          "certificate_group_additions": 107
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 13,
+        "a": 0,
+        "b": 2,
+        "order": 19,
+        "generator": [
+          1,
+          4
+        ]
+      },
+      "target": [
+        5,
+        7
+      ],
+      "measurement": {
+        "order": 19,
+        "p": 13,
+        "trial": 1,
+        "method": "d4",
+        "shape": "chain",
+        "status": "recovered",
+        "verified": 1,
+        "reason": "",
+        "seconds": 0.5779740111902356,
+        "setup_seconds": 0.30849790410138667,
+        "query_seconds": 0.25807300209999084,
+        "decode_seconds": 0.011077066883444786,
+        "input_bits": 12,
+        "cnf_variables": 3860,
+        "cnf_clauses": 13902,
+        "cnf_bytes": 223200,
+        "model_count": 1,
+        "dnnf_nodes": 2,
+        "dnnf_bytes": 19812,
+        "group_additions": 141
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              7
+            ],
+            [
+              10,
+              1
+            ],
+            [
+              3,
+              9
+            ],
+            [
+              6,
+              6
+            ]
+          ],
+          "U": 5,
+          "V": 1,
+          "scalar": 14,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 0,
+              "v": 1,
+              "row": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  -1
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  4,
+                  -1
+                ]
+              ]
+            },
+            {
+              "weight": 18,
+              "u": 1,
+              "v": 0,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 1,
+              "u": 2,
+              "v": 0,
+              "row": [
+                [
+                  1,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 18,
+              "u": 4,
+              "v": 0,
+              "row": [
+                [
+                  2,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 18,
+              "u": 8,
+              "v": 0,
+              "row": [
+                [
+                  3,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 1,
+              "u": 16,
+              "v": 0,
+              "row": [
+                [
+                  4,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "information_rank_gain": 1,
+        "recovery_source": "counted_boolean_tree",
+        "shape": "chain",
+        "query_ms_budget": 2000,
+        "address_space_mb": 2048,
+        "z3_version": "4.16.0",
+        "encoding": "fold",
+        "field_products": 19,
+        "field_variables": 3,
+        "s3_equations": 4,
+        "input_bits": 12,
+        "cnf_variables": 3860,
+        "cnf_clauses": 13902,
+        "cnf_bytes": 223200,
+        "cnf_sha256": "feeb11e8e8edb56539554e31480849a1af40f7babcca06ed4599cbf9b11ec9e4",
+        "input_mapping": {
+          "t0": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "t1": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "t2": [
+            9,
+            10,
+            11,
+            12
+          ]
+        },
+        "points": [
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            10,
+            1
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            6,
+            6
+          ]
+        ],
+        "setup_seconds": 0.30849790410138667,
+        "backend_options": [
+          "--preproc.auto-config=false",
+          "--dpll.cache.bucket.sizeFirstPage=67108864",
+          "--dpll.cache.bucket.sizeAdditionalPage=67108864"
+        ],
+        "query_seconds": 0.25807300209999084,
+        "model": {
+          "t0": 1,
+          "t1": 6,
+          "t2": 3
+        },
+        "signs": [
+          1,
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "model_count": 1,
+        "dnnf_nodes": 2,
+        "dnnf_bytes": 19812,
+        "dnnf_sha256": "bdf7666a6591bd95dea90cc03e61c48fa80c97d8d57e271efced10c275c5c1cd",
+        "decode_seconds": 0.011077066883444786,
+        "seconds": 0.5779740111902356,
+        "group_additions": 141,
+        "counts": {
+          "input_validation_group_additions": 14,
+          "power_setup_group_additions": 4,
+          "model_verification_sqrt_calls": 3,
+          "model_verification_group_additions": 16,
+          "certificate_group_additions": 107
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 31,
+        "a": 0,
+        "b": 3,
+        "order": 43,
+        "generator": [
+          1,
+          2
+        ]
+      },
+      "target": [
+        5,
+        29
+      ],
+      "measurement": {
+        "order": 43,
+        "p": 31,
+        "trial": 0,
+        "method": "bsgs",
+        "status": "recovered",
+        "verified": 1,
+        "seconds": 7.975101470947266e-05,
+        "group_additions": 38
+      },
+      "result": {
+        "scalar": 37,
+        "group_additions": 38,
+        "counts": {
+          "input_validation_group_additions": 18,
+          "preprocessing_hash_probes": 7,
+          "preprocessing_group_additions": 7,
+          "query_hash_probes": 6,
+          "query_group_additions": 5,
+          "certificate_group_additions": 8
+        },
+        "oracle_peak_point_records": 7
+      }
+    },
+    {
+      "curve": {
+        "p": 31,
+        "a": 0,
+        "b": 3,
+        "order": 43,
+        "generator": [
+          1,
+          2
+        ]
+      },
+      "target": [
+        5,
+        29
+      ],
+      "measurement": {
+        "order": 43,
+        "p": 31,
+        "trial": 0,
+        "method": "rho",
+        "status": "recovered",
+        "verified": 1,
+        "seconds": 0.0002402360551059246,
+        "group_additions": 164
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            null
+          ],
+          "U": 23,
+          "V": 11,
+          "scalar": 37,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 23,
+              "v": 11,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 42,
+              "u": 0,
+              "v": 0,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "seed": 20304206,
+        "partitions": 16,
+        "max_steps": 1600,
+        "max_restarts": 32,
+        "timeout_seconds": null,
+        "walk_steps": 0,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "setup_draws": 16,
+        "search_state_point_records": 18,
+        "information_rank_gain": 1,
+        "recovery_source": "setup_identity",
+        "seconds": 0.0002345549874007702,
+        "group_additions": 164,
+        "counts": {
+          "input_validation_group_additions": 18,
+          "walk_setup_group_additions": 91,
+          "certificate_group_additions": 55
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 31,
+        "a": 0,
+        "b": 3,
+        "order": 43,
+        "generator": [
+          1,
+          2
+        ]
+      },
+      "target": [
+        5,
+        29
+      ],
+      "measurement": {
+        "order": 43,
+        "p": 31,
+        "trial": 0,
+        "method": "d4",
+        "shape": "balanced",
+        "status": "recovered",
+        "verified": 1,
+        "reason": "",
+        "seconds": 0.8847041381523013,
+        "setup_seconds": 0.3347976009827107,
+        "query_seconds": 0.5369525689166039,
+        "decode_seconds": 0.012607069918885827,
+        "input_bits": 20,
+        "cnf_variables": 4440,
+        "cnf_clauses": 15785,
+        "cnf_bytes": 249003,
+        "model_count": 2,
+        "dnnf_nodes": 4,
+        "dnnf_bytes": 28703,
+        "group_additions": 196
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            [
+              1,
+              2
+            ],
+            [
+              16,
+              10
+            ],
+            [
+              24,
+              30
+            ],
+            [
+              30,
+              8
+            ],
+            [
+              7,
+              6
+            ],
+            [
+              14,
+              9
+            ]
+          ],
+          "U": 6,
+          "V": 1,
+          "scalar": 37,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 0,
+              "v": 1,
+              "row": [
+                [
+                  0,
+                  -1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  -1
+                ],
+                [
+                  3,
+                  -1
+                ],
+                [
+                  4,
+                  1
+                ],
+                [
+                  5,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 1,
+              "u": 1,
+              "v": 0,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 42,
+              "u": 2,
+              "v": 0,
+              "row": [
+                [
+                  1,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 1,
+              "u": 4,
+              "v": 0,
+              "row": [
+                [
+                  2,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 1,
+              "u": 8,
+              "v": 0,
+              "row": [
+                [
+                  3,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 42,
+              "u": 16,
+              "v": 0,
+              "row": [
+                [
+                  4,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 42,
+              "u": 32,
+              "v": 0,
+              "row": [
+                [
+                  5,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "information_rank_gain": 1,
+        "recovery_source": "counted_boolean_tree",
+        "shape": "balanced",
+        "query_ms_budget": 2000,
+        "address_space_mb": 2048,
+        "z3_version": "4.16.0",
+        "encoding": "fold",
+        "field_products": 24,
+        "field_variables": 4,
+        "s3_equations": 5,
+        "input_bits": 20,
+        "cnf_variables": 4440,
+        "cnf_clauses": 15785,
+        "cnf_bytes": 249003,
+        "cnf_sha256": "c72d306f497f9d4173261fd133373843ad5e409a84ec0ad31a1a49cc1b1b0d8e",
+        "input_mapping": {
+          "t0": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "t1": [
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "t2": [
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "t3": [
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        },
+        "points": [
+          [
+            1,
+            2
+          ],
+          [
+            16,
+            10
+          ],
+          [
+            24,
+            30
+          ],
+          [
+            30,
+            8
+          ],
+          [
+            7,
+            6
+          ],
+          [
+            14,
+            9
+          ]
+        ],
+        "setup_seconds": 0.3347976009827107,
+        "backend_options": [
+          "--preproc.auto-config=false",
+          "--dpll.cache.bucket.sizeFirstPage=67108864",
+          "--dpll.cache.bucket.sizeAdditionalPage=67108864"
+        ],
+        "query_seconds": 0.5369525689166039,
+        "model": {
+          "t0": 16,
+          "t1": 22,
+          "t2": 26,
+          "t3": 22
+        },
+        "signs": [
+          -1,
+          1,
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "model_count": 2,
+        "dnnf_nodes": 4,
+        "dnnf_bytes": 28703,
+        "dnnf_sha256": "78aceab6174ce7ca66b2e340421440cc26321eed62d0b9ce63dc58b322394513",
+        "decode_seconds": 0.012607069918885827,
+        "seconds": 0.8847041381523013,
+        "group_additions": 196,
+        "counts": {
+          "input_validation_group_additions": 18,
+          "power_setup_group_additions": 5,
+          "model_verification_sqrt_calls": 4,
+          "model_verification_group_additions": 19,
+          "certificate_group_additions": 154
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 31,
+        "a": 0,
+        "b": 3,
+        "order": 43,
+        "generator": [
+          1,
+          2
+        ]
+      },
+      "target": [
+        5,
+        29
+      ],
+      "measurement": {
+        "order": 43,
+        "p": 31,
+        "trial": 0,
+        "method": "d4",
+        "shape": "chain",
+        "status": "recovered",
+        "verified": 1,
+        "reason": "",
+        "seconds": 1.4265982178039849,
+        "setup_seconds": 0.3601772040128708,
+        "query_seconds": 1.051086249994114,
+        "decode_seconds": 0.015095901908352971,
+        "input_bits": 20,
+        "cnf_variables": 4755,
+        "cnf_clauses": 16885,
+        "cnf_bytes": 266876,
+        "model_count": 2,
+        "dnnf_nodes": 4,
+        "dnnf_bytes": 33337,
+        "group_additions": 201
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            [
+              1,
+              2
+            ],
+            [
+              16,
+              10
+            ],
+            [
+              24,
+              30
+            ],
+            [
+              30,
+              8
+            ],
+            [
+              7,
+              6
+            ],
+            [
+              14,
+              9
+            ]
+          ],
+          "U": 6,
+          "V": 1,
+          "scalar": 37,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 0,
+              "v": 1,
+              "row": [
+                [
+                  0,
+                  1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  1
+                ],
+                [
+                  3,
+                  -1
+                ],
+                [
+                  4,
+                  -1
+                ],
+                [
+                  5,
+                  -1
+                ]
+              ]
+            },
+            {
+              "weight": 42,
+              "u": 1,
+              "v": 0,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 42,
+              "u": 2,
+              "v": 0,
+              "row": [
+                [
+                  1,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 42,
+              "u": 4,
+              "v": 0,
+              "row": [
+                [
+                  2,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 1,
+              "u": 8,
+              "v": 0,
+              "row": [
+                [
+                  3,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 1,
+              "u": 16,
+              "v": 0,
+              "row": [
+                [
+                  4,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 1,
+              "u": 32,
+              "v": 0,
+              "row": [
+                [
+                  5,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "information_rank_gain": 1,
+        "recovery_source": "counted_boolean_tree",
+        "shape": "chain",
+        "query_ms_budget": 2000,
+        "address_space_mb": 2048,
+        "z3_version": "4.16.0",
+        "encoding": "fold",
+        "field_products": 24,
+        "field_variables": 4,
+        "s3_equations": 5,
+        "input_bits": 20,
+        "cnf_variables": 4755,
+        "cnf_clauses": 16885,
+        "cnf_bytes": 266876,
+        "cnf_sha256": "829036171e6766761bc16c510b20c048149f0dd9f86891c6ff154b47d6b7b84b",
+        "input_mapping": {
+          "t0": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "t1": [
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "t2": [
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "t3": [
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        },
+        "points": [
+          [
+            1,
+            2
+          ],
+          [
+            16,
+            10
+          ],
+          [
+            24,
+            30
+          ],
+          [
+            30,
+            8
+          ],
+          [
+            7,
+            6
+          ],
+          [
+            14,
+            9
+          ]
+        ],
+        "setup_seconds": 0.3601772040128708,
+        "backend_options": [
+          "--preproc.auto-config=false",
+          "--dpll.cache.bucket.sizeFirstPage=67108864",
+          "--dpll.cache.bucket.sizeAdditionalPage=67108864"
+        ],
+        "query_seconds": 1.051086249994114,
+        "model": {
+          "t0": 22,
+          "t1": 25,
+          "t2": 1,
+          "t3": 20
+        },
+        "signs": [
+          1,
+          1,
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "model_count": 2,
+        "dnnf_nodes": 4,
+        "dnnf_bytes": 33337,
+        "dnnf_sha256": "aa4610159812ee300cd19b323aa7f280c7398647e2758be93065007e7ea5d3fb",
+        "decode_seconds": 0.015095901908352971,
+        "seconds": 1.4265982178039849,
+        "group_additions": 201,
+        "counts": {
+          "input_validation_group_additions": 18,
+          "power_setup_group_additions": 5,
+          "model_verification_sqrt_calls": 4,
+          "model_verification_group_additions": 24,
+          "certificate_group_additions": 154
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 31,
+        "a": 0,
+        "b": 3,
+        "order": 43,
+        "generator": [
+          1,
+          2
+        ]
+      },
+      "target": [
+        23,
+        7
+      ],
+      "measurement": {
+        "order": 43,
+        "p": 31,
+        "trial": 1,
+        "method": "bsgs",
+        "status": "recovered",
+        "verified": 1,
+        "seconds": 8.164485916495323e-05,
+        "group_additions": 35
+      },
+      "result": {
+        "scalar": 21,
+        "group_additions": 35,
+        "counts": {
+          "input_validation_group_additions": 18,
+          "preprocessing_hash_probes": 7,
+          "preprocessing_group_additions": 7,
+          "query_hash_probes": 4,
+          "query_group_additions": 3,
+          "certificate_group_additions": 7
+        },
+        "oracle_peak_point_records": 7
+      }
+    },
+    {
+      "curve": {
+        "p": 31,
+        "a": 0,
+        "b": 3,
+        "order": 43,
+        "generator": [
+          1,
+          2
+        ]
+      },
+      "target": [
+        23,
+        7
+      ],
+      "measurement": {
+        "order": 43,
+        "p": 31,
+        "trial": 1,
+        "method": "rho",
+        "status": "recovered",
+        "verified": 1,
+        "seconds": 0.0002471189945936203,
+        "group_additions": 162
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            null
+          ],
+          "U": 18,
+          "V": 36,
+          "scalar": 21,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 18,
+              "v": 36,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 42,
+              "u": 0,
+              "v": 0,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "seed": 20304207,
+        "partitions": 16,
+        "max_steps": 1600,
+        "max_restarts": 32,
+        "timeout_seconds": null,
+        "walk_steps": 0,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "setup_draws": 16,
+        "search_state_point_records": 18,
+        "information_rank_gain": 1,
+        "recovery_source": "setup_identity",
+        "seconds": 0.00024019600823521614,
+        "group_additions": 162,
+        "counts": {
+          "input_validation_group_additions": 18,
+          "walk_setup_group_additions": 91,
+          "certificate_group_additions": 53
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 31,
+        "a": 0,
+        "b": 3,
+        "order": 43,
+        "generator": [
+          1,
+          2
+        ]
+      },
+      "target": [
+        23,
+        7
+      ],
+      "measurement": {
+        "order": 43,
+        "p": 31,
+        "trial": 1,
+        "method": "d4",
+        "shape": "balanced",
+        "status": "recovered",
+        "verified": 1,
+        "reason": "",
+        "seconds": 0.629597479943186,
+        "setup_seconds": 0.34042309201322496,
+        "query_seconds": 0.2701247548684478,
+        "decode_seconds": 0.018735466990619898,
+        "input_bits": 20,
+        "cnf_variables": 4480,
+        "cnf_clauses": 15931,
+        "cnf_bytes": 251395,
+        "model_count": 1,
+        "dnnf_nodes": 2,
+        "dnnf_bytes": 22910,
+        "group_additions": 195
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            [
+              1,
+              2
+            ],
+            [
+              16,
+              10
+            ],
+            [
+              24,
+              30
+            ],
+            [
+              30,
+              8
+            ],
+            [
+              7,
+              6
+            ],
+            [
+              14,
+              9
+            ]
+          ],
+          "U": 22,
+          "V": 1,
+          "scalar": 21,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 0,
+              "v": 1,
+              "row": [
+                [
+                  0,
+                  -1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  -1
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  4,
+                  -1
+                ],
+                [
+                  5,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 1,
+              "u": 1,
+              "v": 0,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 42,
+              "u": 2,
+              "v": 0,
+              "row": [
+                [
+                  1,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 1,
+              "u": 4,
+              "v": 0,
+              "row": [
+                [
+                  2,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 42,
+              "u": 8,
+              "v": 0,
+              "row": [
+                [
+                  3,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 1,
+              "u": 16,
+              "v": 0,
+              "row": [
+                [
+                  4,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 42,
+              "u": 32,
+              "v": 0,
+              "row": [
+                [
+                  5,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "information_rank_gain": 1,
+        "recovery_source": "counted_boolean_tree",
+        "shape": "balanced",
+        "query_ms_budget": 2000,
+        "address_space_mb": 2048,
+        "z3_version": "4.16.0",
+        "encoding": "fold",
+        "field_products": 24,
+        "field_variables": 4,
+        "s3_equations": 5,
+        "input_bits": 20,
+        "cnf_variables": 4480,
+        "cnf_clauses": 15931,
+        "cnf_bytes": 251395,
+        "cnf_sha256": "ee8e63fbba2da97d11f3f2cadd76b478ed6290e799a6c6ca54bc717b68acc923",
+        "input_mapping": {
+          "t0": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "t1": [
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "t2": [
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "t3": [
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        },
+        "points": [
+          [
+            1,
+            2
+          ],
+          [
+            16,
+            10
+          ],
+          [
+            24,
+            30
+          ],
+          [
+            30,
+            8
+          ],
+          [
+            7,
+            6
+          ],
+          [
+            14,
+            9
+          ]
+        ],
+        "setup_seconds": 0.34042309201322496,
+        "backend_options": [
+          "--preproc.auto-config=false",
+          "--dpll.cache.bucket.sizeFirstPage=67108864",
+          "--dpll.cache.bucket.sizeAdditionalPage=67108864"
+        ],
+        "query_seconds": 0.2701247548684478,
+        "model": {
+          "t0": 16,
+          "t1": 22,
+          "t2": 7,
+          "t3": 27
+        },
+        "signs": [
+          -1,
+          1,
+          -1,
+          1,
+          -1,
+          1
+        ],
+        "model_count": 1,
+        "dnnf_nodes": 2,
+        "dnnf_bytes": 22910,
+        "dnnf_sha256": "c65ac3aeb94cfc8af2a3b79aa64b08650eb0d5a0d3a4cc55c77f531f54fbe47b",
+        "decode_seconds": 0.018735466990619898,
+        "seconds": 0.629597479943186,
+        "group_additions": 195,
+        "counts": {
+          "input_validation_group_additions": 18,
+          "power_setup_group_additions": 5,
+          "model_verification_sqrt_calls": 4,
+          "model_verification_group_additions": 19,
+          "certificate_group_additions": 153
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 31,
+        "a": 0,
+        "b": 3,
+        "order": 43,
+        "generator": [
+          1,
+          2
+        ]
+      },
+      "target": [
+        23,
+        7
+      ],
+      "measurement": {
+        "order": 43,
+        "p": 31,
+        "trial": 1,
+        "method": "d4",
+        "shape": "chain",
+        "status": "recovered",
+        "verified": 1,
+        "reason": "",
+        "seconds": 0.6502930650021881,
+        "setup_seconds": 0.35706460615620017,
+        "query_seconds": 0.2801576799247414,
+        "decode_seconds": 0.01277677109465003,
+        "input_bits": 20,
+        "cnf_variables": 4809,
+        "cnf_clauses": 17083,
+        "cnf_bytes": 270128,
+        "model_count": 1,
+        "dnnf_nodes": 2,
+        "dnnf_bytes": 24745,
+        "group_additions": 192
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            [
+              1,
+              2
+            ],
+            [
+              16,
+              10
+            ],
+            [
+              24,
+              30
+            ],
+            [
+              30,
+              8
+            ],
+            [
+              7,
+              6
+            ],
+            [
+              14,
+              9
+            ]
+          ],
+          "U": 22,
+          "V": 1,
+          "scalar": 21,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 0,
+              "v": 1,
+              "row": [
+                [
+                  0,
+                  -1
+                ],
+                [
+                  1,
+                  1
+                ],
+                [
+                  2,
+                  -1
+                ],
+                [
+                  3,
+                  1
+                ],
+                [
+                  4,
+                  -1
+                ],
+                [
+                  5,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 1,
+              "u": 1,
+              "v": 0,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 42,
+              "u": 2,
+              "v": 0,
+              "row": [
+                [
+                  1,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 1,
+              "u": 4,
+              "v": 0,
+              "row": [
+                [
+                  2,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 42,
+              "u": 8,
+              "v": 0,
+              "row": [
+                [
+                  3,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 1,
+              "u": 16,
+              "v": 0,
+              "row": [
+                [
+                  4,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 42,
+              "u": 32,
+              "v": 0,
+              "row": [
+                [
+                  5,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "information_rank_gain": 1,
+        "recovery_source": "counted_boolean_tree",
+        "shape": "chain",
+        "query_ms_budget": 2000,
+        "address_space_mb": 2048,
+        "z3_version": "4.16.0",
+        "encoding": "fold",
+        "field_products": 24,
+        "field_variables": 4,
+        "s3_equations": 5,
+        "input_bits": 20,
+        "cnf_variables": 4809,
+        "cnf_clauses": 17083,
+        "cnf_bytes": 270128,
+        "cnf_sha256": "80411dd22cb0a0ec592bfba3de0cec791dc60c2f0825ffcd908417e2fd06625f",
+        "input_mapping": {
+          "t0": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "t1": [
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "t2": [
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "t3": [
+            16,
+            17,
+            18,
+            19,
+            20
+          ]
+        },
+        "points": [
+          [
+            1,
+            2
+          ],
+          [
+            16,
+            10
+          ],
+          [
+            24,
+            30
+          ],
+          [
+            30,
+            8
+          ],
+          [
+            7,
+            6
+          ],
+          [
+            14,
+            9
+          ]
+        ],
+        "setup_seconds": 0.35706460615620017,
+        "backend_options": [
+          "--preproc.auto-config=false",
+          "--dpll.cache.bucket.sizeFirstPage=67108864",
+          "--dpll.cache.bucket.sizeAdditionalPage=67108864"
+        ],
+        "query_seconds": 0.2801576799247414,
+        "model": {
+          "t0": 1,
+          "t1": 22,
+          "t2": 26,
+          "t3": 14
+        },
+        "signs": [
+          -1,
+          1,
+          -1,
+          1,
+          -1,
+          1
+        ],
+        "model_count": 1,
+        "dnnf_nodes": 2,
+        "dnnf_bytes": 24745,
+        "dnnf_sha256": "557b0ad690b774565aef69c6d6c2bf06326de787e7789f1721881b9c4d5e88c3",
+        "decode_seconds": 0.01277677109465003,
+        "seconds": 0.6502930650021881,
+        "group_additions": 192,
+        "counts": {
+          "input_validation_group_additions": 18,
+          "power_setup_group_additions": 5,
+          "model_verification_sqrt_calls": 4,
+          "model_verification_group_additions": 16,
+          "certificate_group_additions": 153
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 509,
+        "a": 3,
+        "b": 3,
+        "order": 541,
+        "generator": [
+          2,
+          148
+        ]
+      },
+      "target": [
+        296,
+        160
+      ],
+      "measurement": {
+        "order": 541,
+        "p": 509,
+        "trial": 0,
+        "method": "bsgs",
+        "status": "recovered",
+        "verified": 1,
+        "seconds": 0.00016321009024977684,
+        "group_additions": 61
+      },
+      "result": {
+        "scalar": 37,
+        "group_additions": 61,
+        "counts": {
+          "input_validation_group_additions": 28,
+          "preprocessing_hash_probes": 24,
+          "preprocessing_group_additions": 24,
+          "query_hash_probes": 2,
+          "query_group_additions": 1,
+          "certificate_group_additions": 8
+        },
+        "oracle_peak_point_records": 24
+      }
+    },
+    {
+      "curve": {
+        "p": 509,
+        "a": 3,
+        "b": 3,
+        "order": 541,
+        "generator": [
+          2,
+          148
+        ]
+      },
+      "target": [
+        296,
+        160
+      ],
+      "measurement": {
+        "order": 541,
+        "p": 509,
+        "trial": 0,
+        "method": "rho",
+        "status": "recovered",
+        "verified": 1,
+        "seconds": 0.0006292138714343309,
+        "group_additions": 333
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            [
+              401,
+              402
+            ]
+          ],
+          "U": 229,
+          "V": 257,
+          "scalar": 37,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 513,
+              "v": 262,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 540,
+              "u": 284,
+              "v": 5,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "seed": 20802206,
+        "partitions": 16,
+        "max_steps": 3300,
+        "max_restarts": 32,
+        "timeout_seconds": null,
+        "walk_steps": 46,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "setup_draws": 17,
+        "search_state_point_records": 18,
+        "information_rank_gain": 1,
+        "recovery_source": "walk_collision",
+        "seconds": 0.0006207181140780449,
+        "group_additions": 333,
+        "counts": {
+          "input_validation_group_additions": 28,
+          "walk_setup_group_additions": 165,
+          "walk_partition_hashes": 46,
+          "walk_group_additions": 46,
+          "certificate_group_additions": 94
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 509,
+        "a": 3,
+        "b": 3,
+        "order": 541,
+        "generator": [
+          2,
+          148
+        ]
+      },
+      "target": [
+        296,
+        160
+      ],
+      "measurement": {
+        "order": 541,
+        "p": 509,
+        "trial": 0,
+        "method": "d4",
+        "shape": "balanced",
+        "status": "incomplete",
+        "verified": 0,
+        "reason": "wall_timeout",
+        "seconds": 4.684473340865225,
+        "setup_seconds": 2.675089999800548,
+        "query_seconds": 2.0093113251496106,
+        "decode_seconds": null,
+        "input_bits": 72,
+        "cnf_variables": 36606,
+        "cnf_clauses": 130510,
+        "cnf_bytes": 2390607,
+        "model_count": null,
+        "dnnf_nodes": null,
+        "dnnf_bytes": null,
+        "group_additions": 37
+      },
+      "result": {
+        "status": "incomplete",
+        "reason": "wall_timeout",
+        "certificate": null,
+        "information_rank_gain": 0,
+        "recovery_source": null,
+        "shape": "balanced",
+        "query_ms_budget": 2000,
+        "address_space_mb": 2048,
+        "z3_version": "4.16.0",
+        "encoding": "fold",
+        "field_products": 45,
+        "field_variables": 8,
+        "s3_equations": 9,
+        "input_bits": 72,
+        "cnf_variables": 36606,
+        "cnf_clauses": 130510,
+        "cnf_bytes": 2390607,
+        "cnf_sha256": "8a86b055621f969a3daf2372a78986e0344bc62888fc18edea19d0ed43708287",
+        "input_mapping": {
+          "t0": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "t1": [
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ],
+          "t2": [
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27
+          ],
+          "t3": [
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36
+          ],
+          "t4": [
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45
+          ],
+          "t5": [
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54
+          ],
+          "t6": [
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63
+          ],
+          "t7": [
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72
+          ]
+        },
+        "points": [
+          [
+            2,
+            148
+          ],
+          [
+            411,
+            483
+          ],
+          [
+            20,
+            164
+          ],
+          [
+            145,
+            65
+          ],
+          [
+            65,
+            264
+          ],
+          [
+            340,
+            68
+          ],
+          [
+            443,
+            167
+          ],
+          [
+            229,
+            329
+          ],
+          [
+            393,
+            455
+          ],
+          [
+            193,
+            229
+          ]
+        ],
+        "setup_seconds": 2.675089999800548,
+        "backend_options": [
+          "--preproc.auto-config=false",
+          "--dpll.cache.bucket.sizeFirstPage=67108864",
+          "--dpll.cache.bucket.sizeAdditionalPage=67108864"
+        ],
+        "query_seconds": 2.0093113251496106,
+        "seconds": 4.684473340865225,
+        "group_additions": 37,
+        "counts": {
+          "input_validation_group_additions": 28,
+          "power_setup_group_additions": 9
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 509,
+        "a": 3,
+        "b": 3,
+        "order": 541,
+        "generator": [
+          2,
+          148
+        ]
+      },
+      "target": [
+        296,
+        160
+      ],
+      "measurement": {
+        "order": 541,
+        "p": 509,
+        "trial": 0,
+        "method": "d4",
+        "shape": "chain",
+        "status": "incomplete",
+        "verified": 0,
+        "reason": "wall_timeout",
+        "seconds": 5.038503605872393,
+        "setup_seconds": 3.0256864100228995,
+        "query_seconds": 2.0127727929502726,
+        "decode_seconds": null,
+        "input_bits": 72,
+        "cnf_variables": 39810,
+        "cnf_clauses": 141734,
+        "cnf_bytes": 2604710,
+        "model_count": null,
+        "dnnf_nodes": null,
+        "dnnf_bytes": null,
+        "group_additions": 37
+      },
+      "result": {
+        "status": "incomplete",
+        "reason": "wall_timeout",
+        "certificate": null,
+        "information_rank_gain": 0,
+        "recovery_source": null,
+        "shape": "chain",
+        "query_ms_budget": 2000,
+        "address_space_mb": 2048,
+        "z3_version": "4.16.0",
+        "encoding": "fold",
+        "field_products": 45,
+        "field_variables": 8,
+        "s3_equations": 9,
+        "input_bits": 72,
+        "cnf_variables": 39810,
+        "cnf_clauses": 141734,
+        "cnf_bytes": 2604710,
+        "cnf_sha256": "08f9b2c531eb7368093303adf01013b8505bf585a6f6bfd62edb088f026e2cbe",
+        "input_mapping": {
+          "t0": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "t1": [
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ],
+          "t2": [
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27
+          ],
+          "t3": [
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36
+          ],
+          "t4": [
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45
+          ],
+          "t5": [
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54
+          ],
+          "t6": [
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63
+          ],
+          "t7": [
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72
+          ]
+        },
+        "points": [
+          [
+            2,
+            148
+          ],
+          [
+            411,
+            483
+          ],
+          [
+            20,
+            164
+          ],
+          [
+            145,
+            65
+          ],
+          [
+            65,
+            264
+          ],
+          [
+            340,
+            68
+          ],
+          [
+            443,
+            167
+          ],
+          [
+            229,
+            329
+          ],
+          [
+            393,
+            455
+          ],
+          [
+            193,
+            229
+          ]
+        ],
+        "setup_seconds": 3.0256864100228995,
+        "backend_options": [
+          "--preproc.auto-config=false",
+          "--dpll.cache.bucket.sizeFirstPage=67108864",
+          "--dpll.cache.bucket.sizeAdditionalPage=67108864"
+        ],
+        "query_seconds": 2.0127727929502726,
+        "seconds": 5.038503605872393,
+        "group_additions": 37,
+        "counts": {
+          "input_validation_group_additions": 28,
+          "power_setup_group_additions": 9
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 509,
+        "a": 3,
+        "b": 3,
+        "order": 541,
+        "generator": [
+          2,
+          148
+        ]
+      },
+      "target": [
+        507,
+        45
+      ],
+      "measurement": {
+        "order": 541,
+        "p": 509,
+        "trial": 1,
+        "method": "bsgs",
+        "status": "recovered",
+        "verified": 1,
+        "seconds": 0.00017858901992440224,
+        "group_additions": 62
+      },
+      "result": {
+        "scalar": 52,
+        "group_additions": 62,
+        "counts": {
+          "input_validation_group_additions": 28,
+          "preprocessing_hash_probes": 24,
+          "preprocessing_group_additions": 24,
+          "query_hash_probes": 3,
+          "query_group_additions": 2,
+          "certificate_group_additions": 8
+        },
+        "oracle_peak_point_records": 24
+      }
+    },
+    {
+      "curve": {
+        "p": 509,
+        "a": 3,
+        "b": 3,
+        "order": 541,
+        "generator": [
+          2,
+          148
+        ]
+      },
+      "target": [
+        507,
+        45
+      ],
+      "measurement": {
+        "order": 541,
+        "p": 509,
+        "trial": 1,
+        "method": "rho",
+        "status": "recovered",
+        "verified": 1,
+        "seconds": 0.0010906490497291088,
+        "group_additions": 410
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            [
+              87,
+              498
+            ]
+          ],
+          "U": 392,
+          "V": 367,
+          "scalar": 52,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 85,
+              "v": 96,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 540,
+              "u": 234,
+              "v": 270,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "seed": 20802207,
+        "partitions": 16,
+        "max_steps": 3300,
+        "max_restarts": 32,
+        "timeout_seconds": null,
+        "walk_steps": 97,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "setup_draws": 17,
+        "search_state_point_records": 18,
+        "information_rank_gain": 1,
+        "recovery_source": "walk_collision",
+        "seconds": 0.001081450842320919,
+        "group_additions": 410,
+        "counts": {
+          "input_validation_group_additions": 28,
+          "walk_setup_group_additions": 187,
+          "walk_partition_hashes": 97,
+          "walk_group_additions": 97,
+          "certificate_group_additions": 98
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 509,
+        "a": 3,
+        "b": 3,
+        "order": 541,
+        "generator": [
+          2,
+          148
+        ]
+      },
+      "target": [
+        507,
+        45
+      ],
+      "measurement": {
+        "order": 541,
+        "p": 509,
+        "trial": 1,
+        "method": "d4",
+        "shape": "balanced",
+        "status": "incomplete",
+        "verified": 0,
+        "reason": "wall_timeout",
+        "seconds": 4.680610812967643,
+        "setup_seconds": 2.6718360618688166,
+        "query_seconds": 2.008746627951041,
+        "decode_seconds": null,
+        "input_bits": 72,
+        "cnf_variables": 36703,
+        "cnf_clauses": 130668,
+        "cnf_bytes": 2390141,
+        "model_count": null,
+        "dnnf_nodes": null,
+        "dnnf_bytes": null,
+        "group_additions": 37
+      },
+      "result": {
+        "status": "incomplete",
+        "reason": "wall_timeout",
+        "certificate": null,
+        "information_rank_gain": 0,
+        "recovery_source": null,
+        "shape": "balanced",
+        "query_ms_budget": 2000,
+        "address_space_mb": 2048,
+        "z3_version": "4.16.0",
+        "encoding": "fold",
+        "field_products": 45,
+        "field_variables": 8,
+        "s3_equations": 9,
+        "input_bits": 72,
+        "cnf_variables": 36703,
+        "cnf_clauses": 130668,
+        "cnf_bytes": 2390141,
+        "cnf_sha256": "c2c381d1866dbbac13407f52082e87f4896da4d833ccfb9bcbd377806eb33a77",
+        "input_mapping": {
+          "t0": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "t1": [
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ],
+          "t2": [
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27
+          ],
+          "t3": [
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36
+          ],
+          "t4": [
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45
+          ],
+          "t5": [
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54
+          ],
+          "t6": [
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63
+          ],
+          "t7": [
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72
+          ]
+        },
+        "points": [
+          [
+            2,
+            148
+          ],
+          [
+            411,
+            483
+          ],
+          [
+            20,
+            164
+          ],
+          [
+            145,
+            65
+          ],
+          [
+            65,
+            264
+          ],
+          [
+            340,
+            68
+          ],
+          [
+            443,
+            167
+          ],
+          [
+            229,
+            329
+          ],
+          [
+            393,
+            455
+          ],
+          [
+            193,
+            229
+          ]
+        ],
+        "setup_seconds": 2.6718360618688166,
+        "backend_options": [
+          "--preproc.auto-config=false",
+          "--dpll.cache.bucket.sizeFirstPage=67108864",
+          "--dpll.cache.bucket.sizeAdditionalPage=67108864"
+        ],
+        "query_seconds": 2.008746627951041,
+        "seconds": 4.680610812967643,
+        "group_additions": 37,
+        "counts": {
+          "input_validation_group_additions": 28,
+          "power_setup_group_additions": 9
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 509,
+        "a": 3,
+        "b": 3,
+        "order": 541,
+        "generator": [
+          2,
+          148
+        ]
+      },
+      "target": [
+        507,
+        45
+      ],
+      "measurement": {
+        "order": 541,
+        "p": 509,
+        "trial": 1,
+        "method": "d4",
+        "shape": "chain",
+        "status": "incomplete",
+        "verified": 0,
+        "reason": "wall_timeout",
+        "seconds": 4.901656625792384,
+        "setup_seconds": 2.8921252379659563,
+        "query_seconds": 2.009504316840321,
+        "decode_seconds": null,
+        "input_bits": 72,
+        "cnf_variables": 39873,
+        "cnf_clauses": 141775,
+        "cnf_bytes": 2602102,
+        "model_count": null,
+        "dnnf_nodes": null,
+        "dnnf_bytes": null,
+        "group_additions": 37
+      },
+      "result": {
+        "status": "incomplete",
+        "reason": "wall_timeout",
+        "certificate": null,
+        "information_rank_gain": 0,
+        "recovery_source": null,
+        "shape": "chain",
+        "query_ms_budget": 2000,
+        "address_space_mb": 2048,
+        "z3_version": "4.16.0",
+        "encoding": "fold",
+        "field_products": 45,
+        "field_variables": 8,
+        "s3_equations": 9,
+        "input_bits": 72,
+        "cnf_variables": 39873,
+        "cnf_clauses": 141775,
+        "cnf_bytes": 2602102,
+        "cnf_sha256": "f14f85755e35f61ec24b48e932897ea8f28c96536f467673ce42e5e3d0e80925",
+        "input_mapping": {
+          "t0": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "t1": [
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18
+          ],
+          "t2": [
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27
+          ],
+          "t3": [
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36
+          ],
+          "t4": [
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45
+          ],
+          "t5": [
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54
+          ],
+          "t6": [
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63
+          ],
+          "t7": [
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72
+          ]
+        },
+        "points": [
+          [
+            2,
+            148
+          ],
+          [
+            411,
+            483
+          ],
+          [
+            20,
+            164
+          ],
+          [
+            145,
+            65
+          ],
+          [
+            65,
+            264
+          ],
+          [
+            340,
+            68
+          ],
+          [
+            443,
+            167
+          ],
+          [
+            229,
+            329
+          ],
+          [
+            393,
+            455
+          ],
+          [
+            193,
+            229
+          ]
+        ],
+        "setup_seconds": 2.8921252379659563,
+        "backend_options": [
+          "--preproc.auto-config=false",
+          "--dpll.cache.bucket.sizeFirstPage=67108864",
+          "--dpll.cache.bucket.sizeAdditionalPage=67108864"
+        ],
+        "query_seconds": 2.009504316840321,
+        "seconds": 4.901656625792384,
+        "group_additions": 37,
+        "counts": {
+          "input_validation_group_additions": 28,
+          "power_setup_group_additions": 9
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 2039,
+        "a": 1,
+        "b": 8,
+        "order": 2113,
+        "generator": [
+          0,
+          637
+        ]
+      },
+      "target": [
+        829,
+        1155
+      ],
+      "measurement": {
+        "order": 2113,
+        "p": 2039,
+        "trial": 0,
+        "method": "bsgs",
+        "status": "recovered",
+        "verified": 1,
+        "seconds": 0.00017481204122304916,
+        "group_additions": 82
+      },
+      "result": {
+        "scalar": 37,
+        "group_additions": 82,
+        "counts": {
+          "input_validation_group_additions": 28,
+          "preprocessing_hash_probes": 46,
+          "preprocessing_group_additions": 46,
+          "query_hash_probes": 1,
+          "certificate_group_additions": 8
+        },
+        "oracle_peak_point_records": 46
+      }
+    },
+    {
+      "curve": {
+        "p": 2039,
+        "a": 1,
+        "b": 8,
+        "order": 2113,
+        "generator": [
+          0,
+          637
+        ]
+      },
+      "target": [
+        829,
+        1155
+      ],
+      "measurement": {
+        "order": 2113,
+        "p": 2039,
+        "trial": 0,
+        "method": "rho",
+        "status": "recovered",
+        "verified": 1,
+        "seconds": 0.0009224300738424063,
+        "group_additions": 492
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            [
+              238,
+              1814
+            ]
+          ],
+          "U": 764,
+          "V": 322,
+          "scalar": 37,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 160,
+              "v": 1706,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 2112,
+              "u": 1509,
+              "v": 1384,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "seed": 22374206,
+        "partitions": 16,
+        "max_steps": 5500,
+        "max_restarts": 32,
+        "timeout_seconds": null,
+        "walk_steps": 100,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "setup_draws": 17,
+        "search_state_point_records": 18,
+        "information_rank_gain": 1,
+        "recovery_source": "walk_collision",
+        "seconds": 0.0009152060374617577,
+        "group_additions": 492,
+        "counts": {
+          "input_validation_group_additions": 28,
+          "walk_setup_group_additions": 251,
+          "walk_partition_hashes": 100,
+          "walk_group_additions": 100,
+          "certificate_group_additions": 113
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 2039,
+        "a": 1,
+        "b": 8,
+        "order": 2113,
+        "generator": [
+          0,
+          637
+        ]
+      },
+      "target": [
+        829,
+        1155
+      ],
+      "measurement": {
+        "order": 2113,
+        "p": 2039,
+        "trial": 0,
+        "method": "d4",
+        "shape": "balanced",
+        "status": "incomplete",
+        "verified": 0,
+        "reason": "wall_timeout",
+        "seconds": 6.525472054025158,
+        "setup_seconds": 4.513621111167595,
+        "query_seconds": 2.0118210760410875,
+        "decode_seconds": null,
+        "input_bits": 110,
+        "cnf_variables": 61598,
+        "cnf_clauses": 220066,
+        "cnf_bytes": 4069739,
+        "model_count": null,
+        "dnnf_nodes": null,
+        "dnnf_bytes": null,
+        "group_additions": 39
+      },
+      "result": {
+        "status": "incomplete",
+        "reason": "wall_timeout",
+        "certificate": null,
+        "information_rank_gain": 0,
+        "recovery_source": null,
+        "shape": "balanced",
+        "query_ms_budget": 2000,
+        "address_space_mb": 2048,
+        "z3_version": "4.16.0",
+        "encoding": "fold",
+        "field_products": 53,
+        "field_variables": 10,
+        "s3_equations": 11,
+        "input_bits": 110,
+        "cnf_variables": 61598,
+        "cnf_clauses": 220066,
+        "cnf_bytes": 4069739,
+        "cnf_sha256": "afd9879643184e0a1b2bc2a35329c32ffe89a12f13505b848169fe1683f50728",
+        "input_mapping": {
+          "t0": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "t1": [
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22
+          ],
+          "t2": [
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33
+          ],
+          "t3": [
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44
+          ],
+          "t4": [
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55
+          ],
+          "t5": [
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66
+          ],
+          "t6": [
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77
+          ],
+          "t7": [
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88
+          ],
+          "t8": [
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99
+          ],
+          "t9": [
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110
+          ]
+        },
+        "points": [
+          [
+            0,
+            637
+          ],
+          [
+            1593,
+            1572
+          ],
+          [
+            1927,
+            1792
+          ],
+          [
+            496,
+            1236
+          ],
+          [
+            1555,
+            1518
+          ],
+          [
+            1086,
+            1816
+          ],
+          [
+            1864,
+            241
+          ],
+          [
+            113,
+            1125
+          ],
+          [
+            1898,
+            673
+          ],
+          [
+            948,
+            1007
+          ],
+          [
+            1533,
+            1785
+          ],
+          [
+            833,
+            1217
+          ]
+        ],
+        "setup_seconds": 4.513621111167595,
+        "backend_options": [
+          "--preproc.auto-config=false",
+          "--dpll.cache.bucket.sizeFirstPage=67108864",
+          "--dpll.cache.bucket.sizeAdditionalPage=67108864"
+        ],
+        "query_seconds": 2.0118210760410875,
+        "seconds": 6.525472054025158,
+        "group_additions": 39,
+        "counts": {
+          "input_validation_group_additions": 28,
+          "power_setup_group_additions": 11
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 2039,
+        "a": 1,
+        "b": 8,
+        "order": 2113,
+        "generator": [
+          0,
+          637
+        ]
+      },
+      "target": [
+        829,
+        1155
+      ],
+      "measurement": {
+        "order": 2113,
+        "p": 2039,
+        "trial": 0,
+        "method": "d4",
+        "shape": "chain",
+        "status": "incomplete",
+        "verified": 0,
+        "reason": "wall_timeout",
+        "seconds": 6.745445890817791,
+        "setup_seconds": 4.735249595018104,
+        "query_seconds": 2.0101652778685093,
+        "decode_seconds": null,
+        "input_bits": 110,
+        "cnf_variables": 66716,
+        "cnf_clauses": 237564,
+        "cnf_bytes": 4389289,
+        "model_count": null,
+        "dnnf_nodes": null,
+        "dnnf_bytes": null,
+        "group_additions": 39
+      },
+      "result": {
+        "status": "incomplete",
+        "reason": "wall_timeout",
+        "certificate": null,
+        "information_rank_gain": 0,
+        "recovery_source": null,
+        "shape": "chain",
+        "query_ms_budget": 2000,
+        "address_space_mb": 2048,
+        "z3_version": "4.16.0",
+        "encoding": "fold",
+        "field_products": 53,
+        "field_variables": 10,
+        "s3_equations": 11,
+        "input_bits": 110,
+        "cnf_variables": 66716,
+        "cnf_clauses": 237564,
+        "cnf_bytes": 4389289,
+        "cnf_sha256": "58172b37c8d8b2546dce9d7fda0b8805f0d0bcef41125fbdf2b1da26b32178dd",
+        "input_mapping": {
+          "t0": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "t1": [
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22
+          ],
+          "t2": [
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33
+          ],
+          "t3": [
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44
+          ],
+          "t4": [
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55
+          ],
+          "t5": [
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66
+          ],
+          "t6": [
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77
+          ],
+          "t7": [
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88
+          ],
+          "t8": [
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99
+          ],
+          "t9": [
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110
+          ]
+        },
+        "points": [
+          [
+            0,
+            637
+          ],
+          [
+            1593,
+            1572
+          ],
+          [
+            1927,
+            1792
+          ],
+          [
+            496,
+            1236
+          ],
+          [
+            1555,
+            1518
+          ],
+          [
+            1086,
+            1816
+          ],
+          [
+            1864,
+            241
+          ],
+          [
+            113,
+            1125
+          ],
+          [
+            1898,
+            673
+          ],
+          [
+            948,
+            1007
+          ],
+          [
+            1533,
+            1785
+          ],
+          [
+            833,
+            1217
+          ]
+        ],
+        "setup_seconds": 4.735249595018104,
+        "backend_options": [
+          "--preproc.auto-config=false",
+          "--dpll.cache.bucket.sizeFirstPage=67108864",
+          "--dpll.cache.bucket.sizeAdditionalPage=67108864"
+        ],
+        "query_seconds": 2.0101652778685093,
+        "seconds": 6.745445890817791,
+        "group_additions": 39,
+        "counts": {
+          "input_validation_group_additions": 28,
+          "power_setup_group_additions": 11
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 2039,
+        "a": 1,
+        "b": 8,
+        "order": 2113,
+        "generator": [
+          0,
+          637
+        ]
+      },
+      "target": [
+        726,
+        1395
+      ],
+      "measurement": {
+        "order": 2113,
+        "p": 2039,
+        "trial": 1,
+        "method": "bsgs",
+        "status": "recovered",
+        "verified": 1,
+        "seconds": 0.00022433605045080185,
+        "group_additions": 112
+      },
+      "result": {
+        "scalar": 999,
+        "group_additions": 112,
+        "counts": {
+          "input_validation_group_additions": 28,
+          "preprocessing_hash_probes": 46,
+          "preprocessing_group_additions": 46,
+          "query_hash_probes": 22,
+          "query_group_additions": 21,
+          "certificate_group_additions": 17
+        },
+        "oracle_peak_point_records": 46
+      }
+    },
+    {
+      "curve": {
+        "p": 2039,
+        "a": 1,
+        "b": 8,
+        "order": 2113,
+        "generator": [
+          0,
+          637
+        ]
+      },
+      "target": [
+        726,
+        1395
+      ],
+      "measurement": {
+        "order": 2113,
+        "p": 2039,
+        "trial": 1,
+        "method": "rho",
+        "status": "recovered",
+        "verified": 1,
+        "seconds": 0.0007268988993018866,
+        "group_additions": 434
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            [
+              1681,
+              1098
+            ]
+          ],
+          "U": 90,
+          "V": 1104,
+          "scalar": 999,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 1991,
+              "v": 723,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 2112,
+              "u": 1901,
+              "v": 1732,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "seed": 22374207,
+        "partitions": 16,
+        "max_steps": 5500,
+        "max_restarts": 32,
+        "timeout_seconds": null,
+        "walk_steps": 36,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "setup_draws": 17,
+        "search_state_point_records": 18,
+        "information_rank_gain": 1,
+        "recovery_source": "walk_collision",
+        "seconds": 0.0007187230512499809,
+        "group_additions": 434,
+        "counts": {
+          "input_validation_group_additions": 28,
+          "walk_setup_group_additions": 239,
+          "walk_partition_hashes": 36,
+          "walk_group_additions": 36,
+          "certificate_group_additions": 131
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 2039,
+        "a": 1,
+        "b": 8,
+        "order": 2113,
+        "generator": [
+          0,
+          637
+        ]
+      },
+      "target": [
+        726,
+        1395
+      ],
+      "measurement": {
+        "order": 2113,
+        "p": 2039,
+        "trial": 1,
+        "method": "d4",
+        "shape": "balanced",
+        "status": "incomplete",
+        "verified": 0,
+        "reason": "wall_timeout",
+        "seconds": 6.349517208058387,
+        "setup_seconds": 4.3403582740575075,
+        "query_seconds": 2.009109240025282,
+        "decode_seconds": null,
+        "input_bits": 110,
+        "cnf_variables": 61397,
+        "cnf_clauses": 219348,
+        "cnf_bytes": 4055604,
+        "model_count": null,
+        "dnnf_nodes": null,
+        "dnnf_bytes": null,
+        "group_additions": 39
+      },
+      "result": {
+        "status": "incomplete",
+        "reason": "wall_timeout",
+        "certificate": null,
+        "information_rank_gain": 0,
+        "recovery_source": null,
+        "shape": "balanced",
+        "query_ms_budget": 2000,
+        "address_space_mb": 2048,
+        "z3_version": "4.16.0",
+        "encoding": "fold",
+        "field_products": 53,
+        "field_variables": 10,
+        "s3_equations": 11,
+        "input_bits": 110,
+        "cnf_variables": 61397,
+        "cnf_clauses": 219348,
+        "cnf_bytes": 4055604,
+        "cnf_sha256": "180f6db656ed6abe6f3f01aadace48ce666da4fd0b0ba27fd163ac0572db92b2",
+        "input_mapping": {
+          "t0": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "t1": [
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22
+          ],
+          "t2": [
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33
+          ],
+          "t3": [
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44
+          ],
+          "t4": [
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55
+          ],
+          "t5": [
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66
+          ],
+          "t6": [
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77
+          ],
+          "t7": [
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88
+          ],
+          "t8": [
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99
+          ],
+          "t9": [
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110
+          ]
+        },
+        "points": [
+          [
+            0,
+            637
+          ],
+          [
+            1593,
+            1572
+          ],
+          [
+            1927,
+            1792
+          ],
+          [
+            496,
+            1236
+          ],
+          [
+            1555,
+            1518
+          ],
+          [
+            1086,
+            1816
+          ],
+          [
+            1864,
+            241
+          ],
+          [
+            113,
+            1125
+          ],
+          [
+            1898,
+            673
+          ],
+          [
+            948,
+            1007
+          ],
+          [
+            1533,
+            1785
+          ],
+          [
+            833,
+            1217
+          ]
+        ],
+        "setup_seconds": 4.3403582740575075,
+        "backend_options": [
+          "--preproc.auto-config=false",
+          "--dpll.cache.bucket.sizeFirstPage=67108864",
+          "--dpll.cache.bucket.sizeAdditionalPage=67108864"
+        ],
+        "query_seconds": 2.009109240025282,
+        "seconds": 6.349517208058387,
+        "group_additions": 39,
+        "counts": {
+          "input_validation_group_additions": 28,
+          "power_setup_group_additions": 11
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 2039,
+        "a": 1,
+        "b": 8,
+        "order": 2113,
+        "generator": [
+          0,
+          637
+        ]
+      },
+      "target": [
+        726,
+        1395
+      ],
+      "measurement": {
+        "order": 2113,
+        "p": 2039,
+        "trial": 1,
+        "method": "d4",
+        "shape": "chain",
+        "status": "incomplete",
+        "verified": 0,
+        "reason": "wall_timeout",
+        "seconds": 6.703149750130251,
+        "setup_seconds": 4.691173437051475,
+        "query_seconds": 2.011932169087231,
+        "decode_seconds": null,
+        "input_bits": 110,
+        "cnf_variables": 66578,
+        "cnf_clauses": 237025,
+        "cnf_bytes": 4378405,
+        "model_count": null,
+        "dnnf_nodes": null,
+        "dnnf_bytes": null,
+        "group_additions": 39
+      },
+      "result": {
+        "status": "incomplete",
+        "reason": "wall_timeout",
+        "certificate": null,
+        "information_rank_gain": 0,
+        "recovery_source": null,
+        "shape": "chain",
+        "query_ms_budget": 2000,
+        "address_space_mb": 2048,
+        "z3_version": "4.16.0",
+        "encoding": "fold",
+        "field_products": 53,
+        "field_variables": 10,
+        "s3_equations": 11,
+        "input_bits": 110,
+        "cnf_variables": 66578,
+        "cnf_clauses": 237025,
+        "cnf_bytes": 4378405,
+        "cnf_sha256": "f8648a01132ebfc9ee17e95561138c915135206feb8e06cd28e11ca15040bc3d",
+        "input_mapping": {
+          "t0": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11
+          ],
+          "t1": [
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22
+          ],
+          "t2": [
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33
+          ],
+          "t3": [
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44
+          ],
+          "t4": [
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55
+          ],
+          "t5": [
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66
+          ],
+          "t6": [
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77
+          ],
+          "t7": [
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88
+          ],
+          "t8": [
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99
+          ],
+          "t9": [
+            100,
+            101,
+            102,
+            103,
+            104,
+            105,
+            106,
+            107,
+            108,
+            109,
+            110
+          ]
+        },
+        "points": [
+          [
+            0,
+            637
+          ],
+          [
+            1593,
+            1572
+          ],
+          [
+            1927,
+            1792
+          ],
+          [
+            496,
+            1236
+          ],
+          [
+            1555,
+            1518
+          ],
+          [
+            1086,
+            1816
+          ],
+          [
+            1864,
+            241
+          ],
+          [
+            113,
+            1125
+          ],
+          [
+            1898,
+            673
+          ],
+          [
+            948,
+            1007
+          ],
+          [
+            1533,
+            1785
+          ],
+          [
+            833,
+            1217
+          ]
+        ],
+        "setup_seconds": 4.691173437051475,
+        "backend_options": [
+          "--preproc.auto-config=false",
+          "--dpll.cache.bucket.sizeFirstPage=67108864",
+          "--dpll.cache.bucket.sizeAdditionalPage=67108864"
+        ],
+        "query_seconds": 2.011932169087231,
+        "seconds": 6.703149750130251,
+        "group_additions": 39,
+        "counts": {
+          "input_validation_group_additions": 28,
+          "power_setup_group_additions": 11
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 8191,
+        "a": 0,
+        "b": 7,
+        "order": 8011,
+        "generator": [
+          1,
+          256
+        ]
+      },
+      "target": [
+        7001,
+        5491
+      ],
+      "measurement": {
+        "order": 8011,
+        "p": 8191,
+        "trial": 0,
+        "method": "bsgs",
+        "status": "recovered",
+        "verified": 1,
+        "seconds": 0.00026407092809677124,
+        "group_additions": 140
+      },
+      "result": {
+        "scalar": 37,
+        "group_additions": 140,
+        "counts": {
+          "input_validation_group_additions": 42,
+          "preprocessing_hash_probes": 90,
+          "preprocessing_group_additions": 90,
+          "query_hash_probes": 1,
+          "certificate_group_additions": 8
+        },
+        "oracle_peak_point_records": 90
+      }
+    },
+    {
+      "curve": {
+        "p": 8191,
+        "a": 0,
+        "b": 7,
+        "order": 8011,
+        "generator": [
+          1,
+          256
+        ]
+      },
+      "target": [
+        7001,
+        5491
+      ],
+      "measurement": {
+        "order": 8011,
+        "p": 8191,
+        "trial": 0,
+        "method": "rho",
+        "status": "recovered",
+        "verified": 1,
+        "seconds": 0.001106069190427661,
+        "group_additions": 583
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            [
+              1718,
+              119
+            ]
+          ],
+          "U": 6459,
+          "V": 908,
+          "scalar": 37,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 4733,
+              "v": 1526,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 8010,
+              "u": 6285,
+              "v": 618,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "seed": 28272206,
+        "partitions": 16,
+        "max_steps": 9900,
+        "max_restarts": 32,
+        "timeout_seconds": null,
+        "walk_steps": 147,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "setup_draws": 17,
+        "search_state_point_records": 18,
+        "information_rank_gain": 1,
+        "recovery_source": "walk_collision",
+        "seconds": 0.0010985040571540594,
+        "group_additions": 583,
+        "counts": {
+          "input_validation_group_additions": 42,
+          "walk_setup_group_additions": 247,
+          "walk_partition_hashes": 147,
+          "walk_group_additions": 147,
+          "certificate_group_additions": 147
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 8191,
+        "a": 0,
+        "b": 7,
+        "order": 8011,
+        "generator": [
+          1,
+          256
+        ]
+      },
+      "target": [
+        7001,
+        5491
+      ],
+      "measurement": {
+        "order": 8011,
+        "p": 8191,
+        "trial": 0,
+        "method": "d4",
+        "shape": "balanced",
+        "status": "incomplete",
+        "verified": 0,
+        "reason": "wall_timeout",
+        "seconds": 6.801567123038694,
+        "setup_seconds": 4.788075590971857,
+        "query_seconds": 2.013460172107443,
+        "decode_seconds": null,
+        "input_bits": 143,
+        "cnf_variables": 69659,
+        "cnf_clauses": 243333,
+        "cnf_bytes": 4481145,
+        "model_count": null,
+        "dnnf_nodes": null,
+        "dnnf_bytes": null,
+        "group_additions": 54
+      },
+      "result": {
+        "status": "incomplete",
+        "reason": "wall_timeout",
+        "certificate": null,
+        "information_rank_gain": 0,
+        "recovery_source": null,
+        "shape": "balanced",
+        "query_ms_budget": 2000,
+        "address_space_mb": 2048,
+        "z3_version": "4.16.0",
+        "encoding": "fold",
+        "field_products": 59,
+        "field_variables": 11,
+        "s3_equations": 12,
+        "input_bits": 143,
+        "cnf_variables": 69659,
+        "cnf_clauses": 243333,
+        "cnf_bytes": 4481145,
+        "cnf_sha256": "7cafff6add0ef77325d6899ea972ff445e4bfa99609c4802e3b918999c480fa7",
+        "input_mapping": {
+          "t0": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "t1": [
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "t2": [
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39
+          ],
+          "t3": [
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52
+          ],
+          "t4": [
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65
+          ],
+          "t5": [
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78
+          ],
+          "t6": [
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91
+          ],
+          "t7": [
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104
+          ],
+          "t8": [
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117
+          ],
+          "t9": [
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130
+          ],
+          "t10": [
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143
+          ]
+        },
+        "points": [
+          [
+            1,
+            256
+          ],
+          [
+            2302,
+            3970
+          ],
+          [
+            2051,
+            5340
+          ],
+          [
+            1703,
+            2695
+          ],
+          [
+            1561,
+            3841
+          ],
+          [
+            7805,
+            3640
+          ],
+          [
+            5852,
+            4655
+          ],
+          [
+            1116,
+            6025
+          ],
+          [
+            7125,
+            3522
+          ],
+          [
+            1769,
+            3783
+          ],
+          [
+            5291,
+            4286
+          ],
+          [
+            6544,
+            4999
+          ],
+          [
+            3015,
+            844
+          ]
+        ],
+        "setup_seconds": 4.788075590971857,
+        "backend_options": [
+          "--preproc.auto-config=false",
+          "--dpll.cache.bucket.sizeFirstPage=67108864",
+          "--dpll.cache.bucket.sizeAdditionalPage=67108864"
+        ],
+        "query_seconds": 2.013460172107443,
+        "seconds": 6.801567123038694,
+        "group_additions": 54,
+        "counts": {
+          "input_validation_group_additions": 42,
+          "power_setup_group_additions": 12
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 8191,
+        "a": 0,
+        "b": 7,
+        "order": 8011,
+        "generator": [
+          1,
+          256
+        ]
+      },
+      "target": [
+        7001,
+        5491
+      ],
+      "measurement": {
+        "order": 8011,
+        "p": 8191,
+        "trial": 0,
+        "method": "d4",
+        "shape": "chain",
+        "status": "incomplete",
+        "verified": 0,
+        "reason": "wall_timeout",
+        "seconds": 7.825627924175933,
+        "setup_seconds": 5.816112727159634,
+        "query_seconds": 2.009475601837039,
+        "decode_seconds": null,
+        "input_bits": 143,
+        "cnf_variables": 78819,
+        "cnf_clauses": 275386,
+        "cnf_bytes": 5086506,
+        "model_count": null,
+        "dnnf_nodes": null,
+        "dnnf_bytes": null,
+        "group_additions": 54
+      },
+      "result": {
+        "status": "incomplete",
+        "reason": "wall_timeout",
+        "certificate": null,
+        "information_rank_gain": 0,
+        "recovery_source": null,
+        "shape": "chain",
+        "query_ms_budget": 2000,
+        "address_space_mb": 2048,
+        "z3_version": "4.16.0",
+        "encoding": "fold",
+        "field_products": 59,
+        "field_variables": 11,
+        "s3_equations": 12,
+        "input_bits": 143,
+        "cnf_variables": 78819,
+        "cnf_clauses": 275386,
+        "cnf_bytes": 5086506,
+        "cnf_sha256": "1acadb9b188a4b35e9316ec1736959b07d6c0c805e33b459ce2446951093267b",
+        "input_mapping": {
+          "t0": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "t1": [
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "t2": [
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39
+          ],
+          "t3": [
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52
+          ],
+          "t4": [
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65
+          ],
+          "t5": [
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78
+          ],
+          "t6": [
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91
+          ],
+          "t7": [
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104
+          ],
+          "t8": [
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117
+          ],
+          "t9": [
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130
+          ],
+          "t10": [
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143
+          ]
+        },
+        "points": [
+          [
+            1,
+            256
+          ],
+          [
+            2302,
+            3970
+          ],
+          [
+            2051,
+            5340
+          ],
+          [
+            1703,
+            2695
+          ],
+          [
+            1561,
+            3841
+          ],
+          [
+            7805,
+            3640
+          ],
+          [
+            5852,
+            4655
+          ],
+          [
+            1116,
+            6025
+          ],
+          [
+            7125,
+            3522
+          ],
+          [
+            1769,
+            3783
+          ],
+          [
+            5291,
+            4286
+          ],
+          [
+            6544,
+            4999
+          ],
+          [
+            3015,
+            844
+          ]
+        ],
+        "setup_seconds": 5.816112727159634,
+        "backend_options": [
+          "--preproc.auto-config=false",
+          "--dpll.cache.bucket.sizeFirstPage=67108864",
+          "--dpll.cache.bucket.sizeAdditionalPage=67108864"
+        ],
+        "query_seconds": 2.009475601837039,
+        "seconds": 7.825627924175933,
+        "group_additions": 54,
+        "counts": {
+          "input_validation_group_additions": 42,
+          "power_setup_group_additions": 12
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 8191,
+        "a": 0,
+        "b": 7,
+        "order": 8011,
+        "generator": [
+          1,
+          256
+        ]
+      },
+      "target": [
+        8032,
+        6857
+      ],
+      "measurement": {
+        "order": 8011,
+        "p": 8191,
+        "trial": 1,
+        "method": "bsgs",
+        "status": "recovered",
+        "verified": 1,
+        "seconds": 0.00030747312121093273,
+        "group_additions": 166
+      },
+      "result": {
+        "scalar": 1523,
+        "group_additions": 166,
+        "counts": {
+          "input_validation_group_additions": 42,
+          "preprocessing_hash_probes": 90,
+          "preprocessing_group_additions": 90,
+          "query_hash_probes": 17,
+          "query_group_additions": 16,
+          "certificate_group_additions": 18
+        },
+        "oracle_peak_point_records": 90
+      }
+    },
+    {
+      "curve": {
+        "p": 8191,
+        "a": 0,
+        "b": 7,
+        "order": 8011,
+        "generator": [
+          1,
+          256
+        ]
+      },
+      "target": [
+        8032,
+        6857
+      ],
+      "measurement": {
+        "order": 8011,
+        "p": 8191,
+        "trial": 1,
+        "method": "rho",
+        "status": "recovered",
+        "verified": 1,
+        "seconds": 0.0021301310043781996,
+        "group_additions": 917
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            [
+              4845,
+              4790
+            ]
+          ],
+          "U": 296,
+          "V": 5749,
+          "scalar": 1523,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 2698,
+              "v": 5198,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 8010,
+              "u": 2402,
+              "v": 7460,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "seed": 28272207,
+        "partitions": 16,
+        "max_steps": 9900,
+        "max_restarts": 32,
+        "timeout_seconds": null,
+        "walk_steps": 446,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "setup_draws": 17,
+        "search_state_point_records": 18,
+        "information_rank_gain": 1,
+        "recovery_source": "walk_collision",
+        "seconds": 0.002123519079759717,
+        "group_additions": 917,
+        "counts": {
+          "input_validation_group_additions": 42,
+          "walk_setup_group_additions": 274,
+          "walk_partition_hashes": 446,
+          "walk_group_additions": 446,
+          "certificate_group_additions": 155
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 8191,
+        "a": 0,
+        "b": 7,
+        "order": 8011,
+        "generator": [
+          1,
+          256
+        ]
+      },
+      "target": [
+        8032,
+        6857
+      ],
+      "measurement": {
+        "order": 8011,
+        "p": 8191,
+        "trial": 1,
+        "method": "d4",
+        "shape": "balanced",
+        "status": "incomplete",
+        "verified": 0,
+        "reason": "wall_timeout",
+        "seconds": 9.407214319100603,
+        "setup_seconds": 7.394965825136751,
+        "query_seconds": 2.0122240481432527,
+        "decode_seconds": null,
+        "input_bits": 143,
+        "cnf_variables": 68950,
+        "cnf_clauses": 240846,
+        "cnf_bytes": 4433610,
+        "model_count": null,
+        "dnnf_nodes": null,
+        "dnnf_bytes": null,
+        "group_additions": 54
+      },
+      "result": {
+        "status": "incomplete",
+        "reason": "wall_timeout",
+        "certificate": null,
+        "information_rank_gain": 0,
+        "recovery_source": null,
+        "shape": "balanced",
+        "query_ms_budget": 2000,
+        "address_space_mb": 2048,
+        "z3_version": "4.16.0",
+        "encoding": "fold",
+        "field_products": 59,
+        "field_variables": 11,
+        "s3_equations": 12,
+        "input_bits": 143,
+        "cnf_variables": 68950,
+        "cnf_clauses": 240846,
+        "cnf_bytes": 4433610,
+        "cnf_sha256": "b381fee9202362bb6d19f5a6af819e7f9c5f97a630242a51ec048d337c571269",
+        "input_mapping": {
+          "t0": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "t1": [
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "t2": [
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39
+          ],
+          "t3": [
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52
+          ],
+          "t4": [
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65
+          ],
+          "t5": [
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78
+          ],
+          "t6": [
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91
+          ],
+          "t7": [
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104
+          ],
+          "t8": [
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117
+          ],
+          "t9": [
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130
+          ],
+          "t10": [
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143
+          ]
+        },
+        "points": [
+          [
+            1,
+            256
+          ],
+          [
+            2302,
+            3970
+          ],
+          [
+            2051,
+            5340
+          ],
+          [
+            1703,
+            2695
+          ],
+          [
+            1561,
+            3841
+          ],
+          [
+            7805,
+            3640
+          ],
+          [
+            5852,
+            4655
+          ],
+          [
+            1116,
+            6025
+          ],
+          [
+            7125,
+            3522
+          ],
+          [
+            1769,
+            3783
+          ],
+          [
+            5291,
+            4286
+          ],
+          [
+            6544,
+            4999
+          ],
+          [
+            3015,
+            844
+          ]
+        ],
+        "setup_seconds": 7.394965825136751,
+        "backend_options": [
+          "--preproc.auto-config=false",
+          "--dpll.cache.bucket.sizeFirstPage=67108864",
+          "--dpll.cache.bucket.sizeAdditionalPage=67108864"
+        ],
+        "query_seconds": 2.0122240481432527,
+        "seconds": 9.407214319100603,
+        "group_additions": 54,
+        "counts": {
+          "input_validation_group_additions": 42,
+          "power_setup_group_additions": 12
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 8191,
+        "a": 0,
+        "b": 7,
+        "order": 8011,
+        "generator": [
+          1,
+          256
+        ]
+      },
+      "target": [
+        8032,
+        6857
+      ],
+      "measurement": {
+        "order": 8011,
+        "p": 8191,
+        "trial": 1,
+        "method": "d4",
+        "shape": "chain",
+        "status": "incomplete",
+        "verified": 0,
+        "reason": "wall_timeout",
+        "seconds": 7.422733276849613,
+        "setup_seconds": 5.407121340045705,
+        "query_seconds": 2.0155867801513523,
+        "decode_seconds": null,
+        "input_bits": 143,
+        "cnf_variables": 78254,
+        "cnf_clauses": 273382,
+        "cnf_bytes": 5047884,
+        "model_count": null,
+        "dnnf_nodes": null,
+        "dnnf_bytes": null,
+        "group_additions": 54
+      },
+      "result": {
+        "status": "incomplete",
+        "reason": "wall_timeout",
+        "certificate": null,
+        "information_rank_gain": 0,
+        "recovery_source": null,
+        "shape": "chain",
+        "query_ms_budget": 2000,
+        "address_space_mb": 2048,
+        "z3_version": "4.16.0",
+        "encoding": "fold",
+        "field_products": 59,
+        "field_variables": 11,
+        "s3_equations": 12,
+        "input_bits": 143,
+        "cnf_variables": 78254,
+        "cnf_clauses": 273382,
+        "cnf_bytes": 5047884,
+        "cnf_sha256": "0f8ededadbabe5adf63328bb2172d58ec81ed2d9c7e0a7ca04b2d334f3b39088",
+        "input_mapping": {
+          "t0": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13
+          ],
+          "t1": [
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "t2": [
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39
+          ],
+          "t3": [
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52
+          ],
+          "t4": [
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65
+          ],
+          "t5": [
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78
+          ],
+          "t6": [
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91
+          ],
+          "t7": [
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99,
+            100,
+            101,
+            102,
+            103,
+            104
+          ],
+          "t8": [
+            105,
+            106,
+            107,
+            108,
+            109,
+            110,
+            111,
+            112,
+            113,
+            114,
+            115,
+            116,
+            117
+          ],
+          "t9": [
+            118,
+            119,
+            120,
+            121,
+            122,
+            123,
+            124,
+            125,
+            126,
+            127,
+            128,
+            129,
+            130
+          ],
+          "t10": [
+            131,
+            132,
+            133,
+            134,
+            135,
+            136,
+            137,
+            138,
+            139,
+            140,
+            141,
+            142,
+            143
+          ]
+        },
+        "points": [
+          [
+            1,
+            256
+          ],
+          [
+            2302,
+            3970
+          ],
+          [
+            2051,
+            5340
+          ],
+          [
+            1703,
+            2695
+          ],
+          [
+            1561,
+            3841
+          ],
+          [
+            7805,
+            3640
+          ],
+          [
+            5852,
+            4655
+          ],
+          [
+            1116,
+            6025
+          ],
+          [
+            7125,
+            3522
+          ],
+          [
+            1769,
+            3783
+          ],
+          [
+            5291,
+            4286
+          ],
+          [
+            6544,
+            4999
+          ],
+          [
+            3015,
+            844
+          ]
+        ],
+        "setup_seconds": 5.407121340045705,
+        "backend_options": [
+          "--preproc.auto-config=false",
+          "--dpll.cache.bucket.sizeFirstPage=67108864",
+          "--dpll.cache.bucket.sizeAdditionalPage=67108864"
+        ],
+        "query_seconds": 2.0155867801513523,
+        "seconds": 7.422733276849613,
+        "group_additions": 54,
+        "counts": {
+          "input_validation_group_additions": 42,
+          "power_setup_group_additions": 12
+        }
+      }
+    }
+  ],
+  "target_selection": "37 mod r and one seeded random nonzero scalar per curve",
+  "timing": "Full independent solve including validation, Boolean circuit and CNF construction, native compilation, DAG parsing, and certificate checks. Native wall and address-space budgets do not cap Python setup, which is measured separately and included in total time. Target generation and repeated benchmark verification excluded. BSGS and rho measured once per target; d4 uses both balanced and chain trees."
+}

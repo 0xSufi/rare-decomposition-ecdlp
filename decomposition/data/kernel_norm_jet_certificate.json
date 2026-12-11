@@ -1,0 +1,75 @@
+{
+  "polynomial_roots": 4193460,
+  "giant_records": 1448,
+  "baby_records": 1448,
+  "tail_records": 52,
+  "index_records": 2948,
+  "membership_degree": 1448,
+  "setup_seconds": 0.028133109999544104,
+  "setup_complete": true,
+  "setup_group_additions": 3089,
+  "setup_polynomials": {
+    "polynomial_jet_products": 2894,
+    "resultant_calls": 1,
+    "extended_gcd_calls": 1,
+    "common_root_degrees": [
+      0
+    ]
+  },
+  "budget_kind": "cooperative; native operations are not interrupted",
+  "status": "recovered",
+  "certificate": {
+    "columns": [],
+    "U": 6129768,
+    "V": 1,
+    "scalar": 2257153,
+    "terms": [
+      {
+        "weight": 1,
+        "u": 6129768,
+        "v": 1,
+        "row": []
+      }
+    ]
+  },
+  "jet": {
+    "value": 0,
+    "x_derivative": 177726,
+    "generator_derivative": 7139967,
+    "labels": "half",
+    "norm_degree": 2896,
+    "query_polynomials": {
+      "polynomial_jet_products": 1447,
+      "resultant_calls": 1,
+      "extended_gcd_calls": 1,
+      "common_root_degrees": [
+        1
+      ]
+    },
+    "query_seconds": 0.02510186299969064,
+    "cost_scope": "Exact fixed-curve half-label jet; explicit square-root index records."
+  },
+  "reason": "",
+  "target_validation_group_additions": 39,
+  "residue_mod_p": 2257153,
+  "signed_candidates": [
+    2257153
+  ],
+  "verification_group_additions": 246,
+  "conditional_on": "The specified jet was computed in this run; every setup cost is included.",
+  "seconds": 0.05446739699982572,
+  "curve": {
+    "p": 8388593,
+    "a": 1,
+    "b": 11,
+    "order": 8386921,
+    "generator": [
+      0,
+      5427114
+    ]
+  },
+  "target": [
+    1824357,
+    3424006
+  ]
+}

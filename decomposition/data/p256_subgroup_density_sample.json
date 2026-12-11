@@ -1,0 +1,21 @@
+{
+  "status": "empirical_density_sample_not_exact_count",
+  "curve": "NIST P-256 / secp256r1",
+  "subgroup_order": 578943015663,
+  "exact_order_generator_hex": "0x8268e7d7263baeb4694741960727f0a2ee2ca1f36cc0b539d64900bb78818472",
+  "sampling": {
+    "method": "uniform random exponents e in [0,d), then x=g^e mod p",
+    "with_replacement": true,
+    "seed": 20261208,
+    "sample_size": 100000,
+    "valid_curve_x_count": 49706,
+    "zero_curve_rhs_count": 0,
+    "estimated_density": 0.49706,
+    "wilson_95_interval": [
+      0.4939612508642204,
+      0.5001589750048817
+    ],
+    "elapsed_seconds": 7.6229452320003475
+  },
+  "claim_limit": "The confidence interval describes this pseudo-random sample; it is not a proof of the exact density over the subgroup."
+}

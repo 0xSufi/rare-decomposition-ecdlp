@@ -1,0 +1,546 @@
+{
+  "status": "recovered",
+  "reason": "",
+  "certificate": {
+    "columns": [
+      [
+        9,
+        4
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        1,
+        4
+      ]
+    ],
+    "U": 13,
+    "V": 9,
+    "scalar": 7,
+    "terms": [
+      {
+        "weight": 18,
+        "u": 14,
+        "v": 11,
+        "row": [
+          [
+            0,
+            18
+          ],
+          [
+            1,
+            18
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ]
+        ]
+      },
+      {
+        "weight": 1,
+        "u": 8,
+        "v": 1,
+        "row": [
+          [
+            0,
+            18
+          ],
+          [
+            1,
+            18
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  "queries": [
+    {
+      "status": "sat",
+      "reason": "",
+      "points": [
+        [
+          9,
+          9
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "solver_generation": 0,
+      "reset_after_unknown": false,
+      "representatives": [
+        [
+          9,
+          4
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "signs": [
+        -1,
+        -1,
+        1,
+        1
+      ],
+      "lift_group_additions": 13,
+      "sqrt_calls": 4,
+      "abscissae": [
+        9,
+        12,
+        3,
+        1
+      ],
+      "middle": [
+        6,
+        9
+      ],
+      "statistics": {
+        "sat mk clause 2ary": 5059,
+        "sat mk clause nary": 13404,
+        "sat mk var": 4071,
+        "sat del clause": 4242,
+        "sat conflicts": 108,
+        "sat decisions": 258,
+        "sat propagations 2ary": 43725,
+        "sat propagations nary": 60510,
+        "sat minimized lits": 535,
+        "sat subs resolution dyn": 2,
+        "sat units": 1223,
+        "sat backjumps": 108,
+        "sat elim clauses": 3746,
+        "sat elim literals": 50,
+        "sat subsumed": 59,
+        "sat subs resolution": 50,
+        "sat scc elim vars": 231,
+        "sat scc elim binary": 4,
+        "sat probing assigned": 33,
+        "rlimit count": 513888217,
+        "max memory": 60.04,
+        "memory": 34.33,
+        "num allocs": 167898753432.0,
+        "time": 0.013
+      },
+      "seconds": 0.026765153976157308,
+      "target": [
+        10,
+        12
+      ],
+      "attempt": 1
+    },
+    {
+      "status": "unsat",
+      "reason": "",
+      "points": null,
+      "solver_generation": 0,
+      "reset_after_unknown": false,
+      "statistics": {
+        "sat mk clause 2ary": 5065,
+        "sat mk clause nary": 13434,
+        "sat mk var": 4072,
+        "sat del clause": 4242,
+        "sat conflicts": 143,
+        "sat decisions": 295,
+        "sat propagations 2ary": 53288,
+        "sat propagations nary": 82640,
+        "sat minimized lits": 966,
+        "sat subs resolution dyn": 19,
+        "sat units": 1230,
+        "sat backjumps": 142,
+        "sat elim clauses": 3746,
+        "sat elim literals": 50,
+        "sat subsumed": 59,
+        "sat subs resolution": 50,
+        "sat scc elim vars": 231,
+        "sat scc elim binary": 4,
+        "sat probing assigned": 33,
+        "rlimit count": 513920349,
+        "max memory": 60.04,
+        "memory": 34.33,
+        "num allocs": 167898753432.0,
+        "time": 0.002
+      },
+      "seconds": 0.0025996649637818336,
+      "target": [
+        1,
+        9
+      ],
+      "attempt": 2
+    },
+    {
+      "status": "sat",
+      "reason": "",
+      "points": [
+        [
+          9,
+          4
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "solver_generation": 0,
+      "reset_after_unknown": false,
+      "representatives": [
+        [
+          9,
+          4
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "signs": [
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "lift_group_additions": 14,
+      "sqrt_calls": 4,
+      "abscissae": [
+        9,
+        12,
+        3,
+        1
+      ],
+      "middle": [
+        2,
+        12
+      ],
+      "statistics": {
+        "sat mk clause 2ary": 5069,
+        "sat mk clause nary": 13434,
+        "sat mk var": 4073,
+        "sat del clause": 4242,
+        "sat conflicts": 144,
+        "sat decisions": 302,
+        "sat propagations 2ary": 54840,
+        "sat propagations nary": 85878,
+        "sat minimized lits": 966,
+        "sat subs resolution dyn": 19,
+        "sat units": 1258,
+        "sat backjumps": 143,
+        "sat elim clauses": 3746,
+        "sat elim literals": 50,
+        "sat subsumed": 59,
+        "sat subs resolution": 50,
+        "sat scc elim vars": 231,
+        "sat scc elim binary": 4,
+        "sat probing assigned": 33,
+        "rlimit count": 513926792,
+        "max memory": 60.04,
+        "memory": 34.43,
+        "num allocs": 167916305441.0
+      },
+      "seconds": 0.0010632150806486607,
+      "target": [
+        9,
+        4
+      ],
+      "attempt": 3
+    },
+    {
+      "status": "sat",
+      "reason": "",
+      "points": [
+        [
+          9,
+          4
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          1,
+          9
+        ]
+      ],
+      "solver_generation": 0,
+      "reset_after_unknown": false,
+      "representatives": [
+        [
+          9,
+          4
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "signs": [
+        1,
+        -1,
+        -1,
+        -1
+      ],
+      "lift_group_additions": 14,
+      "sqrt_calls": 4,
+      "abscissae": [
+        9,
+        12,
+        3,
+        1
+      ],
+      "middle": [
+        2,
+        9
+      ],
+      "statistics": {
+        "sat mk clause 2ary": 5073,
+        "sat mk clause nary": 13435,
+        "sat mk var": 4074,
+        "sat del clause": 4242,
+        "sat conflicts": 145,
+        "sat decisions": 306,
+        "sat propagations 2ary": 56161,
+        "sat propagations nary": 88831,
+        "sat minimized lits": 1011,
+        "sat subs resolution dyn": 19,
+        "sat units": 1278,
+        "sat backjumps": 144,
+        "sat elim clauses": 3746,
+        "sat elim literals": 50,
+        "sat subsumed": 59,
+        "sat subs resolution": 50,
+        "sat scc elim vars": 231,
+        "sat scc elim binary": 4,
+        "sat probing assigned": 33,
+        "rlimit count": 513932760,
+        "max memory": 60.04,
+        "memory": 34.43,
+        "num allocs": 167916305441.0
+      },
+      "seconds": 0.000987101113423705,
+      "target": [
+        5,
+        6
+      ],
+      "attempt": 4
+    },
+    {
+      "status": "sat",
+      "reason": "",
+      "points": [
+        [
+          9,
+          9
+        ],
+        [
+          12,
+          12
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "solver_generation": 0,
+      "reset_after_unknown": false,
+      "representatives": [
+        [
+          9,
+          4
+        ],
+        [
+          12,
+          1
+        ],
+        [
+          3,
+          4
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "signs": [
+        -1,
+        -1,
+        1,
+        1
+      ],
+      "lift_group_additions": 13,
+      "sqrt_calls": 4,
+      "abscissae": [
+        9,
+        12,
+        3,
+        1
+      ],
+      "middle": [
+        6,
+        9
+      ],
+      "statistics": {
+        "sat mk clause 2ary": 5077,
+        "sat mk clause nary": 13438,
+        "sat mk var": 4075,
+        "sat del clause": 4242,
+        "sat conflicts": 148,
+        "sat decisions": 311,
+        "sat propagations 2ary": 58776,
+        "sat propagations nary": 94836,
+        "sat minimized lits": 1136,
+        "sat subs resolution dyn": 19,
+        "sat units": 1278,
+        "sat backjumps": 147,
+        "sat elim clauses": 3746,
+        "sat elim literals": 50,
+        "sat subsumed": 59,
+        "sat subs resolution": 50,
+        "sat scc elim vars": 231,
+        "sat scc elim binary": 4,
+        "sat probing assigned": 33,
+        "rlimit count": 513943066,
+        "max memory": 60.04,
+        "memory": 34.43,
+        "num allocs": 167916305441.0
+      },
+      "seconds": 0.0011743050999939442,
+      "target": [
+        10,
+        12
+      ],
+      "attempt": 5
+    }
+  ],
+  "seed_attempts": 9,
+  "base_sqrt_calls": 36,
+  "unknown_queries": 0,
+  "unsat_queries": 1,
+  "relations": 4,
+  "rank": 3,
+  "information_rank_gain": 1,
+  "s3_hits": 4,
+  "identity_relations": 0,
+  "recovery_source": "s3_dependency",
+  "intervals": [
+    {
+      "lower": 9,
+      "upper": 10
+    },
+    {
+      "lower": 12,
+      "upper": 13
+    },
+    {
+      "lower": 3,
+      "upper": 4
+    },
+    {
+      "lower": 1,
+      "upper": 2
+    }
+  ],
+  "base_columns": [
+    1,
+    1,
+    1,
+    1
+  ],
+  "ast_nodes": 451,
+  "field_products": 15,
+  "encoding": "fold",
+  "timeout_ms": 1500,
+  "build_seconds": 0.011624054983258247,
+  "z3_version": "4.16.0",
+  "zero_denominators": 0,
+  "seconds": 0.04490299988538027,
+  "wrapper_group_additions": 159,
+  "counts": {
+    "setup_group_additions": 14,
+    "targets_group_additions": 43,
+    "elimination_field_inversions": 3,
+    "elimination_field_multiplies": 12,
+    "elimination_field_multiply_subtracts": 19,
+    "certificate_group_additions": 102
+  },
+  "curve": {
+    "p": 13,
+    "a": 0,
+    "b": 2,
+    "order": 19,
+    "generator": [
+      1,
+      4
+    ]
+  },
+  "target": [
+    9,
+    4
+  ]
+}

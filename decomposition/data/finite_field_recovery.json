@@ -1,0 +1,3214 @@
+[
+  {
+    "curve": {
+      "p": 509,
+      "a": 3,
+      "b": 3,
+      "order": 541,
+      "generator": [
+        2,
+        148
+      ]
+    },
+    "target": [
+      296,
+      160
+    ],
+    "finite_field": {
+      "status": "recovered",
+      "reason": "",
+      "certificate": {
+        "columns": [
+          [
+            213,
+            49
+          ],
+          [
+            215,
+            17
+          ],
+          [
+            94,
+            118
+          ],
+          [
+            384,
+            220
+          ],
+          [
+            386,
+            69
+          ],
+          [
+            366,
+            9
+          ]
+        ],
+        "U": 185,
+        "V": 536,
+        "scalar": 37,
+        "terms": [
+          {
+            "weight": 540,
+            "u": 530,
+            "v": 512,
+            "row": [
+              [
+                0,
+                1
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                5,
+                1
+              ]
+            ]
+          },
+          {
+            "weight": 1,
+            "u": 174,
+            "v": 507,
+            "row": [
+              [
+                0,
+                1
+              ],
+              [
+                2,
+                1
+              ],
+              [
+                3,
+                1
+              ],
+              [
+                5,
+                1
+              ]
+            ]
+          }
+        ]
+      },
+      "queries": [
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1770,
+          "field_conflicts": 81,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 76ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 81 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.07776318094693124,
+          "target": [
+            476,
+            385
+          ],
+          "attempt": 1
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1770,
+          "field_conflicts": 81,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 78ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 81 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.07961190002970397,
+          "target": [
+            227,
+            262
+          ],
+          "attempt": 2
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1770,
+          "field_conflicts": 81,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 75ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 81 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.0768668781965971,
+          "target": [
+            345,
+            343
+          ],
+          "attempt": 3
+        },
+        {
+          "status": "sat",
+          "reason": "",
+          "points": [
+            [
+              213,
+              49
+            ],
+            [
+              94,
+              118
+            ],
+            [
+              384,
+              220
+            ],
+            [
+              366,
+              9
+            ]
+          ],
+          "fresh_process": true,
+          "formula_bytes": 1770,
+          "field_conflicts": 43,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 45ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 43 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "representatives": [
+            [
+              213,
+              49
+            ],
+            [
+              94,
+              118
+            ],
+            [
+              384,
+              220
+            ],
+            [
+              366,
+              9
+            ]
+          ],
+          "signs": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "lift_group_additions": 13,
+          "sqrt_calls": 4,
+          "abscissae": [
+            213,
+            94,
+            384,
+            366
+          ],
+          "middle": [
+            49,
+            341
+          ],
+          "field_model": {
+            "x0": 213,
+            "b0_0": 0,
+            "b0_1": 0,
+            "x1": 94,
+            "b1_0": 1,
+            "b1_1": 0,
+            "x2": 384,
+            "b2_0": 0,
+            "b2_1": 0,
+            "x3": 366,
+            "b3_0": 0,
+            "b3_1": 0,
+            "t0": 49,
+            "t1": 341
+          },
+          "seconds": 0.04693660605698824,
+          "target": [
+            411,
+            26
+          ],
+          "attempt": 4
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1770,
+          "field_conflicts": 81,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 83ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 81 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.08492295583710074,
+          "target": [
+            454,
+            294
+          ],
+          "attempt": 5
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1769,
+          "field_conflicts": 81,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 83ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 81 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.08514226181432605,
+          "target": [
+            74,
+            347
+          ],
+          "attempt": 6
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1770,
+          "field_conflicts": 81,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 75ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 81 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.07689036289229989,
+          "target": [
+            228,
+            419
+          ],
+          "attempt": 7
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1770,
+          "field_conflicts": 81,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 74ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 81 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.07537663797847927,
+          "target": [
+            169,
+            245
+          ],
+          "attempt": 8
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1770,
+          "field_conflicts": 81,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 80ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 81 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.08131005498580635,
+          "target": [
+            446,
+            452
+          ],
+          "attempt": 9
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1770,
+          "field_conflicts": 81,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 84ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 81 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.08612863486632705,
+          "target": [
+            451,
+            462
+          ],
+          "attempt": 10
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1770,
+          "field_conflicts": 81,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 80ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 81 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.0820538280531764,
+          "target": [
+            428,
+            407
+          ],
+          "attempt": 11
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1770,
+          "field_conflicts": 81,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 78ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 81 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.07953314110636711,
+          "target": [
+            113,
+            102
+          ],
+          "attempt": 12
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1770,
+          "field_conflicts": 81,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 77ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 81 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.07865710696205497,
+          "target": [
+            456,
+            359
+          ],
+          "attempt": 13
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1770,
+          "field_conflicts": 81,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 82ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 81 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.0839163139462471,
+          "target": [
+            440,
+            346
+          ],
+          "attempt": 14
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1769,
+          "field_conflicts": 81,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 74ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 81 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.07554439688101411,
+          "target": [
+            57,
+            189
+          ],
+          "attempt": 15
+        },
+        {
+          "status": "sat",
+          "reason": "",
+          "points": [
+            [
+              215,
+              492
+            ],
+            [
+              94,
+              118
+            ],
+            [
+              386,
+              440
+            ],
+            [
+              366,
+              500
+            ]
+          ],
+          "fresh_process": true,
+          "formula_bytes": 1770,
+          "field_conflicts": 50,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 49ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 50 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "representatives": [
+            [
+              215,
+              17
+            ],
+            [
+              94,
+              118
+            ],
+            [
+              386,
+              69
+            ],
+            [
+              366,
+              9
+            ]
+          ],
+          "signs": [
+            -1,
+            1,
+            -1,
+            -1
+          ],
+          "lift_group_additions": 14,
+          "sqrt_calls": 4,
+          "abscissae": [
+            215,
+            94,
+            386,
+            366
+          ],
+          "middle": [
+            239,
+            275
+          ],
+          "field_model": {
+            "x0": 215,
+            "b0_0": 0,
+            "b0_1": 1,
+            "x1": 94,
+            "b1_0": 1,
+            "b1_1": 0,
+            "x2": 386,
+            "b2_0": 0,
+            "b2_1": 1,
+            "x3": 366,
+            "b3_0": 0,
+            "b3_1": 0,
+            "t0": 239,
+            "t1": 275
+          },
+          "seconds": 0.05115109798498452,
+          "target": [
+            495,
+            114
+          ],
+          "attempt": 16
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1770,
+          "field_conflicts": 81,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 82ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 81 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.0840114550665021,
+          "target": [
+            118,
+            293
+          ],
+          "attempt": 17
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1770,
+          "field_conflicts": 81,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 76ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 81 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.0774088769685477,
+          "target": [
+            403,
+            298
+          ],
+          "attempt": 18
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1770,
+          "field_conflicts": 81,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 79ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 81 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.08113991096615791,
+          "target": [
+            132,
+            495
+          ],
+          "attempt": 19
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1770,
+          "field_conflicts": 81,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 80ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 81 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.08232082496397197,
+          "target": [
+            343,
+            163
+          ],
+          "attempt": 20
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1770,
+          "field_conflicts": 81,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 85ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 81 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.0872146061155945,
+          "target": [
+            378,
+            62
+          ],
+          "attempt": 21
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1770,
+          "field_conflicts": 81,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 79ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 81 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.08118131011724472,
+          "target": [
+            233,
+            54
+          ],
+          "attempt": 22
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1770,
+          "field_conflicts": 81,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 74ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 81 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.07624517707154155,
+          "target": [
+            110,
+            309
+          ],
+          "attempt": 23
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1770,
+          "field_conflicts": 81,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 77ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 81 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.07901741098612547,
+          "target": [
+            144,
+            25
+          ],
+          "attempt": 24
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1770,
+          "field_conflicts": 81,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 80ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 81 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.08132632588967681,
+          "target": [
+            340,
+            441
+          ],
+          "attempt": 25
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1770,
+          "field_conflicts": 81,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 75ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 81 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.07721194298937917,
+          "target": [
+            384,
+            220
+          ],
+          "attempt": 26
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1770,
+          "field_conflicts": 81,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 80ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 81 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.08130871294997633,
+          "target": [
+            428,
+            102
+          ],
+          "attempt": 27
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1770,
+          "field_conflicts": 81,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 79ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 81 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.08050542697310448,
+          "target": [
+            148,
+            119
+          ],
+          "attempt": 28
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1770,
+          "field_conflicts": 81,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 80ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 81 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.08166576991789043,
+          "target": [
+            258,
+            227
+          ],
+          "attempt": 29
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1770,
+          "field_conflicts": 81,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 82ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 81 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.08368578599765897,
+          "target": [
+            393,
+            455
+          ],
+          "attempt": 30
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1770,
+          "field_conflicts": 81,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 80ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 81 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.0814869909081608,
+          "target": [
+            205,
+            465
+          ],
+          "attempt": 31
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1770,
+          "field_conflicts": 81,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 77ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 81 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.07879739417694509,
+          "target": [
+            439,
+            123
+          ],
+          "attempt": 32
+        },
+        {
+          "status": "sat",
+          "reason": "",
+          "points": [
+            [
+              213,
+              49
+            ],
+            [
+              94,
+              118
+            ],
+            [
+              386,
+              440
+            ],
+            [
+              366,
+              500
+            ]
+          ],
+          "fresh_process": true,
+          "formula_bytes": 1769,
+          "field_conflicts": 46,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 46ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 46 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "representatives": [
+            [
+              213,
+              49
+            ],
+            [
+              94,
+              118
+            ],
+            [
+              386,
+              69
+            ],
+            [
+              366,
+              9
+            ]
+          ],
+          "signs": [
+            1,
+            1,
+            -1,
+            -1
+          ],
+          "lift_group_additions": 14,
+          "sqrt_calls": 4,
+          "abscissae": [
+            213,
+            94,
+            386,
+            366
+          ],
+          "middle": [
+            49,
+            275
+          ],
+          "field_model": {
+            "x0": 213,
+            "b0_0": 0,
+            "b0_1": 0,
+            "x1": 94,
+            "b1_0": 1,
+            "b1_1": 0,
+            "x2": 386,
+            "b2_0": 0,
+            "b2_1": 1,
+            "x3": 366,
+            "b3_0": 0,
+            "b3_1": 0,
+            "t0": 49,
+            "t1": 275
+          },
+          "seconds": 0.047668054001405835,
+          "target": [
+            27,
+            278
+          ],
+          "attempt": 33
+        },
+        {
+          "status": "sat",
+          "reason": "",
+          "points": [
+            [
+              213,
+              49
+            ],
+            [
+              94,
+              391
+            ],
+            [
+              384,
+              289
+            ],
+            [
+              366,
+              9
+            ]
+          ],
+          "fresh_process": true,
+          "formula_bytes": 1769,
+          "field_conflicts": 43,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 48ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 43 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "representatives": [
+            [
+              213,
+              49
+            ],
+            [
+              94,
+              118
+            ],
+            [
+              384,
+              220
+            ],
+            [
+              366,
+              9
+            ]
+          ],
+          "signs": [
+            1,
+            -1,
+            -1,
+            1
+          ],
+          "lift_group_additions": 14,
+          "sqrt_calls": 4,
+          "abscissae": [
+            213,
+            94,
+            384,
+            366
+          ],
+          "middle": [
+            343,
+            422
+          ],
+          "field_model": {
+            "x0": 213,
+            "b0_0": 0,
+            "b0_1": 0,
+            "x1": 94,
+            "b1_0": 1,
+            "b1_1": 0,
+            "x2": 384,
+            "b2_0": 0,
+            "b2_1": 0,
+            "x3": 366,
+            "b3_0": 0,
+            "b3_1": 0,
+            "t0": 343,
+            "t1": 422
+          },
+          "seconds": 0.050014168955385685,
+          "target": [
+            30,
+            25
+          ],
+          "attempt": 34
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1770,
+          "field_conflicts": 81,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 81ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 81 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.08288483484648168,
+          "target": [
+            215,
+            492
+          ],
+          "attempt": 35
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1770,
+          "field_conflicts": 81,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 78ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 81 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.08021713001653552,
+          "target": [
+            507,
+            464
+          ],
+          "attempt": 36
+        },
+        {
+          "status": "sat",
+          "reason": "",
+          "points": [
+            [
+              215,
+              17
+            ],
+            [
+              94,
+              118
+            ],
+            [
+              384,
+              220
+            ],
+            [
+              366,
+              9
+            ]
+          ],
+          "fresh_process": true,
+          "formula_bytes": 1770,
+          "field_conflicts": 42,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 46ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 42 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "representatives": [
+            [
+              215,
+              17
+            ],
+            [
+              94,
+              118
+            ],
+            [
+              384,
+              220
+            ],
+            [
+              366,
+              9
+            ]
+          ],
+          "signs": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "lift_group_additions": 13,
+          "sqrt_calls": 4,
+          "abscissae": [
+            215,
+            94,
+            384,
+            366
+          ],
+          "middle": [
+            238,
+            341
+          ],
+          "field_model": {
+            "x0": 215,
+            "b0_0": 0,
+            "b0_1": 1,
+            "x1": 94,
+            "b1_0": 1,
+            "b1_1": 0,
+            "x2": 384,
+            "b2_0": 0,
+            "b2_1": 0,
+            "x3": 366,
+            "b3_0": 0,
+            "b3_1": 0,
+            "t0": 238,
+            "t1": 341
+          },
+          "seconds": 0.04809385188855231,
+          "target": [
+            455,
+            483
+          ],
+          "attempt": 37
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1769,
+          "field_conflicts": 81,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 76ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 81 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.07823754101991653,
+          "target": [
+            57,
+            189
+          ],
+          "attempt": 38
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1770,
+          "field_conflicts": 81,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 74ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 81 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.07606043596751988,
+          "target": [
+            361,
+            126
+          ],
+          "attempt": 39
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1770,
+          "field_conflicts": 81,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 79ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 81 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.08105494012124836,
+          "target": [
+            313,
+            5
+          ],
+          "attempt": 40
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1770,
+          "field_conflicts": 81,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 82ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 81 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.0839936698321253,
+          "target": [
+            387,
+            135
+          ],
+          "attempt": 41
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1770,
+          "field_conflicts": 81,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 79ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 81 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.08107095095328987,
+          "target": [
+            162,
+            159
+          ],
+          "attempt": 42
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1770,
+          "field_conflicts": 81,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 73ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 81 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.0752107328735292,
+          "target": [
+            478,
+            349
+          ],
+          "attempt": 43
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1770,
+          "field_conflicts": 81,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 80ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 81 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.0814508821349591,
+          "target": [
+            212,
+            205
+          ],
+          "attempt": 44
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1770,
+          "field_conflicts": 81,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 76ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 81 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.0774102199357003,
+          "target": [
+            392,
+            54
+          ],
+          "attempt": 45
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1770,
+          "field_conflicts": 81,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 74ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 81 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.07549997186288238,
+          "target": [
+            381,
+            458
+          ],
+          "attempt": 46
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1770,
+          "field_conflicts": 81,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 76ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 81 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.07753774197772145,
+          "target": [
+            285,
+            41
+          ],
+          "attempt": 47
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1770,
+          "field_conflicts": 81,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 81ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 81 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.0827266750857234,
+          "target": [
+            462,
+            253
+          ],
+          "attempt": 48
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1770,
+          "field_conflicts": 81,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 77ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 81 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.07882873294875026,
+          "target": [
+            340,
+            441
+          ],
+          "attempt": 49
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1770,
+          "field_conflicts": 81,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 79ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 81 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.08097745291888714,
+          "target": [
+            133,
+            488
+          ],
+          "attempt": 50
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1770,
+          "field_conflicts": 81,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 77ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 81 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.07846910995431244,
+          "target": [
+            388,
+            67
+          ],
+          "attempt": 51
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1770,
+          "field_conflicts": 81,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 75ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 81 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.0773627997841686,
+          "target": [
+            296,
+            160
+          ],
+          "attempt": 52
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1770,
+          "field_conflicts": 81,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 75ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 81 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.07713920483365655,
+          "target": [
+            392,
+            54
+          ],
+          "attempt": 53
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1770,
+          "field_conflicts": 81,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 77ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 81 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.07838742504827678,
+          "target": [
+            324,
+            429
+          ],
+          "attempt": 54
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1770,
+          "field_conflicts": 81,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 74ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 81 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.07580566313117743,
+          "target": [
+            363,
+            279
+          ],
+          "attempt": 55
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1770,
+          "field_conflicts": 81,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 72ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 81 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.07374069094657898,
+          "target": [
+            110,
+            200
+          ],
+          "attempt": 56
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1770,
+          "field_conflicts": 81,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 75ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 81 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.07703964621759951,
+          "target": [
+            387,
+            135
+          ],
+          "attempt": 57
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1769,
+          "field_conflicts": 81,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 74ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 81 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.07626879191957414,
+          "target": [
+            38,
+            361
+          ],
+          "attempt": 58
+        },
+        {
+          "status": "sat",
+          "reason": "",
+          "points": [
+            [
+              213,
+              49
+            ],
+            [
+              94,
+              118
+            ],
+            [
+              384,
+              220
+            ],
+            [
+              366,
+              9
+            ]
+          ],
+          "fresh_process": true,
+          "formula_bytes": 1770,
+          "field_conflicts": 43,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 43ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 43 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 29, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 16 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "representatives": [
+            [
+              213,
+              49
+            ],
+            [
+              94,
+              118
+            ],
+            [
+              384,
+              220
+            ],
+            [
+              366,
+              9
+            ]
+          ],
+          "signs": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "lift_group_additions": 13,
+          "sqrt_calls": 4,
+          "abscissae": [
+            213,
+            94,
+            384,
+            366
+          ],
+          "middle": [
+            49,
+            341
+          ],
+          "field_model": {
+            "x0": 213,
+            "b0_0": 0,
+            "b0_1": 0,
+            "x1": 94,
+            "b1_0": 1,
+            "b1_1": 0,
+            "x2": 384,
+            "b2_0": 0,
+            "b2_1": 0,
+            "x3": 366,
+            "b3_0": 0,
+            "b3_1": 0,
+            "t0": 49,
+            "t1": 341
+          },
+          "seconds": 0.04492239002138376,
+          "target": [
+            411,
+            26
+          ],
+          "attempt": 59
+        }
+      ],
+      "seed_attempts": 1,
+      "base_sqrt_calls": 12,
+      "unknown_queries": 0,
+      "unsat_queries": 53,
+      "relations": 6,
+      "rank": 5,
+      "information_rank_gain": 1,
+      "s3_hits": 6,
+      "identity_relations": 0,
+      "recovery_source": "s3_dependency",
+      "intervals": [
+        {
+          "lower": 213,
+          "upper": 216
+        },
+        {
+          "lower": 93,
+          "upper": 96
+        },
+        {
+          "lower": 384,
+          "upper": 387
+        },
+        {
+          "lower": 366,
+          "upper": 369
+        }
+      ],
+      "base_columns": [
+        2,
+        1,
+        2,
+        1
+      ],
+      "engine": "cvc5",
+      "field_profile": "gb-branch",
+      "cvc5_version": "cvc5 1.4.2 [git 282d5e0 on branch HEAD]",
+      "timeout_ms": 1500,
+      "wall_timeout_seconds": 2.0,
+      "leaf_bits": 8,
+      "s3_equations": 3,
+      "base_formula_bytes": 1725,
+      "build_seconds": 0.0020505539141595364,
+      "zero_denominators": 0,
+      "seconds": 4.522187903057784,
+      "wrapper_group_additions": 1650,
+      "counts": {
+        "setup_group_additions": 28,
+        "targets_group_additions": 1434,
+        "elimination_field_inversions": 5,
+        "elimination_field_multiplies": 24,
+        "elimination_field_multiply_subtracts": 29,
+        "certificate_group_additions": 188
+      },
+      "curve": {
+        "p": 509,
+        "a": 3,
+        "b": 3,
+        "order": 541,
+        "generator": [
+          2,
+          148
+        ]
+      },
+      "target": [
+        296,
+        160
+      ]
+    },
+    "bsgs": {
+      "scalar": 37,
+      "group_additions": 61,
+      "counts": {
+        "input_validation_group_additions": 28,
+        "preprocessing_hash_probes": 24,
+        "preprocessing_group_additions": 24,
+        "query_hash_probes": 2,
+        "query_group_additions": 1,
+        "certificate_group_additions": 8
+      },
+      "oracle_peak_point_records": 24,
+      "seconds": 0.00010281498543918133
+    },
+    "rho": {
+      "status": "recovered",
+      "reason": "",
+      "certificate": {
+        "columns": [
+          [
+            420,
+            313
+          ]
+        ],
+        "U": 482,
+        "V": 411,
+        "scalar": 37,
+        "terms": [
+          {
+            "weight": 1,
+            "u": 3,
+            "v": 54,
+            "row": [
+              [
+                0,
+                1
+              ]
+            ]
+          },
+          {
+            "weight": 540,
+            "u": 62,
+            "v": 184,
+            "row": [
+              [
+                0,
+                1
+              ]
+            ]
+          }
+        ]
+      },
+      "seed": 73,
+      "partitions": 16,
+      "max_steps": 1000000,
+      "max_restarts": 32,
+      "timeout_seconds": null,
+      "walk_steps": 54,
+      "walks_started": 1,
+      "zero_denominators": 0,
+      "setup_draws": 17,
+      "search_state_point_records": 18,
+      "information_rank_gain": 1,
+      "recovery_source": "walk_collision",
+      "seconds": 0.0007436319720000029,
+      "group_additions": 364,
+      "counts": {
+        "input_validation_group_additions": 28,
+        "walk_setup_group_additions": 193,
+        "walk_partition_hashes": 54,
+        "walk_group_additions": 54,
+        "certificate_group_additions": 89
+      }
+    }
+  },
+  {
+    "curve": {
+      "p": 2039,
+      "a": 1,
+      "b": 8,
+      "order": 2113,
+      "generator": [
+        0,
+        637
+      ]
+    },
+    "target": [
+      829,
+      1155
+    ],
+    "finite_field": {
+      "status": "recovered",
+      "reason": "",
+      "certificate": {
+        "columns": [
+          [
+            572,
+            519
+          ],
+          [
+            573,
+            376
+          ],
+          [
+            574,
+            900
+          ],
+          [
+            575,
+            887
+          ],
+          [
+            249,
+            751
+          ],
+          [
+            251,
+            882
+          ],
+          [
+            1028,
+            110
+          ],
+          [
+            1029,
+            1009
+          ],
+          [
+            1030,
+            842
+          ],
+          [
+            1031,
+            910
+          ],
+          [
+            980,
+            333
+          ],
+          [
+            981,
+            449
+          ],
+          [
+            982,
+            443
+          ],
+          [
+            983,
+            633
+          ]
+        ],
+        "U": 1031,
+        "V": 429,
+        "scalar": 37,
+        "terms": [
+          {
+            "weight": 1,
+            "u": 696,
+            "v": 1760,
+            "row": [
+              [
+                3,
+                2112
+              ],
+              [
+                5,
+                2112
+              ],
+              [
+                9,
+                1
+              ],
+              [
+                10,
+                1
+              ]
+            ]
+          },
+          {
+            "weight": 1,
+            "u": 335,
+            "v": 782,
+            "row": [
+              [
+                3,
+                1
+              ],
+              [
+                5,
+                1
+              ],
+              [
+                9,
+                2112
+              ],
+              [
+                10,
+                2112
+              ]
+            ]
+          }
+        ]
+      },
+      "queries": [
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1515,
+          "field_conflicts": 256,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 233ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 256 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 21, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 8 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.235005347058177,
+          "target": [
+            1057,
+            815
+          ],
+          "attempt": 1
+        },
+        {
+          "status": "sat",
+          "reason": "",
+          "points": [
+            [
+              574,
+              900
+            ],
+            [
+              249,
+              751
+            ],
+            [
+              1028,
+              110
+            ],
+            [
+              983,
+              633
+            ]
+          ],
+          "fresh_process": true,
+          "formula_bytes": 1514,
+          "field_conflicts": 46,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 47ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 46 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 21, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 8 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "representatives": [
+            [
+              574,
+              900
+            ],
+            [
+              249,
+              751
+            ],
+            [
+              1028,
+              110
+            ],
+            [
+              983,
+              633
+            ]
+          ],
+          "signs": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "lift_group_additions": 13,
+          "sqrt_calls": 4,
+          "abscissae": [
+            574,
+            249,
+            1028,
+            983
+          ],
+          "middle": [
+            149,
+            152
+          ],
+          "field_model": {
+            "x0": 574,
+            "b0_0": 0,
+            "b0_1": 1,
+            "x1": 249,
+            "b1_0": 1,
+            "b1_1": 0,
+            "x2": 1028,
+            "b2_0": 0,
+            "b2_1": 0,
+            "x3": 983,
+            "b3_0": 1,
+            "b3_1": 1,
+            "t0": 149,
+            "t1": 152
+          },
+          "seconds": 0.04942929814569652,
+          "target": [
+            980,
+            1706
+          ],
+          "attempt": 2
+        },
+        {
+          "status": "sat",
+          "reason": "",
+          "points": [
+            [
+              572,
+              1520
+            ],
+            [
+              251,
+              1157
+            ],
+            [
+              1028,
+              110
+            ],
+            [
+              980,
+              333
+            ]
+          ],
+          "fresh_process": true,
+          "formula_bytes": 1514,
+          "field_conflicts": 162,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 160ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 162 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 21, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 8 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "representatives": [
+            [
+              572,
+              519
+            ],
+            [
+              251,
+              882
+            ],
+            [
+              1028,
+              110
+            ],
+            [
+              980,
+              333
+            ]
+          ],
+          "signs": [
+            -1,
+            -1,
+            1,
+            1
+          ],
+          "lift_group_additions": 13,
+          "sqrt_calls": 4,
+          "abscissae": [
+            572,
+            251,
+            1028,
+            980
+          ],
+          "middle": [
+            1961,
+            1519
+          ],
+          "field_model": {
+            "x0": 572,
+            "b0_0": 0,
+            "b0_1": 0,
+            "x1": 251,
+            "b1_0": 1,
+            "b1_1": 1,
+            "x2": 1028,
+            "b2_0": 0,
+            "b2_1": 0,
+            "x3": 980,
+            "b3_0": 0,
+            "b3_1": 0,
+            "t0": 1961,
+            "t1": 1519
+          },
+          "seconds": 0.1621680799871683,
+          "target": [
+            177,
+            1906
+          ],
+          "attempt": 3
+        },
+        {
+          "status": "sat",
+          "reason": "",
+          "points": [
+            [
+              573,
+              376
+            ],
+            [
+              249,
+              751
+            ],
+            [
+              1030,
+              1197
+            ],
+            [
+              983,
+              1406
+            ]
+          ],
+          "fresh_process": true,
+          "formula_bytes": 1514,
+          "field_conflicts": 19,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 22ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 19 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 21, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 8 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "representatives": [
+            [
+              573,
+              376
+            ],
+            [
+              249,
+              751
+            ],
+            [
+              1030,
+              842
+            ],
+            [
+              983,
+              633
+            ]
+          ],
+          "signs": [
+            1,
+            1,
+            -1,
+            -1
+          ],
+          "lift_group_additions": 14,
+          "sqrt_calls": 4,
+          "abscissae": [
+            573,
+            249,
+            1030,
+            983
+          ],
+          "middle": [
+            27,
+            175
+          ],
+          "field_model": {
+            "x0": 573,
+            "b0_0": 1,
+            "b0_1": 0,
+            "x1": 249,
+            "b1_0": 1,
+            "b1_1": 0,
+            "x2": 1030,
+            "b2_0": 0,
+            "b2_1": 1,
+            "x3": 983,
+            "b3_0": 1,
+            "b3_1": 1,
+            "t0": 27,
+            "t1": 175
+          },
+          "seconds": 0.02392612211406231,
+          "target": [
+            998,
+            529
+          ],
+          "attempt": 4
+        },
+        {
+          "status": "sat",
+          "reason": "",
+          "points": [
+            [
+              573,
+              376
+            ],
+            [
+              251,
+              1157
+            ],
+            [
+              1029,
+              1009
+            ],
+            [
+              982,
+              443
+            ]
+          ],
+          "fresh_process": true,
+          "formula_bytes": 1514,
+          "field_conflicts": 67,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 67ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 67 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 21, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 8 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "representatives": [
+            [
+              573,
+              376
+            ],
+            [
+              251,
+              882
+            ],
+            [
+              1029,
+              1009
+            ],
+            [
+              982,
+              443
+            ]
+          ],
+          "signs": [
+            1,
+            -1,
+            1,
+            1
+          ],
+          "lift_group_additions": 13,
+          "sqrt_calls": 4,
+          "abscissae": [
+            573,
+            251,
+            1029,
+            982
+          ],
+          "middle": [
+            1448,
+            785
+          ],
+          "field_model": {
+            "x0": 573,
+            "b0_0": 1,
+            "b0_1": 0,
+            "x1": 251,
+            "b1_0": 1,
+            "b1_1": 1,
+            "x2": 1029,
+            "b2_0": 1,
+            "b2_1": 0,
+            "x3": 982,
+            "b3_0": 0,
+            "b3_1": 1,
+            "t0": 1448,
+            "t1": 785
+          },
+          "seconds": 0.06961457710713148,
+          "target": [
+            535,
+            786
+          ],
+          "attempt": 5
+        },
+        {
+          "status": "sat",
+          "reason": "",
+          "points": [
+            [
+              574,
+              1139
+            ],
+            [
+              249,
+              1288
+            ],
+            [
+              1028,
+              1929
+            ],
+            [
+              980,
+              1706
+            ]
+          ],
+          "fresh_process": true,
+          "formula_bytes": 1514,
+          "field_conflicts": 174,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 159ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 174 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 21, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 8 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "representatives": [
+            [
+              574,
+              900
+            ],
+            [
+              249,
+              751
+            ],
+            [
+              1028,
+              110
+            ],
+            [
+              980,
+              333
+            ]
+          ],
+          "signs": [
+            -1,
+            -1,
+            -1,
+            -1
+          ],
+          "lift_group_additions": 14,
+          "sqrt_calls": 4,
+          "abscissae": [
+            574,
+            249,
+            1028,
+            980
+          ],
+          "middle": [
+            149,
+            1519
+          ],
+          "field_model": {
+            "x0": 574,
+            "b0_0": 0,
+            "b0_1": 1,
+            "x1": 249,
+            "b1_0": 1,
+            "b1_1": 0,
+            "x2": 1028,
+            "b2_0": 0,
+            "b2_1": 0,
+            "x3": 980,
+            "b3_0": 0,
+            "b3_1": 0,
+            "t0": 149,
+            "t1": 1519
+          },
+          "seconds": 0.1608503689058125,
+          "target": [
+            983,
+            633
+          ],
+          "attempt": 6
+        },
+        {
+          "status": "sat",
+          "reason": "",
+          "points": [
+            [
+              574,
+              1139
+            ],
+            [
+              249,
+              1288
+            ],
+            [
+              1030,
+              1197
+            ],
+            [
+              983,
+              633
+            ]
+          ],
+          "fresh_process": true,
+          "formula_bytes": 1515,
+          "field_conflicts": 17,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 20ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 17 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 21, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 8 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "representatives": [
+            [
+              574,
+              900
+            ],
+            [
+              249,
+              751
+            ],
+            [
+              1030,
+              842
+            ],
+            [
+              983,
+              633
+            ]
+          ],
+          "signs": [
+            -1,
+            -1,
+            -1,
+            1
+          ],
+          "lift_group_additions": 14,
+          "sqrt_calls": 4,
+          "abscissae": [
+            574,
+            249,
+            1030,
+            983
+          ],
+          "middle": [
+            149,
+            170
+          ],
+          "field_model": {
+            "x0": 574,
+            "b0_0": 0,
+            "b0_1": 1,
+            "x1": 249,
+            "b1_0": 1,
+            "b1_1": 0,
+            "x2": 1030,
+            "b2_0": 0,
+            "b2_1": 1,
+            "x3": 983,
+            "b3_0": 1,
+            "b3_1": 1,
+            "t0": 149,
+            "t1": 170
+          },
+          "seconds": 0.021574336104094982,
+          "target": [
+            1745,
+            1353
+          ],
+          "attempt": 7
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1514,
+          "field_conflicts": 256,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 246ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 256 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 21, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 8 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.24769632401876152,
+          "target": [
+            532,
+            1595
+          ],
+          "attempt": 8
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1515,
+          "field_conflicts": 256,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 235ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 256 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 21, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 8 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.23640506388619542,
+          "target": [
+            1847,
+            496
+          ],
+          "attempt": 9
+        },
+        {
+          "status": "sat",
+          "reason": "",
+          "points": [
+            [
+              572,
+              1520
+            ],
+            [
+              249,
+              751
+            ],
+            [
+              1031,
+              910
+            ],
+            [
+              981,
+              1590
+            ]
+          ],
+          "fresh_process": true,
+          "formula_bytes": 1515,
+          "field_conflicts": 242,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 221ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 242 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 21, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 8 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "representatives": [
+            [
+              572,
+              519
+            ],
+            [
+              249,
+              751
+            ],
+            [
+              1031,
+              910
+            ],
+            [
+              981,
+              449
+            ]
+          ],
+          "signs": [
+            -1,
+            1,
+            1,
+            -1
+          ],
+          "lift_group_additions": 13,
+          "sqrt_calls": 4,
+          "abscissae": [
+            572,
+            249,
+            1031,
+            981
+          ],
+          "middle": [
+            1524,
+            946
+          ],
+          "field_model": {
+            "x0": 572,
+            "b0_0": 0,
+            "b0_1": 0,
+            "x1": 249,
+            "b1_0": 1,
+            "b1_1": 0,
+            "x2": 1031,
+            "b2_0": 1,
+            "b2_1": 1,
+            "x3": 981,
+            "b3_0": 1,
+            "b3_1": 0,
+            "t0": 1524,
+            "t1": 946
+          },
+          "seconds": 0.22289932798594236,
+          "target": [
+            1553,
+            1920
+          ],
+          "attempt": 10
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1514,
+          "field_conflicts": 256,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 234ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 256 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 21, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 8 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.23601683578453958,
+          "target": [
+            660,
+            1681
+          ],
+          "attempt": 11
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1514,
+          "field_conflicts": 256,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 233ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 256 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 21, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 8 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.23512501292861998,
+          "target": [
+            176,
+            1611
+          ],
+          "attempt": 12
+        },
+        {
+          "status": "sat",
+          "reason": "",
+          "points": [
+            [
+              572,
+              1520
+            ],
+            [
+              249,
+              751
+            ],
+            [
+              1029,
+              1030
+            ],
+            [
+              982,
+              1596
+            ]
+          ],
+          "fresh_process": true,
+          "formula_bytes": 1515,
+          "field_conflicts": 77,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 75ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 77 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 21, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 8 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "representatives": [
+            [
+              572,
+              519
+            ],
+            [
+              249,
+              751
+            ],
+            [
+              1029,
+              1009
+            ],
+            [
+              982,
+              443
+            ]
+          ],
+          "signs": [
+            -1,
+            1,
+            -1,
+            -1
+          ],
+          "lift_group_additions": 14,
+          "sqrt_calls": 4,
+          "abscissae": [
+            572,
+            249,
+            1029,
+            982
+          ],
+          "middle": [
+            1524,
+            785
+          ],
+          "field_model": {
+            "x0": 572,
+            "b0_0": 0,
+            "b0_1": 0,
+            "x1": 249,
+            "b1_0": 1,
+            "b1_1": 0,
+            "x2": 1029,
+            "b2_0": 1,
+            "b2_1": 0,
+            "x3": 982,
+            "b3_0": 0,
+            "b3_1": 1,
+            "t0": 1524,
+            "t1": 785
+          },
+          "seconds": 0.07676028506830335,
+          "target": [
+            1230,
+            1545
+          ],
+          "attempt": 13
+        },
+        {
+          "status": "sat",
+          "reason": "",
+          "points": [
+            [
+              572,
+              1520
+            ],
+            [
+              249,
+              751
+            ],
+            [
+              1030,
+              842
+            ],
+            [
+              981,
+              1590
+            ]
+          ],
+          "fresh_process": true,
+          "formula_bytes": 1514,
+          "field_conflicts": 237,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 213ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 237 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 21, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 8 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "representatives": [
+            [
+              572,
+              519
+            ],
+            [
+              249,
+              751
+            ],
+            [
+              1030,
+              842
+            ],
+            [
+              981,
+              449
+            ]
+          ],
+          "signs": [
+            -1,
+            1,
+            1,
+            -1
+          ],
+          "lift_group_additions": 13,
+          "sqrt_calls": 4,
+          "abscissae": [
+            572,
+            249,
+            1030,
+            981
+          ],
+          "middle": [
+            1524,
+            1506
+          ],
+          "field_model": {
+            "x0": 572,
+            "b0_0": 0,
+            "b0_1": 0,
+            "x1": 249,
+            "b1_0": 1,
+            "b1_1": 0,
+            "x2": 1030,
+            "b2_0": 0,
+            "b2_1": 1,
+            "x3": 981,
+            "b3_0": 1,
+            "b3_1": 0,
+            "t0": 1524,
+            "t1": 1506
+          },
+          "seconds": 0.21514039603061974,
+          "target": [
+            939,
+            1042
+          ],
+          "attempt": 14
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1515,
+          "field_conflicts": 256,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 227ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 256 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 21, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 8 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.22867706790566444,
+          "target": [
+            1237,
+            642
+          ],
+          "attempt": 15
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1515,
+          "field_conflicts": 256,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 236ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 256 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 21, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 8 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.2376183660235256,
+          "target": [
+            1237,
+            1397
+          ],
+          "attempt": 16
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1515,
+          "field_conflicts": 256,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 242ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 256 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 21, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 8 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.24446536786854267,
+          "target": [
+            1565,
+            1704
+          ],
+          "attempt": 17
+        },
+        {
+          "status": "sat",
+          "reason": "",
+          "points": [
+            [
+              572,
+              519
+            ],
+            [
+              249,
+              1288
+            ],
+            [
+              1031,
+              910
+            ],
+            [
+              983,
+              633
+            ]
+          ],
+          "fresh_process": true,
+          "formula_bytes": 1514,
+          "field_conflicts": 13,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 16ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 13 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 21, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 8 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "representatives": [
+            [
+              572,
+              519
+            ],
+            [
+              249,
+              751
+            ],
+            [
+              1031,
+              910
+            ],
+            [
+              983,
+              633
+            ]
+          ],
+          "signs": [
+            1,
+            -1,
+            1,
+            1
+          ],
+          "lift_group_additions": 13,
+          "sqrt_calls": 4,
+          "abscissae": [
+            572,
+            249,
+            1031,
+            983
+          ],
+          "middle": [
+            1524,
+            1461
+          ],
+          "field_model": {
+            "x0": 572,
+            "b0_0": 0,
+            "b0_1": 0,
+            "x1": 249,
+            "b1_0": 1,
+            "b1_1": 0,
+            "x2": 1031,
+            "b2_0": 1,
+            "b2_1": 1,
+            "x3": 983,
+            "b3_0": 1,
+            "b3_1": 1,
+            "t0": 1524,
+            "t1": 1461
+          },
+          "seconds": 0.017911982024088502,
+          "target": [
+            494,
+            320
+          ],
+          "attempt": 18
+        },
+        {
+          "status": "sat",
+          "reason": "",
+          "points": [
+            [
+              575,
+              1152
+            ],
+            [
+              251,
+              1157
+            ],
+            [
+              1031,
+              910
+            ],
+            [
+              980,
+              333
+            ]
+          ],
+          "fresh_process": true,
+          "formula_bytes": 1514,
+          "field_conflicts": 128,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 121ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 128 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 21, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 8 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "representatives": [
+            [
+              575,
+              887
+            ],
+            [
+              251,
+              882
+            ],
+            [
+              1031,
+              910
+            ],
+            [
+              980,
+              333
+            ]
+          ],
+          "signs": [
+            -1,
+            -1,
+            1,
+            1
+          ],
+          "lift_group_additions": 13,
+          "sqrt_calls": 4,
+          "abscissae": [
+            575,
+            251,
+            1031,
+            980
+          ],
+          "middle": [
+            428,
+            1756
+          ],
+          "field_model": {
+            "x0": 575,
+            "b0_0": 1,
+            "b0_1": 1,
+            "x1": 251,
+            "b1_0": 1,
+            "b1_1": 1,
+            "x2": 1031,
+            "b2_0": 1,
+            "b2_1": 1,
+            "x3": 980,
+            "b3_0": 0,
+            "b3_1": 0,
+            "t0": 428,
+            "t1": 1756
+          },
+          "seconds": 0.12319860304705799,
+          "target": [
+            398,
+            1777
+          ],
+          "attempt": 19
+        },
+        {
+          "status": "unsat",
+          "reason": "",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 1514,
+          "field_conflicts": 256,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 244ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 256 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 21, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 8 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "seconds": 0.24585653911344707,
+          "target": [
+            572,
+            1520
+          ],
+          "attempt": 20
+        },
+        {
+          "status": "sat",
+          "reason": "",
+          "points": [
+            [
+              575,
+              887
+            ],
+            [
+              251,
+              882
+            ],
+            [
+              1031,
+              1129
+            ],
+            [
+              980,
+              1706
+            ]
+          ],
+          "fresh_process": true,
+          "formula_bytes": 1514,
+          "field_conflicts": 128,
+          "returncode": 0,
+          "statistics": "driver::filename = <stdin>\nglobal::totalTime = 126ms\ntheory::ff::inferencesConflict = { FF_LEMMA: 128 }\ncvc5::CONSTANT = { UNKNOWN_TYPE_CONSTANT: 15 }\ncvc5::TERM = { APPLY_UF: 3, EQUAL: 21, FINITE_FIELD_ADD: 8, FINITE_FIELD_MULT: 13, OR: 8 }\ncvc5::VARIABLE = { Boolean type: 1, UNKNOWN_TYPE_CONSTANT: 3 }\n",
+          "representatives": [
+            [
+              575,
+              887
+            ],
+            [
+              251,
+              882
+            ],
+            [
+              1031,
+              910
+            ],
+            [
+              980,
+              333
+            ]
+          ],
+          "signs": [
+            1,
+            1,
+            -1,
+            -1
+          ],
+          "lift_group_additions": 14,
+          "sqrt_calls": 4,
+          "abscissae": [
+            575,
+            251,
+            1031,
+            980
+          ],
+          "middle": [
+            428,
+            1756
+          ],
+          "field_model": {
+            "x0": 575,
+            "b0_0": 1,
+            "b0_1": 1,
+            "x1": 251,
+            "b1_0": 1,
+            "b1_1": 1,
+            "x2": 1031,
+            "b2_0": 1,
+            "b2_1": 1,
+            "x3": 980,
+            "b3_0": 0,
+            "b3_1": 0,
+            "t0": 428,
+            "t1": 1756
+          },
+          "seconds": 0.12772204098291695,
+          "target": [
+            398,
+            262
+          ],
+          "attempt": 21
+        }
+      ],
+      "seed_attempts": 1,
+      "base_sqrt_calls": 16,
+      "unknown_queries": 0,
+      "unsat_queries": 9,
+      "relations": 12,
+      "rank": 11,
+      "information_rank_gain": 1,
+      "s3_hits": 12,
+      "identity_relations": 0,
+      "recovery_source": "s3_dependency",
+      "intervals": [
+        {
+          "lower": 572,
+          "upper": 576
+        },
+        {
+          "lower": 248,
+          "upper": 252
+        },
+        {
+          "lower": 1028,
+          "upper": 1032
+        },
+        {
+          "lower": 980,
+          "upper": 984
+        }
+      ],
+      "base_columns": [
+        4,
+        2,
+        4,
+        4
+      ],
+      "engine": "cvc5",
+      "field_profile": "gb-branch",
+      "cvc5_version": "cvc5 1.4.2 [git 282d5e0 on branch HEAD]",
+      "timeout_ms": 1500,
+      "wall_timeout_seconds": 2.0,
+      "leaf_bits": 8,
+      "s3_equations": 3,
+      "base_formula_bytes": 1469,
+      "build_seconds": 0.0016576170455664396,
+      "zero_denominators": 0,
+      "seconds": 3.4225918960291892,
+      "wrapper_group_additions": 1016,
+      "counts": {
+        "setup_group_additions": 28,
+        "targets_group_additions": 633,
+        "elimination_field_inversions": 11,
+        "elimination_field_multiplies": 65,
+        "elimination_field_multiply_subtracts": 120,
+        "certificate_group_additions": 355
+      },
+      "curve": {
+        "p": 2039,
+        "a": 1,
+        "b": 8,
+        "order": 2113,
+        "generator": [
+          0,
+          637
+        ]
+      },
+      "target": [
+        829,
+        1155
+      ]
+    },
+    "bsgs": {
+      "scalar": 37,
+      "group_additions": 82,
+      "counts": {
+        "input_validation_group_additions": 28,
+        "preprocessing_hash_probes": 46,
+        "preprocessing_group_additions": 46,
+        "query_hash_probes": 1,
+        "certificate_group_additions": 8
+      },
+      "oracle_peak_point_records": 46,
+      "seconds": 0.0001321611925959587
+    },
+    "rho": {
+      "status": "recovered",
+      "reason": "",
+      "certificate": {
+        "columns": [
+          [
+            1265,
+            1303
+          ]
+        ],
+        "U": 326,
+        "V": 1476,
+        "scalar": 37,
+        "terms": [
+          {
+            "weight": 1,
+            "u": 1441,
+            "v": 740,
+            "row": [
+              [
+                0,
+                1
+              ]
+            ]
+          },
+          {
+            "weight": 2112,
+            "u": 1115,
+            "v": 1377,
+            "row": [
+              [
+                0,
+                1
+              ]
+            ]
+          }
+        ]
+      },
+      "seed": 73,
+      "partitions": 16,
+      "max_steps": 1000000,
+      "max_restarts": 32,
+      "timeout_seconds": null,
+      "walk_steps": 77,
+      "walks_started": 1,
+      "zero_denominators": 0,
+      "setup_draws": 17,
+      "search_state_point_records": 18,
+      "information_rank_gain": 1,
+      "recovery_source": "walk_collision",
+      "seconds": 0.0007683078292757273,
+      "group_additions": 451,
+      "counts": {
+        "input_validation_group_additions": 28,
+        "walk_setup_group_additions": 230,
+        "walk_partition_hashes": 77,
+        "walk_group_additions": 77,
+        "certificate_group_additions": 116
+      }
+    }
+  },
+  {
+    "curve": {
+      "p": 8191,
+      "a": 0,
+      "b": 7,
+      "order": 8011,
+      "generator": [
+        1,
+        256
+      ]
+    },
+    "target": [
+      7001,
+      5491
+    ],
+    "finite_field": {
+      "status": "incomplete",
+      "reason": "unknown_query_limit",
+      "certificate": null,
+      "queries": [
+        {
+          "status": "unknown",
+          "reason": "wall_timeout",
+          "points": null,
+          "fresh_process": true,
+          "formula_bytes": 2287,
+          "field_conflicts": null,
+          "seconds": 2.0018712850287557,
+          "target": [
+            6777,
+            7582
+          ],
+          "attempt": 1
+        }
+      ],
+      "seed_attempts": 1,
+      "base_sqrt_calls": 24,
+      "unknown_queries": 1,
+      "unsat_queries": 0,
+      "relations": 0,
+      "rank": 0,
+      "information_rank_gain": 0,
+      "s3_hits": 0,
+      "identity_relations": 0,
+      "recovery_source": null,
+      "intervals": [
+        {
+          "lower": 3438,
+          "upper": 3444
+        },
+        {
+          "lower": 1500,
+          "upper": 1506
+        },
+        {
+          "lower": 6168,
+          "upper": 6174
+        },
+        {
+          "lower": 5898,
+          "upper": 5904
+        }
+      ],
+      "base_columns": [
+        4,
+        3,
+        2,
+        4
+      ],
+      "engine": "cvc5",
+      "field_profile": "gb-branch",
+      "cvc5_version": "cvc5 1.4.2 [git 282d5e0 on branch HEAD]",
+      "timeout_ms": 1500,
+      "wall_timeout_seconds": 2.0,
+      "leaf_bits": 12,
+      "s3_equations": 3,
+      "base_formula_bytes": 2241,
+      "build_seconds": 0.0013350150547921658,
+      "seconds": 2.003493416123092,
+      "wrapper_group_additions": 77,
+      "counts": {
+        "setup_group_additions": 42,
+        "targets_group_additions": 35
+      },
+      "curve": {
+        "p": 8191,
+        "a": 0,
+        "b": 7,
+        "order": 8011,
+        "generator": [
+          1,
+          256
+        ]
+      },
+      "target": [
+        7001,
+        5491
+      ]
+    },
+    "bsgs": {
+      "scalar": 37,
+      "group_additions": 140,
+      "counts": {
+        "input_validation_group_additions": 42,
+        "preprocessing_hash_probes": 90,
+        "preprocessing_group_additions": 90,
+        "query_hash_probes": 1,
+        "certificate_group_additions": 8
+      },
+      "oracle_peak_point_records": 90,
+      "seconds": 0.0003011208027601242
+    },
+    "rho": {
+      "status": "recovered",
+      "reason": "",
+      "certificate": {
+        "columns": [
+          [
+            6479,
+            459
+          ]
+        ],
+        "U": 5220,
+        "V": 1158,
+        "scalar": 37,
+        "terms": [
+          {
+            "weight": 1,
+            "u": 4431,
+            "v": 7685,
+            "row": [
+              [
+                0,
+                1
+              ]
+            ]
+          },
+          {
+            "weight": 8010,
+            "u": 7222,
+            "v": 6527,
+            "row": [
+              [
+                0,
+                1
+              ]
+            ]
+          }
+        ]
+      },
+      "seed": 73,
+      "partitions": 16,
+      "max_steps": 1000000,
+      "max_restarts": 32,
+      "timeout_seconds": null,
+      "walk_steps": 100,
+      "walks_started": 1,
+      "zero_denominators": 0,
+      "setup_draws": 17,
+      "search_state_point_records": 18,
+      "information_rank_gain": 1,
+      "recovery_source": "walk_collision",
+      "seconds": 0.0009650029242038727,
+      "group_additions": 558,
+      "counts": {
+        "input_validation_group_additions": 42,
+        "walk_setup_group_additions": 261,
+        "walk_partition_hashes": 100,
+        "walk_group_additions": 100,
+        "certificate_group_additions": 155
+      }
+    }
+  }
+]

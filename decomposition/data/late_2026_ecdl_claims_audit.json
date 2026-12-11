@@ -1,0 +1,220 @@
+{
+  "status": "finite_size_claim_audit_no_sub85_classical_p256_attack",
+  "curve": "NIST P-256 / secp256r1",
+  "field_prime": "0xffffffff00000001000000000000000000000000ffffffffffffffffffffffff",
+  "subgroup_order": "0xffffffff00000000ffffffffffffffffbce6faada7179e84f3b9cac2fc632551",
+  "field_bits": 256,
+  "rho_reference_log2_group_operations": 127.99999999983204,
+  "target_log2_work": 85.0,
+  "kaarelson_2026": {
+    "source_statement": "expected p^(2/m+o(1)) for every fixed m",
+    "source_url": "https://github.com/kaarelkaarelson/fast-ecdlp/blob/main/v2/paper.pdf",
+    "finite_parameter_sweep": [
+      {
+        "m": 2,
+        "base_exponent_bits_from_p_2_over_m": 256.0,
+        "maximum_unspecified_o_1_exponent_for_below_85": null,
+        "remaining_bits_for_unspecified_factor": null,
+        "base_term_alone_exceeds_85": true
+      },
+      {
+        "m": 3,
+        "base_exponent_bits_from_p_2_over_m": 170.66666666666666,
+        "maximum_unspecified_o_1_exponent_for_below_85": null,
+        "remaining_bits_for_unspecified_factor": null,
+        "base_term_alone_exceeds_85": true
+      },
+      {
+        "m": 4,
+        "base_exponent_bits_from_p_2_over_m": 128.0,
+        "maximum_unspecified_o_1_exponent_for_below_85": null,
+        "remaining_bits_for_unspecified_factor": null,
+        "base_term_alone_exceeds_85": true
+      },
+      {
+        "m": 5,
+        "base_exponent_bits_from_p_2_over_m": 102.4,
+        "maximum_unspecified_o_1_exponent_for_below_85": null,
+        "remaining_bits_for_unspecified_factor": null,
+        "base_term_alone_exceeds_85": true
+      },
+      {
+        "m": 6,
+        "base_exponent_bits_from_p_2_over_m": 85.33333333333333,
+        "maximum_unspecified_o_1_exponent_for_below_85": null,
+        "remaining_bits_for_unspecified_factor": null,
+        "base_term_alone_exceeds_85": true
+      },
+      {
+        "m": 7,
+        "base_exponent_bits_from_p_2_over_m": 73.14285714285714,
+        "maximum_unspecified_o_1_exponent_for_below_85": 0.0463169642857143,
+        "remaining_bits_for_unspecified_factor": 11.857142857142861,
+        "base_term_alone_exceeds_85": false
+      },
+      {
+        "m": 8,
+        "base_exponent_bits_from_p_2_over_m": 64.0,
+        "maximum_unspecified_o_1_exponent_for_below_85": 0.08203125,
+        "remaining_bits_for_unspecified_factor": 21.0,
+        "base_term_alone_exceeds_85": false
+      },
+      {
+        "m": 9,
+        "base_exponent_bits_from_p_2_over_m": 56.888888888888886,
+        "maximum_unspecified_o_1_exponent_for_below_85": 0.10980902777777779,
+        "remaining_bits_for_unspecified_factor": 28.111111111111114,
+        "base_term_alone_exceeds_85": false
+      },
+      {
+        "m": 10,
+        "base_exponent_bits_from_p_2_over_m": 51.2,
+        "maximum_unspecified_o_1_exponent_for_below_85": 0.13203125,
+        "remaining_bits_for_unspecified_factor": 33.8,
+        "base_term_alone_exceeds_85": false
+      },
+      {
+        "m": 11,
+        "base_exponent_bits_from_p_2_over_m": 46.54545454545455,
+        "maximum_unspecified_o_1_exponent_for_below_85": 0.15021306818181818,
+        "remaining_bits_for_unspecified_factor": 38.45454545454545,
+        "base_term_alone_exceeds_85": false
+      },
+      {
+        "m": 12,
+        "base_exponent_bits_from_p_2_over_m": 42.666666666666664,
+        "maximum_unspecified_o_1_exponent_for_below_85": 0.16536458333333334,
+        "remaining_bits_for_unspecified_factor": 42.333333333333336,
+        "base_term_alone_exceeds_85": false
+      },
+      {
+        "m": 13,
+        "base_exponent_bits_from_p_2_over_m": 39.38461538461539,
+        "maximum_unspecified_o_1_exponent_for_below_85": 0.17818509615384615,
+        "remaining_bits_for_unspecified_factor": 45.61538461538461,
+        "base_term_alone_exceeds_85": false
+      },
+      {
+        "m": 14,
+        "base_exponent_bits_from_p_2_over_m": 36.57142857142857,
+        "maximum_unspecified_o_1_exponent_for_below_85": 0.18917410714285715,
+        "remaining_bits_for_unspecified_factor": 48.42857142857143,
+        "base_term_alone_exceeds_85": false
+      },
+      {
+        "m": 15,
+        "base_exponent_bits_from_p_2_over_m": 34.13333333333333,
+        "maximum_unspecified_o_1_exponent_for_below_85": 0.19869791666666667,
+        "remaining_bits_for_unspecified_factor": 50.86666666666667,
+        "base_term_alone_exceeds_85": false
+      },
+      {
+        "m": 16,
+        "base_exponent_bits_from_p_2_over_m": 32.0,
+        "maximum_unspecified_o_1_exponent_for_below_85": 0.20703125,
+        "remaining_bits_for_unspecified_factor": 53.0,
+        "base_term_alone_exceeds_85": false
+      }
+    ],
+    "m7": {
+      "m": 7,
+      "base_exponent_bits_from_p_2_over_m": 73.14285714285714,
+      "maximum_unspecified_o_1_exponent_for_below_85": 0.0463169642857143,
+      "remaining_bits_for_unspecified_factor": 11.857142857142861,
+      "base_term_alone_exceeds_85": false
+    },
+    "published_v2_rho_crossover_log2_log2_p": 62920000.0,
+    "p256_log2_log2_p": 7.999999999998107,
+    "scope": "The theorem and its decomposition counting are asymptotic; the o(1) term has no useful finite P-256 bound. At m=7, the p^(2/m) term leaves only the recorded bit margin for all counting, coverage, and implementation overhead."
+  },
+  "akshima_et_al_2026": {
+    "source_statement": "expected 2^O(b/(log b)^(1/4)); paper gives a rough m=7 crossover estimate",
+    "source_url": "https://github.com/bochum-crypto/subexponential-ecdl/blob/main/subexponential-ecdl.pdf",
+    "paper_rough_m7_relation_collection_exponent_bits": 905096716.4902093,
+    "m7_linear_algebra_exponent_bits": 109.71428571428571,
+    "paper_rough_crossover_log2_b": 1000000000000000.0,
+    "paper_reported_practical_conclusion": "no improvement over rho at P-256 sizes",
+    "scope": "The theorem is a big-O bound and does not supply a finite P-256 operation count. For the paper's m=7 implementation, the stated linear-algebra exponent alone is above 85 bits, and the paper's rough relation-collection estimate is far larger still."
+  },
+  "liu_zhang_ren_2026_followup": {
+    "source_statement": "as specified, direct certification summation costs at least 2^16*|G|^4 for P-256-scale inputs",
+    "p256_log2_lower_bound_bits": 1039.9999999986562,
+    "improved_epsilon_recursion_start_log2_log2_b": 504.0,
+    "p256_log2_log2_b": 3.0,
+    "source": "Saroha, IACR ePrint 2026/3145, Theorem 4.2 and Theorem 5.3",
+    "source_url": "https://opencryptology.org/2026/3145",
+    "scope": "The direct-summation lower bound is for LZR's specified implementation. Saroha's parameter adjustment improves the asymptotic threshold but still places P-256 below the recursion start."
+  },
+  "sulmone_jarvis_2026": {
+    "source_statement": "short-interval sumset coverage and factorial asymptotics on a density-one set of reduction primes",
+    "source_url": "https://hexagonmath.org/pdf/2612.00647v1",
+    "p256_specific_guarantee": false,
+    "decomposition_algorithm_or_runtime": false,
+    "scope": "The theorem is a coverage result over a density-one set of primes and does not certify a single prescribed P-256 prime or an algorithm for finding a decomposition."
+  },
+  "mahalanobis_2026_guess_determine": {
+    "source": "Mahalanobis, A Guess and Determine Attack on the ECDLP, arXiv:2607.09814v2",
+    "source_url": "https://arxiv.org/pdf/2607.09814",
+    "group_order_bits": 256,
+    "ell_prime_upper_bound": 384,
+    "defect_domain": "2 <= d <= ell'; d>=2 because a collision needs distinct (d-1)-subsets",
+    "per_candidate_completion_probability": "q=(r-2d+1)/(r*(r-d+1)) < 1/r",
+    "candidate_completions_per_guess": "N=binom(ell'+d,d)*binom(ell',d)",
+    "kernel_computations_per_guess": "W=binom(ell'+d,d-1)*binom(ell',d)",
+    "exact_work_success_ratio": "N/W=(ell'+1)/d",
+    "success_model": "P=1-(1-q)^N, approximated by 1-exp(-q*N); q is the paper's lower-bound estimate",
+    "grid_search": {
+      "ell_prime": "2..384",
+      "defect_d": "2..ell_prime",
+      "best_expected_full_sweep_equivalent_work": {
+        "ell_prime": 384,
+        "defect_d": 2,
+        "log2_kernel_computations_per_sweep": 24.758620119914752,
+        "log2_expected_kernel_computations_to_success": 248.41128536408223,
+        "log2_lambda_q_times_N": -223.65266524416748,
+        "estimated_sweep_success_probability": 4.718882366889623e-68
+      },
+      "best_expected_work_with_stopping_after_successful_b": {
+        "ell_prime": 384,
+        "defect_d": 2,
+        "log2_kernel_computations_per_b": 8.592457037268533,
+        "log2_expected_kernel_computations_to_success": 248.41128536408223,
+        "estimated_success_probability_per_b": 6.417105046357252e-73
+      },
+      "cheapest_single_sweep_at_least_90_percent_success": {
+        "ell_prime": 360,
+        "defect_d": 25,
+        "log2_kernel_computations_per_sweep": 253.41986807668505,
+        "log2_expected_kernel_computations_to_success": 253.55496400791478,
+        "log2_lambda_q_times_N": 1.2718669141342076,
+        "estimated_sweep_success_probability": 0.9106092811050897
+      }
+    },
+    "paper_model_analytic_expected_work_floor_log2": 248.41128536408178,
+    "margin_over_85_bits_in_paper_model": 163.41128536408178,
+    "naive_global_collision_model": {
+      "reduced_matrix_shape": [
+        384,
+        768
+      ],
+      "penultimate_subset_size": 383,
+      "penultimate_subset_count_log2": 762.8775489228836,
+      "one_column_extensions_per_subset": 385,
+      "direct_extension_check": {
+        "estimated_success_probability_per_random_subset": 3.3249248944855017e-75,
+        "expected_random_subsets_to_find_zero_minor_log2": 247.41128536408183,
+        "scope": "Uses the paper's q-based model and assumes each extension has an independent chance q of being a zero minor."
+      },
+      "global_penultimate_intersection_birthday": {
+        "estimated_zero_minor_count_log2": 506.88130105808,
+        "matching_pairs_per_zero_minor": "binom(ell_prime,2)",
+        "same_line_probability_for_random_subset_pair_log2": -1002.7076337050411,
+        "random_penultimate_subsets_for_one_birthday_collision_log2": 501.85381685252054,
+        "scope": "Assumes zero minors follow the paper's q-based random model, distinct zero minors usually give distinct lines, and each zero minor contributes its ell' penultimate subsets. This is a model of naive global hashing, not a lower bound on better collision algorithms."
+      }
+    },
+    "scope_and_limitation": "This is a finite-size audit of the paper's q-based probability model and explicit nested enumeration. Since q is described as a lower-bound probability estimate, the resulting work is not a certified lower bound on true implementation runtime. It also does not cover a different global collision algorithm.",
+    "interpretation": "The finite parameter search in the paper's own probability model places its specified nested enumeration far above 2^85 at P-256 sizes. Counts are small-kernel computations, not field operations, and are not a certified lower bound on true runtime."
+  },
+  "overall": "These late-2026 results sharpen asymptotic coverage and runtime claims, but none provides a finite classical P-256 ECDLP work factor below 2^85. The current local lead is the m=16 Riemann-Roch relation gate (explicit-model floor 2^47.626), whose all-roots and shifted-target witness solvers and full matrix rank remain unmeasured; see data/p256_rr_m8_to16_frontier.json."
+}

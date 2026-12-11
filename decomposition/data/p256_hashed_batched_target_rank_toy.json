@@ -1,0 +1,149 @@
+{
+  "status": "toy_hashed_batch_rank_diagnostic_not_an_ecdlp_attack",
+  "group": "Z/65521Z",
+  "group_order_is_prime": true,
+  "summands": 7,
+  "unknown_factor_base_logs": 13,
+  "unknown_target_log": true,
+  "tag_count": 104,
+  "hash": {
+    "index": 5,
+    "tests": 1,
+    "criterion": "random affine form lies in the fifth-power subgroup",
+    "toy_hash_key": "signed factor-base relation-row coordinates plus the public shift tag; this stands in for the distinct RR-section/target keys of the P-256 formulation",
+    "acceptance_probability": 0.19999694754353567
+  },
+  "relation_model": "Each retained decomposition of Q+jG contributes sum(sign_i*log(P_i))-log(Q)=j over F_ORDER.",
+  "batch_results": {
+    "trials": 200,
+    "all_recoveries_verified": true,
+    "mean_raw_roots": 351.515,
+    "mean_accepted_rows": 69.575,
+    "median_accepted_rows": 70.0,
+    "mean_accepted_target_tags": 50.225,
+    "mean_rank": 14
+  },
+  "base_summaries": [
+    {
+      "base_index": 0,
+      "trials": {
+        "trials": 20,
+        "all_recoveries_verified": true,
+        "mean_raw_roots": 345.7,
+        "mean_accepted_rows": 66.2,
+        "median_accepted_rows": 66.0,
+        "mean_accepted_target_tags": 48,
+        "mean_rank": 14
+      }
+    },
+    {
+      "base_index": 1,
+      "trials": {
+        "trials": 20,
+        "all_recoveries_verified": true,
+        "mean_raw_roots": 348.65,
+        "mean_accepted_rows": 69.3,
+        "median_accepted_rows": 69.0,
+        "mean_accepted_target_tags": 47,
+        "mean_rank": 14
+      }
+    },
+    {
+      "base_index": 2,
+      "trials": {
+        "trials": 20,
+        "all_recoveries_verified": true,
+        "mean_raw_roots": 350.4,
+        "mean_accepted_rows": 66.2,
+        "median_accepted_rows": 65.0,
+        "mean_accepted_target_tags": 50.3,
+        "mean_rank": 14
+      }
+    },
+    {
+      "base_index": 3,
+      "trials": {
+        "trials": 20,
+        "all_recoveries_verified": true,
+        "mean_raw_roots": 344.3,
+        "mean_accepted_rows": 69.5,
+        "median_accepted_rows": 72.5,
+        "mean_accepted_target_tags": 50.9,
+        "mean_rank": 14
+      }
+    },
+    {
+      "base_index": 4,
+      "trials": {
+        "trials": 20,
+        "all_recoveries_verified": true,
+        "mean_raw_roots": 355.55,
+        "mean_accepted_rows": 70.3,
+        "median_accepted_rows": 68.5,
+        "mean_accepted_target_tags": 50,
+        "mean_rank": 14
+      }
+    },
+    {
+      "base_index": 5,
+      "trials": {
+        "trials": 20,
+        "all_recoveries_verified": true,
+        "mean_raw_roots": 349.05,
+        "mean_accepted_rows": 70.55,
+        "median_accepted_rows": 71.0,
+        "mean_accepted_target_tags": 51.3,
+        "mean_rank": 14
+      }
+    },
+    {
+      "base_index": 6,
+      "trials": {
+        "trials": 20,
+        "all_recoveries_verified": true,
+        "mean_raw_roots": 353.25,
+        "mean_accepted_rows": 69.1,
+        "median_accepted_rows": 67.5,
+        "mean_accepted_target_tags": 50.05,
+        "mean_rank": 14
+      }
+    },
+    {
+      "base_index": 7,
+      "trials": {
+        "trials": 20,
+        "all_recoveries_verified": true,
+        "mean_raw_roots": 342,
+        "mean_accepted_rows": 68.45,
+        "median_accepted_rows": 70.0,
+        "mean_accepted_target_tags": 50.7,
+        "mean_rank": 14
+      }
+    },
+    {
+      "base_index": 8,
+      "trials": {
+        "trials": 20,
+        "all_recoveries_verified": true,
+        "mean_raw_roots": 351.75,
+        "mean_accepted_rows": 71.65,
+        "median_accepted_rows": 70.5,
+        "mean_accepted_target_tags": 51.15,
+        "mean_rank": 14
+      }
+    },
+    {
+      "base_index": 9,
+      "trials": {
+        "trials": 20,
+        "all_recoveries_verified": true,
+        "mean_raw_roots": 374.5,
+        "mean_accepted_rows": 74.5,
+        "median_accepted_rows": 77.5,
+        "mean_accepted_target_tags": 52.85,
+        "mean_rank": 14
+      }
+    }
+  ],
+  "scope_limit": "The toy enumerates all decompositions and filters an already-built list. It validates only rank behavior after batch thinning; it does not construct or solve the P-256 RR batch system, prove its root counts, or measure solver cost."
+}

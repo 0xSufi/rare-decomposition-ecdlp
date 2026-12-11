@@ -1,0 +1,194 @@
+{
+  "status": "finite_thresholds_only_no_p256_attack",
+  "curve": "NIST P-256 / secp256r1",
+  "model": {
+    "formula": "T = s*t_m + s^2; s = 2^(256/m)",
+    "fitted_log2_t6": 42.6,
+    "scaling_rule": "t_m = t_6 * S_(m+1)_symmetric_monomials / S_7_symmetric_monomials",
+    "source": "December 2026 public P-256 assessment, fork.py and fork.json",
+    "source_url": "https://github.com/dominant-strategies/ecc-vulnerability-research",
+    "evidence_limit": "t_6 is fitted to a reported headline, and polynomial-size ratios are a model for solver cost; neither is an implementation measurement or theorem. The source's symmetric count uses total degree <= the individual-variable degree, which is not the full symmetric-monomial basis permitted by Semaev's degree theorem.",
+    "distinct_relation_count_heuristic": "For s factor-base x-coordinates, the random-sum estimate for distinct relation rows is 2^m*binom(s,m+1)/n. This deduplicates summand permutations and counts signs modulo global negation. The rank-aware table chooses s so this expectation reaches s."
+  },
+  "rows": [
+    {
+      "summands": 5,
+      "factor_base_log2": 51.2,
+      "linear_algebra_log2": 102.4,
+      "symmetric_summation_polynomial_monomials": 634,
+      "partitions_in_coordinate_degree_box": 74613,
+      "fitted_oracle_log2": 37.901925284428785,
+      "fitted_relation_collection_log2": 89.10192528442879,
+      "fitted_total_log2": 102.40014322987291,
+      "max_oracle_log2_for_total_below_85": null,
+      "linear_algebra_alone_below_85": false,
+      "fitted_model_below_85": false,
+      "balanced_oracle_log2": 51.2,
+      "basis_scaled_oracle_log2": 34.91249933756641,
+      "basis_scaled_total_log2": 102.40001803622194
+    },
+    {
+      "summands": 6,
+      "factor_base_log2": 42.666666666666664,
+      "linear_algebra_log2": 85.33333333333333,
+      "symmetric_summation_polynomial_monomials": 16457,
+      "partitions_in_coordinate_degree_box": 15380937,
+      "fitted_oracle_log2": 42.6,
+      "fitted_relation_collection_log2": 85.26666666666667,
+      "fitted_total_log2": 86.30038504751006,
+      "max_oracle_log2_for_total_below_85": null,
+      "linear_algebra_alone_below_85": false,
+      "fitted_model_below_85": false,
+      "balanced_oracle_log2": 42.666666666666664,
+      "basis_scaled_oracle_log2": 42.6,
+      "basis_scaled_total_log2": 86.30038504751006
+    },
+    {
+      "summands": 7,
+      "factor_base_log2": 36.57142857142857,
+      "linear_algebra_log2": 73.14285714285714,
+      "symmetric_summation_polynomial_monomials": 1229168,
+      "partitions_in_coordinate_degree_box": 11969016345,
+      "fitted_oracle_log2": 48.82283693721072,
+      "fitted_relation_collection_log2": 85.39426550863928,
+      "fitted_total_log2": 85.39456137023778,
+      "max_oracle_log2_for_total_below_85": 48.42818249322342,
+      "linear_algebra_alone_below_85": true,
+      "fitted_model_below_85": false,
+      "balanced_oracle_log2": 36.57142857142857,
+      "basis_scaled_oracle_log2": 52.203945481834296,
+      "basis_scaled_total_log2": 88.77540245296379
+    },
+    {
+      "summands": 8,
+      "factor_base_log2": 32.0,
+      "linear_algebra_log2": 64.0,
+      "symmetric_summation_polynomial_monomials": 298406377,
+      "partitions_in_coordinate_degree_box": 35823246375345,
+      "fitted_oracle_log2": 56.74628937997329,
+      "fitted_relation_collection_log2": 88.74628937997329,
+      "fitted_total_log2": 88.74628943123571,
+      "max_oracle_log2_for_total_below_85": 52.999999312069235,
+      "linear_algebra_alone_below_85": true,
+      "fitted_model_below_85": false,
+      "balanced_oracle_log2": 32.0,
+      "basis_scaled_oracle_log2": 63.751321258195105,
+      "basis_scaled_total_log2": 95.7513212585942
+    },
+    {
+      "summands": 9,
+      "factor_base_log2": 28.444444444444443,
+      "linear_algebra_log2": 56.888888888888886,
+      "symmetric_summation_polynomial_monomials": 254589015566,
+      "partitions_in_coordinate_degree_box": 411805263302065633,
+      "fitted_oracle_log2": 66.48296547247297,
+      "fitted_relation_collection_log2": 94.92740991691741,
+      "fitted_total_log2": 94.92740991692253,
+      "max_oracle_log2_for_total_below_85": 56.555555550579484,
+      "linear_algebra_alone_below_85": true,
+      "fitted_model_below_85": false,
+      "balanced_oracle_log2": 28.444444444444443,
+      "basis_scaled_oracle_log2": 77.24009982378146,
+      "basis_scaled_total_log2": 105.6845442682259
+    }
+  ],
+  "rank_aware_rows": [
+    {
+      "summands": 5,
+      "factor_base_log2_for_one_expected_unique_row_per_variable": 52.098370619265935,
+      "linear_algebra_log2": 104.19674123853187,
+      "fitted_oracle_log2": 37.901925284428785,
+      "fitted_total_log2": 104.1968180820244,
+      "basis_scaled_oracle_log2": 34.91249933756641,
+      "basis_scaled_total_log2": 104.19675091485416,
+      "max_oracle_log2_for_total_below_85": null
+    },
+    {
+      "summands": 6,
+      "factor_base_log2_for_one_expected_unique_row_per_variable": 43.71653466973121,
+      "linear_algebra_log2": 87.43306933946242,
+      "fitted_oracle_log2": 42.6,
+      "fitted_total_log2": 87.98022328618306,
+      "basis_scaled_oracle_log2": 42.6,
+      "basis_scaled_total_log2": 87.98022328618306,
+      "max_oracle_log2_for_total_below_85": null
+    },
+    {
+      "summands": 7,
+      "factor_base_log2_for_one_expected_unique_row_per_variable": 37.75702971691247,
+      "linear_algebra_log2": 75.51405943382494,
+      "fitted_oracle_log2": 48.82283693721072,
+      "fitted_total_log2": 86.58053952751978,
+      "basis_scaled_oracle_log2": 52.203945481834296,
+      "basis_scaled_total_log2": 89.9610397953715,
+      "max_oracle_log2_for_total_below_85": 47.24095690703142
+    },
+    {
+      "summands": 8,
+      "factor_base_log2_for_one_expected_unique_row_per_variable": 33.3086416274787,
+      "linear_algebra_log2": 66.6172832549574,
+      "fitted_oracle_log2": 56.74628937997329,
+      "fitted_total_log2": 90.0549311344332,
+      "basis_scaled_oracle_log2": 63.751321258195105,
+      "basis_scaled_total_log2": 97.05996288666239,
+      "max_oracle_log2_for_total_below_85": 51.69135415141749
+    },
+    {
+      "summands": 9,
+      "factor_base_log2_for_one_expected_unique_row_per_variable": 29.865673457190773,
+      "linear_algebra_log2": 59.73134691438155,
+      "fitted_oracle_log2": 66.48296547247297,
+      "fitted_total_log2": 96.34863892967742,
+      "basis_scaled_oracle_log2": 77.24009982378146,
+      "basis_scaled_total_log2": 107.10577328097226,
+      "max_oracle_log2_for_total_below_85": 55.13432650711878
+    }
+  ],
+  "m6_gate": {
+    "linear_algebra_log2": 85.33333333333333,
+    "conclusion": "The modeled factor-base linear algebra alone exceeds 2^85 work, independent of decomposition-oracle speed."
+  },
+  "m7_gate": {
+    "max_oracle_log2_for_total_below_85": 48.42818249322342,
+    "balanced_oracle_log2": 36.57142857142857,
+    "fitted_oracle_log2": 48.82283693721072,
+    "fitted_total_log2": 85.39456137023778,
+    "basis_scaled_oracle_log2": 52.203945481834296,
+    "basis_scaled_total_log2": 88.77540245296379,
+    "conclusion": "A seven-summand route crosses 85 bits only if an actual decomposition oracle stays below the stated threshold. The published total-degree partition count is not the full symmetric-monomial basis allowed by the per-variable degree bound. Scaling by the full allowed basis dimension gives 2^88.775 total work, still only a proxy and not a measured lower bound."
+  },
+  "rank_aware_m7_gate": {
+    "summands": 7,
+    "factor_base_log2_for_one_expected_unique_row_per_variable": 37.75702971691247,
+    "linear_algebra_log2": 75.51405943382494,
+    "fitted_oracle_log2": 48.82283693721072,
+    "fitted_total_log2": 86.58053952751978,
+    "basis_scaled_oracle_log2": 52.203945481834296,
+    "basis_scaled_total_log2": 89.9610397953715,
+    "max_oracle_log2_for_total_below_85": 47.24095690703142
+  },
+  "degree_audit": {
+    "source_url": "https://www.degruyterbrill.com/de/document/doi/10.1515/jmc-2019-0029/html",
+    "theorem": "For S_r, degree in each variable is 2^(r-2), and total degree is (r-1)*2^(r-2).",
+    "example": "S_3 has per-variable degree 2 but contains x_1^2*x_3^2, of total degree 4; the reported count truncates partitions at total degree 2.",
+    "interpretation": "The coordinate-degree-bounded symmetric basis has one monomial-symmetric basis vector per partition fitting an r by d rectangle, counted by binomial(d+r,r). This is an ambient-basis dimension, not the exact support size of S_r."
+  },
+  "torsion_symmetry_audit": {
+    "curve_order_source": "NIST SP 800-186, P-256 parameters: cofactor 1 and prime subgroup order n",
+    "curve_order_source_url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-186.pdf#page=21",
+    "subgroup_order_is_odd": true,
+    "rational_nonidentity_2_torsion_over_Fp": false,
+    "reason": "A group of odd prime order has no element of order 2.",
+    "known_symmetrized_polynomial_requirement": "The cited odd-characteristic construction uses a rational 2-torsion point or full rational 2-torsion.",
+    "symmetrized_polynomial_source_url": "https://citeseerx.ist.psu.edu/document?doi=69361f91c7f6fc2048c210621a9ca3d45e1702d8&repid=rep1&type=pdf#page=17",
+    "extension_audit": "data/p256_2torsion_extension.json",
+    "ordinary_semaev_term_counts_reported": {
+      "S3": 5,
+      "S4": 36,
+      "S5": 940,
+      "S6": null
+    },
+    "interpretation": "The torsion translate factor-base reduction cannot apply inside E(F_p). The full 2-torsion splits over F_(p^3), and the cited normalized full-torsion coordinate becomes available over F_(p^6), but those extension-field translations do not preserve the P-256 base group. The Galois-descended quotient by all E[2] is [2]:E->E, which only relabels this odd-order group. A compact restricted-input solver remains unmeasured; the published table is not a lower bound on P-256 polynomial support."
+  },
+  "claim_limit": "This identifies a numerical target for the missing finite-size oracle. No P-256 relation was collected, no oracle was measured, and no P-256 logarithm was recovered."
+}

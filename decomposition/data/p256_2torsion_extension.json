@@ -1,0 +1,78 @@
+{
+  "status": "structural_extension_audit_only_no_p256_attack",
+  "curve": "NIST P-256 / secp256r1",
+  "2_division_polynomial": "x^3 + A*x + B",
+  "discriminant_is_nonzero_square_over_Fp": true,
+  "cubic_irreducible_over_Fp": true,
+  "irreducibility_reason": "A root would give a nonidentity F_p-rational point of order 2, contradicting P-256's odd prime group order.",
+  "splitting_field_degree": 3,
+  "full_2_torsion_field": "F_(p^3)",
+  "p_mod_4": 3,
+  "p_cubed_mod_4": 3,
+  "legendre_cross_ratio_checks": [
+    {
+      "root_order": 0,
+      "delta_square_statuses_over_Fp3": [
+        "nonsquare",
+        "nonsquare",
+        "nonsquare"
+      ]
+    },
+    {
+      "root_order": 1,
+      "delta_square_statuses_over_Fp3": [
+        "nonsquare",
+        "nonsquare",
+        "nonsquare"
+      ]
+    },
+    {
+      "root_order": 2,
+      "delta_square_statuses_over_Fp3": [
+        "nonsquare",
+        "nonsquare",
+        "nonsquare"
+      ]
+    },
+    {
+      "root_order": 3,
+      "delta_square_statuses_over_Fp3": [
+        "nonsquare",
+        "nonsquare",
+        "nonsquare"
+      ]
+    },
+    {
+      "root_order": 4,
+      "delta_square_statuses_over_Fp3": [
+        "nonsquare",
+        "nonsquare",
+        "nonsquare"
+      ]
+    },
+    {
+      "root_order": 5,
+      "delta_square_statuses_over_Fp3": [
+        "nonsquare",
+        "nonsquare",
+        "nonsquare"
+      ]
+    }
+  ],
+  "normalized_full_2_torsion_coordinate_available_over_Fp3": false,
+  "normalized_coordinate_reason": "For all six root orderings, lambda, 1-lambda, and -lambda*(1-lambda) are nonsquares in F_(p^3); the cited Legendre-form criterion needs at least two squares.",
+  "normalized_full_2_torsion_coordinate_available_over_Fp6": true,
+  "Fp6_reason": "Every nonzero element of F_(p^3) becomes a square in its quadratic extension F_(p^6).",
+  "factor_base_shrink_from_torsion_translates": false,
+  "factor_base_reason": "E(F_p) has odd prime order and intersects E[2] only in O; nontrivial 2-torsion translates leave the target group.",
+  "galois_descended_quotient_by_full_2_torsion": "[2]: E -> E",
+  "galois_descended_coordinate": "x([2]P)",
+  "descended_factor_base_equivalence": "Because [2] is a bijection on E(F_p), selecting points by x([2]P) in V is the ordinary x-coordinate factor base relabeled by Q=[2]P; the target is relabeled by [2] as well.",
+  "possible_remaining_use": "An extension-defined degree-2 coordinate can give a different representation of the same signed-sum relation predicate. After restricting inputs to F_p, any solver benefit requires a new cost analysis or measurement. The Galois-descended quotient coordinate itself gives no such benefit, and no S_8 count or oracle cost follows from the torsion symmetry alone.",
+  "curve_order": "0xffffffff00000000ffffffffffffffffbce6faada7179e84f3b9cac2fc632551",
+  "curve_order_is_odd": true,
+  "sources": {
+    "p256_parameters": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-186.pdf#page=21",
+    "torsion_symmetry_paper": "https://iacr.org/archive/eurocrypt2014/84410158/84410158.pdf"
+  }
+}

@@ -1,0 +1,4410 @@
+{
+  "audit_complete": true,
+  "status": "exact_transfer_with_linear_degree_field",
+  "search_ms": 5000,
+  "max_field_degree": 4096,
+  "censuses": [
+    {
+      "curve": {
+        "p": 5,
+        "a": 2,
+        "b": 1,
+        "order": 7,
+        "generator": [
+          0,
+          1
+        ]
+      },
+      "metadata": {
+        "required_extension_degree": 7,
+        "extension_degree": 7,
+        "raw_polynomial_degree": 12,
+        "raw_coefficient_slots": 13,
+        "quadratic_fiber_degree": 5,
+        "modulus_coefficient_slots": 8,
+        "base_coordinate_slots": 9,
+        "setup_complete": true,
+        "setup_seconds": 0.0001294039998356311,
+        "setup_group_additions": 5,
+        "setup_field_operations": {
+          "modular_powers": 3,
+          "field_inversions": 1,
+          "field_translations": 1,
+          "gcd_calls": 1
+        },
+        "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+        "budget_kind": "cooperative; native polynomial operations are not interrupted"
+      },
+      "modulus": [
+        1,
+        0,
+        3,
+        3,
+        0,
+        4,
+        2,
+        1
+      ],
+      "ordinate": [
+        4,
+        1,
+        4,
+        4,
+        0,
+        2,
+        1
+      ],
+      "irreducible": true,
+      "raw_squarefree": true,
+      "full_signed_orbit_verified": true,
+      "abscissa_trace": 3,
+      "abscissa_norm": 4,
+      "rows": [
+        {
+          "reference_scalar": 0,
+          "target": null,
+          "result": {
+            "required_extension_degree": 7,
+            "extension_degree": 7,
+            "raw_polynomial_degree": 12,
+            "raw_coefficient_slots": 13,
+            "quadratic_fiber_degree": 5,
+            "modulus_coefficient_slots": 8,
+            "base_coordinate_slots": 9,
+            "setup_complete": true,
+            "setup_seconds": 0.0001294039998356311,
+            "setup_group_additions": 5,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 0,
+              "V": 1,
+              "scalar": 0,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 0,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 0,
+            "query_field_operations": {
+              "modular_powers": 0,
+              "field_inversions": 0,
+              "field_translations": 0,
+              "gcd_calls": 0
+            },
+            "query_seconds": 3.464600013103336e-05,
+            "query_group_additions": 17
+          }
+        },
+        {
+          "reference_scalar": 1,
+          "target": [
+            0,
+            1
+          ],
+          "result": {
+            "required_extension_degree": 7,
+            "extension_degree": 7,
+            "raw_polynomial_degree": 12,
+            "raw_coefficient_slots": 13,
+            "quadratic_fiber_degree": 5,
+            "modulus_coefficient_slots": 8,
+            "base_coordinate_slots": 9,
+            "setup_complete": true,
+            "setup_seconds": 0.0001294039998356311,
+            "setup_group_additions": 5,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 6,
+              "V": 1,
+              "scalar": 1,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 6,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 1,
+            "query_field_operations": {
+              "modular_powers": 2,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 3.910300029019709e-05,
+            "query_group_additions": 22
+          }
+        },
+        {
+          "reference_scalar": 2,
+          "target": [
+            1,
+            3
+          ],
+          "result": {
+            "required_extension_degree": 7,
+            "extension_degree": 7,
+            "raw_polynomial_degree": 12,
+            "raw_coefficient_slots": 13,
+            "quadratic_fiber_degree": 5,
+            "modulus_coefficient_slots": 8,
+            "base_coordinate_slots": 9,
+            "setup_complete": true,
+            "setup_seconds": 0.0001294039998356311,
+            "setup_group_additions": 5,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 5,
+              "V": 1,
+              "scalar": 2,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 5,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 2,
+            "query_field_operations": {
+              "modular_powers": 4,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 4.1278000026068185e-05,
+            "query_group_additions": 23
+          }
+        },
+        {
+          "reference_scalar": 3,
+          "target": [
+            3,
+            3
+          ],
+          "result": {
+            "required_extension_degree": 7,
+            "extension_degree": 7,
+            "raw_polynomial_degree": 12,
+            "raw_coefficient_slots": 13,
+            "quadratic_fiber_degree": 5,
+            "modulus_coefficient_slots": 8,
+            "base_coordinate_slots": 9,
+            "setup_complete": true,
+            "setup_seconds": 0.0001294039998356311,
+            "setup_group_additions": 5,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 4,
+              "V": 1,
+              "scalar": 3,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 4,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 3,
+            "query_field_operations": {
+              "modular_powers": 6,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 4.236999984641443e-05,
+            "query_group_additions": 23
+          }
+        },
+        {
+          "reference_scalar": 4,
+          "target": [
+            3,
+            2
+          ],
+          "result": {
+            "required_extension_degree": 7,
+            "extension_degree": 7,
+            "raw_polynomial_degree": 12,
+            "raw_coefficient_slots": 13,
+            "quadratic_fiber_degree": 5,
+            "modulus_coefficient_slots": 8,
+            "base_coordinate_slots": 9,
+            "setup_complete": true,
+            "setup_seconds": 0.0001294039998356311,
+            "setup_group_additions": 5,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 3,
+              "V": 1,
+              "scalar": 4,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 3,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 4,
+            "query_field_operations": {
+              "modular_powers": 8,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 4.4703999719786225e-05,
+            "query_group_additions": 23
+          }
+        },
+        {
+          "reference_scalar": 5,
+          "target": [
+            1,
+            2
+          ],
+          "result": {
+            "required_extension_degree": 7,
+            "extension_degree": 7,
+            "raw_polynomial_degree": 12,
+            "raw_coefficient_slots": 13,
+            "quadratic_fiber_degree": 5,
+            "modulus_coefficient_slots": 8,
+            "base_coordinate_slots": 9,
+            "setup_complete": true,
+            "setup_seconds": 0.0001294039998356311,
+            "setup_group_additions": 5,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 2,
+              "V": 1,
+              "scalar": 5,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 2,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 5,
+            "query_field_operations": {
+              "modular_powers": 10,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 4.551599977276055e-05,
+            "query_group_additions": 23
+          }
+        },
+        {
+          "reference_scalar": 6,
+          "target": [
+            0,
+            4
+          ],
+          "result": {
+            "required_extension_degree": 7,
+            "extension_degree": 7,
+            "raw_polynomial_degree": 12,
+            "raw_coefficient_slots": 13,
+            "quadratic_fiber_degree": 5,
+            "modulus_coefficient_slots": 8,
+            "base_coordinate_slots": 9,
+            "setup_complete": true,
+            "setup_seconds": 0.0001294039998356311,
+            "setup_group_additions": 5,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 1,
+              "V": 1,
+              "scalar": 6,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 1,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 6,
+            "query_field_operations": {
+              "modular_powers": 12,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 4.6547999772883486e-05,
+            "query_group_additions": 22
+          }
+        }
+      ],
+      "cost_scope": "One field reused for exhaustive correctness diagnostics; these timings are not fresh scalar-recovery comparisons."
+    },
+    {
+      "curve": {
+        "p": 13,
+        "a": 0,
+        "b": 2,
+        "order": 19,
+        "generator": [
+          1,
+          4
+        ]
+      },
+      "metadata": {
+        "required_extension_degree": 19,
+        "extension_degree": 19,
+        "raw_polynomial_degree": 28,
+        "raw_coefficient_slots": 29,
+        "quadratic_fiber_degree": 9,
+        "modulus_coefficient_slots": 20,
+        "base_coordinate_slots": 18,
+        "setup_complete": true,
+        "setup_seconds": 6.213699998625088e-05,
+        "setup_group_additions": 7,
+        "setup_field_operations": {
+          "modular_powers": 3,
+          "field_inversions": 1,
+          "field_translations": 1,
+          "gcd_calls": 1
+        },
+        "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+        "budget_kind": "cooperative; native polynomial operations are not interrupted"
+      },
+      "modulus": [
+        1,
+        1,
+        0,
+        3,
+        11,
+        0,
+        10,
+        6,
+        0,
+        7,
+        2,
+        0,
+        3,
+        12,
+        0,
+        3,
+        10,
+        0,
+        12,
+        1
+      ],
+      "ordinate": [
+        7,
+        5,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        10,
+        8
+      ],
+      "irreducible": true,
+      "raw_squarefree": true,
+      "full_signed_orbit_verified": true,
+      "abscissa_trace": 1,
+      "abscissa_norm": 12,
+      "rows": [
+        {
+          "reference_scalar": 0,
+          "target": null,
+          "result": {
+            "required_extension_degree": 19,
+            "extension_degree": 19,
+            "raw_polynomial_degree": 28,
+            "raw_coefficient_slots": 29,
+            "quadratic_fiber_degree": 9,
+            "modulus_coefficient_slots": 20,
+            "base_coordinate_slots": 18,
+            "setup_complete": true,
+            "setup_seconds": 6.213699998625088e-05,
+            "setup_group_additions": 7,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 0,
+              "V": 1,
+              "scalar": 0,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 0,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 0,
+            "query_field_operations": {
+              "modular_powers": 0,
+              "field_inversions": 0,
+              "field_translations": 0,
+              "gcd_calls": 0
+            },
+            "query_seconds": 2.804199993988732e-05,
+            "query_group_additions": 23
+          }
+        },
+        {
+          "reference_scalar": 1,
+          "target": [
+            1,
+            4
+          ],
+          "result": {
+            "required_extension_degree": 19,
+            "extension_degree": 19,
+            "raw_polynomial_degree": 28,
+            "raw_coefficient_slots": 29,
+            "quadratic_fiber_degree": 9,
+            "modulus_coefficient_slots": 20,
+            "base_coordinate_slots": 18,
+            "setup_complete": true,
+            "setup_seconds": 6.213699998625088e-05,
+            "setup_group_additions": 7,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 18,
+              "V": 1,
+              "scalar": 1,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 18,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 1,
+            "query_field_operations": {
+              "modular_powers": 2,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 5.0163999731012154e-05,
+            "query_group_additions": 30
+          }
+        },
+        {
+          "reference_scalar": 2,
+          "target": [
+            2,
+            7
+          ],
+          "result": {
+            "required_extension_degree": 19,
+            "extension_degree": 19,
+            "raw_polynomial_degree": 28,
+            "raw_coefficient_slots": 29,
+            "quadratic_fiber_degree": 9,
+            "modulus_coefficient_slots": 20,
+            "base_coordinate_slots": 18,
+            "setup_complete": true,
+            "setup_seconds": 6.213699998625088e-05,
+            "setup_group_additions": 7,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 17,
+              "V": 1,
+              "scalar": 2,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 17,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 2,
+            "query_field_operations": {
+              "modular_powers": 4,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 6.260800000745803e-05,
+            "query_group_additions": 31
+          }
+        },
+        {
+          "reference_scalar": 3,
+          "target": [
+            6,
+            7
+          ],
+          "result": {
+            "required_extension_degree": 19,
+            "extension_degree": 19,
+            "raw_polynomial_degree": 28,
+            "raw_coefficient_slots": 29,
+            "quadratic_fiber_degree": 9,
+            "modulus_coefficient_slots": 20,
+            "base_coordinate_slots": 18,
+            "setup_complete": true,
+            "setup_seconds": 6.213699998625088e-05,
+            "setup_group_additions": 7,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 16,
+              "V": 1,
+              "scalar": 3,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 16,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 3,
+            "query_field_operations": {
+              "modular_powers": 6,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 7.328799983952194e-05,
+            "query_group_additions": 31
+          }
+        },
+        {
+          "reference_scalar": 4,
+          "target": [
+            10,
+            1
+          ],
+          "result": {
+            "required_extension_degree": 19,
+            "extension_degree": 19,
+            "raw_polynomial_degree": 28,
+            "raw_coefficient_slots": 29,
+            "quadratic_fiber_degree": 9,
+            "modulus_coefficient_slots": 20,
+            "base_coordinate_slots": 18,
+            "setup_complete": true,
+            "setup_seconds": 6.213699998625088e-05,
+            "setup_group_additions": 7,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 15,
+              "V": 1,
+              "scalar": 4,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 15,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 4,
+            "query_field_operations": {
+              "modular_powers": 8,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 8.617299999968964e-05,
+            "query_group_additions": 33
+          }
+        },
+        {
+          "reference_scalar": 5,
+          "target": [
+            5,
+            6
+          ],
+          "result": {
+            "required_extension_degree": 19,
+            "extension_degree": 19,
+            "raw_polynomial_degree": 28,
+            "raw_coefficient_slots": 29,
+            "quadratic_fiber_degree": 9,
+            "modulus_coefficient_slots": 20,
+            "base_coordinate_slots": 18,
+            "setup_complete": true,
+            "setup_seconds": 6.213699998625088e-05,
+            "setup_group_additions": 7,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 14,
+              "V": 1,
+              "scalar": 5,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 14,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 5,
+            "query_field_operations": {
+              "modular_powers": 10,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 9.629199985283776e-05,
+            "query_group_additions": 33
+          }
+        },
+        {
+          "reference_scalar": 6,
+          "target": [
+            4,
+            1
+          ],
+          "result": {
+            "required_extension_degree": 19,
+            "extension_degree": 19,
+            "raw_polynomial_degree": 28,
+            "raw_coefficient_slots": 29,
+            "quadratic_fiber_degree": 9,
+            "modulus_coefficient_slots": 20,
+            "base_coordinate_slots": 18,
+            "setup_complete": true,
+            "setup_seconds": 6.213699998625088e-05,
+            "setup_group_additions": 7,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 13,
+              "V": 1,
+              "scalar": 6,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 13,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 6,
+            "query_field_operations": {
+              "modular_powers": 12,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 0.00010757200016087154,
+            "query_group_additions": 33
+          }
+        },
+        {
+          "reference_scalar": 7,
+          "target": [
+            9,
+            4
+          ],
+          "result": {
+            "required_extension_degree": 19,
+            "extension_degree": 19,
+            "raw_polynomial_degree": 28,
+            "raw_coefficient_slots": 29,
+            "quadratic_fiber_degree": 9,
+            "modulus_coefficient_slots": 20,
+            "base_coordinate_slots": 18,
+            "setup_complete": true,
+            "setup_seconds": 6.213699998625088e-05,
+            "setup_group_additions": 7,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 12,
+              "V": 1,
+              "scalar": 7,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 12,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 7,
+            "query_field_operations": {
+              "modular_powers": 14,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 0.00011721100008799112,
+            "query_group_additions": 33
+          }
+        },
+        {
+          "reference_scalar": 8,
+          "target": [
+            3,
+            9
+          ],
+          "result": {
+            "required_extension_degree": 19,
+            "extension_degree": 19,
+            "raw_polynomial_degree": 28,
+            "raw_coefficient_slots": 29,
+            "quadratic_fiber_degree": 9,
+            "modulus_coefficient_slots": 20,
+            "base_coordinate_slots": 18,
+            "setup_complete": true,
+            "setup_seconds": 6.213699998625088e-05,
+            "setup_group_additions": 7,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 11,
+              "V": 1,
+              "scalar": 8,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 11,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 8,
+            "query_field_operations": {
+              "modular_powers": 16,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 0.0001276399998459965,
+            "query_group_additions": 33
+          }
+        },
+        {
+          "reference_scalar": 9,
+          "target": [
+            12,
+            1
+          ],
+          "result": {
+            "required_extension_degree": 19,
+            "extension_degree": 19,
+            "raw_polynomial_degree": 28,
+            "raw_coefficient_slots": 29,
+            "quadratic_fiber_degree": 9,
+            "modulus_coefficient_slots": 20,
+            "base_coordinate_slots": 18,
+            "setup_complete": true,
+            "setup_seconds": 6.213699998625088e-05,
+            "setup_group_additions": 7,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 10,
+              "V": 1,
+              "scalar": 9,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 10,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 9,
+            "query_field_operations": {
+              "modular_powers": 18,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 0.00013861100023859763,
+            "query_group_additions": 33
+          }
+        },
+        {
+          "reference_scalar": 10,
+          "target": [
+            12,
+            12
+          ],
+          "result": {
+            "required_extension_degree": 19,
+            "extension_degree": 19,
+            "raw_polynomial_degree": 28,
+            "raw_coefficient_slots": 29,
+            "quadratic_fiber_degree": 9,
+            "modulus_coefficient_slots": 20,
+            "base_coordinate_slots": 18,
+            "setup_complete": true,
+            "setup_seconds": 6.213699998625088e-05,
+            "setup_group_additions": 7,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 9,
+              "V": 1,
+              "scalar": 10,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 9,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 10,
+            "query_field_operations": {
+              "modular_powers": 20,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 0.00015366000025096582,
+            "query_group_additions": 33
+          }
+        },
+        {
+          "reference_scalar": 11,
+          "target": [
+            3,
+            4
+          ],
+          "result": {
+            "required_extension_degree": 19,
+            "extension_degree": 19,
+            "raw_polynomial_degree": 28,
+            "raw_coefficient_slots": 29,
+            "quadratic_fiber_degree": 9,
+            "modulus_coefficient_slots": 20,
+            "base_coordinate_slots": 18,
+            "setup_complete": true,
+            "setup_seconds": 6.213699998625088e-05,
+            "setup_group_additions": 7,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 8,
+              "V": 1,
+              "scalar": 11,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 8,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 11,
+            "query_field_operations": {
+              "modular_powers": 22,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 0.00016202500000872533,
+            "query_group_additions": 33
+          }
+        },
+        {
+          "reference_scalar": 12,
+          "target": [
+            9,
+            9
+          ],
+          "result": {
+            "required_extension_degree": 19,
+            "extension_degree": 19,
+            "raw_polynomial_degree": 28,
+            "raw_coefficient_slots": 29,
+            "quadratic_fiber_degree": 9,
+            "modulus_coefficient_slots": 20,
+            "base_coordinate_slots": 18,
+            "setup_complete": true,
+            "setup_seconds": 6.213699998625088e-05,
+            "setup_group_additions": 7,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 7,
+              "V": 1,
+              "scalar": 12,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 7,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 12,
+            "query_field_operations": {
+              "modular_powers": 24,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 0.00017164300015792833,
+            "query_group_additions": 33
+          }
+        },
+        {
+          "reference_scalar": 13,
+          "target": [
+            4,
+            12
+          ],
+          "result": {
+            "required_extension_degree": 19,
+            "extension_degree": 19,
+            "raw_polynomial_degree": 28,
+            "raw_coefficient_slots": 29,
+            "quadratic_fiber_degree": 9,
+            "modulus_coefficient_slots": 20,
+            "base_coordinate_slots": 18,
+            "setup_complete": true,
+            "setup_seconds": 6.213699998625088e-05,
+            "setup_group_additions": 7,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 6,
+              "V": 1,
+              "scalar": 13,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 6,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 13,
+            "query_field_operations": {
+              "modular_powers": 26,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 0.0001837869999690156,
+            "query_group_additions": 33
+          }
+        },
+        {
+          "reference_scalar": 14,
+          "target": [
+            5,
+            7
+          ],
+          "result": {
+            "required_extension_degree": 19,
+            "extension_degree": 19,
+            "raw_polynomial_degree": 28,
+            "raw_coefficient_slots": 29,
+            "quadratic_fiber_degree": 9,
+            "modulus_coefficient_slots": 20,
+            "base_coordinate_slots": 18,
+            "setup_complete": true,
+            "setup_seconds": 6.213699998625088e-05,
+            "setup_group_additions": 7,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 5,
+              "V": 1,
+              "scalar": 14,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 5,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 14,
+            "query_field_operations": {
+              "modular_powers": 28,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 0.0001951170002030267,
+            "query_group_additions": 33
+          }
+        },
+        {
+          "reference_scalar": 15,
+          "target": [
+            10,
+            12
+          ],
+          "result": {
+            "required_extension_degree": 19,
+            "extension_degree": 19,
+            "raw_polynomial_degree": 28,
+            "raw_coefficient_slots": 29,
+            "quadratic_fiber_degree": 9,
+            "modulus_coefficient_slots": 20,
+            "base_coordinate_slots": 18,
+            "setup_complete": true,
+            "setup_seconds": 6.213699998625088e-05,
+            "setup_group_additions": 7,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 4,
+              "V": 1,
+              "scalar": 15,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 4,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 15,
+            "query_field_operations": {
+              "modular_powers": 30,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 0.0002108280000356899,
+            "query_group_additions": 33
+          }
+        },
+        {
+          "reference_scalar": 16,
+          "target": [
+            6,
+            6
+          ],
+          "result": {
+            "required_extension_degree": 19,
+            "extension_degree": 19,
+            "raw_polynomial_degree": 28,
+            "raw_coefficient_slots": 29,
+            "quadratic_fiber_degree": 9,
+            "modulus_coefficient_slots": 20,
+            "base_coordinate_slots": 18,
+            "setup_complete": true,
+            "setup_seconds": 6.213699998625088e-05,
+            "setup_group_additions": 7,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 3,
+              "V": 1,
+              "scalar": 16,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 3,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 16,
+            "query_field_operations": {
+              "modular_powers": 32,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 0.00021457499997268314,
+            "query_group_additions": 31
+          }
+        },
+        {
+          "reference_scalar": 17,
+          "target": [
+            2,
+            6
+          ],
+          "result": {
+            "required_extension_degree": 19,
+            "extension_degree": 19,
+            "raw_polynomial_degree": 28,
+            "raw_coefficient_slots": 29,
+            "quadratic_fiber_degree": 9,
+            "modulus_coefficient_slots": 20,
+            "base_coordinate_slots": 18,
+            "setup_complete": true,
+            "setup_seconds": 6.213699998625088e-05,
+            "setup_group_additions": 7,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 2,
+              "V": 1,
+              "scalar": 17,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 2,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 17,
+            "query_field_operations": {
+              "modular_powers": 34,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 0.00022563599986824556,
+            "query_group_additions": 31
+          }
+        },
+        {
+          "reference_scalar": 18,
+          "target": [
+            1,
+            9
+          ],
+          "result": {
+            "required_extension_degree": 19,
+            "extension_degree": 19,
+            "raw_polynomial_degree": 28,
+            "raw_coefficient_slots": 29,
+            "quadratic_fiber_degree": 9,
+            "modulus_coefficient_slots": 20,
+            "base_coordinate_slots": 18,
+            "setup_complete": true,
+            "setup_seconds": 6.213699998625088e-05,
+            "setup_group_additions": 7,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 1,
+              "V": 1,
+              "scalar": 18,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 1,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 18,
+            "query_field_operations": {
+              "modular_powers": 36,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 0.00023576500007038703,
+            "query_group_additions": 30
+          }
+        }
+      ],
+      "cost_scope": "One field reused for exhaustive correctness diagnostics; these timings are not fresh scalar-recovery comparisons."
+    },
+    {
+      "curve": {
+        "p": 31,
+        "a": 0,
+        "b": 3,
+        "order": 43,
+        "generator": [
+          1,
+          2
+        ]
+      },
+      "metadata": {
+        "required_extension_degree": 43,
+        "extension_degree": 43,
+        "raw_polynomial_degree": 64,
+        "raw_coefficient_slots": 65,
+        "quadratic_fiber_degree": 21,
+        "modulus_coefficient_slots": 44,
+        "base_coordinate_slots": 36,
+        "setup_complete": true,
+        "setup_seconds": 0.00016744599997764453,
+        "setup_group_additions": 9,
+        "setup_field_operations": {
+          "modular_powers": 3,
+          "field_inversions": 1,
+          "field_translations": 1,
+          "gcd_calls": 1
+        },
+        "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+        "budget_kind": "cooperative; native polynomial operations are not interrupted"
+      },
+      "modulus": [
+        15,
+        15,
+        0,
+        8,
+        30,
+        0,
+        12,
+        18,
+        0,
+        9,
+        5,
+        0,
+        6,
+        5,
+        0,
+        10,
+        27,
+        0,
+        6,
+        10,
+        0,
+        8,
+        0,
+        0,
+        10,
+        8,
+        0,
+        10,
+        23,
+        0,
+        4,
+        27,
+        0,
+        9,
+        22,
+        0,
+        10,
+        21,
+        0,
+        8,
+        23,
+        0,
+        30,
+        1
+      ],
+      "ordinate": [
+        17,
+        8,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        23,
+        16,
+        23
+      ],
+      "irreducible": true,
+      "raw_squarefree": true,
+      "full_signed_orbit_verified": true,
+      "abscissa_trace": 1,
+      "abscissa_norm": 16,
+      "rows": [
+        {
+          "reference_scalar": 0,
+          "target": null,
+          "result": {
+            "required_extension_degree": 43,
+            "extension_degree": 43,
+            "raw_polynomial_degree": 64,
+            "raw_coefficient_slots": 65,
+            "quadratic_fiber_degree": 21,
+            "modulus_coefficient_slots": 44,
+            "base_coordinate_slots": 36,
+            "setup_complete": true,
+            "setup_seconds": 0.00016744599997764453,
+            "setup_group_additions": 9,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 0,
+              "V": 1,
+              "scalar": 0,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 0,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 0,
+            "query_field_operations": {
+              "modular_powers": 0,
+              "field_inversions": 0,
+              "field_translations": 0,
+              "gcd_calls": 0
+            },
+            "query_seconds": 3.1799999760551145e-05,
+            "query_group_additions": 29
+          }
+        },
+        {
+          "reference_scalar": 1,
+          "target": [
+            1,
+            2
+          ],
+          "result": {
+            "required_extension_degree": 43,
+            "extension_degree": 43,
+            "raw_polynomial_degree": 64,
+            "raw_coefficient_slots": 65,
+            "quadratic_fiber_degree": 21,
+            "modulus_coefficient_slots": 44,
+            "base_coordinate_slots": 36,
+            "setup_complete": true,
+            "setup_seconds": 0.00016744599997764453,
+            "setup_group_additions": 9,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 42,
+              "V": 1,
+              "scalar": 1,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 42,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 1,
+            "query_field_operations": {
+              "modular_powers": 2,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 8.793599999989965e-05,
+            "query_group_additions": 38
+          }
+        },
+        {
+          "reference_scalar": 2,
+          "target": [
+            16,
+            10
+          ],
+          "result": {
+            "required_extension_degree": 43,
+            "extension_degree": 43,
+            "raw_polynomial_degree": 64,
+            "raw_coefficient_slots": 65,
+            "quadratic_fiber_degree": 21,
+            "modulus_coefficient_slots": 44,
+            "base_coordinate_slots": 36,
+            "setup_complete": true,
+            "setup_seconds": 0.00016744599997764453,
+            "setup_group_additions": 9,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 41,
+              "V": 1,
+              "scalar": 2,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 41,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 2,
+            "query_field_operations": {
+              "modular_powers": 4,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 0.0001222099999722559,
+            "query_group_additions": 39
+          }
+        },
+        {
+          "reference_scalar": 3,
+          "target": [
+            22,
+            24
+          ],
+          "result": {
+            "required_extension_degree": 43,
+            "extension_degree": 43,
+            "raw_polynomial_degree": 64,
+            "raw_coefficient_slots": 65,
+            "quadratic_fiber_degree": 21,
+            "modulus_coefficient_slots": 44,
+            "base_coordinate_slots": 36,
+            "setup_complete": true,
+            "setup_seconds": 0.00016744599997764453,
+            "setup_group_additions": 9,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 40,
+              "V": 1,
+              "scalar": 3,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 40,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 3,
+            "query_field_operations": {
+              "modular_powers": 6,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 0.00015387000030386844,
+            "query_group_additions": 39
+          }
+        },
+        {
+          "reference_scalar": 4,
+          "target": [
+            24,
+            30
+          ],
+          "result": {
+            "required_extension_degree": 43,
+            "extension_degree": 43,
+            "raw_polynomial_degree": 64,
+            "raw_coefficient_slots": 65,
+            "quadratic_fiber_degree": 21,
+            "modulus_coefficient_slots": 44,
+            "base_coordinate_slots": 36,
+            "setup_complete": true,
+            "setup_seconds": 0.00016744599997764453,
+            "setup_group_additions": 9,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 39,
+              "V": 1,
+              "scalar": 4,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 39,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 4,
+            "query_field_operations": {
+              "modular_powers": 8,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 0.00018699199972616043,
+            "query_group_additions": 41
+          }
+        },
+        {
+          "reference_scalar": 5,
+          "target": [
+            26,
+            8
+          ],
+          "result": {
+            "required_extension_degree": 43,
+            "extension_degree": 43,
+            "raw_polynomial_degree": 64,
+            "raw_coefficient_slots": 65,
+            "quadratic_fiber_degree": 21,
+            "modulus_coefficient_slots": 44,
+            "base_coordinate_slots": 36,
+            "setup_complete": true,
+            "setup_seconds": 0.00016744599997764453,
+            "setup_group_additions": 9,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 38,
+              "V": 1,
+              "scalar": 5,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 38,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 5,
+            "query_field_operations": {
+              "modular_powers": 10,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 0.00021988399976180517,
+            "query_group_additions": 41
+          }
+        },
+        {
+          "reference_scalar": 6,
+          "target": [
+            5,
+            2
+          ],
+          "result": {
+            "required_extension_degree": 43,
+            "extension_degree": 43,
+            "raw_polynomial_degree": 64,
+            "raw_coefficient_slots": 65,
+            "quadratic_fiber_degree": 21,
+            "modulus_coefficient_slots": 44,
+            "base_coordinate_slots": 36,
+            "setup_complete": true,
+            "setup_seconds": 0.00016744599997764453,
+            "setup_group_additions": 9,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 37,
+              "V": 1,
+              "scalar": 6,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 37,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 6,
+            "query_field_operations": {
+              "modular_powers": 12,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 0.0002500709997548256,
+            "query_group_additions": 41
+          }
+        },
+        {
+          "reference_scalar": 7,
+          "target": [
+            25,
+            29
+          ],
+          "result": {
+            "required_extension_degree": 43,
+            "extension_degree": 43,
+            "raw_polynomial_degree": 64,
+            "raw_coefficient_slots": 65,
+            "quadratic_fiber_degree": 21,
+            "modulus_coefficient_slots": 44,
+            "base_coordinate_slots": 36,
+            "setup_complete": true,
+            "setup_seconds": 0.00016744599997764453,
+            "setup_group_additions": 9,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 36,
+              "V": 1,
+              "scalar": 7,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 36,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 7,
+            "query_field_operations": {
+              "modular_powers": 14,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 0.0005396169999585254,
+            "query_group_additions": 41
+          }
+        },
+        {
+          "reference_scalar": 8,
+          "target": [
+            30,
+            8
+          ],
+          "result": {
+            "required_extension_degree": 43,
+            "extension_degree": 43,
+            "raw_polynomial_degree": 64,
+            "raw_coefficient_slots": 65,
+            "quadratic_fiber_degree": 21,
+            "modulus_coefficient_slots": 44,
+            "base_coordinate_slots": 36,
+            "setup_complete": true,
+            "setup_seconds": 0.00016744599997764453,
+            "setup_group_additions": 9,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 35,
+              "V": 1,
+              "scalar": 8,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 35,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 8,
+            "query_field_operations": {
+              "modular_powers": 16,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 0.00032174699981624144,
+            "query_group_additions": 41
+          }
+        },
+        {
+          "reference_scalar": 9,
+          "target": [
+            9,
+            22
+          ],
+          "result": {
+            "required_extension_degree": 43,
+            "extension_degree": 43,
+            "raw_polynomial_degree": 64,
+            "raw_coefficient_slots": 65,
+            "quadratic_fiber_degree": 21,
+            "modulus_coefficient_slots": 44,
+            "base_coordinate_slots": 36,
+            "setup_complete": true,
+            "setup_seconds": 0.00016744599997764453,
+            "setup_group_additions": 9,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 34,
+              "V": 1,
+              "scalar": 9,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 34,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 9,
+            "query_field_operations": {
+              "modular_powers": 18,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 0.000349850000020524,
+            "query_group_additions": 41
+          }
+        },
+        {
+          "reference_scalar": 10,
+          "target": [
+            4,
+            6
+          ],
+          "result": {
+            "required_extension_degree": 43,
+            "extension_degree": 43,
+            "raw_polynomial_degree": 64,
+            "raw_coefficient_slots": 65,
+            "quadratic_fiber_degree": 21,
+            "modulus_coefficient_slots": 44,
+            "base_coordinate_slots": 36,
+            "setup_complete": true,
+            "setup_seconds": 0.00016744599997764453,
+            "setup_group_additions": 9,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 33,
+              "V": 1,
+              "scalar": 10,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 33,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 10,
+            "query_field_operations": {
+              "modular_powers": 20,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 0.00037933599969619536,
+            "query_group_additions": 41
+          }
+        },
+        {
+          "reference_scalar": 11,
+          "target": [
+            14,
+            22
+          ],
+          "result": {
+            "required_extension_degree": 43,
+            "extension_degree": 43,
+            "raw_polynomial_degree": 64,
+            "raw_coefficient_slots": 65,
+            "quadratic_fiber_degree": 21,
+            "modulus_coefficient_slots": 44,
+            "base_coordinate_slots": 36,
+            "setup_complete": true,
+            "setup_seconds": 0.00016744599997764453,
+            "setup_group_additions": 9,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 32,
+              "V": 1,
+              "scalar": 11,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 32,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 11,
+            "query_field_operations": {
+              "modular_powers": 22,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 0.0004329660000621516,
+            "query_group_additions": 41
+          }
+        },
+        {
+          "reference_scalar": 12,
+          "target": [
+            18,
+            10
+          ],
+          "result": {
+            "required_extension_degree": 43,
+            "extension_degree": 43,
+            "raw_polynomial_degree": 64,
+            "raw_coefficient_slots": 65,
+            "quadratic_fiber_degree": 21,
+            "modulus_coefficient_slots": 44,
+            "base_coordinate_slots": 36,
+            "setup_complete": true,
+            "setup_seconds": 0.00016744599997764453,
+            "setup_group_additions": 9,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 31,
+              "V": 1,
+              "scalar": 12,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 31,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 12,
+            "query_field_operations": {
+              "modular_powers": 24,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 0.0004460010000002512,
+            "query_group_additions": 43
+          }
+        },
+        {
+          "reference_scalar": 13,
+          "target": [
+            6,
+            23
+          ],
+          "result": {
+            "required_extension_degree": 43,
+            "extension_degree": 43,
+            "raw_polynomial_degree": 64,
+            "raw_coefficient_slots": 65,
+            "quadratic_fiber_degree": 21,
+            "modulus_coefficient_slots": 44,
+            "base_coordinate_slots": 36,
+            "setup_complete": true,
+            "setup_seconds": 0.00016744599997764453,
+            "setup_group_additions": 9,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 30,
+              "V": 1,
+              "scalar": 13,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 30,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 13,
+            "query_field_operations": {
+              "modular_powers": 26,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 0.0004894230000900279,
+            "query_group_additions": 43
+          }
+        },
+        {
+          "reference_scalar": 14,
+          "target": [
+            28,
+            21
+          ],
+          "result": {
+            "required_extension_degree": 43,
+            "extension_degree": 43,
+            "raw_polynomial_degree": 64,
+            "raw_coefficient_slots": 65,
+            "quadratic_fiber_degree": 21,
+            "modulus_coefficient_slots": 44,
+            "base_coordinate_slots": 36,
+            "setup_complete": true,
+            "setup_seconds": 0.00016744599997764453,
+            "setup_group_additions": 9,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 29,
+              "V": 1,
+              "scalar": 14,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 29,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 14,
+            "query_field_operations": {
+              "modular_powers": 28,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 0.0005332149999048852,
+            "query_group_additions": 43
+          }
+        },
+        {
+          "reference_scalar": 15,
+          "target": [
+            11,
+            30
+          ],
+          "result": {
+            "required_extension_degree": 43,
+            "extension_degree": 43,
+            "raw_polynomial_degree": 64,
+            "raw_coefficient_slots": 65,
+            "quadratic_fiber_degree": 21,
+            "modulus_coefficient_slots": 44,
+            "base_coordinate_slots": 36,
+            "setup_complete": true,
+            "setup_seconds": 0.00016744599997764453,
+            "setup_group_additions": 9,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 28,
+              "V": 1,
+              "scalar": 15,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 28,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 15,
+            "query_field_operations": {
+              "modular_powers": 30,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 0.0005421320001914864,
+            "query_group_additions": 43
+          }
+        },
+        {
+          "reference_scalar": 16,
+          "target": [
+            7,
+            6
+          ],
+          "result": {
+            "required_extension_degree": 43,
+            "extension_degree": 43,
+            "raw_polynomial_degree": 64,
+            "raw_coefficient_slots": 65,
+            "quadratic_fiber_degree": 21,
+            "modulus_coefficient_slots": 44,
+            "base_coordinate_slots": 36,
+            "setup_complete": true,
+            "setup_seconds": 0.00016744599997764453,
+            "setup_group_additions": 9,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 27,
+              "V": 1,
+              "scalar": 16,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 27,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 16,
+            "query_field_operations": {
+              "modular_powers": 32,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 0.0005814159999317781,
+            "query_group_additions": 42
+          }
+        },
+        {
+          "reference_scalar": 17,
+          "target": [
+            20,
+            6
+          ],
+          "result": {
+            "required_extension_degree": 43,
+            "extension_degree": 43,
+            "raw_polynomial_degree": 64,
+            "raw_coefficient_slots": 65,
+            "quadratic_fiber_degree": 21,
+            "modulus_coefficient_slots": 44,
+            "base_coordinate_slots": 36,
+            "setup_complete": true,
+            "setup_seconds": 0.00016744599997764453,
+            "setup_group_additions": 9,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 26,
+              "V": 1,
+              "scalar": 17,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 26,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 17,
+            "query_field_operations": {
+              "modular_powers": 34,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 0.0006189369996718597,
+            "query_group_additions": 42
+          }
+        },
+        {
+          "reference_scalar": 18,
+          "target": [
+            17,
+            24
+          ],
+          "result": {
+            "required_extension_degree": 43,
+            "extension_degree": 43,
+            "raw_polynomial_degree": 64,
+            "raw_coefficient_slots": 65,
+            "quadratic_fiber_degree": 21,
+            "modulus_coefficient_slots": 44,
+            "base_coordinate_slots": 36,
+            "setup_complete": true,
+            "setup_seconds": 0.00016744599997764453,
+            "setup_group_additions": 9,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 25,
+              "V": 1,
+              "scalar": 18,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 25,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 18,
+            "query_field_operations": {
+              "modular_powers": 36,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 0.0006381530001817737,
+            "query_group_additions": 42
+          }
+        },
+        {
+          "reference_scalar": 19,
+          "target": [
+            27,
+            1
+          ],
+          "result": {
+            "required_extension_degree": 43,
+            "extension_degree": 43,
+            "raw_polynomial_degree": 64,
+            "raw_coefficient_slots": 65,
+            "quadratic_fiber_degree": 21,
+            "modulus_coefficient_slots": 44,
+            "base_coordinate_slots": 36,
+            "setup_complete": true,
+            "setup_seconds": 0.00016744599997764453,
+            "setup_group_additions": 9,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 24,
+              "V": 1,
+              "scalar": 19,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 24,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 19,
+            "query_field_operations": {
+              "modular_powers": 38,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 0.0006899300001350639,
+            "query_group_additions": 42
+          }
+        },
+        {
+          "reference_scalar": 20,
+          "target": [
+            8,
+            9
+          ],
+          "result": {
+            "required_extension_degree": 43,
+            "extension_degree": 43,
+            "raw_polynomial_degree": 64,
+            "raw_coefficient_slots": 65,
+            "quadratic_fiber_degree": 21,
+            "modulus_coefficient_slots": 44,
+            "base_coordinate_slots": 36,
+            "setup_complete": true,
+            "setup_seconds": 0.00016744599997764453,
+            "setup_group_additions": 9,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 23,
+              "V": 1,
+              "scalar": 20,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 23,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 20,
+            "query_field_operations": {
+              "modular_powers": 40,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 0.0007249059999594465,
+            "query_group_additions": 43
+          }
+        },
+        {
+          "reference_scalar": 21,
+          "target": [
+            23,
+            7
+          ],
+          "result": {
+            "required_extension_degree": 43,
+            "extension_degree": 43,
+            "raw_polynomial_degree": 64,
+            "raw_coefficient_slots": 65,
+            "quadratic_fiber_degree": 21,
+            "modulus_coefficient_slots": 44,
+            "base_coordinate_slots": 36,
+            "setup_complete": true,
+            "setup_seconds": 0.00016744599997764453,
+            "setup_group_additions": 9,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 22,
+              "V": 1,
+              "scalar": 21,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 22,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 21,
+            "query_field_operations": {
+              "modular_powers": 42,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 0.0007653229999959876,
+            "query_group_additions": 43
+          }
+        },
+        {
+          "reference_scalar": 22,
+          "target": [
+            23,
+            24
+          ],
+          "result": {
+            "required_extension_degree": 43,
+            "extension_degree": 43,
+            "raw_polynomial_degree": 64,
+            "raw_coefficient_slots": 65,
+            "quadratic_fiber_degree": 21,
+            "modulus_coefficient_slots": 44,
+            "base_coordinate_slots": 36,
+            "setup_complete": true,
+            "setup_seconds": 0.00016744599997764453,
+            "setup_group_additions": 9,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 21,
+              "V": 1,
+              "scalar": 22,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 21,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 22,
+            "query_field_operations": {
+              "modular_powers": 44,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 0.0007924450001155492,
+            "query_group_additions": 43
+          }
+        },
+        {
+          "reference_scalar": 23,
+          "target": [
+            8,
+            22
+          ],
+          "result": {
+            "required_extension_degree": 43,
+            "extension_degree": 43,
+            "raw_polynomial_degree": 64,
+            "raw_coefficient_slots": 65,
+            "quadratic_fiber_degree": 21,
+            "modulus_coefficient_slots": 44,
+            "base_coordinate_slots": 36,
+            "setup_complete": true,
+            "setup_seconds": 0.00016744599997764453,
+            "setup_group_additions": 9,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 20,
+              "V": 1,
+              "scalar": 23,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 20,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 23,
+            "query_field_operations": {
+              "modular_powers": 46,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 0.0008258170000772225,
+            "query_group_additions": 43
+          }
+        },
+        {
+          "reference_scalar": 24,
+          "target": [
+            27,
+            30
+          ],
+          "result": {
+            "required_extension_degree": 43,
+            "extension_degree": 43,
+            "raw_polynomial_degree": 64,
+            "raw_coefficient_slots": 65,
+            "quadratic_fiber_degree": 21,
+            "modulus_coefficient_slots": 44,
+            "base_coordinate_slots": 36,
+            "setup_complete": true,
+            "setup_seconds": 0.00016744599997764453,
+            "setup_group_additions": 9,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 19,
+              "V": 1,
+              "scalar": 24,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 19,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 24,
+            "query_field_operations": {
+              "modular_powers": 48,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 0.0008413959999415965,
+            "query_group_additions": 42
+          }
+        },
+        {
+          "reference_scalar": 25,
+          "target": [
+            17,
+            7
+          ],
+          "result": {
+            "required_extension_degree": 43,
+            "extension_degree": 43,
+            "raw_polynomial_degree": 64,
+            "raw_coefficient_slots": 65,
+            "quadratic_fiber_degree": 21,
+            "modulus_coefficient_slots": 44,
+            "base_coordinate_slots": 36,
+            "setup_complete": true,
+            "setup_seconds": 0.00016744599997764453,
+            "setup_group_additions": 9,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 18,
+              "V": 1,
+              "scalar": 25,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 18,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 25,
+            "query_field_operations": {
+              "modular_powers": 50,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 0.0008687280001140607,
+            "query_group_additions": 42
+          }
+        },
+        {
+          "reference_scalar": 26,
+          "target": [
+            20,
+            25
+          ],
+          "result": {
+            "required_extension_degree": 43,
+            "extension_degree": 43,
+            "raw_polynomial_degree": 64,
+            "raw_coefficient_slots": 65,
+            "quadratic_fiber_degree": 21,
+            "modulus_coefficient_slots": 44,
+            "base_coordinate_slots": 36,
+            "setup_complete": true,
+            "setup_seconds": 0.00016744599997764453,
+            "setup_group_additions": 9,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 17,
+              "V": 1,
+              "scalar": 26,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 17,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 26,
+            "query_field_operations": {
+              "modular_powers": 52,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 0.0009008279998852231,
+            "query_group_additions": 42
+          }
+        },
+        {
+          "reference_scalar": 27,
+          "target": [
+            7,
+            25
+          ],
+          "result": {
+            "required_extension_degree": 43,
+            "extension_degree": 43,
+            "raw_polynomial_degree": 64,
+            "raw_coefficient_slots": 65,
+            "quadratic_fiber_degree": 21,
+            "modulus_coefficient_slots": 44,
+            "base_coordinate_slots": 36,
+            "setup_complete": true,
+            "setup_seconds": 0.00016744599997764453,
+            "setup_group_additions": 9,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 16,
+              "V": 1,
+              "scalar": 27,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 16,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 27,
+            "query_field_operations": {
+              "modular_powers": 54,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 0.0010488579996490444,
+            "query_group_additions": 42
+          }
+        },
+        {
+          "reference_scalar": 28,
+          "target": [
+            11,
+            1
+          ],
+          "result": {
+            "required_extension_degree": 43,
+            "extension_degree": 43,
+            "raw_polynomial_degree": 64,
+            "raw_coefficient_slots": 65,
+            "quadratic_fiber_degree": 21,
+            "modulus_coefficient_slots": 44,
+            "base_coordinate_slots": 36,
+            "setup_complete": true,
+            "setup_seconds": 0.00016744599997764453,
+            "setup_group_additions": 9,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 15,
+              "V": 1,
+              "scalar": 28,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 15,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 28,
+            "query_field_operations": {
+              "modular_powers": 56,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 0.001022787999772845,
+            "query_group_additions": 43
+          }
+        },
+        {
+          "reference_scalar": 29,
+          "target": [
+            28,
+            10
+          ],
+          "result": {
+            "required_extension_degree": 43,
+            "extension_degree": 43,
+            "raw_polynomial_degree": 64,
+            "raw_coefficient_slots": 65,
+            "quadratic_fiber_degree": 21,
+            "modulus_coefficient_slots": 44,
+            "base_coordinate_slots": 36,
+            "setup_complete": true,
+            "setup_seconds": 0.00016744599997764453,
+            "setup_group_additions": 9,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 14,
+              "V": 1,
+              "scalar": 29,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 14,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 29,
+            "query_field_operations": {
+              "modular_powers": 58,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 0.001001758999791491,
+            "query_group_additions": 43
+          }
+        },
+        {
+          "reference_scalar": 30,
+          "target": [
+            6,
+            8
+          ],
+          "result": {
+            "required_extension_degree": 43,
+            "extension_degree": 43,
+            "raw_polynomial_degree": 64,
+            "raw_coefficient_slots": 65,
+            "quadratic_fiber_degree": 21,
+            "modulus_coefficient_slots": 44,
+            "base_coordinate_slots": 36,
+            "setup_complete": true,
+            "setup_seconds": 0.00016744599997764453,
+            "setup_group_additions": 9,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 13,
+              "V": 1,
+              "scalar": 30,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 13,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 30,
+            "query_field_operations": {
+              "modular_powers": 60,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 0.0010383170001659892,
+            "query_group_additions": 43
+          }
+        },
+        {
+          "reference_scalar": 31,
+          "target": [
+            18,
+            21
+          ],
+          "result": {
+            "required_extension_degree": 43,
+            "extension_degree": 43,
+            "raw_polynomial_degree": 64,
+            "raw_coefficient_slots": 65,
+            "quadratic_fiber_degree": 21,
+            "modulus_coefficient_slots": 44,
+            "base_coordinate_slots": 36,
+            "setup_complete": true,
+            "setup_seconds": 0.00016744599997764453,
+            "setup_group_additions": 9,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 12,
+              "V": 1,
+              "scalar": 31,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 12,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 31,
+            "query_field_operations": {
+              "modular_powers": 62,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 0.0010683840000638156,
+            "query_group_additions": 43
+          }
+        },
+        {
+          "reference_scalar": 32,
+          "target": [
+            14,
+            9
+          ],
+          "result": {
+            "required_extension_degree": 43,
+            "extension_degree": 43,
+            "raw_polynomial_degree": 64,
+            "raw_coefficient_slots": 65,
+            "quadratic_fiber_degree": 21,
+            "modulus_coefficient_slots": 44,
+            "base_coordinate_slots": 36,
+            "setup_complete": true,
+            "setup_seconds": 0.00016744599997764453,
+            "setup_group_additions": 9,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 11,
+              "V": 1,
+              "scalar": 32,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 11,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 32,
+            "query_field_operations": {
+              "modular_powers": 64,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 0.00109856100016259,
+            "query_group_additions": 41
+          }
+        },
+        {
+          "reference_scalar": 33,
+          "target": [
+            4,
+            25
+          ],
+          "result": {
+            "required_extension_degree": 43,
+            "extension_degree": 43,
+            "raw_polynomial_degree": 64,
+            "raw_coefficient_slots": 65,
+            "quadratic_fiber_degree": 21,
+            "modulus_coefficient_slots": 44,
+            "base_coordinate_slots": 36,
+            "setup_complete": true,
+            "setup_seconds": 0.00016744599997764453,
+            "setup_group_additions": 9,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 10,
+              "V": 1,
+              "scalar": 33,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 10,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 33,
+            "query_field_operations": {
+              "modular_powers": 66,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 0.0011295700001028308,
+            "query_group_additions": 41
+          }
+        },
+        {
+          "reference_scalar": 34,
+          "target": [
+            9,
+            9
+          ],
+          "result": {
+            "required_extension_degree": 43,
+            "extension_degree": 43,
+            "raw_polynomial_degree": 64,
+            "raw_coefficient_slots": 65,
+            "quadratic_fiber_degree": 21,
+            "modulus_coefficient_slots": 44,
+            "base_coordinate_slots": 36,
+            "setup_complete": true,
+            "setup_seconds": 0.00016744599997764453,
+            "setup_group_additions": 9,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 9,
+              "V": 1,
+              "scalar": 34,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 9,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 34,
+            "query_field_operations": {
+              "modular_powers": 68,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 0.0011566610000954824,
+            "query_group_additions": 41
+          }
+        },
+        {
+          "reference_scalar": 35,
+          "target": [
+            30,
+            23
+          ],
+          "result": {
+            "required_extension_degree": 43,
+            "extension_degree": 43,
+            "raw_polynomial_degree": 64,
+            "raw_coefficient_slots": 65,
+            "quadratic_fiber_degree": 21,
+            "modulus_coefficient_slots": 44,
+            "base_coordinate_slots": 36,
+            "setup_complete": true,
+            "setup_seconds": 0.00016744599997764453,
+            "setup_group_additions": 9,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 8,
+              "V": 1,
+              "scalar": 35,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 8,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 35,
+            "query_field_operations": {
+              "modular_powers": 70,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 0.0011928190001526673,
+            "query_group_additions": 41
+          }
+        },
+        {
+          "reference_scalar": 36,
+          "target": [
+            25,
+            2
+          ],
+          "result": {
+            "required_extension_degree": 43,
+            "extension_degree": 43,
+            "raw_polynomial_degree": 64,
+            "raw_coefficient_slots": 65,
+            "quadratic_fiber_degree": 21,
+            "modulus_coefficient_slots": 44,
+            "base_coordinate_slots": 36,
+            "setup_complete": true,
+            "setup_seconds": 0.00016744599997764453,
+            "setup_group_additions": 9,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 7,
+              "V": 1,
+              "scalar": 36,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 7,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 36,
+            "query_field_operations": {
+              "modular_powers": 72,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 0.001229256999977224,
+            "query_group_additions": 41
+          }
+        },
+        {
+          "reference_scalar": 37,
+          "target": [
+            5,
+            29
+          ],
+          "result": {
+            "required_extension_degree": 43,
+            "extension_degree": 43,
+            "raw_polynomial_degree": 64,
+            "raw_coefficient_slots": 65,
+            "quadratic_fiber_degree": 21,
+            "modulus_coefficient_slots": 44,
+            "base_coordinate_slots": 36,
+            "setup_complete": true,
+            "setup_seconds": 0.00016744599997764453,
+            "setup_group_additions": 9,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 6,
+              "V": 1,
+              "scalar": 37,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 6,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 37,
+            "query_field_operations": {
+              "modular_powers": 74,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 0.001256267999906413,
+            "query_group_additions": 41
+          }
+        },
+        {
+          "reference_scalar": 38,
+          "target": [
+            26,
+            23
+          ],
+          "result": {
+            "required_extension_degree": 43,
+            "extension_degree": 43,
+            "raw_polynomial_degree": 64,
+            "raw_coefficient_slots": 65,
+            "quadratic_fiber_degree": 21,
+            "modulus_coefficient_slots": 44,
+            "base_coordinate_slots": 36,
+            "setup_complete": true,
+            "setup_seconds": 0.00016744599997764453,
+            "setup_group_additions": 9,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 5,
+              "V": 1,
+              "scalar": 38,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 5,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 38,
+            "query_field_operations": {
+              "modular_powers": 76,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 0.001287677000163967,
+            "query_group_additions": 41
+          }
+        },
+        {
+          "reference_scalar": 39,
+          "target": [
+            24,
+            1
+          ],
+          "result": {
+            "required_extension_degree": 43,
+            "extension_degree": 43,
+            "raw_polynomial_degree": 64,
+            "raw_coefficient_slots": 65,
+            "quadratic_fiber_degree": 21,
+            "modulus_coefficient_slots": 44,
+            "base_coordinate_slots": 36,
+            "setup_complete": true,
+            "setup_seconds": 0.00016744599997764453,
+            "setup_group_additions": 9,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 4,
+              "V": 1,
+              "scalar": 39,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 4,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 39,
+            "query_field_operations": {
+              "modular_powers": 78,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 0.0013463180002872832,
+            "query_group_additions": 41
+          }
+        },
+        {
+          "reference_scalar": 40,
+          "target": [
+            22,
+            7
+          ],
+          "result": {
+            "required_extension_degree": 43,
+            "extension_degree": 43,
+            "raw_polynomial_degree": 64,
+            "raw_coefficient_slots": 65,
+            "quadratic_fiber_degree": 21,
+            "modulus_coefficient_slots": 44,
+            "base_coordinate_slots": 36,
+            "setup_complete": true,
+            "setup_seconds": 0.00016744599997764453,
+            "setup_group_additions": 9,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 3,
+              "V": 1,
+              "scalar": 40,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 3,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 40,
+            "query_field_operations": {
+              "modular_powers": 80,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 0.0013851609996891057,
+            "query_group_additions": 39
+          }
+        },
+        {
+          "reference_scalar": 41,
+          "target": [
+            16,
+            21
+          ],
+          "result": {
+            "required_extension_degree": 43,
+            "extension_degree": 43,
+            "raw_polynomial_degree": 64,
+            "raw_coefficient_slots": 65,
+            "quadratic_fiber_degree": 21,
+            "modulus_coefficient_slots": 44,
+            "base_coordinate_slots": 36,
+            "setup_complete": true,
+            "setup_seconds": 0.00016744599997764453,
+            "setup_group_additions": 9,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 2,
+              "V": 1,
+              "scalar": 41,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 2,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 41,
+            "query_field_operations": {
+              "modular_powers": 82,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 0.0013841200002389087,
+            "query_group_additions": 39
+          }
+        },
+        {
+          "reference_scalar": 42,
+          "target": [
+            1,
+            29
+          ],
+          "result": {
+            "required_extension_degree": 43,
+            "extension_degree": 43,
+            "raw_polynomial_degree": 64,
+            "raw_coefficient_slots": 65,
+            "quadratic_fiber_degree": 21,
+            "modulus_coefficient_slots": 44,
+            "base_coordinate_slots": 36,
+            "setup_complete": true,
+            "setup_seconds": 0.00016744599997764453,
+            "setup_group_additions": 9,
+            "setup_field_operations": {
+              "modular_powers": 3,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 1
+            },
+            "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+            "budget_kind": "cooperative; native polynomial operations are not interrupted",
+            "status": "recovered",
+            "reason": "",
+            "certificate": {
+              "columns": [],
+              "U": 1,
+              "V": 1,
+              "scalar": 42,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 1,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "frobenius_steps": 42,
+            "query_field_operations": {
+              "modular_powers": 84,
+              "field_inversions": 1,
+              "field_translations": 1,
+              "gcd_calls": 0
+            },
+            "query_seconds": 0.0014118110002527828,
+            "query_group_additions": 38
+          }
+        }
+      ],
+      "cost_scope": "One field reused for exhaustive correctness diagnostics; these timings are not fresh scalar-recovery comparisons."
+    }
+  ],
+  "public_trials": [
+    {
+      "instance": {
+        "curve": {
+          "p": 509,
+          "a": 3,
+          "b": 3,
+          "order": 541,
+          "generator": [
+            2,
+            148
+          ]
+        },
+        "target": [
+          437,
+          271
+        ],
+        "trial": 0
+      },
+      "result": {
+        "required_extension_degree": 541,
+        "extension_degree": 541,
+        "raw_polynomial_degree": 1020,
+        "raw_coefficient_slots": 1021,
+        "quadratic_fiber_degree": 479,
+        "modulus_coefficient_slots": 542,
+        "base_coordinate_slots": 514,
+        "setup_complete": true,
+        "setup_seconds": 0.004329442000198469,
+        "setup_group_additions": 14,
+        "setup_field_operations": {
+          "modular_powers": 3,
+          "field_inversions": 1,
+          "field_translations": 1,
+          "gcd_calls": 1
+        },
+        "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+        "budget_kind": "cooperative; native polynomial operations are not interrupted",
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [],
+          "U": 187,
+          "V": 1,
+          "scalar": 354,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 187,
+              "v": 1,
+              "row": []
+            }
+          ]
+        },
+        "frobenius_steps": 354,
+        "query_field_operations": {
+          "modular_powers": 708,
+          "field_inversions": 1,
+          "field_translations": 1,
+          "gcd_calls": 0
+        },
+        "query_seconds": 0.6407845680000719,
+        "query_group_additions": 69,
+        "seconds": 0.6451269449999018,
+        "max_field_degree": 4096,
+        "cost_scope": "Includes fresh validation, explicit degree-r field construction, Frobenius orbit scan, and full point-certificate verification. This representation alone has linear coefficient storage."
+      }
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 509,
+          "a": 3,
+          "b": 3,
+          "order": 541,
+          "generator": [
+            2,
+            148
+          ]
+        },
+        "target": [
+          381,
+          458
+        ],
+        "trial": 1
+      },
+      "result": {
+        "required_extension_degree": 541,
+        "extension_degree": 541,
+        "raw_polynomial_degree": 1020,
+        "raw_coefficient_slots": 1021,
+        "quadratic_fiber_degree": 479,
+        "modulus_coefficient_slots": 542,
+        "base_coordinate_slots": 514,
+        "setup_complete": true,
+        "setup_seconds": 0.004277063999779784,
+        "setup_group_additions": 14,
+        "setup_field_operations": {
+          "modular_powers": 3,
+          "field_inversions": 1,
+          "field_translations": 1,
+          "gcd_calls": 1
+        },
+        "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+        "budget_kind": "cooperative; native polynomial operations are not interrupted",
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [],
+          "U": 199,
+          "V": 1,
+          "scalar": 342,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 199,
+              "v": 1,
+              "row": []
+            }
+          ]
+        },
+        "frobenius_steps": 342,
+        "query_field_operations": {
+          "modular_powers": 684,
+          "field_inversions": 1,
+          "field_translations": 1,
+          "gcd_calls": 0
+        },
+        "query_seconds": 0.6166743149997274,
+        "query_group_additions": 69,
+        "seconds": 0.6209694930003025,
+        "max_field_degree": 4096,
+        "cost_scope": "Includes fresh validation, explicit degree-r field construction, Frobenius orbit scan, and full point-certificate verification. This representation alone has linear coefficient storage."
+      }
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 2039,
+          "a": 1,
+          "b": 8,
+          "order": 2113,
+          "generator": [
+            0,
+            637
+          ]
+        },
+        "target": [
+          1764,
+          713
+        ],
+        "trial": 0
+      },
+      "result": {
+        "required_extension_degree": 2113,
+        "extension_degree": 2113,
+        "raw_polynomial_degree": 4080,
+        "raw_coefficient_slots": 4081,
+        "quadratic_fiber_degree": 1967,
+        "modulus_coefficient_slots": 2114,
+        "base_coordinate_slots": 2044,
+        "setup_complete": true,
+        "setup_seconds": 0.022144666999793117,
+        "setup_group_additions": 14,
+        "setup_field_operations": {
+          "modular_powers": 3,
+          "field_inversions": 1,
+          "field_translations": 1,
+          "gcd_calls": 1
+        },
+        "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+        "budget_kind": "cooperative; native polynomial operations are not interrupted",
+        "status": "unknown",
+        "reason": "budget_exhausted",
+        "certificate": null,
+        "frobenius_steps": 339,
+        "query_field_operations": {
+          "modular_powers": 680,
+          "field_inversions": 1,
+          "field_translations": 1,
+          "gcd_calls": 0
+        },
+        "query_seconds": 4.98385014600035,
+        "query_group_additions": 14,
+        "seconds": 5.0060363810002855,
+        "max_field_degree": 4096,
+        "cost_scope": "Includes fresh validation, explicit degree-r field construction, Frobenius orbit scan, and full point-certificate verification. This representation alone has linear coefficient storage."
+      }
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 2039,
+          "a": 1,
+          "b": 8,
+          "order": 2113,
+          "generator": [
+            0,
+            637
+          ]
+        },
+        "target": [
+          1264,
+          1620
+        ],
+        "trial": 1
+      },
+      "result": {
+        "required_extension_degree": 2113,
+        "extension_degree": 2113,
+        "raw_polynomial_degree": 4080,
+        "raw_coefficient_slots": 4081,
+        "quadratic_fiber_degree": 1967,
+        "modulus_coefficient_slots": 2114,
+        "base_coordinate_slots": 2044,
+        "setup_complete": true,
+        "setup_seconds": 0.023341674000221246,
+        "setup_group_additions": 14,
+        "setup_field_operations": {
+          "modular_powers": 3,
+          "field_inversions": 1,
+          "field_translations": 1,
+          "gcd_calls": 1
+        },
+        "operation_counter_scope": "Selected native powers, inversions, translations and gcds; polynomial multiplication and allocation are included in time.",
+        "budget_kind": "cooperative; native polynomial operations are not interrupted",
+        "status": "unknown",
+        "reason": "budget_exhausted",
+        "certificate": null,
+        "frobenius_steps": 337,
+        "query_field_operations": {
+          "modular_powers": 675,
+          "field_inversions": 1,
+          "field_translations": 1,
+          "gcd_calls": 0
+        },
+        "query_seconds": 4.977606497000124,
+        "query_group_additions": 14,
+        "seconds": 5.000988887999938,
+        "max_field_degree": 4096,
+        "cost_scope": "Includes fresh validation, explicit degree-r field construction, Frobenius orbit scan, and full point-certificate verification. This representation alone has linear coefficient storage."
+      }
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 8191,
+          "a": 0,
+          "b": 7,
+          "order": 8011,
+          "generator": [
+            1,
+            256
+          ]
+        },
+        "target": [
+          1879,
+          1171
+        ],
+        "trial": 0
+      },
+      "result": {
+        "status": "unknown",
+        "reason": "field_degree_limit",
+        "certificate": null,
+        "required_extension_degree": 8011,
+        "extension_degree": null,
+        "max_field_degree": 4096,
+        "setup_complete": false,
+        "modulus_coefficient_slots": 0,
+        "seconds": 2.70999862550525e-07
+      }
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 8191,
+          "a": 0,
+          "b": 7,
+          "order": 8011,
+          "generator": [
+            1,
+            256
+          ]
+        },
+        "target": [
+          2034,
+          6153
+        ],
+        "trial": 1
+      },
+      "result": {
+        "status": "unknown",
+        "reason": "field_degree_limit",
+        "certificate": null,
+        "required_extension_degree": 8011,
+        "extension_degree": null,
+        "max_field_degree": 4096,
+        "setup_complete": false,
+        "modulus_coefficient_slots": 0,
+        "seconds": 1.4999977793195285e-07
+      }
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 32749,
+          "a": 2,
+          "b": 7,
+          "order": 32707,
+          "generator": [
+            6,
+            5492
+          ]
+        },
+        "target": [
+          19405,
+          15886
+        ],
+        "trial": 0
+      },
+      "result": {
+        "status": "unknown",
+        "reason": "field_degree_limit",
+        "certificate": null,
+        "required_extension_degree": 32707,
+        "extension_degree": null,
+        "max_field_degree": 4096,
+        "setup_complete": false,
+        "modulus_coefficient_slots": 0,
+        "seconds": 1.2999998943996616e-07
+      }
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 32749,
+          "a": 2,
+          "b": 7,
+          "order": 32707,
+          "generator": [
+            6,
+            5492
+          ]
+        },
+        "target": [
+          24588,
+          6290
+        ],
+        "trial": 1
+      },
+      "result": {
+        "status": "unknown",
+        "reason": "field_degree_limit",
+        "certificate": null,
+        "required_extension_degree": 32707,
+        "extension_degree": null,
+        "max_field_degree": 4096,
+        "setup_complete": false,
+        "modulus_coefficient_slots": 0,
+        "seconds": 1.0099984137923457e-07
+      }
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 131071,
+          "a": 3,
+          "b": 2,
+          "order": 131321,
+          "generator": [
+            0,
+            512
+          ]
+        },
+        "target": [
+          92408,
+          71960
+        ],
+        "trial": 0
+      },
+      "result": {
+        "status": "unknown",
+        "reason": "field_degree_limit",
+        "certificate": null,
+        "required_extension_degree": 131321,
+        "extension_degree": null,
+        "max_field_degree": 4096,
+        "setup_complete": false,
+        "modulus_coefficient_slots": 0,
+        "seconds": 8.000006346264854e-08
+      }
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 131071,
+          "a": 3,
+          "b": 2,
+          "order": 131321,
+          "generator": [
+            0,
+            512
+          ]
+        },
+        "target": [
+          7967,
+          29819
+        ],
+        "trial": 1
+      },
+      "result": {
+        "status": "unknown",
+        "reason": "field_degree_limit",
+        "certificate": null,
+        "required_extension_degree": 131321,
+        "extension_degree": null,
+        "max_field_degree": 4096,
+        "setup_complete": false,
+        "modulus_coefficient_slots": 0,
+        "seconds": 8.999995770864189e-08
+      }
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 1048573,
+          "a": 1,
+          "b": 14,
+          "order": 1048193,
+          "generator": [
+            1,
+            1048569
+          ]
+        },
+        "target": [
+          714643,
+          725735
+        ],
+        "trial": 0
+      },
+      "result": {
+        "status": "unknown",
+        "reason": "field_degree_limit",
+        "certificate": null,
+        "required_extension_degree": 1048193,
+        "extension_degree": null,
+        "max_field_degree": 4096,
+        "setup_complete": false,
+        "modulus_coefficient_slots": 0,
+        "seconds": 8.000006346264854e-08
+      }
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 1048573,
+          "a": 1,
+          "b": 14,
+          "order": 1048193,
+          "generator": [
+            1,
+            1048569
+          ]
+        },
+        "target": [
+          901675,
+          290615
+        ],
+        "trial": 1
+      },
+      "result": {
+        "status": "unknown",
+        "reason": "field_degree_limit",
+        "certificate": null,
+        "required_extension_degree": 1048193,
+        "extension_degree": null,
+        "max_field_degree": 4096,
+        "setup_complete": false,
+        "modulus_coefficient_slots": 0,
+        "seconds": 8.000006346264854e-08
+      }
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 8388593,
+          "a": 1,
+          "b": 11,
+          "order": 8386921,
+          "generator": [
+            0,
+            5427114
+          ]
+        },
+        "target": [
+          2117061,
+          6900202
+        ],
+        "trial": 0
+      },
+      "result": {
+        "status": "unknown",
+        "reason": "field_degree_limit",
+        "certificate": null,
+        "required_extension_degree": 8386921,
+        "extension_degree": null,
+        "max_field_degree": 4096,
+        "setup_complete": false,
+        "modulus_coefficient_slots": 0,
+        "seconds": 7.999960871529765e-08
+      }
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 8388593,
+          "a": 1,
+          "b": 11,
+          "order": 8386921,
+          "generator": [
+            0,
+            5427114
+          ]
+        },
+        "target": [
+          1824357,
+          3424006
+        ],
+        "trial": 1
+      },
+      "result": {
+        "status": "unknown",
+        "reason": "field_degree_limit",
+        "certificate": null,
+        "required_extension_degree": 8386921,
+        "extension_degree": null,
+        "max_field_degree": 4096,
+        "setup_complete": false,
+        "modulus_coefficient_slots": 0,
+        "seconds": 8.000006346264854e-08
+      }
+    }
+  ],
+  "public_status_counts": {
+    "recovered": 2,
+    "unknown": 12
+  },
+  "public_reason_counts": {
+    "": 2,
+    "budget_exhausted": 2,
+    "field_degree_limit": 10
+  },
+  "fixtures_sha256": "de83591ca7a61cbe160689bcc9a2a8b60128c496c453c3b828cef5d500f00975",
+  "oracle_sha256": "a303cefcbaca9353af2d86ec9ec2f5eae8e3fa139e16fbb32dc115e356192244",
+  "source": {
+    "url": "https://arxiv.org/pdf/2206.10327v1",
+    "sha256": "e30f44a188e3f498eb0220c9be63b8ecd5c9896aeda93f820f362e5cd8a5414c",
+    "local_copy_verified": true,
+    "scope": "Section 2, equation (2.1) and Remark 2.3: elliptic presentations, Frobenius orbits and their field degrees. The S3/gcd extraction and charged ECDLP diagnostic are supplied here."
+  },
+  "conclusion": "The exact transfer pi^k(R)=R+Q recovers scalars without a supplied target logarithm. The explicit field has degree r and its dense modulus has r+1 coefficient slots, already above square-root cost. Trace and norm of a base-field rational function of the point are unchanged by target translation because it permutes the complete Frobenius orbit. Correlations between the two points are not covered. This does not rule out compressed extension representations or other ECDLP algorithms."
+}

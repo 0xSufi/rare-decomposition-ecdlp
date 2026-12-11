@@ -1,0 +1,68 @@
+{
+  "status": "quantum_resource_estimate_not_classical_attack",
+  "curve": "NIST P-256 / secp256r1",
+  "source_repository": "https://github.com/ZeroWang030221/Quantum-Algorithm-for-Elliptic-Curve-Discrete-Logarithms-with-Space-Efficient-Point-Addition",
+  "source_commit": "e64aa3c1198d96aeb389e64bc7ae48edbb9712ec",
+  "source_commit_date": "2026-08-29",
+  "qiskit_version": "1.4.6",
+  "parameters": {
+    "field_prime_hex": "0xffffffff00000001000000000000000000000000ffffffffffffffffffffffff",
+    "field_bits": 256,
+    "generator_x_hex": "0x6b17d1f2e12c4247f8bce6e563a440f277037d812deb33a0f4a13945d898c296",
+    "generator_y_hex": "0x4fe342e2fe1a7f9b8ee7eb4a7c0f9e162bce33576b315ececbb6406837bf51f5"
+  },
+  "eea_counter": {
+    "T_max": 1620,
+    "len_width": 9,
+    "shift_width": 9,
+    "aux_size": 20,
+    "measurement_uncompute": true,
+    "qiskit_reported_ccx": 15308333,
+    "chunks_ccx": [
+      {"range": [1, 200], "ccx": 1849410},
+      {"range": [201, 400], "ccx": 2000856},
+      {"range": [401, 600], "ccx": 2061212},
+      {"range": [601, 800], "ccx": 2093838},
+      {"range": [801, 1000], "ccx": 2106210},
+      {"range": [1001, 1200], "ccx": 1989606},
+      {"range": [1201, 1400], "ccx": 1691252},
+      {"range": [1401, 1600], "ccx": 1391676},
+      {"range": [1601, 1620], "ccx": 124273}
+    ],
+    "report_sha256": "43a124b7aa6c395f97c0bb80fc2421e092152437e267047fd4fc34fa6bc95030"
+  },
+  "point_addition_counter": {
+    "logical_qubits": 835,
+    "ccx_per_controlled_affine_addition": 70692720,
+    "report_sha256": "2a49b3730fa4d54ef8d432cb62da2a39945ed0bfcdb4803f25e36d5939f6666a",
+    "eea_input_report_sha256": "43a124b7aa6c395f97c0bb80fc2421e092152437e267047fd4fc34fa6bc95030"
+  },
+  "full_shor_estimate": {
+    "signed_window_additions": 28,
+    "lookup_ccx_per_window": 327680,
+    "formula": "28*(ccx_per_controlled_affine_addition + 5*2^16)",
+    "ccx_total": 1988571200,
+    "log2_ccx_total": 30.889085072175636
+  },
+  "sub85_quantum_gate_result": {
+    "cost_unit": "logical Toffoli/CCX gates",
+    "budget_log2": 85.0,
+    "cost_log2": 30.889085072175636,
+    "margin_bits": 54.110914927824364,
+    "scope": "Fault-tolerant logical-gate estimate for Shor ECDLP; excludes physical error-correction overhead and is not a classical work factor."
+  },
+  "paper_comparison": {
+    "paper_arxiv": "https://arxiv.org/abs/2607.13816v3",
+    "paper_version": "v3, 2026-09-05",
+    "paper_reported_full_shor_log2_toffoli": 30.88,
+    "paper_table_6_point_add_ccx_rounded": 70290000,
+    "source_counter_point_add_ccx_p256": 70692720,
+    "source_full_shor_ccx_p256": 1988571200,
+    "source_full_shor_log2_ccx_p256": 30.889085072175636,
+    "source_counter_relative_difference_from_rounded_table": 0.0057294067434912055,
+    "source_full_count_from_rounded_paper_table": 1977295040,
+    "source_full_count_from_rounded_paper_table_log2": 30.88088101133898,
+    "note": "The current paper v3 acknowledges an earlier numerical inconsistency and reports 70.29 million point-addition Toffolis at n=256. The P-256 source-counter result is 0.57% above this rounded table value; the resulting complete Shor estimates agree to about 0.008 bits. The older 58.78-million comparison belongs to a prior version."
+  },
+  "claim_limit": "The count is a fault-tolerant quantum Toffoli estimate. It is not a classical work factor, a demonstrated quantum computation, or a P-256 key recovery. No classical sub-85 attack is established."
+}

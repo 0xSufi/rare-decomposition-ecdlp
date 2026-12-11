@@ -1,0 +1,52 @@
+{
+  "status": "candidate_fails_relation_rank_gate_no_p256_attack",
+  "curve": "NIST P-256 / secp256r1",
+  "field_prime_hex": "0xffffffff00000001000000000000000000000000ffffffffffffffffffffffff",
+  "subgroup_order": 4294967295,
+  "subgroup_order_hex": "0xffffffff",
+  "subgroup_order_factorization": {
+    "3": 1,
+    "5": 1,
+    "17": 1,
+    "257": 1,
+    "65537": 1
+  },
+  "p_minus_1_divisible_by_subgroup_order": true,
+  "witness_base": 2,
+  "exact_order_generator_hex": "0x8998b1dada1a33d80b3e6d824559b09980856e37a2bc64574a5498c69e3b9b5a",
+  "exact_order_verified": true,
+  "factor_base_candidate": {
+    "selection": "x in H with x^3-3*x+b a square in F_p",
+    "selector_polynomial": "X^4294967295-1",
+    "selector_monomial_count": 2,
+    "curve_point_density_assumption": 0.5,
+    "expected_factor_base_log2": 30.999999999664098,
+    "expected_signed_group_support_log2": 31.999999999664098,
+    "exact_valid_x_count_computed": false
+  },
+  "eight_summand_gate": {
+    "relation_polynomial": "S_9(x_1,...,x_8,x_Q)",
+    "ordered_witnesses_per_target_log2": -2.351299599467893e-09,
+    "distinct_decompositions_per_target_log2": -15.299208020738575,
+    "distinct_relation_rows_per_variable_log2": -18.4691330221809,
+    "distinct_relation_rows_per_variable": 2.755731917907292e-06,
+    "expected_total_relation_rows_log2": 12.5308669774832,
+    "linear_algebra_log2": 61.999999999328196,
+    "arithmetic_oracle_cap_log2_if_rank_gate_met": 53.99999982835324,
+    "rank_gate_sufficient_by_expected_unique_row_count": false,
+    "fitted_t8_log2": 56.74628937997329,
+    "fitted_relation_collection_log2": 87.74628937963739,
+    "fitted_total_log2": 87.7462894052686,
+    "interpretation": "The ordered tuple count is about one witness per target, but permutations give duplicate equations. After deduplication, the expected distinct rows are far below the factor-base size, so the arithmetic oracle cap is inapplicable. The fitted t8 proxy is also above the sub-85 gate, and the binomial selector does not itself provide a solver."
+  },
+  "target_tagged_gate": {
+    "mean_distinct_decompositions_per_target_log2": -15.299208020738575,
+    "mean_distinct_decompositions_per_target": 2.480158726116581e-05,
+    "poisson_success_probability": 2.480127970434311e-05,
+    "relation_collection_log2": 103.04551529090246,
+    "linear_algebra_log2": 61.999999999328196,
+    "total_work_log2": 103.0455152909031,
+    "interpretation": "The fixed-target decomposition mean deduplicates summand permutations. With the fitted t8 and target retries, this subgroup is far above the sub-85 gate."
+  },
+  "claim_limit": "The subgroup and sparse selector are exact. The point count in H, relation rank, restricted-input S_9 solver cost, relation certificates, and full logarithm recovery have not been computed."
+}

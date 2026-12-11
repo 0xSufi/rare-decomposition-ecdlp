@@ -1,0 +1,171 @@
+{
+  "reviewed_at_utc": "2026-12-06T19:57:26.768689+00:00",
+  "scope": "Read-only source and documentation inspection. No independent Lean build, proof replay, or extraction of a runnable contraction engine was performed.",
+  "conclusion": "No practical cheap witness-search backend identified in these sources. This does not refute their asymptotic results.",
+  "repositories": [
+    {
+      "repository": "https://github.com/bochum-crypto/subexponential-ecdl",
+      "commit": "de03d4b7e49c94086d2132d87af71a3fbb7b528d",
+      "sources": [
+        {
+          "path": "lean/README.md",
+          "url": "https://raw.githubusercontent.com/bochum-crypto/subexponential-ecdl/de03d4b7e49c94086d2132d87af71a3fbb7b528d/lean/README.md",
+          "sha256": "b503a827e7e790b37b8ee61a4dbc068d77b2f2b2b28c3a8feaa2481bc7b7ff5e",
+          "bytes": 29287,
+          "finding": "The documented Lean scope excludes running time; the contraction solver is a supplied parameter and the reduction is not executable."
+        },
+        {
+          "path": "lean/ECDLog/BTN/Solver.lean",
+          "url": "https://raw.githubusercontent.com/bochum-crypto/subexponential-ecdl/de03d4b7e49c94086d2132d87af71a3fbb7b528d/lean/ECDLog/BTN/Solver.lean",
+          "sha256": "b846ba5cd3e0a749c02020867f2daf0d77512747648053dd3c623fbf76f207e2",
+          "bytes": 1253,
+          "finding": "ContractionSolver contains a decision function and correctness predicate, without a cost field. The exact solver definition is noncomputable."
+        },
+        {
+          "path": "lean/extract.py",
+          "url": "https://raw.githubusercontent.com/bochum-crypto/subexponential-ecdl/de03d4b7e49c94086d2132d87af71a3fbb7b528d/lean/extract.py",
+          "sha256": "72ac736ba90010a8c84c98cf61911a188497ec14bca17a7468dd258c87739a81",
+          "bytes": 6179,
+          "finding": "This script extracts source excerpts for an appendix; it does not extract an executable witness-search engine."
+        }
+      ]
+    },
+    {
+      "repository": "https://github.com/kaarelkaarelson/fast-ecdlp",
+      "commit": "d1deb5abe008e981206ed58cbd83012b6afc3740",
+      "sources": [
+        {
+          "path": "v2/README.md",
+          "url": "https://raw.githubusercontent.com/kaarelkaarelson/fast-ecdlp/d1deb5abe008e981206ed58cbd83012b6afc3740/v2/README.md",
+          "sha256": "b5c5376d9fbc2f44a27b7de492e0322ef303b40fede362ceb780f2f43dc7303c",
+          "bytes": 3775,
+          "finding": "The repository reports formalized counting and asymptotic search, but its stated best proven crossover is log2(log2(p)) >= 6.292e7. This is not a practical-cost guarantee."
+        },
+        {
+          "path": "scripts/README.md",
+          "url": "https://raw.githubusercontent.com/kaarelkaarelson/fast-ecdlp/d1deb5abe008e981206ed58cbd83012b6afc3740/scripts/README.md",
+          "sha256": "dc7a19aa2d249a0b2103a88d5d86124c51a7f7adc6a805de70f1a2eaff90ec76",
+          "bytes": 9721,
+          "finding": "The listed end-to-end toy index-calculus programs use brute-force decomposition. They validate extraction algebra rather than the asymptotic engine cost."
+        },
+        {
+          "path": "v2/lean/ECDLPv2/L109_CountChallenge.lean",
+          "sha256": "6a8e6a018fd57387ad50c7b596907afbda64b9b877db4b79edf83730c19ea2e6",
+          "url": "https://raw.githubusercontent.com/kaarelkaarelson/fast-ecdlp/d1deb5abe008e981206ed58cbd83012b6afc3740/v2/lean/ECDLPv2/L109_CountChallenge.lean",
+          "bytes": 4195
+        },
+        {
+          "path": "v2/lean/ECDLPv2/L109_Source.lean",
+          "sha256": "b02592574ca1fff90151013e1f43a81952919f34877daeadaf735bb0dfc5e350",
+          "url": "https://raw.githubusercontent.com/kaarelkaarelson/fast-ecdlp/d1deb5abe008e981206ed58cbd83012b6afc3740/v2/lean/ECDLPv2/L109_Source.lean",
+          "bytes": 9507
+        },
+        {
+          "path": "v2/lean/ECDLPv2/L132_Br.lean",
+          "sha256": "4d0afe3b234af889e16436aa26067e3a3f6a3c0c7eed36ab044a5f5c5e0324ed",
+          "url": "https://raw.githubusercontent.com/kaarelkaarelson/fast-ecdlp/d1deb5abe008e981206ed58cbd83012b6afc3740/v2/lean/ECDLPv2/L132_Br.lean",
+          "bytes": 7224
+        },
+        {
+          "path": "v2/lean/ECDLPv2/L132_Cc.lean",
+          "sha256": "f426639674db8db1698e8c0158a74b63251886eae418cbd7446c0d818b3c6504",
+          "url": "https://raw.githubusercontent.com/kaarelkaarelson/fast-ecdlp/d1deb5abe008e981206ed58cbd83012b6afc3740/v2/lean/ECDLPv2/L132_Cc.lean",
+          "bytes": 2989
+        },
+        {
+          "path": "v2/lean/ECDLPv2/L132_Eng.lean",
+          "sha256": "594b195e71f6a615e0c518ae374675a3d0f4ce1320159fd511cdebf8f54fadc7",
+          "url": "https://raw.githubusercontent.com/kaarelkaarelson/fast-ecdlp/d1deb5abe008e981206ed58cbd83012b6afc3740/v2/lean/ECDLPv2/L132_Eng.lean",
+          "bytes": 4122,
+          "finding": "cntShortG invokes lookCnt; cntBr uses this short branch when len < T1 r."
+        },
+        {
+          "path": "v2/lean/ECDLPv2/L132_Final.lean",
+          "sha256": "b48518053639b3d81dc880726ff98ed0ff0afd11e81c35e5f36aa84fab38f098",
+          "url": "https://raw.githubusercontent.com/kaarelkaarelson/fast-ecdlp/d1deb5abe008e981206ed58cbd83012b6afc3740/v2/lean/ECDLPv2/L132_Final.lean",
+          "bytes": 6935
+        },
+        {
+          "path": "v2/lean/ECDLPv2/L132_Ora.lean",
+          "sha256": "fc9a476a05900fcc70e31e52c32a1385447b3bfe84c70b844abdb5f132a11637",
+          "url": "https://raw.githubusercontent.com/kaarelkaarelson/fast-ecdlp/d1deb5abe008e981206ed58cbd83012b6afc3740/v2/lean/ECDLPv2/L132_Ora.lean",
+          "bytes": 6117
+        },
+        {
+          "path": "lean/ECDLP/L104_Eng.lean",
+          "sha256": "4e961e01570fe77fe088cf6123245de6b347a53c03a97813b74faebaa88c78a2",
+          "url": "https://raw.githubusercontent.com/kaarelkaarelson/fast-ecdlp/d1deb5abe008e981206ed58cbd83012b6afc3740/lean/ECDLP/L104_Eng.lean",
+          "bytes": 8660
+        },
+        {
+          "path": "lean/ECDLP/L104_Final.lean",
+          "sha256": "fbe402947e16b04d13d96f90ebd3ba0e75503b66c264e35635f3db8d68665738",
+          "url": "https://raw.githubusercontent.com/kaarelkaarelson/fast-ecdlp/d1deb5abe008e981206ed58cbd83012b6afc3740/lean/ECDLP/L104_Final.lean",
+          "bytes": 3878
+        },
+        {
+          "path": "v2/lean/ECDLPv2/L115_Look.lean",
+          "sha256": "6731fb0c1d4b13abf6376ec8008b8ea23c9fd68783139d903f0c786b027f80b9",
+          "url": "https://raw.githubusercontent.com/kaarelkaarelson/fast-ecdlp/d1deb5abe008e981206ed58cbd83012b6afc3740/v2/lean/ECDLPv2/L115_Look.lean",
+          "bytes": 4444,
+          "finding": "lookCnt dispatches to dtree (probesL l) (tabCnt m l). tabCnt computes Zc as the leaf constant; the stated command-run bound is 38*T0+1."
+        },
+        {
+          "path": "lean/ECDLP/L96_Core.lean",
+          "sha256": "fe14556942807055401d4cd684ad1ce93688578be10a8f92525215fd7e435e39",
+          "url": "https://raw.githubusercontent.com/kaarelkaarelson/fast-ecdlp/d1deb5abe008e981206ed58cbd83012b6afc3740/lean/ECDLP/L96_Core.lean",
+          "bytes": 10471
+        },
+        {
+          "path": "lean/ECDLP/L96_Hyp.lean",
+          "sha256": "7e79850526f9ad1e5a94a767bfef65224251b93c430abf6431c8eca49ba06d92",
+          "url": "https://raw.githubusercontent.com/kaarelkaarelson/fast-ecdlp/d1deb5abe008e981206ed58cbd83012b6afc3740/lean/ECDLP/L96_Hyp.lean",
+          "bytes": 10543
+        },
+        {
+          "path": "lean/ECDLP/L96_Real.lean",
+          "sha256": "d427ef1d66cd3517481a260a3edb3f7a8b1c4d1bf9dfc3a90a7c3a97df2270e2",
+          "url": "https://raw.githubusercontent.com/kaarelkaarelson/fast-ecdlp/d1deb5abe008e981206ed58cbd83012b6afc3740/lean/ECDLP/L96_Real.lean",
+          "bytes": 8865
+        },
+        {
+          "path": "lean/ECDLP/L96_Real2.lean",
+          "sha256": "d15cc0cad29f1551d6e1e8cb61733e73735dc4449b849b76c3f14401f1b6cae3",
+          "url": "https://raw.githubusercontent.com/kaarelkaarelson/fast-ecdlp/d1deb5abe008e981206ed58cbd83012b6afc3740/lean/ECDLP/L96_Real2.lean",
+          "bytes": 7275
+        },
+        {
+          "path": "lean/ECDLP/L96_Final.lean",
+          "sha256": "d8861b694a8bbd1f7a77a5d738104f7cebdf5a4a0e2601b8696ba5f6271aa07a",
+          "url": "https://raw.githubusercontent.com/kaarelkaarelson/fast-ecdlp/d1deb5abe008e981206ed58cbd83012b6afc3740/lean/ECDLP/L96_Final.lean",
+          "bytes": 5480
+        },
+        {
+          "path": "lean/ECDLP/L92_Eng.lean",
+          "sha256": "07209a393d109444963ef7481823200f7df6bbeb5168e6aef53003b34eacfbad",
+          "url": "https://raw.githubusercontent.com/kaarelkaarelson/fast-ecdlp/d1deb5abe008e981206ed58cbd83012b6afc3740/lean/ECDLP/L92_Eng.lean",
+          "bytes": 5667
+        },
+        {
+          "path": "lean/ECDLP/L92_Look.lean",
+          "sha256": "5b9bef8511c923ee0f3bf5dd3925eee2600ec9e152f72cd9859680b4c1aa3aaf",
+          "url": "https://raw.githubusercontent.com/kaarelkaarelson/fast-ecdlp/d1deb5abe008e981206ed58cbd83012b6afc3740/lean/ECDLP/L92_Look.lean",
+          "bytes": 3931,
+          "finding": "probesL has exactly 7*l Boolean probes, by length_probesL."
+        },
+        {
+          "path": "lean/ECDLP/L92_Tree.lean",
+          "sha256": "7ae672c198a960ca6fc69e0a8a4a3f43ee376b97f42565fa2b86f1f6a9e044fe",
+          "url": "https://raw.githubusercontent.com/kaarelkaarelson/fast-ecdlp/d1deb5abe008e981206ed58cbd83012b6afc3740/lean/ECDLP/L92_Tree.lean",
+          "bytes": 3283,
+          "finding": "dtree recursively includes both bit branches, ending in setK 3 (f []). Its run theorem counts one traversal, not construction of the command tree."
+        }
+      ],
+      "short_branch_inference": {
+        "conclusion": "Expanding the literal dtree for length l creates 2^(7*l) answer leaves, each initialized with a count. The traversal-time bound is not a construction-time bound for these answers.",
+        "scope": "Inference from the four definitions above; no independent Lean replay. This is the size of that literal expanded representation, not a lower bound for compressed programs or other counting algorithms. The threshold depends on the fixed theorem parameter, so this observation does not refute its asymptotic claim. No numeric T1 value or claim that every tested input reaches this branch is made."
+      }
+    }
+  ],
+  "detailed_counting_review_at_utc": "2026-12-06T21:10:01.114797+00:00"
+}

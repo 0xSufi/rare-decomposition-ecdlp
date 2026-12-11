@@ -1,0 +1,154 @@
+{
+  "status": "toy_shifted_target_rank_diagnostic_not_an_ecdlp_attack",
+  "group": "Z/65521Z",
+  "group_order_is_prime": true,
+  "summands": 7,
+  "unknown_factor_base_logs": 13,
+  "unknown_target_log": true,
+  "base_count": 10,
+  "trials_per_base": 20,
+  "seed": 248333217,
+  "relation_model": "For each known offset j, query one signed m-sum of Q+jG and use sum(sign_i*log(P_i))-log(Q)=j over F_ORDER. No known-log anchor decomposition is added.",
+  "one_root_per_shifted_target": {
+    "trials": 200,
+    "all_recoveries_verified": true,
+    "mean_queries_to_full_rank": 14.585,
+    "median_queries_to_full_rank": 14.0,
+    "mean_rows_at_full_rank": 14,
+    "mean_misses_before_full_rank": 0.585,
+    "max_queries": 18
+  },
+  "base_summaries": [
+    {
+      "base_index": 0,
+      "nonempty_target_fraction": 0.9609285572564521,
+      "trials": {
+        "trials": 20,
+        "all_recoveries_verified": true,
+        "mean_queries_to_full_rank": 14.5,
+        "median_queries_to_full_rank": 14.0,
+        "mean_rows_at_full_rank": 14,
+        "mean_misses_before_full_rank": 0.5,
+        "max_queries": 17
+      }
+    },
+    {
+      "base_index": 1,
+      "nonempty_target_fraction": 0.9349674150272431,
+      "trials": {
+        "trials": 20,
+        "all_recoveries_verified": true,
+        "mean_queries_to_full_rank": 14.75,
+        "median_queries_to_full_rank": 14.0,
+        "mean_rows_at_full_rank": 14,
+        "mean_misses_before_full_rank": 0.75,
+        "max_queries": 17
+      }
+    },
+    {
+      "base_index": 2,
+      "nonempty_target_fraction": 0.9669418964912013,
+      "trials": {
+        "trials": 20,
+        "all_recoveries_verified": true,
+        "mean_queries_to_full_rank": 14.85,
+        "median_queries_to_full_rank": 15.0,
+        "mean_rows_at_full_rank": 14,
+        "mean_misses_before_full_rank": 0.85,
+        "max_queries": 18
+      }
+    },
+    {
+      "base_index": 3,
+      "nonempty_target_fraction": 0.9663008806336899,
+      "trials": {
+        "trials": 20,
+        "all_recoveries_verified": true,
+        "mean_queries_to_full_rank": 14.4,
+        "median_queries_to_full_rank": 14.0,
+        "mean_rows_at_full_rank": 14,
+        "mean_misses_before_full_rank": 0.4,
+        "max_queries": 16
+      }
+    },
+    {
+      "base_index": 4,
+      "nonempty_target_fraction": 0.975305627203492,
+      "trials": {
+        "trials": 20,
+        "all_recoveries_verified": true,
+        "mean_queries_to_full_rank": 14.2,
+        "median_queries_to_full_rank": 14.0,
+        "mean_rows_at_full_rank": 14,
+        "mean_misses_before_full_rank": 0.2,
+        "max_queries": 16
+      }
+    },
+    {
+      "base_index": 5,
+      "nonempty_target_fraction": 0.9708795653301995,
+      "trials": {
+        "trials": 20,
+        "all_recoveries_verified": true,
+        "mean_queries_to_full_rank": 14.4,
+        "median_queries_to_full_rank": 14.0,
+        "mean_rows_at_full_rank": 14,
+        "mean_misses_before_full_rank": 0.4,
+        "max_queries": 17
+      }
+    },
+    {
+      "base_index": 6,
+      "nonempty_target_fraction": 0.9742983165702599,
+      "trials": {
+        "trials": 20,
+        "all_recoveries_verified": true,
+        "mean_queries_to_full_rank": 14.15,
+        "median_queries_to_full_rank": 14.0,
+        "mean_rows_at_full_rank": 14,
+        "mean_misses_before_full_rank": 0.15,
+        "max_queries": 15
+      }
+    },
+    {
+      "base_index": 7,
+      "nonempty_target_fraction": 0.9634620961218541,
+      "trials": {
+        "trials": 20,
+        "all_recoveries_verified": true,
+        "mean_queries_to_full_rank": 14.35,
+        "median_queries_to_full_rank": 14.0,
+        "mean_rows_at_full_rank": 14,
+        "mean_misses_before_full_rank": 0.35,
+        "max_queries": 16
+      }
+    },
+    {
+      "base_index": 8,
+      "nonempty_target_fraction": 0.9101051571251965,
+      "trials": {
+        "trials": 20,
+        "all_recoveries_verified": true,
+        "mean_queries_to_full_rank": 15.45,
+        "median_queries_to_full_rank": 15.0,
+        "mean_rows_at_full_rank": 14,
+        "mean_misses_before_full_rank": 1.45,
+        "max_queries": 18
+      }
+    },
+    {
+      "base_index": 9,
+      "nonempty_target_fraction": 0.9533584652248898,
+      "trials": {
+        "trials": 20,
+        "all_recoveries_verified": true,
+        "mean_queries_to_full_rank": 14.8,
+        "median_queries_to_full_rank": 14.5,
+        "mean_rows_at_full_rank": 14,
+        "mean_misses_before_full_rank": 0.8,
+        "max_queries": 17
+      }
+    }
+  ],
+  "scope_limit": "This validates rank and scalar recovery only for random bases in a small abstract cyclic group with exhaustive support tables. It does not model elliptic-curve coordinate structure, target coverage at P-256, or the cost of finding a witness."
+}

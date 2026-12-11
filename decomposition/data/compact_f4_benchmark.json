@@ -1,0 +1,3636 @@
+{
+  "complete": true,
+  "records": [
+    {
+      "p": 1048573,
+      "order": 1048193,
+      "width": 2,
+      "seed": 73,
+      "target_kind": "positive",
+      "mode": "field-first",
+      "truth": "sat",
+      "status": "sat",
+      "reason": "",
+      "query_seconds": 0.00413379305973649,
+      "query_ms_budget": 2000,
+      "process_memory_mb_budget": 2048,
+      "formula_bytes": 658,
+      "variables": 10,
+      "max_pair_degree": 5,
+      "curve": {
+        "p": 1048573,
+        "a": 1,
+        "b": 14,
+        "order": 1048193,
+        "generator": [
+          1,
+          1048569
+        ]
+      },
+      "target": [
+        402070,
+        44711
+      ],
+      "intervals": [
+        {
+          "lower": 293406,
+          "upper": 293408
+        },
+        {
+          "lower": 128146,
+          "upper": 128148
+        },
+        {
+          "lower": 526532,
+          "upper": 526534
+        },
+        {
+          "lower": 503550,
+          "upper": 503552
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "formula_bytes": 658,
+        "formula_sha256": "fb8c1f4c985303c1be1fc5bca55f42eace47ccb88418ed8c06e4ad095505a697",
+        "variables": 10,
+        "statistics": {
+          "pairs_reduced": 208,
+          "rows_reduced": 426,
+          "zero_reductions": 136,
+          "basis_terms": 18,
+          "max_matrix_entries": 22842,
+          "max_pair_degree": 5
+        },
+        "models": [
+          {
+            "x0": 293407,
+            "x1": 128146,
+            "x2": 526533,
+            "x3": 503550,
+            "t0": 427292,
+            "t1": 689910,
+            "b00": 1,
+            "b10": 0,
+            "b20": 1,
+            "b30": 0
+          }
+        ],
+        "witnesses": [
+          {
+            "representatives": [
+              [
+                293407,
+                385832
+              ],
+              [
+                128146,
+                52633
+              ],
+              [
+                526533,
+                129315
+              ],
+              [
+                503550,
+                463061
+              ]
+            ],
+            "signs": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "points": [
+              [
+                293407,
+                385832
+              ],
+              [
+                128146,
+                52633
+              ],
+              [
+                526533,
+                129315
+              ],
+              [
+                503550,
+                463061
+              ]
+            ],
+            "lift_group_additions": 13,
+            "sqrt_calls": 4
+          }
+        ],
+        "parametrization": {
+          "names": [
+            "x0",
+            "x1",
+            "x2",
+            "x3",
+            "t0",
+            "t1",
+            "b00",
+            "b10",
+            "b20",
+            "b30"
+          ],
+          "degree": 1,
+          "eliminant": [
+            0,
+            1
+          ],
+          "coordinates": [
+            [
+              755166
+            ],
+            [
+              920427
+            ],
+            [
+              522040
+            ],
+            [
+              545023
+            ],
+            [
+              621281
+            ],
+            [
+              358663
+            ],
+            [
+              1048572
+            ],
+            [
+              0
+            ],
+            [
+              1048572
+            ]
+          ]
+        },
+        "seconds": 0.00413379305973649
+      },
+      "msolve_version": "0.11.0",
+      "flint_version": "0.6.0"
+    },
+    {
+      "p": 1048573,
+      "order": 1048193,
+      "width": 2,
+      "seed": 73,
+      "target_kind": "positive",
+      "mode": "bits-first",
+      "truth": "sat",
+      "status": "sat",
+      "reason": "",
+      "query_seconds": 0.0032263940665870905,
+      "query_ms_budget": 2000,
+      "process_memory_mb_budget": 2048,
+      "formula_bytes": 658,
+      "variables": 10,
+      "max_pair_degree": 5,
+      "curve": {
+        "p": 1048573,
+        "a": 1,
+        "b": 14,
+        "order": 1048193,
+        "generator": [
+          1,
+          1048569
+        ]
+      },
+      "target": [
+        402070,
+        44711
+      ],
+      "intervals": [
+        {
+          "lower": 293406,
+          "upper": 293408
+        },
+        {
+          "lower": 128146,
+          "upper": 128148
+        },
+        {
+          "lower": 526532,
+          "upper": 526534
+        },
+        {
+          "lower": 503550,
+          "upper": 503552
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "formula_bytes": 658,
+        "formula_sha256": "707f349ff38676ef4569355a9e4fc73f0b176b440d4138c20b7a233f46091a7f",
+        "variables": 10,
+        "statistics": {
+          "pairs_reduced": 218,
+          "rows_reduced": 446,
+          "zero_reductions": 140,
+          "basis_terms": 18,
+          "max_matrix_entries": 19912,
+          "max_pair_degree": 5
+        },
+        "models": [
+          {
+            "b00": 1,
+            "b10": 0,
+            "b20": 1,
+            "b30": 0,
+            "x0": 293407,
+            "x1": 128146,
+            "x2": 526533,
+            "x3": 503550,
+            "t0": 427292,
+            "t1": 689910
+          }
+        ],
+        "witnesses": [
+          {
+            "representatives": [
+              [
+                293407,
+                385832
+              ],
+              [
+                128146,
+                52633
+              ],
+              [
+                526533,
+                129315
+              ],
+              [
+                503550,
+                463061
+              ]
+            ],
+            "signs": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "points": [
+              [
+                293407,
+                385832
+              ],
+              [
+                128146,
+                52633
+              ],
+              [
+                526533,
+                129315
+              ],
+              [
+                503550,
+                463061
+              ]
+            ],
+            "lift_group_additions": 13,
+            "sqrt_calls": 4
+          }
+        ],
+        "parametrization": {
+          "names": [
+            "b00",
+            "b10",
+            "b20",
+            "b30",
+            "x0",
+            "x1",
+            "x2",
+            "x3",
+            "t0",
+            "t1"
+          ],
+          "degree": 1,
+          "eliminant": [
+            358663,
+            1
+          ],
+          "coordinates": [
+            [
+              1048572
+            ],
+            [
+              0
+            ],
+            [
+              1048572
+            ],
+            [
+              0
+            ],
+            [
+              755166
+            ],
+            [
+              920427
+            ],
+            [
+              522040
+            ],
+            [
+              545023
+            ],
+            [
+              621281
+            ]
+          ]
+        },
+        "seconds": 0.0032263940665870905
+      },
+      "msolve_version": "0.11.0",
+      "flint_version": "0.6.0"
+    },
+    {
+      "p": 1048573,
+      "order": 1048193,
+      "width": 2,
+      "seed": 73,
+      "target_kind": "positive",
+      "mode": "interleaved",
+      "truth": "sat",
+      "status": "sat",
+      "reason": "",
+      "query_seconds": 0.0027601909823715687,
+      "query_ms_budget": 2000,
+      "process_memory_mb_budget": 2048,
+      "formula_bytes": 658,
+      "variables": 10,
+      "max_pair_degree": 5,
+      "curve": {
+        "p": 1048573,
+        "a": 1,
+        "b": 14,
+        "order": 1048193,
+        "generator": [
+          1,
+          1048569
+        ]
+      },
+      "target": [
+        402070,
+        44711
+      ],
+      "intervals": [
+        {
+          "lower": 293406,
+          "upper": 293408
+        },
+        {
+          "lower": 128146,
+          "upper": 128148
+        },
+        {
+          "lower": 526532,
+          "upper": 526534
+        },
+        {
+          "lower": 503550,
+          "upper": 503552
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "formula_bytes": 658,
+        "formula_sha256": "4d886e2cd0f251d13332f390357bc1a51d0651342ffa08fb6d072ce28655af5e",
+        "variables": 10,
+        "statistics": {
+          "pairs_reduced": 214,
+          "rows_reduced": 438,
+          "zero_reductions": 140,
+          "basis_terms": 18,
+          "max_matrix_entries": 19912,
+          "max_pair_degree": 5
+        },
+        "models": [
+          {
+            "x0": 293407,
+            "b00": 1,
+            "x1": 128146,
+            "b10": 0,
+            "x2": 526533,
+            "b20": 1,
+            "x3": 503550,
+            "b30": 0,
+            "t0": 427292,
+            "t1": 689910
+          }
+        ],
+        "witnesses": [
+          {
+            "representatives": [
+              [
+                293407,
+                385832
+              ],
+              [
+                128146,
+                52633
+              ],
+              [
+                526533,
+                129315
+              ],
+              [
+                503550,
+                463061
+              ]
+            ],
+            "signs": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "points": [
+              [
+                293407,
+                385832
+              ],
+              [
+                128146,
+                52633
+              ],
+              [
+                526533,
+                129315
+              ],
+              [
+                503550,
+                463061
+              ]
+            ],
+            "lift_group_additions": 13,
+            "sqrt_calls": 4
+          }
+        ],
+        "parametrization": {
+          "names": [
+            "x0",
+            "b00",
+            "x1",
+            "b10",
+            "x2",
+            "b20",
+            "x3",
+            "b30",
+            "t0",
+            "t1"
+          ],
+          "degree": 1,
+          "eliminant": [
+            358663,
+            1
+          ],
+          "coordinates": [
+            [
+              755166
+            ],
+            [
+              1048572
+            ],
+            [
+              920427
+            ],
+            [
+              0
+            ],
+            [
+              522040
+            ],
+            [
+              1048572
+            ],
+            [
+              545023
+            ],
+            [
+              0
+            ],
+            [
+              621281
+            ]
+          ]
+        },
+        "seconds": 0.0027601909823715687
+      },
+      "msolve_version": "0.11.0",
+      "flint_version": "0.6.0"
+    },
+    {
+      "p": 1048573,
+      "order": 1048193,
+      "width": 2,
+      "seed": 73,
+      "target_kind": "positive",
+      "mode": "expanded",
+      "truth": "sat",
+      "status": "sat",
+      "reason": "",
+      "query_seconds": 0.0029791949782520533,
+      "query_ms_budget": 2000,
+      "process_memory_mb_budget": 2048,
+      "formula_bytes": 573,
+      "variables": 6,
+      "max_pair_degree": 5,
+      "curve": {
+        "p": 1048573,
+        "a": 1,
+        "b": 14,
+        "order": 1048193,
+        "generator": [
+          1,
+          1048569
+        ]
+      },
+      "target": [
+        402070,
+        44711
+      ],
+      "intervals": [
+        {
+          "lower": 293406,
+          "upper": 293408
+        },
+        {
+          "lower": 128146,
+          "upper": 128148
+        },
+        {
+          "lower": 526532,
+          "upper": 526534
+        },
+        {
+          "lower": 503550,
+          "upper": 503552
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "formula_bytes": 573,
+        "formula_sha256": "b2225a668b8d7997cd8d6cc1a510019c74581fdd66bab422e25187e4b9cb588b",
+        "variables": 6,
+        "statistics": {
+          "pairs_reduced": 214,
+          "rows_reduced": 434,
+          "zero_reductions": 140,
+          "basis_terms": 12,
+          "max_matrix_entries": 19912,
+          "max_pair_degree": 5
+        },
+        "models": [
+          {
+            "x0": 293407,
+            "x1": 128146,
+            "x2": 526533,
+            "x3": 503550,
+            "t0": 427292,
+            "t1": 689910
+          }
+        ],
+        "witnesses": [
+          {
+            "representatives": [
+              [
+                293407,
+                385832
+              ],
+              [
+                128146,
+                52633
+              ],
+              [
+                526533,
+                129315
+              ],
+              [
+                503550,
+                463061
+              ]
+            ],
+            "signs": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "points": [
+              [
+                293407,
+                385832
+              ],
+              [
+                128146,
+                52633
+              ],
+              [
+                526533,
+                129315
+              ],
+              [
+                503550,
+                463061
+              ]
+            ],
+            "lift_group_additions": 13,
+            "sqrt_calls": 4
+          }
+        ],
+        "parametrization": {
+          "names": [
+            "x0",
+            "x1",
+            "x2",
+            "x3",
+            "t0",
+            "t1"
+          ],
+          "degree": 1,
+          "eliminant": [
+            358663,
+            1
+          ],
+          "coordinates": [
+            [
+              755166
+            ],
+            [
+              920427
+            ],
+            [
+              522040
+            ],
+            [
+              545023
+            ],
+            [
+              621281
+            ]
+          ]
+        },
+        "seconds": 0.0029791949782520533
+      },
+      "msolve_version": "0.11.0",
+      "flint_version": "0.6.0"
+    },
+    {
+      "p": 1048573,
+      "order": 1048193,
+      "width": 2,
+      "seed": 73,
+      "target_kind": "absent",
+      "mode": "field-first",
+      "truth": "unsat",
+      "status": "unsat",
+      "reason": "",
+      "query_seconds": 0.003392227925360203,
+      "query_ms_budget": 2000,
+      "process_memory_mb_budget": 2048,
+      "formula_bytes": 654,
+      "variables": 10,
+      "max_pair_degree": 5,
+      "curve": {
+        "p": 1048573,
+        "a": 1,
+        "b": 14,
+        "order": 1048193,
+        "generator": [
+          1,
+          1048569
+        ]
+      },
+      "target": [
+        1,
+        1048569
+      ],
+      "intervals": [
+        {
+          "lower": 293406,
+          "upper": 293408
+        },
+        {
+          "lower": 128146,
+          "upper": 128148
+        },
+        {
+          "lower": 526532,
+          "upper": 526534
+        },
+        {
+          "lower": 503550,
+          "upper": 503552
+        }
+      ],
+      "result": {
+        "status": "unsat",
+        "reason": "",
+        "formula_bytes": 654,
+        "formula_sha256": "394a40b6b382dd03020d1b2a02b18f62a67a6de96f644abc079b6096aac07957",
+        "variables": 10,
+        "statistics": {
+          "pairs_reduced": 162,
+          "rows_reduced": 325,
+          "zero_reductions": 89,
+          "basis_terms": 1,
+          "max_matrix_entries": 22842,
+          "max_pair_degree": 5
+        },
+        "models": [],
+        "witnesses": [],
+        "parametrization": null,
+        "seconds": 0.003392227925360203
+      },
+      "msolve_version": "0.11.0",
+      "flint_version": "0.6.0"
+    },
+    {
+      "p": 1048573,
+      "order": 1048193,
+      "width": 2,
+      "seed": 73,
+      "target_kind": "absent",
+      "mode": "bits-first",
+      "truth": "unsat",
+      "status": "unsat",
+      "reason": "",
+      "query_seconds": 0.003097339067608118,
+      "query_ms_budget": 2000,
+      "process_memory_mb_budget": 2048,
+      "formula_bytes": 654,
+      "variables": 10,
+      "max_pair_degree": 5,
+      "curve": {
+        "p": 1048573,
+        "a": 1,
+        "b": 14,
+        "order": 1048193,
+        "generator": [
+          1,
+          1048569
+        ]
+      },
+      "target": [
+        1,
+        1048569
+      ],
+      "intervals": [
+        {
+          "lower": 293406,
+          "upper": 293408
+        },
+        {
+          "lower": 128146,
+          "upper": 128148
+        },
+        {
+          "lower": 526532,
+          "upper": 526534
+        },
+        {
+          "lower": 503550,
+          "upper": 503552
+        }
+      ],
+      "result": {
+        "status": "unsat",
+        "reason": "",
+        "formula_bytes": 654,
+        "formula_sha256": "0daf8fb5d5cb0d4e8022bb750866fdc88084791621b51c34650443cb4e2f0f4c",
+        "variables": 10,
+        "statistics": {
+          "pairs_reduced": 168,
+          "rows_reduced": 337,
+          "zero_reductions": 89,
+          "basis_terms": 1,
+          "max_matrix_entries": 19912,
+          "max_pair_degree": 5
+        },
+        "models": [],
+        "witnesses": [],
+        "parametrization": null,
+        "seconds": 0.003097339067608118
+      },
+      "msolve_version": "0.11.0",
+      "flint_version": "0.6.0"
+    },
+    {
+      "p": 1048573,
+      "order": 1048193,
+      "width": 2,
+      "seed": 73,
+      "target_kind": "absent",
+      "mode": "interleaved",
+      "truth": "unsat",
+      "status": "unsat",
+      "reason": "",
+      "query_seconds": 0.0029973401688039303,
+      "query_ms_budget": 2000,
+      "process_memory_mb_budget": 2048,
+      "formula_bytes": 654,
+      "variables": 10,
+      "max_pair_degree": 5,
+      "curve": {
+        "p": 1048573,
+        "a": 1,
+        "b": 14,
+        "order": 1048193,
+        "generator": [
+          1,
+          1048569
+        ]
+      },
+      "target": [
+        1,
+        1048569
+      ],
+      "intervals": [
+        {
+          "lower": 293406,
+          "upper": 293408
+        },
+        {
+          "lower": 128146,
+          "upper": 128148
+        },
+        {
+          "lower": 526532,
+          "upper": 526534
+        },
+        {
+          "lower": 503550,
+          "upper": 503552
+        }
+      ],
+      "result": {
+        "status": "unsat",
+        "reason": "",
+        "formula_bytes": 654,
+        "formula_sha256": "e16d9c8ee8466259deffcb2af6823c4cd78177423473c987c78c7c3755259181",
+        "variables": 10,
+        "statistics": {
+          "pairs_reduced": 164,
+          "rows_reduced": 329,
+          "zero_reductions": 89,
+          "basis_terms": 1,
+          "max_matrix_entries": 19912,
+          "max_pair_degree": 5
+        },
+        "models": [],
+        "witnesses": [],
+        "parametrization": null,
+        "seconds": 0.0029973401688039303
+      },
+      "msolve_version": "0.11.0",
+      "flint_version": "0.6.0"
+    },
+    {
+      "p": 1048573,
+      "order": 1048193,
+      "width": 2,
+      "seed": 73,
+      "target_kind": "absent",
+      "mode": "expanded",
+      "truth": "unsat",
+      "status": "unsat",
+      "reason": "",
+      "query_seconds": 0.003527294145897031,
+      "query_ms_budget": 2000,
+      "process_memory_mb_budget": 2048,
+      "formula_bytes": 569,
+      "variables": 6,
+      "max_pair_degree": 5,
+      "curve": {
+        "p": 1048573,
+        "a": 1,
+        "b": 14,
+        "order": 1048193,
+        "generator": [
+          1,
+          1048569
+        ]
+      },
+      "target": [
+        1,
+        1048569
+      ],
+      "intervals": [
+        {
+          "lower": 293406,
+          "upper": 293408
+        },
+        {
+          "lower": 128146,
+          "upper": 128148
+        },
+        {
+          "lower": 526532,
+          "upper": 526534
+        },
+        {
+          "lower": 503550,
+          "upper": 503552
+        }
+      ],
+      "result": {
+        "status": "unsat",
+        "reason": "",
+        "formula_bytes": 569,
+        "formula_sha256": "ffc25d3abb705bc1825f599abd00a15e36d8a68a9842b774e5f0a33cf0421daf",
+        "variables": 6,
+        "statistics": {
+          "pairs_reduced": 164,
+          "rows_reduced": 329,
+          "zero_reductions": 89,
+          "basis_terms": 1,
+          "max_matrix_entries": 19912,
+          "max_pair_degree": 5
+        },
+        "models": [],
+        "witnesses": [],
+        "parametrization": null,
+        "seconds": 0.003527294145897031
+      },
+      "msolve_version": "0.11.0",
+      "flint_version": "0.6.0"
+    },
+    {
+      "p": 1048573,
+      "order": 1048193,
+      "width": 4,
+      "seed": 73,
+      "target_kind": "positive",
+      "mode": "field-first",
+      "truth": "sat",
+      "status": "sat",
+      "reason": "",
+      "query_seconds": 0.08902361686341465,
+      "query_ms_budget": 2000,
+      "process_memory_mb_budget": 2048,
+      "formula_bytes": 798,
+      "variables": 14,
+      "max_pair_degree": 6,
+      "curve": {
+        "p": 1048573,
+        "a": 1,
+        "b": 14,
+        "order": 1048193,
+        "generator": [
+          1,
+          1048569
+        ]
+      },
+      "target": [
+        620414,
+        319473
+      ],
+      "intervals": [
+        {
+          "lower": 293404,
+          "upper": 293408
+        },
+        {
+          "lower": 128144,
+          "upper": 128148
+        },
+        {
+          "lower": 526532,
+          "upper": 526536
+        },
+        {
+          "lower": 503548,
+          "upper": 503552
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "formula_bytes": 798,
+        "formula_sha256": "ec45adab1ba2aada01234a466b5a5cf9bd12df602907703fd8ce5701c88748ce",
+        "variables": 14,
+        "statistics": {
+          "pairs_reduced": 3008,
+          "rows_reduced": 6084,
+          "zero_reductions": 2312,
+          "basis_terms": 22,
+          "max_matrix_entries": 5216553,
+          "max_pair_degree": 6
+        },
+        "models": [
+          {
+            "x0": 293404,
+            "x1": 128144,
+            "x2": 526533,
+            "x3": 503550,
+            "t0": 970649,
+            "t1": 689910,
+            "b00": 0,
+            "b01": 0,
+            "b10": 0,
+            "b11": 0,
+            "b20": 1,
+            "b21": 0,
+            "b30": 0,
+            "b31": 1
+          }
+        ],
+        "witnesses": [
+          {
+            "representatives": [
+              [
+                293404,
+                418241
+              ],
+              [
+                128144,
+                224835
+              ],
+              [
+                526533,
+                129315
+              ],
+              [
+                503550,
+                463061
+              ]
+            ],
+            "signs": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "points": [
+              [
+                293404,
+                418241
+              ],
+              [
+                128144,
+                224835
+              ],
+              [
+                526533,
+                129315
+              ],
+              [
+                503550,
+                463061
+              ]
+            ],
+            "lift_group_additions": 13,
+            "sqrt_calls": 4
+          }
+        ],
+        "parametrization": {
+          "names": [
+            "x0",
+            "x1",
+            "x2",
+            "x3",
+            "t0",
+            "t1",
+            "b00",
+            "b01",
+            "b10",
+            "b11",
+            "b20",
+            "b21",
+            "b30",
+            "b31"
+          ],
+          "degree": 1,
+          "eliminant": [
+            1048572,
+            1
+          ],
+          "coordinates": [
+            [
+              755169
+            ],
+            [
+              920429
+            ],
+            [
+              522040
+            ],
+            [
+              545023
+            ],
+            [
+              77924
+            ],
+            [
+              358663
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              1048572
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ]
+          ]
+        },
+        "seconds": 0.08902361686341465
+      },
+      "msolve_version": "0.11.0",
+      "flint_version": "0.6.0"
+    },
+    {
+      "p": 1048573,
+      "order": 1048193,
+      "width": 4,
+      "seed": 73,
+      "target_kind": "positive",
+      "mode": "bits-first",
+      "truth": "sat",
+      "status": "sat",
+      "reason": "",
+      "query_seconds": 0.07838304294273257,
+      "query_ms_budget": 2000,
+      "process_memory_mb_budget": 2048,
+      "formula_bytes": 798,
+      "variables": 14,
+      "max_pair_degree": 6,
+      "curve": {
+        "p": 1048573,
+        "a": 1,
+        "b": 14,
+        "order": 1048193,
+        "generator": [
+          1,
+          1048569
+        ]
+      },
+      "target": [
+        620414,
+        319473
+      ],
+      "intervals": [
+        {
+          "lower": 293404,
+          "upper": 293408
+        },
+        {
+          "lower": 128144,
+          "upper": 128148
+        },
+        {
+          "lower": 526532,
+          "upper": 526536
+        },
+        {
+          "lower": 503548,
+          "upper": 503552
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "formula_bytes": 798,
+        "formula_sha256": "3f56c42f11c4e156b6fec31978c19861771de01288474bfc4ebc71fc4680f395",
+        "variables": 14,
+        "statistics": {
+          "pairs_reduced": 2864,
+          "rows_reduced": 5746,
+          "zero_reductions": 2205,
+          "basis_terms": 22,
+          "max_matrix_entries": 5165997,
+          "max_pair_degree": 6
+        },
+        "models": [
+          {
+            "b00": 0,
+            "b01": 0,
+            "b10": 0,
+            "b11": 0,
+            "b20": 1,
+            "b21": 0,
+            "b30": 0,
+            "b31": 1,
+            "x0": 293404,
+            "x1": 128144,
+            "x2": 526533,
+            "x3": 503550,
+            "t0": 970649,
+            "t1": 689910
+          }
+        ],
+        "witnesses": [
+          {
+            "representatives": [
+              [
+                293404,
+                418241
+              ],
+              [
+                128144,
+                224835
+              ],
+              [
+                526533,
+                129315
+              ],
+              [
+                503550,
+                463061
+              ]
+            ],
+            "signs": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "points": [
+              [
+                293404,
+                418241
+              ],
+              [
+                128144,
+                224835
+              ],
+              [
+                526533,
+                129315
+              ],
+              [
+                503550,
+                463061
+              ]
+            ],
+            "lift_group_additions": 13,
+            "sqrt_calls": 4
+          }
+        ],
+        "parametrization": {
+          "names": [
+            "b00",
+            "b01",
+            "b10",
+            "b11",
+            "b20",
+            "b21",
+            "b30",
+            "b31",
+            "x0",
+            "x1",
+            "x2",
+            "x3",
+            "t0",
+            "t1"
+          ],
+          "degree": 1,
+          "eliminant": [
+            358663,
+            1
+          ],
+          "coordinates": [
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              1048572
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              1048572
+            ],
+            [
+              755169
+            ],
+            [
+              920429
+            ],
+            [
+              522040
+            ],
+            [
+              545023
+            ],
+            [
+              77924
+            ]
+          ]
+        },
+        "seconds": 0.07838304294273257
+      },
+      "msolve_version": "0.11.0",
+      "flint_version": "0.6.0"
+    },
+    {
+      "p": 1048573,
+      "order": 1048193,
+      "width": 4,
+      "seed": 73,
+      "target_kind": "positive",
+      "mode": "interleaved",
+      "truth": "sat",
+      "status": "sat",
+      "reason": "",
+      "query_seconds": 0.07268775207921863,
+      "query_ms_budget": 2000,
+      "process_memory_mb_budget": 2048,
+      "formula_bytes": 798,
+      "variables": 14,
+      "max_pair_degree": 6,
+      "curve": {
+        "p": 1048573,
+        "a": 1,
+        "b": 14,
+        "order": 1048193,
+        "generator": [
+          1,
+          1048569
+        ]
+      },
+      "target": [
+        620414,
+        319473
+      ],
+      "intervals": [
+        {
+          "lower": 293404,
+          "upper": 293408
+        },
+        {
+          "lower": 128144,
+          "upper": 128148
+        },
+        {
+          "lower": 526532,
+          "upper": 526536
+        },
+        {
+          "lower": 503548,
+          "upper": 503552
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "formula_bytes": 798,
+        "formula_sha256": "f9335172307fc2d763be31a2808a6fb5c18c329966ced43ff0a32eb1f672558f",
+        "variables": 14,
+        "statistics": {
+          "pairs_reduced": 2916,
+          "rows_reduced": 5860,
+          "zero_reductions": 2268,
+          "basis_terms": 22,
+          "max_matrix_entries": 5142912,
+          "max_pair_degree": 6
+        },
+        "models": [
+          {
+            "x0": 293404,
+            "b00": 0,
+            "b01": 0,
+            "x1": 128144,
+            "b10": 0,
+            "b11": 0,
+            "x2": 526533,
+            "b20": 1,
+            "b21": 0,
+            "x3": 503550,
+            "b30": 0,
+            "b31": 1,
+            "t0": 970649,
+            "t1": 689910
+          }
+        ],
+        "witnesses": [
+          {
+            "representatives": [
+              [
+                293404,
+                418241
+              ],
+              [
+                128144,
+                224835
+              ],
+              [
+                526533,
+                129315
+              ],
+              [
+                503550,
+                463061
+              ]
+            ],
+            "signs": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "points": [
+              [
+                293404,
+                418241
+              ],
+              [
+                128144,
+                224835
+              ],
+              [
+                526533,
+                129315
+              ],
+              [
+                503550,
+                463061
+              ]
+            ],
+            "lift_group_additions": 13,
+            "sqrt_calls": 4
+          }
+        ],
+        "parametrization": {
+          "names": [
+            "x0",
+            "b00",
+            "b01",
+            "x1",
+            "b10",
+            "b11",
+            "x2",
+            "b20",
+            "b21",
+            "x3",
+            "b30",
+            "b31",
+            "t0",
+            "t1"
+          ],
+          "degree": 1,
+          "eliminant": [
+            358663,
+            1
+          ],
+          "coordinates": [
+            [
+              755169
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              920429
+            ],
+            [
+              0
+            ],
+            [
+              0
+            ],
+            [
+              522040
+            ],
+            [
+              1048572
+            ],
+            [
+              0
+            ],
+            [
+              545023
+            ],
+            [
+              0
+            ],
+            [
+              1048572
+            ],
+            [
+              77924
+            ]
+          ]
+        },
+        "seconds": 0.07268775207921863
+      },
+      "msolve_version": "0.11.0",
+      "flint_version": "0.6.0"
+    },
+    {
+      "p": 1048573,
+      "order": 1048193,
+      "width": 4,
+      "seed": 73,
+      "target_kind": "positive",
+      "mode": "expanded",
+      "truth": "sat",
+      "status": "sat",
+      "reason": "",
+      "query_seconds": 0.021133227040991187,
+      "query_ms_budget": 2000,
+      "process_memory_mb_budget": 2048,
+      "formula_bytes": 672,
+      "variables": 6,
+      "max_pair_degree": 7,
+      "curve": {
+        "p": 1048573,
+        "a": 1,
+        "b": 14,
+        "order": 1048193,
+        "generator": [
+          1,
+          1048569
+        ]
+      },
+      "target": [
+        620414,
+        319473
+      ],
+      "intervals": [
+        {
+          "lower": 293404,
+          "upper": 293408
+        },
+        {
+          "lower": 128144,
+          "upper": 128148
+        },
+        {
+          "lower": 526532,
+          "upper": 526536
+        },
+        {
+          "lower": 503548,
+          "upper": 503552
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "formula_bytes": 672,
+        "formula_sha256": "182c8d102e7d0625227b56b6f4c46892887357faad740cc0c5b10c8350d51d25",
+        "variables": 6,
+        "statistics": {
+          "pairs_reduced": 1228,
+          "rows_reduced": 2484,
+          "zero_reductions": 810,
+          "basis_terms": 12,
+          "max_matrix_entries": 286875,
+          "max_pair_degree": 7
+        },
+        "models": [
+          {
+            "x0": 293404,
+            "x1": 128144,
+            "x2": 526533,
+            "x3": 503550,
+            "t0": 970649,
+            "t1": 689910
+          }
+        ],
+        "witnesses": [
+          {
+            "representatives": [
+              [
+                293404,
+                418241
+              ],
+              [
+                128144,
+                224835
+              ],
+              [
+                526533,
+                129315
+              ],
+              [
+                503550,
+                463061
+              ]
+            ],
+            "signs": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "points": [
+              [
+                293404,
+                418241
+              ],
+              [
+                128144,
+                224835
+              ],
+              [
+                526533,
+                129315
+              ],
+              [
+                503550,
+                463061
+              ]
+            ],
+            "lift_group_additions": 13,
+            "sqrt_calls": 4
+          }
+        ],
+        "parametrization": {
+          "names": [
+            "x0",
+            "x1",
+            "x2",
+            "x3",
+            "t0",
+            "t1"
+          ],
+          "degree": 1,
+          "eliminant": [
+            358663,
+            1
+          ],
+          "coordinates": [
+            [
+              755169
+            ],
+            [
+              920429
+            ],
+            [
+              522040
+            ],
+            [
+              545023
+            ],
+            [
+              77924
+            ]
+          ]
+        },
+        "seconds": 0.021133227040991187
+      },
+      "msolve_version": "0.11.0",
+      "flint_version": "0.6.0"
+    },
+    {
+      "p": 1048573,
+      "order": 1048193,
+      "width": 4,
+      "seed": 73,
+      "target_kind": "absent",
+      "mode": "field-first",
+      "truth": "unsat",
+      "status": "unsat",
+      "reason": "",
+      "query_seconds": 0.08336185780353844,
+      "query_ms_budget": 2000,
+      "process_memory_mb_budget": 2048,
+      "formula_bytes": 794,
+      "variables": 14,
+      "max_pair_degree": 6,
+      "curve": {
+        "p": 1048573,
+        "a": 1,
+        "b": 14,
+        "order": 1048193,
+        "generator": [
+          1,
+          1048569
+        ]
+      },
+      "target": [
+        1,
+        1048569
+      ],
+      "intervals": [
+        {
+          "lower": 293404,
+          "upper": 293408
+        },
+        {
+          "lower": 128144,
+          "upper": 128148
+        },
+        {
+          "lower": 526532,
+          "upper": 526536
+        },
+        {
+          "lower": 503548,
+          "upper": 503552
+        }
+      ],
+      "result": {
+        "status": "unsat",
+        "reason": "",
+        "formula_bytes": 794,
+        "formula_sha256": "80076f84f42b450b923a38de378cc088097cf29e4d1136b38f5209c7cd6fe81f",
+        "variables": 14,
+        "statistics": {
+          "pairs_reduced": 1912,
+          "rows_reduced": 3879,
+          "zero_reductions": 1215,
+          "basis_terms": 1,
+          "max_matrix_entries": 5216553,
+          "max_pair_degree": 6
+        },
+        "models": [],
+        "witnesses": [],
+        "parametrization": null,
+        "seconds": 0.08336185780353844
+      },
+      "msolve_version": "0.11.0",
+      "flint_version": "0.6.0"
+    },
+    {
+      "p": 1048573,
+      "order": 1048193,
+      "width": 4,
+      "seed": 73,
+      "target_kind": "absent",
+      "mode": "bits-first",
+      "truth": "unsat",
+      "status": "unsat",
+      "reason": "",
+      "query_seconds": 0.0802184019703418,
+      "query_ms_budget": 2000,
+      "process_memory_mb_budget": 2048,
+      "formula_bytes": 794,
+      "variables": 14,
+      "max_pair_degree": 6,
+      "curve": {
+        "p": 1048573,
+        "a": 1,
+        "b": 14,
+        "order": 1048193,
+        "generator": [
+          1,
+          1048569
+        ]
+      },
+      "target": [
+        1,
+        1048569
+      ],
+      "intervals": [
+        {
+          "lower": 293404,
+          "upper": 293408
+        },
+        {
+          "lower": 128144,
+          "upper": 128148
+        },
+        {
+          "lower": 526532,
+          "upper": 526536
+        },
+        {
+          "lower": 503548,
+          "upper": 503552
+        }
+      ],
+      "result": {
+        "status": "unsat",
+        "reason": "",
+        "formula_bytes": 794,
+        "formula_sha256": "5575caca858e001365a2e615ffec12b51d34a9e0a29f23e674f3b71ffc4fca41",
+        "variables": 14,
+        "statistics": {
+          "pairs_reduced": 1870,
+          "rows_reduced": 3745,
+          "zero_reductions": 1210,
+          "basis_terms": 1,
+          "max_matrix_entries": 5165997,
+          "max_pair_degree": 6
+        },
+        "models": [],
+        "witnesses": [],
+        "parametrization": null,
+        "seconds": 0.0802184019703418
+      },
+      "msolve_version": "0.11.0",
+      "flint_version": "0.6.0"
+    },
+    {
+      "p": 1048573,
+      "order": 1048193,
+      "width": 4,
+      "seed": 73,
+      "target_kind": "absent",
+      "mode": "interleaved",
+      "truth": "unsat",
+      "status": "unsat",
+      "reason": "",
+      "query_seconds": 0.07135003618896008,
+      "query_ms_budget": 2000,
+      "process_memory_mb_budget": 2048,
+      "formula_bytes": 794,
+      "variables": 14,
+      "max_pair_degree": 6,
+      "curve": {
+        "p": 1048573,
+        "a": 1,
+        "b": 14,
+        "order": 1048193,
+        "generator": [
+          1,
+          1048569
+        ]
+      },
+      "target": [
+        1,
+        1048569
+      ],
+      "intervals": [
+        {
+          "lower": 293404,
+          "upper": 293408
+        },
+        {
+          "lower": 128144,
+          "upper": 128148
+        },
+        {
+          "lower": 526532,
+          "upper": 526536
+        },
+        {
+          "lower": 503548,
+          "upper": 503552
+        }
+      ],
+      "result": {
+        "status": "unsat",
+        "reason": "",
+        "formula_bytes": 794,
+        "formula_sha256": "617d8290c284522540717c4c439263c5048afdda4cfa28989f7245aff10c6a23",
+        "variables": 14,
+        "statistics": {
+          "pairs_reduced": 1860,
+          "rows_reduced": 3735,
+          "zero_reductions": 1211,
+          "basis_terms": 1,
+          "max_matrix_entries": 5142912,
+          "max_pair_degree": 6
+        },
+        "models": [],
+        "witnesses": [],
+        "parametrization": null,
+        "seconds": 0.07135003618896008
+      },
+      "msolve_version": "0.11.0",
+      "flint_version": "0.6.0"
+    },
+    {
+      "p": 1048573,
+      "order": 1048193,
+      "width": 4,
+      "seed": 73,
+      "target_kind": "absent",
+      "mode": "expanded",
+      "truth": "unsat",
+      "status": "unsat",
+      "reason": "",
+      "query_seconds": 0.021620319923385978,
+      "query_ms_budget": 2000,
+      "process_memory_mb_budget": 2048,
+      "formula_bytes": 668,
+      "variables": 6,
+      "max_pair_degree": 7,
+      "curve": {
+        "p": 1048573,
+        "a": 1,
+        "b": 14,
+        "order": 1048193,
+        "generator": [
+          1,
+          1048569
+        ]
+      },
+      "target": [
+        1,
+        1048569
+      ],
+      "intervals": [
+        {
+          "lower": 293404,
+          "upper": 293408
+        },
+        {
+          "lower": 128144,
+          "upper": 128148
+        },
+        {
+          "lower": 526532,
+          "upper": 526536
+        },
+        {
+          "lower": 503548,
+          "upper": 503552
+        }
+      ],
+      "result": {
+        "status": "unsat",
+        "reason": "",
+        "formula_bytes": 668,
+        "formula_sha256": "45074d1c6f1ae04187d480ba0c4afd8cff91382d9af0723ea76e49dbf5d27a7e",
+        "variables": 6,
+        "statistics": {
+          "pairs_reduced": 919,
+          "rows_reduced": 1861,
+          "zero_reductions": 500,
+          "basis_terms": 1,
+          "max_matrix_entries": 286875,
+          "max_pair_degree": 7
+        },
+        "models": [],
+        "witnesses": [],
+        "parametrization": null,
+        "seconds": 0.021620319923385978
+      },
+      "msolve_version": "0.11.0",
+      "flint_version": "0.6.0"
+    },
+    {
+      "p": 1048573,
+      "order": 1048193,
+      "width": 8,
+      "seed": 73,
+      "target_kind": "positive",
+      "mode": "field-first",
+      "truth": "sat",
+      "status": "unknown",
+      "reason": "wall_timeout",
+      "query_seconds": 2.012445335974917,
+      "query_ms_budget": 2000,
+      "process_memory_mb_budget": 2048,
+      "formula_bytes": 938,
+      "variables": 18,
+      "max_pair_degree": 7,
+      "curve": {
+        "p": 1048573,
+        "a": 1,
+        "b": 14,
+        "order": 1048193,
+        "generator": [
+          1,
+          1048569
+        ]
+      },
+      "target": [
+        950947,
+        610153
+      ],
+      "intervals": [
+        {
+          "lower": 293400,
+          "upper": 293408
+        },
+        {
+          "lower": 128144,
+          "upper": 128152
+        },
+        {
+          "lower": 526528,
+          "upper": 526536
+        },
+        {
+          "lower": 503544,
+          "upper": 503552
+        }
+      ],
+      "result": {
+        "status": "unknown",
+        "reason": "wall_timeout",
+        "formula_bytes": 938,
+        "formula_sha256": "689e0acaa5144c59e9685ddc7cc3251abe38829706c60358cc5ce00d1dfc1c49",
+        "variables": 18,
+        "statistics": {
+          "max_pair_degree": 7
+        },
+        "models": [],
+        "witnesses": [],
+        "seconds": 2.012445335974917
+      },
+      "msolve_version": "0.11.0",
+      "flint_version": "0.6.0"
+    },
+    {
+      "p": 1048573,
+      "order": 1048193,
+      "width": 8,
+      "seed": 73,
+      "target_kind": "positive",
+      "mode": "bits-first",
+      "truth": "sat",
+      "status": "unknown",
+      "reason": "wall_timeout",
+      "query_seconds": 2.0096258660778403,
+      "query_ms_budget": 2000,
+      "process_memory_mb_budget": 2048,
+      "formula_bytes": 938,
+      "variables": 18,
+      "max_pair_degree": 7,
+      "curve": {
+        "p": 1048573,
+        "a": 1,
+        "b": 14,
+        "order": 1048193,
+        "generator": [
+          1,
+          1048569
+        ]
+      },
+      "target": [
+        950947,
+        610153
+      ],
+      "intervals": [
+        {
+          "lower": 293400,
+          "upper": 293408
+        },
+        {
+          "lower": 128144,
+          "upper": 128152
+        },
+        {
+          "lower": 526528,
+          "upper": 526536
+        },
+        {
+          "lower": 503544,
+          "upper": 503552
+        }
+      ],
+      "result": {
+        "status": "unknown",
+        "reason": "wall_timeout",
+        "formula_bytes": 938,
+        "formula_sha256": "2269f73554b11159a9388b05b3cf83bc82273110574e1d312196b2a41b631303",
+        "variables": 18,
+        "statistics": {
+          "max_pair_degree": 7
+        },
+        "models": [],
+        "witnesses": [],
+        "seconds": 2.0096258660778403
+      },
+      "msolve_version": "0.11.0",
+      "flint_version": "0.6.0"
+    },
+    {
+      "p": 1048573,
+      "order": 1048193,
+      "width": 8,
+      "seed": 73,
+      "target_kind": "positive",
+      "mode": "interleaved",
+      "truth": "sat",
+      "status": "unknown",
+      "reason": "wall_timeout",
+      "query_seconds": 2.00862404005602,
+      "query_ms_budget": 2000,
+      "process_memory_mb_budget": 2048,
+      "formula_bytes": 938,
+      "variables": 18,
+      "max_pair_degree": 7,
+      "curve": {
+        "p": 1048573,
+        "a": 1,
+        "b": 14,
+        "order": 1048193,
+        "generator": [
+          1,
+          1048569
+        ]
+      },
+      "target": [
+        950947,
+        610153
+      ],
+      "intervals": [
+        {
+          "lower": 293400,
+          "upper": 293408
+        },
+        {
+          "lower": 128144,
+          "upper": 128152
+        },
+        {
+          "lower": 526528,
+          "upper": 526536
+        },
+        {
+          "lower": 503544,
+          "upper": 503552
+        }
+      ],
+      "result": {
+        "status": "unknown",
+        "reason": "wall_timeout",
+        "formula_bytes": 938,
+        "formula_sha256": "1b2c7a3bf3d82d633a0c9795acf58f4849aa79178b738fb662e66ccca069fe58",
+        "variables": 18,
+        "statistics": {
+          "max_pair_degree": 7
+        },
+        "models": [],
+        "witnesses": [],
+        "seconds": 2.00862404005602
+      },
+      "msolve_version": "0.11.0",
+      "flint_version": "0.6.0"
+    },
+    {
+      "p": 1048573,
+      "order": 1048193,
+      "width": 8,
+      "seed": 73,
+      "target_kind": "positive",
+      "mode": "expanded",
+      "truth": "sat",
+      "status": "sat",
+      "reason": "",
+      "query_seconds": 0.6980549059808254,
+      "query_ms_budget": 2000,
+      "process_memory_mb_budget": 2048,
+      "formula_bytes": 860,
+      "variables": 6,
+      "max_pair_degree": 12,
+      "curve": {
+        "p": 1048573,
+        "a": 1,
+        "b": 14,
+        "order": 1048193,
+        "generator": [
+          1,
+          1048569
+        ]
+      },
+      "target": [
+        950947,
+        610153
+      ],
+      "intervals": [
+        {
+          "lower": 293400,
+          "upper": 293408
+        },
+        {
+          "lower": 128144,
+          "upper": 128152
+        },
+        {
+          "lower": 526528,
+          "upper": 526536
+        },
+        {
+          "lower": 503544,
+          "upper": 503552
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "formula_bytes": 860,
+        "formula_sha256": "917e652ed5694a3c252a70da885f4916721e2b22de65e279fe88d86719dd6493",
+        "variables": 6,
+        "statistics": {
+          "pairs_reduced": 6903,
+          "rows_reduced": 13830,
+          "zero_reductions": 4518,
+          "basis_terms": 12,
+          "max_matrix_entries": 4477270,
+          "max_pair_degree": 12
+        },
+        "models": [
+          {
+            "x0": 293401,
+            "x1": 128144,
+            "x2": 526528,
+            "x3": 503547,
+            "t0": 601365,
+            "t1": 509406
+          }
+        ],
+        "witnesses": [
+          {
+            "representatives": [
+              [
+                293401,
+                159098
+              ],
+              [
+                128144,
+                224835
+              ],
+              [
+                526528,
+                252969
+              ],
+              [
+                503547,
+                206404
+              ]
+            ],
+            "signs": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "points": [
+              [
+                293401,
+                159098
+              ],
+              [
+                128144,
+                224835
+              ],
+              [
+                526528,
+                252969
+              ],
+              [
+                503547,
+                206404
+              ]
+            ],
+            "lift_group_additions": 13,
+            "sqrt_calls": 4
+          }
+        ],
+        "parametrization": {
+          "names": [
+            "x0",
+            "x1",
+            "x2",
+            "x3",
+            "t0",
+            "t1"
+          ],
+          "degree": 1,
+          "eliminant": [
+            539167,
+            1
+          ],
+          "coordinates": [
+            [
+              755172
+            ],
+            [
+              920429
+            ],
+            [
+              522045
+            ],
+            [
+              545026
+            ],
+            [
+              447208
+            ]
+          ]
+        },
+        "seconds": 0.6980549059808254
+      },
+      "msolve_version": "0.11.0",
+      "flint_version": "0.6.0"
+    },
+    {
+      "p": 1048573,
+      "order": 1048193,
+      "width": 8,
+      "seed": 73,
+      "target_kind": "absent",
+      "mode": "field-first",
+      "truth": "unsat",
+      "status": "unknown",
+      "reason": "wall_timeout",
+      "query_seconds": 2.0093205450102687,
+      "query_ms_budget": 2000,
+      "process_memory_mb_budget": 2048,
+      "formula_bytes": 934,
+      "variables": 18,
+      "max_pair_degree": 7,
+      "curve": {
+        "p": 1048573,
+        "a": 1,
+        "b": 14,
+        "order": 1048193,
+        "generator": [
+          1,
+          1048569
+        ]
+      },
+      "target": [
+        1,
+        1048569
+      ],
+      "intervals": [
+        {
+          "lower": 293400,
+          "upper": 293408
+        },
+        {
+          "lower": 128144,
+          "upper": 128152
+        },
+        {
+          "lower": 526528,
+          "upper": 526536
+        },
+        {
+          "lower": 503544,
+          "upper": 503552
+        }
+      ],
+      "result": {
+        "status": "unknown",
+        "reason": "wall_timeout",
+        "formula_bytes": 934,
+        "formula_sha256": "50eb2a28c5db95db34949e6f59523dcb36516f1fb4738688abc6ccf7f7b686ec",
+        "variables": 18,
+        "statistics": {
+          "max_pair_degree": 7
+        },
+        "models": [],
+        "witnesses": [],
+        "seconds": 2.0093205450102687
+      },
+      "msolve_version": "0.11.0",
+      "flint_version": "0.6.0"
+    },
+    {
+      "p": 1048573,
+      "order": 1048193,
+      "width": 8,
+      "seed": 73,
+      "target_kind": "absent",
+      "mode": "bits-first",
+      "truth": "unsat",
+      "status": "unknown",
+      "reason": "wall_timeout",
+      "query_seconds": 2.0108313001692295,
+      "query_ms_budget": 2000,
+      "process_memory_mb_budget": 2048,
+      "formula_bytes": 934,
+      "variables": 18,
+      "max_pair_degree": 7,
+      "curve": {
+        "p": 1048573,
+        "a": 1,
+        "b": 14,
+        "order": 1048193,
+        "generator": [
+          1,
+          1048569
+        ]
+      },
+      "target": [
+        1,
+        1048569
+      ],
+      "intervals": [
+        {
+          "lower": 293400,
+          "upper": 293408
+        },
+        {
+          "lower": 128144,
+          "upper": 128152
+        },
+        {
+          "lower": 526528,
+          "upper": 526536
+        },
+        {
+          "lower": 503544,
+          "upper": 503552
+        }
+      ],
+      "result": {
+        "status": "unknown",
+        "reason": "wall_timeout",
+        "formula_bytes": 934,
+        "formula_sha256": "63af02c126cede697a3153dea9d639ffcb52428e46ff58609d1c9f4c8ee97e6b",
+        "variables": 18,
+        "statistics": {
+          "max_pair_degree": 7
+        },
+        "models": [],
+        "witnesses": [],
+        "seconds": 2.0108313001692295
+      },
+      "msolve_version": "0.11.0",
+      "flint_version": "0.6.0"
+    },
+    {
+      "p": 1048573,
+      "order": 1048193,
+      "width": 8,
+      "seed": 73,
+      "target_kind": "absent",
+      "mode": "interleaved",
+      "truth": "unsat",
+      "status": "unknown",
+      "reason": "wall_timeout",
+      "query_seconds": 2.011300342157483,
+      "query_ms_budget": 2000,
+      "process_memory_mb_budget": 2048,
+      "formula_bytes": 934,
+      "variables": 18,
+      "max_pair_degree": 7,
+      "curve": {
+        "p": 1048573,
+        "a": 1,
+        "b": 14,
+        "order": 1048193,
+        "generator": [
+          1,
+          1048569
+        ]
+      },
+      "target": [
+        1,
+        1048569
+      ],
+      "intervals": [
+        {
+          "lower": 293400,
+          "upper": 293408
+        },
+        {
+          "lower": 128144,
+          "upper": 128152
+        },
+        {
+          "lower": 526528,
+          "upper": 526536
+        },
+        {
+          "lower": 503544,
+          "upper": 503552
+        }
+      ],
+      "result": {
+        "status": "unknown",
+        "reason": "wall_timeout",
+        "formula_bytes": 934,
+        "formula_sha256": "401f132a09d790be7d5771c6b677219cae492e264d07e5cb17a846f55485a7bf",
+        "variables": 18,
+        "statistics": {
+          "max_pair_degree": 7
+        },
+        "models": [],
+        "witnesses": [],
+        "seconds": 2.011300342157483
+      },
+      "msolve_version": "0.11.0",
+      "flint_version": "0.6.0"
+    },
+    {
+      "p": 1048573,
+      "order": 1048193,
+      "width": 8,
+      "seed": 73,
+      "target_kind": "absent",
+      "mode": "expanded",
+      "truth": "unsat",
+      "status": "unsat",
+      "reason": "",
+      "query_seconds": 0.7008740720339119,
+      "query_ms_budget": 2000,
+      "process_memory_mb_budget": 2048,
+      "formula_bytes": 856,
+      "variables": 6,
+      "max_pair_degree": 12,
+      "curve": {
+        "p": 1048573,
+        "a": 1,
+        "b": 14,
+        "order": 1048193,
+        "generator": [
+          1,
+          1048569
+        ]
+      },
+      "target": [
+        1,
+        1048569
+      ],
+      "intervals": [
+        {
+          "lower": 293400,
+          "upper": 293408
+        },
+        {
+          "lower": 128144,
+          "upper": 128152
+        },
+        {
+          "lower": 526528,
+          "upper": 526536
+        },
+        {
+          "lower": 503544,
+          "upper": 503552
+        }
+      ],
+      "result": {
+        "status": "unsat",
+        "reason": "",
+        "formula_bytes": 856,
+        "formula_sha256": "c67d4842e89953ae0564b5084cd3b0ffbbde3f2c61be9bd7ddffa70c50bafe2d",
+        "variables": 6,
+        "statistics": {
+          "pairs_reduced": 4123,
+          "rows_reduced": 8265,
+          "zero_reductions": 1737,
+          "basis_terms": 1,
+          "max_matrix_entries": 4231076,
+          "max_pair_degree": 12
+        },
+        "models": [],
+        "witnesses": [],
+        "parametrization": null,
+        "seconds": 0.7008740720339119
+      },
+      "msolve_version": "0.11.0",
+      "flint_version": "0.6.0"
+    },
+    {
+      "p": 1048573,
+      "order": 1048193,
+      "width": 16,
+      "seed": 73,
+      "target_kind": "positive",
+      "mode": "field-first",
+      "truth": "sat",
+      "status": "unknown",
+      "reason": "wall_timeout",
+      "query_seconds": 2.008021733025089,
+      "query_ms_budget": 2000,
+      "process_memory_mb_budget": 2048,
+      "formula_bytes": 1078,
+      "variables": 22,
+      "max_pair_degree": 8,
+      "curve": {
+        "p": 1048573,
+        "a": 1,
+        "b": 14,
+        "order": 1048193,
+        "generator": [
+          1,
+          1048569
+        ]
+      },
+      "target": [
+        114655,
+        698038
+      ],
+      "intervals": [
+        {
+          "lower": 293392,
+          "upper": 293408
+        },
+        {
+          "lower": 128144,
+          "upper": 128160
+        },
+        {
+          "lower": 526528,
+          "upper": 526544
+        },
+        {
+          "lower": 503536,
+          "upper": 503552
+        }
+      ],
+      "result": {
+        "status": "unknown",
+        "reason": "wall_timeout",
+        "formula_bytes": 1078,
+        "formula_sha256": "c95b2178fc2b814bcc6b48d4e7c7c213dee0f8ba36c9abd8e510e1dad5725cba",
+        "variables": 22,
+        "statistics": {
+          "max_pair_degree": 8
+        },
+        "models": [],
+        "witnesses": [],
+        "seconds": 2.008021733025089
+      },
+      "msolve_version": "0.11.0",
+      "flint_version": "0.6.0"
+    },
+    {
+      "p": 1048573,
+      "order": 1048193,
+      "width": 16,
+      "seed": 73,
+      "target_kind": "positive",
+      "mode": "bits-first",
+      "truth": "sat",
+      "status": "unknown",
+      "reason": "wall_timeout",
+      "query_seconds": 2.010679332073778,
+      "query_ms_budget": 2000,
+      "process_memory_mb_budget": 2048,
+      "formula_bytes": 1078,
+      "variables": 22,
+      "max_pair_degree": 8,
+      "curve": {
+        "p": 1048573,
+        "a": 1,
+        "b": 14,
+        "order": 1048193,
+        "generator": [
+          1,
+          1048569
+        ]
+      },
+      "target": [
+        114655,
+        698038
+      ],
+      "intervals": [
+        {
+          "lower": 293392,
+          "upper": 293408
+        },
+        {
+          "lower": 128144,
+          "upper": 128160
+        },
+        {
+          "lower": 526528,
+          "upper": 526544
+        },
+        {
+          "lower": 503536,
+          "upper": 503552
+        }
+      ],
+      "result": {
+        "status": "unknown",
+        "reason": "wall_timeout",
+        "formula_bytes": 1078,
+        "formula_sha256": "191bca4e706c498ec98d57c2a23a77774ea21255416ba4b1e823ecfed81f3f64",
+        "variables": 22,
+        "statistics": {
+          "max_pair_degree": 8
+        },
+        "models": [],
+        "witnesses": [],
+        "seconds": 2.010679332073778
+      },
+      "msolve_version": "0.11.0",
+      "flint_version": "0.6.0"
+    },
+    {
+      "p": 1048573,
+      "order": 1048193,
+      "width": 16,
+      "seed": 73,
+      "target_kind": "positive",
+      "mode": "interleaved",
+      "truth": "sat",
+      "status": "unknown",
+      "reason": "wall_timeout",
+      "query_seconds": 2.0092531819827855,
+      "query_ms_budget": 2000,
+      "process_memory_mb_budget": 2048,
+      "formula_bytes": 1078,
+      "variables": 22,
+      "max_pair_degree": 8,
+      "curve": {
+        "p": 1048573,
+        "a": 1,
+        "b": 14,
+        "order": 1048193,
+        "generator": [
+          1,
+          1048569
+        ]
+      },
+      "target": [
+        114655,
+        698038
+      ],
+      "intervals": [
+        {
+          "lower": 293392,
+          "upper": 293408
+        },
+        {
+          "lower": 128144,
+          "upper": 128160
+        },
+        {
+          "lower": 526528,
+          "upper": 526544
+        },
+        {
+          "lower": 503536,
+          "upper": 503552
+        }
+      ],
+      "result": {
+        "status": "unknown",
+        "reason": "wall_timeout",
+        "formula_bytes": 1078,
+        "formula_sha256": "d6eaa7c2a23b670b981e168c116ec57db7f0a0fa8b4539d3a1083098eb91fccc",
+        "variables": 22,
+        "statistics": {
+          "max_pair_degree": 8
+        },
+        "models": [],
+        "witnesses": [],
+        "seconds": 2.0092531819827855
+      },
+      "msolve_version": "0.11.0",
+      "flint_version": "0.6.0"
+    },
+    {
+      "p": 1048573,
+      "order": 1048193,
+      "width": 16,
+      "seed": 73,
+      "target_kind": "positive",
+      "mode": "expanded",
+      "truth": "sat",
+      "status": "unknown",
+      "reason": "wall_timeout",
+      "query_seconds": 2.0083563961088657,
+      "query_ms_budget": 2000,
+      "process_memory_mb_budget": 2048,
+      "formula_bytes": 1268,
+      "variables": 6,
+      "max_pair_degree": 20,
+      "curve": {
+        "p": 1048573,
+        "a": 1,
+        "b": 14,
+        "order": 1048193,
+        "generator": [
+          1,
+          1048569
+        ]
+      },
+      "target": [
+        114655,
+        698038
+      ],
+      "intervals": [
+        {
+          "lower": 293392,
+          "upper": 293408
+        },
+        {
+          "lower": 128144,
+          "upper": 128160
+        },
+        {
+          "lower": 526528,
+          "upper": 526544
+        },
+        {
+          "lower": 503536,
+          "upper": 503552
+        }
+      ],
+      "result": {
+        "status": "unknown",
+        "reason": "wall_timeout",
+        "formula_bytes": 1268,
+        "formula_sha256": "bfbe1e0c9b89d90af79617f8da05fae0a033913ce4ba4382f364f7c57781ef49",
+        "variables": 6,
+        "statistics": {
+          "max_pair_degree": 20
+        },
+        "models": [],
+        "witnesses": [],
+        "seconds": 2.0083563961088657
+      },
+      "msolve_version": "0.11.0",
+      "flint_version": "0.6.0"
+    },
+    {
+      "p": 1048573,
+      "order": 1048193,
+      "width": 16,
+      "seed": 73,
+      "target_kind": "absent",
+      "mode": "field-first",
+      "truth": "unsat",
+      "status": "unknown",
+      "reason": "wall_timeout",
+      "query_seconds": 2.00848645507358,
+      "query_ms_budget": 2000,
+      "process_memory_mb_budget": 2048,
+      "formula_bytes": 1074,
+      "variables": 22,
+      "max_pair_degree": 8,
+      "curve": {
+        "p": 1048573,
+        "a": 1,
+        "b": 14,
+        "order": 1048193,
+        "generator": [
+          1,
+          1048569
+        ]
+      },
+      "target": [
+        786428,
+        917504
+      ],
+      "intervals": [
+        {
+          "lower": 293392,
+          "upper": 293408
+        },
+        {
+          "lower": 128144,
+          "upper": 128160
+        },
+        {
+          "lower": 526528,
+          "upper": 526544
+        },
+        {
+          "lower": 503536,
+          "upper": 503552
+        }
+      ],
+      "result": {
+        "status": "unknown",
+        "reason": "wall_timeout",
+        "formula_bytes": 1074,
+        "formula_sha256": "d71418f3a06f3033e8d45da886fe20dd369f458caa58ab7606b09863505a1245",
+        "variables": 22,
+        "statistics": {
+          "max_pair_degree": 8
+        },
+        "models": [],
+        "witnesses": [],
+        "seconds": 2.00848645507358
+      },
+      "msolve_version": "0.11.0",
+      "flint_version": "0.6.0"
+    },
+    {
+      "p": 1048573,
+      "order": 1048193,
+      "width": 16,
+      "seed": 73,
+      "target_kind": "absent",
+      "mode": "bits-first",
+      "truth": "unsat",
+      "status": "unknown",
+      "reason": "wall_timeout",
+      "query_seconds": 2.009617842035368,
+      "query_ms_budget": 2000,
+      "process_memory_mb_budget": 2048,
+      "formula_bytes": 1074,
+      "variables": 22,
+      "max_pair_degree": 8,
+      "curve": {
+        "p": 1048573,
+        "a": 1,
+        "b": 14,
+        "order": 1048193,
+        "generator": [
+          1,
+          1048569
+        ]
+      },
+      "target": [
+        786428,
+        917504
+      ],
+      "intervals": [
+        {
+          "lower": 293392,
+          "upper": 293408
+        },
+        {
+          "lower": 128144,
+          "upper": 128160
+        },
+        {
+          "lower": 526528,
+          "upper": 526544
+        },
+        {
+          "lower": 503536,
+          "upper": 503552
+        }
+      ],
+      "result": {
+        "status": "unknown",
+        "reason": "wall_timeout",
+        "formula_bytes": 1074,
+        "formula_sha256": "9b765df14c10befb3dc363bc8153acafb27d340c3eaef147024720772288168a",
+        "variables": 22,
+        "statistics": {
+          "max_pair_degree": 8
+        },
+        "models": [],
+        "witnesses": [],
+        "seconds": 2.009617842035368
+      },
+      "msolve_version": "0.11.0",
+      "flint_version": "0.6.0"
+    },
+    {
+      "p": 1048573,
+      "order": 1048193,
+      "width": 16,
+      "seed": 73,
+      "target_kind": "absent",
+      "mode": "interleaved",
+      "truth": "unsat",
+      "status": "unknown",
+      "reason": "wall_timeout",
+      "query_seconds": 2.0087368958629668,
+      "query_ms_budget": 2000,
+      "process_memory_mb_budget": 2048,
+      "formula_bytes": 1074,
+      "variables": 22,
+      "max_pair_degree": 8,
+      "curve": {
+        "p": 1048573,
+        "a": 1,
+        "b": 14,
+        "order": 1048193,
+        "generator": [
+          1,
+          1048569
+        ]
+      },
+      "target": [
+        786428,
+        917504
+      ],
+      "intervals": [
+        {
+          "lower": 293392,
+          "upper": 293408
+        },
+        {
+          "lower": 128144,
+          "upper": 128160
+        },
+        {
+          "lower": 526528,
+          "upper": 526544
+        },
+        {
+          "lower": 503536,
+          "upper": 503552
+        }
+      ],
+      "result": {
+        "status": "unknown",
+        "reason": "wall_timeout",
+        "formula_bytes": 1074,
+        "formula_sha256": "e3f6aabdea8d8590459397ffdfd4cfe7eea784fda94bfe6ad928f55bb08aef1f",
+        "variables": 22,
+        "statistics": {
+          "max_pair_degree": 8
+        },
+        "models": [],
+        "witnesses": [],
+        "seconds": 2.0087368958629668
+      },
+      "msolve_version": "0.11.0",
+      "flint_version": "0.6.0"
+    },
+    {
+      "p": 1048573,
+      "order": 1048193,
+      "width": 16,
+      "seed": 73,
+      "target_kind": "absent",
+      "mode": "expanded",
+      "truth": "unsat",
+      "status": "unknown",
+      "reason": "wall_timeout",
+      "query_seconds": 2.0089566251263022,
+      "query_ms_budget": 2000,
+      "process_memory_mb_budget": 2048,
+      "formula_bytes": 1264,
+      "variables": 6,
+      "max_pair_degree": 20,
+      "curve": {
+        "p": 1048573,
+        "a": 1,
+        "b": 14,
+        "order": 1048193,
+        "generator": [
+          1,
+          1048569
+        ]
+      },
+      "target": [
+        786428,
+        917504
+      ],
+      "intervals": [
+        {
+          "lower": 293392,
+          "upper": 293408
+        },
+        {
+          "lower": 128144,
+          "upper": 128160
+        },
+        {
+          "lower": 526528,
+          "upper": 526544
+        },
+        {
+          "lower": 503536,
+          "upper": 503552
+        }
+      ],
+      "result": {
+        "status": "unknown",
+        "reason": "wall_timeout",
+        "formula_bytes": 1264,
+        "formula_sha256": "13c4e5ae544fd7429d11c1c9794681dbdb228d63035f52089fb84f651f9d17a3",
+        "variables": 6,
+        "statistics": {
+          "max_pair_degree": 20
+        },
+        "models": [],
+        "witnesses": [],
+        "seconds": 2.0089566251263022
+      },
+      "msolve_version": "0.11.0",
+      "flint_version": "0.6.0"
+    },
+    {
+      "p": 1048573,
+      "order": 1048193,
+      "width": 32,
+      "seed": 73,
+      "target_kind": "positive",
+      "mode": "field-first",
+      "truth": "sat",
+      "status": "unknown",
+      "reason": "wall_timeout",
+      "query_seconds": 2.0135082229971886,
+      "query_ms_budget": 2000,
+      "process_memory_mb_budget": 2048,
+      "formula_bytes": 1214,
+      "variables": 26,
+      "max_pair_degree": 8,
+      "curve": {
+        "p": 1048573,
+        "a": 1,
+        "b": 14,
+        "order": 1048193,
+        "generator": [
+          1,
+          1048569
+        ]
+      },
+      "target": [
+        496159,
+        540173
+      ],
+      "intervals": [
+        {
+          "lower": 293376,
+          "upper": 293408
+        },
+        {
+          "lower": 128128,
+          "upper": 128160
+        },
+        {
+          "lower": 526528,
+          "upper": 526560
+        },
+        {
+          "lower": 503520,
+          "upper": 503552
+        }
+      ],
+      "result": {
+        "status": "unknown",
+        "reason": "wall_timeout",
+        "formula_bytes": 1214,
+        "formula_sha256": "4fc6b2c4005a6c82e0f5b2648bcd07313262f02373647705800d1611a110c8f9",
+        "variables": 26,
+        "statistics": {
+          "max_pair_degree": 8
+        },
+        "models": [],
+        "witnesses": [],
+        "seconds": 2.0135082229971886
+      },
+      "msolve_version": "0.11.0",
+      "flint_version": "0.6.0"
+    },
+    {
+      "p": 1048573,
+      "order": 1048193,
+      "width": 32,
+      "seed": 73,
+      "target_kind": "positive",
+      "mode": "bits-first",
+      "truth": "sat",
+      "status": "unknown",
+      "reason": "wall_timeout",
+      "query_seconds": 2.0110009738709778,
+      "query_ms_budget": 2000,
+      "process_memory_mb_budget": 2048,
+      "formula_bytes": 1214,
+      "variables": 26,
+      "max_pair_degree": 9,
+      "curve": {
+        "p": 1048573,
+        "a": 1,
+        "b": 14,
+        "order": 1048193,
+        "generator": [
+          1,
+          1048569
+        ]
+      },
+      "target": [
+        496159,
+        540173
+      ],
+      "intervals": [
+        {
+          "lower": 293376,
+          "upper": 293408
+        },
+        {
+          "lower": 128128,
+          "upper": 128160
+        },
+        {
+          "lower": 526528,
+          "upper": 526560
+        },
+        {
+          "lower": 503520,
+          "upper": 503552
+        }
+      ],
+      "result": {
+        "status": "unknown",
+        "reason": "wall_timeout",
+        "formula_bytes": 1214,
+        "formula_sha256": "37e2f383022f2107f12de098c5e1d383d8651527b8d71360c5de2a4b358488bf",
+        "variables": 26,
+        "statistics": {
+          "max_pair_degree": 9
+        },
+        "models": [],
+        "witnesses": [],
+        "seconds": 2.0110009738709778
+      },
+      "msolve_version": "0.11.0",
+      "flint_version": "0.6.0"
+    },
+    {
+      "p": 1048573,
+      "order": 1048193,
+      "width": 32,
+      "seed": 73,
+      "target_kind": "positive",
+      "mode": "interleaved",
+      "truth": "sat",
+      "status": "unknown",
+      "reason": "wall_timeout",
+      "query_seconds": 2.0107080719899386,
+      "query_ms_budget": 2000,
+      "process_memory_mb_budget": 2048,
+      "formula_bytes": 1214,
+      "variables": 26,
+      "max_pair_degree": 9,
+      "curve": {
+        "p": 1048573,
+        "a": 1,
+        "b": 14,
+        "order": 1048193,
+        "generator": [
+          1,
+          1048569
+        ]
+      },
+      "target": [
+        496159,
+        540173
+      ],
+      "intervals": [
+        {
+          "lower": 293376,
+          "upper": 293408
+        },
+        {
+          "lower": 128128,
+          "upper": 128160
+        },
+        {
+          "lower": 526528,
+          "upper": 526560
+        },
+        {
+          "lower": 503520,
+          "upper": 503552
+        }
+      ],
+      "result": {
+        "status": "unknown",
+        "reason": "wall_timeout",
+        "formula_bytes": 1214,
+        "formula_sha256": "2a1eb5e59d977c7d22968d6681d3c5a0d9478d8db17378a9782f678c20dc8106",
+        "variables": 26,
+        "statistics": {
+          "max_pair_degree": 9
+        },
+        "models": [],
+        "witnesses": [],
+        "seconds": 2.0107080719899386
+      },
+      "msolve_version": "0.11.0",
+      "flint_version": "0.6.0"
+    },
+    {
+      "p": 1048573,
+      "order": 1048193,
+      "width": 32,
+      "seed": 73,
+      "target_kind": "positive",
+      "mode": "expanded",
+      "truth": "sat",
+      "status": "unknown",
+      "reason": "wall_timeout",
+      "query_seconds": 2.0068448351230472,
+      "query_ms_budget": 2000,
+      "process_memory_mb_budget": 2048,
+      "formula_bytes": 2093,
+      "variables": 6,
+      "max_pair_degree": 36,
+      "curve": {
+        "p": 1048573,
+        "a": 1,
+        "b": 14,
+        "order": 1048193,
+        "generator": [
+          1,
+          1048569
+        ]
+      },
+      "target": [
+        496159,
+        540173
+      ],
+      "intervals": [
+        {
+          "lower": 293376,
+          "upper": 293408
+        },
+        {
+          "lower": 128128,
+          "upper": 128160
+        },
+        {
+          "lower": 526528,
+          "upper": 526560
+        },
+        {
+          "lower": 503520,
+          "upper": 503552
+        }
+      ],
+      "result": {
+        "status": "unknown",
+        "reason": "wall_timeout",
+        "formula_bytes": 2093,
+        "formula_sha256": "b7748b78942c58515022211a5aa190f3f91d7b896469dfd1d3a1b8e6322c943f",
+        "variables": 6,
+        "statistics": {
+          "max_pair_degree": 36
+        },
+        "models": [],
+        "witnesses": [],
+        "seconds": 2.0068448351230472
+      },
+      "msolve_version": "0.11.0",
+      "flint_version": "0.6.0"
+    },
+    {
+      "p": 1048573,
+      "order": 1048193,
+      "width": 32,
+      "seed": 73,
+      "target_kind": "absent",
+      "mode": "field-first",
+      "truth": "unsat",
+      "status": "unknown",
+      "reason": "wall_timeout",
+      "query_seconds": 2.0177388719748706,
+      "query_ms_budget": 2000,
+      "process_memory_mb_budget": 2048,
+      "formula_bytes": 1218,
+      "variables": 26,
+      "max_pair_degree": 8,
+      "curve": {
+        "p": 1048573,
+        "a": 1,
+        "b": 14,
+        "order": 1048193,
+        "generator": [
+          1,
+          1048569
+        ]
+      },
+      "target": [
+        957484,
+        947576
+      ],
+      "intervals": [
+        {
+          "lower": 293376,
+          "upper": 293408
+        },
+        {
+          "lower": 128128,
+          "upper": 128160
+        },
+        {
+          "lower": 526528,
+          "upper": 526560
+        },
+        {
+          "lower": 503520,
+          "upper": 503552
+        }
+      ],
+      "result": {
+        "status": "unknown",
+        "reason": "wall_timeout",
+        "formula_bytes": 1218,
+        "formula_sha256": "1bccb6560dc933e95fe0b3811f4d9ca1772160817dfcf1d641515e68b431f214",
+        "variables": 26,
+        "statistics": {
+          "max_pair_degree": 8
+        },
+        "models": [],
+        "witnesses": [],
+        "seconds": 2.0177388719748706
+      },
+      "msolve_version": "0.11.0",
+      "flint_version": "0.6.0"
+    },
+    {
+      "p": 1048573,
+      "order": 1048193,
+      "width": 32,
+      "seed": 73,
+      "target_kind": "absent",
+      "mode": "bits-first",
+      "truth": "unsat",
+      "status": "unknown",
+      "reason": "wall_timeout",
+      "query_seconds": 2.012928487965837,
+      "query_ms_budget": 2000,
+      "process_memory_mb_budget": 2048,
+      "formula_bytes": 1218,
+      "variables": 26,
+      "max_pair_degree": 9,
+      "curve": {
+        "p": 1048573,
+        "a": 1,
+        "b": 14,
+        "order": 1048193,
+        "generator": [
+          1,
+          1048569
+        ]
+      },
+      "target": [
+        957484,
+        947576
+      ],
+      "intervals": [
+        {
+          "lower": 293376,
+          "upper": 293408
+        },
+        {
+          "lower": 128128,
+          "upper": 128160
+        },
+        {
+          "lower": 526528,
+          "upper": 526560
+        },
+        {
+          "lower": 503520,
+          "upper": 503552
+        }
+      ],
+      "result": {
+        "status": "unknown",
+        "reason": "wall_timeout",
+        "formula_bytes": 1218,
+        "formula_sha256": "5e01203db352c8de8b1213945b0c569aa061a099dfa369596fc0d270ebd84767",
+        "variables": 26,
+        "statistics": {
+          "max_pair_degree": 9
+        },
+        "models": [],
+        "witnesses": [],
+        "seconds": 2.012928487965837
+      },
+      "msolve_version": "0.11.0",
+      "flint_version": "0.6.0"
+    },
+    {
+      "p": 1048573,
+      "order": 1048193,
+      "width": 32,
+      "seed": 73,
+      "target_kind": "absent",
+      "mode": "interleaved",
+      "truth": "unsat",
+      "status": "unknown",
+      "reason": "wall_timeout",
+      "query_seconds": 2.011399324052036,
+      "query_ms_budget": 2000,
+      "process_memory_mb_budget": 2048,
+      "formula_bytes": 1218,
+      "variables": 26,
+      "max_pair_degree": 9,
+      "curve": {
+        "p": 1048573,
+        "a": 1,
+        "b": 14,
+        "order": 1048193,
+        "generator": [
+          1,
+          1048569
+        ]
+      },
+      "target": [
+        957484,
+        947576
+      ],
+      "intervals": [
+        {
+          "lower": 293376,
+          "upper": 293408
+        },
+        {
+          "lower": 128128,
+          "upper": 128160
+        },
+        {
+          "lower": 526528,
+          "upper": 526560
+        },
+        {
+          "lower": 503520,
+          "upper": 503552
+        }
+      ],
+      "result": {
+        "status": "unknown",
+        "reason": "wall_timeout",
+        "formula_bytes": 1218,
+        "formula_sha256": "cc099cbc01fadf64c72dd1841a788b61f06a547c15327b68fab92b0aa74efb3e",
+        "variables": 26,
+        "statistics": {
+          "max_pair_degree": 9
+        },
+        "models": [],
+        "witnesses": [],
+        "seconds": 2.011399324052036
+      },
+      "msolve_version": "0.11.0",
+      "flint_version": "0.6.0"
+    },
+    {
+      "p": 1048573,
+      "order": 1048193,
+      "width": 32,
+      "seed": 73,
+      "target_kind": "absent",
+      "mode": "expanded",
+      "truth": "unsat",
+      "status": "unknown",
+      "reason": "wall_timeout",
+      "query_seconds": 2.0070856020320207,
+      "query_ms_budget": 2000,
+      "process_memory_mb_budget": 2048,
+      "formula_bytes": 2097,
+      "variables": 6,
+      "max_pair_degree": 36,
+      "curve": {
+        "p": 1048573,
+        "a": 1,
+        "b": 14,
+        "order": 1048193,
+        "generator": [
+          1,
+          1048569
+        ]
+      },
+      "target": [
+        957484,
+        947576
+      ],
+      "intervals": [
+        {
+          "lower": 293376,
+          "upper": 293408
+        },
+        {
+          "lower": 128128,
+          "upper": 128160
+        },
+        {
+          "lower": 526528,
+          "upper": 526560
+        },
+        {
+          "lower": 503520,
+          "upper": 503552
+        }
+      ],
+      "result": {
+        "status": "unknown",
+        "reason": "wall_timeout",
+        "formula_bytes": 2097,
+        "formula_sha256": "87d5a3b60141e3e0819f33d9edf423b7e7d2b181e13ded4bb14f3f59d78ee9a1",
+        "variables": 6,
+        "statistics": {
+          "max_pair_degree": 36
+        },
+        "models": [],
+        "witnesses": [],
+        "seconds": 2.0070856020320207
+      },
+      "msolve_version": "0.11.0",
+      "flint_version": "0.6.0"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "setup_complete": true,
+  "extension_degree": 541,
+  "orbit_rank": 541,
+  "orbit_matrix_entries": 292681,
+  "orbit_coefficient_visits": 292681,
+  "setup_frobenius_steps": 541,
+  "modulus_coefficient_slots": 542,
+  "seed_offset": 0,
+  "functional_coefficients": 541,
+  "trace_weight_slots": 541,
+  "setup_seconds": 0.590872422999837,
+  "cost_scope": "Fresh Lang field, all r Frobenius conjugates, dense r by r linear system, trace weight, target evaluation, and certificate checks. Matrix entries exclude native solver workspace and Python/native copies.",
+  "status": "recovered",
+  "reason": "",
+  "certificate": {
+    "columns": [],
+    "U": 199,
+    "V": 1,
+    "scalar": 342,
+    "terms": [
+      {
+        "weight": 1,
+        "u": 199,
+        "v": 1,
+        "row": []
+      }
+    ]
+  },
+  "scalar_candidates": [
+    342
+  ],
+  "label_residue": 342,
+  "query_frobenius_steps": 0,
+  "query_coefficient_visits": 541,
+  "query_seconds": 0.0006245479999051895,
+  "query_group_additions": 82,
+  "seconds": 0.593335677000141,
+  "max_degree": 541,
+  "curve": {
+    "p": 509,
+    "a": 3,
+    "b": 3,
+    "order": 541,
+    "generator": [
+      2,
+      148
+    ]
+  },
+  "target": [
+    381,
+    458
+  ]
+}

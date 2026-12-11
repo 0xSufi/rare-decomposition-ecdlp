@@ -1,0 +1,11 @@
+{
+  "url": "https://msolve.proj.lip6.fr/downloads/v0.11.0/msolve-0.11.0_linux_amd_x86-64_avx512.zip",
+  "sha256": "6d59e64c668fe46c11d3c98ee8ce3cf2f60b6d63b3275ce59f36c6579c3c7a59",
+  "version": "0.11.0",
+  "platform": "Linux AMD x86-64 AVX512",
+  "threads": 1,
+  "linear_algebra": "exact sparse (-l 2)",
+  "python_flint": "0.6.0",
+  "field_limit": "p < 2^31",
+  "documentation": "https://msolve.proj.lip6.fr/downloads/msolve-tutorial.pdf"
+}

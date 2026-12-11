@@ -1,0 +1,82 @@
+{
+  "status": "conditional_m16_batched_target_gate_solver_and_rank_open",
+  "curve": "NIST P-256 / secp256r1",
+  "summands": 16,
+  "subgroup_order": 1114129,
+  "subgroup_order_factorization": {
+    "17": 1,
+    "65537": 1
+  },
+  "factor_base_log2": 19.0874848548617,
+  "riemann_roch_section_unknowns": 15,
+  "tag_domain": {
+    "tag_bits": 20,
+    "tag_count": 1048576,
+    "tags": "j=0,...,2^20-1",
+    "target": "T_j = Q + [j]G",
+    "target_circuit": "20-bit double-and-add circuit using precomputed [2^i]G; requires canonical intermediate representations (or affine coordinates), plus exact handling of identity and exceptional cases",
+    "relation_rhs": "j mod R"
+  },
+  "filtered_rr_system": {
+    "fixed_target_rr_variables": 15,
+    "target_point_variables": 2,
+    "target_tag_boolean_variables": 20,
+    "support_polynomial_degree": 16,
+    "subgroup_condition": "u | X^d-1",
+    "section_chart": {
+      "line_bundle": "L(15O+T), with T=(r,s)",
+      "basis": "1,X,...,X^7,Y,XY,...,X^6Y,h_T=(Y+s)/(X-r)",
+      "normalized_section": "phi=A(X)+C(X)Y+c_h*h_T, deg(A)<=7, deg(C)<=6, coefficient of X^6Y fixed to 1",
+      "cleared_denominator": "U=(X-r)A+c_h*s; V=(X-r)C+c_h; u=(-1)^(m+1)*(U^2-(X^3-3X+b)*V^2)/(X-r)",
+      "chart_exceptions": "The target circuit must handle T=O and x(T) in H, and the cleared-denominator chart must handle/saturate its exceptional branches. Projective auxiliary points must be canonicalized to avoid duplicate algebraic roots. These public tags can be enumerated and routed separately for each concrete ECDLP instance."
+    },
+    "subgroup_power_chain_multiplications": 22,
+    "normalization": "x^6*y",
+    "hash_key": "(15 normalized section coefficients, x(T_j), y(T_j))",
+    "hash_family": "Eight independent random affine forms L_i over F_p; retain a root iff L_i^((p-1)/5)=1 for every i. Each test selects the index-5 subgroup of fifth powers in F_p^*. Encode these as constraints in the joint solve; enumerating unfiltered roots first is infeasible at the modeled root count.",
+    "hash_index": 5,
+    "hash_tests": 8,
+    "hash_exponent": 23158417842071249752539489389881514706017228683058062839106726261773419570790,
+    "binary_multiplications_per_hash_test": 364,
+    "hash_exponentiation_multiplications_total": 2912,
+    "affine_hash_pairwise_independence": "For distinct keys, one uniformly random affine form has independent uniform outputs; independent forms give pairwise independent root-acceptance indicators."
+  },
+  "relation_model": {
+    "unfiltered_roots_per_target_log2": 21.14961720824047,
+    "unfiltered_total_roots_across_tags_log2": 41.14961720824047,
+    "hash_acceptance_probability_log2": -18.57542475909895,
+    "expected_filtered_roots_per_target_log2": 2.5741924491415205,
+    "expected_filtered_roots_per_target": 5.955375388435548,
+    "expected_empty_target_tags_poisson": 2717.773404492054,
+    "empty_tag_estimate_caveat": "Poisson approximation only; pairwise-independent hash filters determine the exact expected total row count but do not determine the exact empty-tag probability.",
+    "expected_total_rows_log2": 22.57419244914152,
+    "expected_total_rows": 6244663.703304193,
+    "conditional_hash_row_relative_sd_upper_bound": 0.00040017087092020557,
+    "conditional_hash_row_probability_over_1pct_from_mean_upper_bound_chebyshev": 0.0016013672593303582,
+    "expected_rows_per_factor_base_column": 11.20994732800994,
+    "expected_isolated_columns_random_support_model": 7.099262117503685e-73,
+    "modeled_probability_of_no_isolated_columns": 1.0,
+    "relation_equation": "sum(sign_i*log(P_i)) - log(Q) = j mod R for a root with tag j",
+    "rank_caveat": "Hashing and no-isolate estimates do not prove full column rank or that the filtered supports are independent."
+  },
+  "work_gate": {
+    "wiedemann_model": "3N applications of A^T D A, each using sparse A and A^T passes, plus O(N^2) scalar arithmetic; conditional on full column rank",
+    "sparse_wiedemann_log2_proxy": 48.33536642931439,
+    "sparse_wiedemann_products_log2_proxy": 48.33410523578926,
+    "sparse_wiedemann_scalar_overhead_log2_proxy": 38.17497488935249,
+    "explicit_preprocessing_log2_proxy": 46.26779188393777,
+    "explicit_output_only_floor_log2": 48.64403047616771,
+    "single_batched_root_solver_cap_log2_under_85_field_ops": 84.9999999999836,
+    "single_batched_root_solver_cap_log2_field_ops_with_2pow16_bit_charge": 68.99999892497819,
+    "packed_relation_matrix_bytes_log2_proxy": 27.96650987192028,
+    "full_support_output_bytes_log2_proxy": 31.57419244914152,
+    "scope": "Field-operation proxies; solver operation count, target-circuit encoding, hash-circuit integration, memory traffic, and full rank remain unmeasured. The solver cap applies to the complete tagged and hash-constrained system."
+  },
+  "limitations": [
+    "The expected decomposition count uses the rho=1/2 random-support model.",
+    "Conditional on a fixed finite set of distinct solution keys, the expected filtered count is exact over the random affine maps, and the pairwise-independent indicators give variance at most the mean; the finite P-256 root count itself is unmeasured.",
+    "The RR system with a variable target and 20-bit scalar circuit has not been constructed as an executable root solver. Any projective circuit variables must be canonicalized or they create large duplicate root families.",
+    "The 8 hash predicates require roughly 2,912 field multiplications in their addition-chain circuits; their integration into a multivariate solver and its added complexity are unmeasured. The unfiltered batch has about 2^41.15 roots under the model and cannot be enumerated first.",
+    "No full-rank matrix or recovered P-256 logarithm has been produced."
+  ]
+}

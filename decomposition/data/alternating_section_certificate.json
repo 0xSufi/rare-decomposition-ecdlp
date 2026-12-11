@@ -1,0 +1,121 @@
+{
+  "status": "recovered",
+  "reason": "",
+  "certificate": {
+    "columns": [],
+    "U": 1553,
+    "V": 1,
+    "scalar": 560,
+    "terms": [
+      {
+        "weight": 1,
+        "u": 1553,
+        "v": 1,
+        "row": []
+      }
+    ]
+  },
+  "parity_queries": 10,
+  "queries": [
+    {
+      "target": [
+        1264,
+        1620
+      ],
+      "bit": 0
+    },
+    {
+      "target": [
+        245,
+        995
+      ],
+      "bit": 0
+    },
+    {
+      "target": [
+        197,
+        215
+      ],
+      "bit": 0
+    },
+    {
+      "target": [
+        1154,
+        228
+      ],
+      "bit": 0
+    },
+    {
+      "target": [
+        701,
+        1911
+      ],
+      "bit": 1
+    },
+    {
+      "target": [
+        1511,
+        997
+      ],
+      "bit": 1
+    },
+    {
+      "target": [
+        496,
+        1236
+      ],
+      "bit": 0
+    },
+    {
+      "target": [
+        1927,
+        1792
+      ],
+      "bit": 0
+    },
+    {
+      "target": [
+        1593,
+        1572
+      ],
+      "bit": 0
+    },
+    {
+      "target": [
+        0,
+        637
+      ],
+      "bit": 1
+    }
+  ],
+  "seconds": 1.2092136049996043,
+  "group_additions": 236,
+  "conditional_cost": "At most bit_length(r-1) supplied canonical parity bits, known scalar halvings, and final point verification. The parity backend and its setup are additional charged work.",
+  "setup_seconds": 1.1860519790006947,
+  "construction": {
+    "labelled_points_enumerated": 2113,
+    "kernel_constants_computed": 2112,
+    "coefficient_slots": 3172,
+    "construction_group_additions": 44392,
+    "construction_seconds": 1.1853001449999283,
+    "construction_scope": "Explicit labelled subgroup enumeration, kernel product, and dense polynomial summation. Storage is linear in r; no below-square-root setup bound is claimed."
+  },
+  "extension_degree": 1,
+  "cost_scope": "Full labelled r-point enumeration and dense section construction are charged. Each query visits every polynomial coefficient. Only base-field jets of order at most two are used, but total work remains above the below-square-root goal.",
+  "query_coefficient_visits": 31720,
+  "max_order": 2113,
+  "curve": {
+    "p": 2039,
+    "a": 1,
+    "b": 8,
+    "order": 2113,
+    "generator": [
+      0,
+      637
+    ]
+  },
+  "target": [
+    1264,
+    1620
+  ]
+}

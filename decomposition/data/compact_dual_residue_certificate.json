@@ -1,0 +1,314 @@
+{
+  "status": "recovered",
+  "reason": "",
+  "certificate": {
+    "columns": [],
+    "U": 1553,
+    "V": 1,
+    "scalar": 560,
+    "terms": [
+      {
+        "weight": 1,
+        "u": 1553,
+        "v": 1,
+        "row": []
+      }
+    ]
+  },
+  "half_bit_queries": 23,
+  "queries": [
+    {
+      "target": [
+        1264,
+        1620
+      ],
+      "bit": 1
+    },
+    {
+      "target": [
+        1264,
+        1620
+      ],
+      "bit": 1
+    },
+    {
+      "target": [
+        194,
+        624
+      ],
+      "bit": 0
+    },
+    {
+      "target": [
+        1264,
+        1620
+      ],
+      "bit": 1
+    },
+    {
+      "target": [
+        889,
+        299
+      ],
+      "bit": 1
+    },
+    {
+      "target": [
+        1264,
+        1620
+      ],
+      "bit": 1
+    },
+    {
+      "target": [
+        1198,
+        1748
+      ],
+      "bit": 1
+    },
+    {
+      "target": [
+        1264,
+        1620
+      ],
+      "bit": 1
+    },
+    {
+      "target": [
+        1029,
+        1009
+      ],
+      "bit": 1
+    },
+    {
+      "target": [
+        1264,
+        1620
+      ],
+      "bit": 1
+    },
+    {
+      "target": [
+        1748,
+        2009
+      ],
+      "bit": 1
+    },
+    {
+      "target": [
+        1264,
+        1620
+      ],
+      "bit": 1
+    },
+    {
+      "target": [
+        1744,
+        1372
+      ],
+      "bit": 0
+    },
+    {
+      "target": [
+        1264,
+        1620
+      ],
+      "bit": 1
+    },
+    {
+      "target": [
+        415,
+        1170
+      ],
+      "bit": 0
+    },
+    {
+      "target": [
+        1264,
+        1620
+      ],
+      "bit": 1
+    },
+    {
+      "target": [
+        1169,
+        1866
+      ],
+      "bit": 0
+    },
+    {
+      "target": [
+        1264,
+        1620
+      ],
+      "bit": 1
+    },
+    {
+      "target": [
+        1748,
+        30
+      ],
+      "bit": 0
+    },
+    {
+      "target": [
+        1264,
+        1620
+      ],
+      "bit": 1
+    },
+    {
+      "target": [
+        444,
+        1970
+      ],
+      "bit": 0
+    },
+    {
+      "target": [
+        1264,
+        1620
+      ],
+      "bit": 1
+    },
+    {
+      "target": [
+        444,
+        69
+      ],
+      "bit": 0
+    }
+  ],
+  "comparisons": [
+    {
+      "lower": 0,
+      "upper": 2113,
+      "middle": 1056,
+      "less_than": true
+    },
+    {
+      "lower": 0,
+      "upper": 1056,
+      "middle": 528,
+      "less_than": false
+    },
+    {
+      "lower": 528,
+      "upper": 1056,
+      "middle": 792,
+      "less_than": true
+    },
+    {
+      "lower": 528,
+      "upper": 792,
+      "middle": 660,
+      "less_than": true
+    },
+    {
+      "lower": 528,
+      "upper": 660,
+      "middle": 594,
+      "less_than": true
+    },
+    {
+      "lower": 528,
+      "upper": 594,
+      "middle": 561,
+      "less_than": true
+    },
+    {
+      "lower": 528,
+      "upper": 561,
+      "middle": 544,
+      "less_than": false
+    },
+    {
+      "lower": 544,
+      "upper": 561,
+      "middle": 552,
+      "less_than": false
+    },
+    {
+      "lower": 552,
+      "upper": 561,
+      "middle": 556,
+      "less_than": false
+    },
+    {
+      "lower": 556,
+      "upper": 561,
+      "middle": 558,
+      "less_than": false
+    },
+    {
+      "lower": 558,
+      "upper": 561,
+      "middle": 559,
+      "less_than": false
+    },
+    {
+      "lower": 559,
+      "upper": 561,
+      "middle": 560,
+      "less_than": false
+    }
+  ],
+  "remaining_interval": [
+    560,
+    561
+  ],
+  "group_additions": 249,
+  "seconds": 17.06856747600068,
+  "conditional_cost": "At most 2*ceil(log2(r)) bit queries plus polylogarithmic group work. The backend construction and bit-evaluation costs must also be charged.",
+  "extension_degree": 2113,
+  "modulus_coefficient_slots": 2114,
+  "circuit": {
+    "recipe": {
+      "C": 1818,
+      "dual_isogeny_value": 1830,
+      "nu": 1264,
+      "frobenius_trace": -73,
+      "bezout_r": 625,
+      "bezout_p_minus_one": -648,
+      "division_derivative": 1290,
+      "jet_recurrence_nodes": 55,
+      "scalar_recurrence_nodes": 19
+    },
+    "extension_recurrence_nodes": 58,
+    "cached_division_values": 62,
+    "miller_steps": 13,
+    "bezout_power_bits": 20
+  },
+  "integration": {
+    "integration_frobenius_steps": 2113,
+    "integration_conjugates": 2113,
+    "integration_check_frobenius_steps": 1,
+    "dense_matrix_entries": 0,
+    "integration_scope": "The weighted sum streams r full degree-r field elements. No dense orbit matrix or linear solve is used."
+  },
+  "normalization": {
+    "a": 1,
+    "b": 289,
+    "order_coefficient": 995,
+    "miller_steps": 13
+  },
+  "setup_seconds": 15.980105271999491,
+  "cost_scope": "Fresh curve validation, Lang field, compact residue circuit, r-conjugate additive integration, and all degree-r trace arithmetic are charged. The dense matrix is removed; total work remains above the below-square-root target.",
+  "query_seconds": 1.0884291309994296,
+  "trace_queries": 23,
+  "max_degree": 2113,
+  "curve": {
+    "p": 2039,
+    "a": 1,
+    "b": 8,
+    "order": 2113,
+    "generator": [
+      0,
+      637
+    ]
+  },
+  "target": [
+    1264,
+    1620
+  ]
+}

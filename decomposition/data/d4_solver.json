@@ -1,0 +1,45 @@
+{
+  "repository": "https://github.com/jm62300/d4",
+  "commit": "be15f91f3e9769e1f5cb175fa27e3eca3a1ea690",
+  "executable": "build/tools/d4/build-compiler/compiler",
+  "executable_sha256": "a762f70a96350a5fa4d4353c6e5cb993a30b09be8a157268c801d11c6bea6325",
+  "dependencies": [
+    {
+      "name": "optree",
+      "repository": "https://github.com/jm62300/optree",
+      "tag": "v1.0.0",
+      "commit": "051f0fd3b4b9bc516daa680019c371effecfb993"
+    },
+    {
+      "name": "bipe",
+      "repository": "https://github.com/jm62300/bipe",
+      "tag": "v1.0.0",
+      "commit": "219cc2a5f15a563e1965e5a5137f0fbadf0d166f"
+    }
+  ],
+  "cmake": "cmake version 3.28.3",
+  "compiler": "c++ (Ubuntu 12.4.0-2ubuntu1~24.04.1) 12.4.0",
+  "python": "3.10.4",
+  "platform": "Linux-7.0.0-43-generic-x86_64-with-glibc2.39",
+  "z3": "4.16.0",
+  "source_modifications": "No manual edits. The upstream compiler CMake configuration renames the fetched BiPe cadical target to bipe_cadical to avoid its target collision.",
+  "build_commands": [
+    "git clone https://github.com/jm62300/d4.git build/tools/d4",
+    "git -C build/tools/d4 checkout be15f91f3e9769e1f5cb175fa27e3eca3a1ea690",
+    "cmake -S build/tools/d4 -B build/tools/d4/build -DCMAKE_BUILD_TYPE=Release -DBUILD_MODE=0",
+    "cmake --build build/tools/d4/build --parallel 4",
+    "cmake -S build/tools/d4/c++/compiler -B build/tools/d4/build-compiler -DCMAKE_BUILD_TYPE=Release -DBUILD_MODE=0",
+    "cmake --build build/tools/d4/build-compiler --parallel 4"
+  ],
+  "runtime_options": [
+    "-i <input.cnf>",
+    "--compiler.dump-file <output.nnf>",
+    "--preproc.auto-config=false",
+    "--dpll.cache.bucket.sizeFirstPage=67108864",
+    "--dpll.cache.bucket.sizeAdditionalPage=67108864"
+  ],
+  "preprocessing": "Compiler main selects EQUIV_FULL. Its detected equivalences are restored as clauses, preserving full assignments for the dump.",
+  "trust_boundary": "The reader checks decomposability, visibly deterministic OR branches, counts, a full original-CNF witness, and a signed relation certificate. It does not independently certify that the entire compiled DAG is equivalent to the CNF.",
+  "budgets": "2000 ms native wall time, 2048 MiB native RLIMIT_AS. Python setup is measured and charged, but not covered by those native limits.",
+  "scope": "A separately measured decision-DNNF experiment, not an extraction or implementation of the cited subexponential counting engine."
+}

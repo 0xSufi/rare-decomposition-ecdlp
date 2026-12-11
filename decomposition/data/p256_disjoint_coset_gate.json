@@ -1,0 +1,107 @@
+{
+  "status": "homogeneous_zero_sum_diagnostic_not_a_dlp_gate",
+  "curve": "NIST P-256 / secp256r1",
+  "summands": 7,
+  "relation_blocks": 8,
+  "subgroup": {
+    "order": 160337259330,
+    "order_hex": "0x2554d86b42",
+    "prime_factorization": {
+      "2": 1,
+      "3": 1,
+      "5": 1,
+      "17": 1,
+      "641": 1,
+      "490463": 1
+    },
+    "factorization_primes_trial_division_verified": true,
+    "p_minus_1_divisible_by_order": true,
+    "generator_witness_base": 6,
+    "exact_order_generator_hex": "0x57e057a98ed83044dcca2ad8c7e86bdcf052f09a3ea39ef2be94a2766137f2af",
+    "exact_order_verified": true
+  },
+  "disjoint_cosets": {
+    "membership_selector_for_coset_c": "X^160337259330-c",
+    "selector_monomial_count": 2,
+    "representatives": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "selector_constants_hex": [
+      "0x1",
+      "0x18365355129fe80b4329fe47f3d7b03abbfdcea6c26eb296d662e94401f76e10",
+      "0x38ba4a328b1b4aa2052bcc48973f2f88b754cd37c317ce280c3a2e05062de036",
+      "0x587cf1ff8ac0dc837d09b3f72a1bd372bd5caa0729c9c88f2a13ecf2c2dc78ff",
+      "0x84abd8d06105072eaef384455015196d7b9b2755373d615158904309d0a8af72",
+      "0xcdbfcb69ce1c1f08b3613b86c5c43a9121c79df2c849ab4a16d08244ffc45273",
+      "0xb503306e97dde7ff7830c3fd3e833c561c0218774f4b572def31837036c0a15d",
+      "0xaa04416671bf3a9d35b066fdc0a67c11dc6246e6405cad225f86b80528db0ab4"
+    ],
+    "cosets_provably_disjoint": true,
+    "curve_x_density_assumption_per_coset": 0.5,
+    "exact_valid_x_counts_computed": false
+  },
+  "rank_model": {
+    "relation_type": "homogeneous sum of eight factor-base points equals zero; not R=uP+vQ decomposed into seven factor-base points",
+    "distinct_relation_formula": "2^m * product(B_i) / n; one x-coordinate from each block",
+    "per_block_factor_base_log2": 36.22231876310527,
+    "total_factor_base_log2": 39.22231876310527,
+    "expected_fixed_target_decompositions_log2": 4.556231342072834,
+    "expected_unique_rows_per_unknown_log2": 1.5562313420728344,
+    "expected_unique_rows_per_unknown": 2.940846211734252,
+    "expected_total_unique_rows_log2": 40.778550105178105,
+    "interpretation": "Random-sum heuristic. The blocks prevent summand-permutation duplicates, but actual relation rank remains unmeasured."
+  },
+  "work_gate": {
+    "formula": "T = N*t_7 + N^2; N is the sum of all block sizes",
+    "linear_algebra_log2": 78.44463752621054,
+    "oracle_log2_cap_for_total_below_85": 45.76225951258855,
+    "public_fitted_t7_log2": 48.82283693721072,
+    "public_fitted_relation_collection_log2": 88.04515570031599,
+    "public_fitted_total_log2": 88.04701286763682,
+    "full_coordinate_basis_t7_proxy_log2": 52.203945481834296,
+    "full_coordinate_basis_total_log2": 91.42644260132343,
+    "interpretation": "Removing the permutation loss yields enough rows with this block size, but the total unknown count rises to about 2^39.22. Reusing the public fitted t7 gives 2^88.05 total. A solver for the distinct-coset restrictions would need a separate measurement below the stated oracle cap."
+  },
+  "claim_limit": "Subgroup and coset selectors are exact. Coset point densities, restricted-input S_8 solving, homogeneous relation rank, and DLP recovery have not been measured. The homogeneous row count does not model target-tagged DLP recovery.",
+  "empirical_density_scenario": {
+    "status": "sampled_estimate_not_exact_count",
+    "sample_file": "data/p256_disjoint_coset_density_sample.json",
+    "samples_per_coset": 30000,
+    "per_coset_estimated_densities": [
+      0.5026666666666667,
+      0.49616666666666664,
+      0.49996666666666667,
+      0.5003,
+      0.4992333333333333,
+      0.49533333333333335,
+      0.49523333333333336,
+      0.5013333333333333
+    ],
+    "work_gate_at_density_estimates": {
+      "total_factor_base_log2": 39.21879187521713,
+      "linear_algebra_log2": 78.43758375043426,
+      "oracle_log2_cap_for_total_below_85": 45.765862019430834,
+      "public_fitted_relation_collection_log2": 88.04162881242785,
+      "public_fitted_total_log2": 88.04348144807543,
+      "full_coordinate_basis_total_log2": 91.4229152779753
+    },
+    "work_gate_at_familywise_95_percent_density_lower_bounds": {
+      "total_factor_base_log2": 39.19578206151314,
+      "linear_algebra_log2": 78.39156412302628,
+      "oracle_log2_cap_for_total_below_85": 45.78935611418501,
+      "public_fitted_relation_collection_log2": 88.01861899872387,
+      "public_fitted_total_log2": 88.02044233924003,
+      "full_coordinate_basis_total_log2": 91.3999026492576
+    },
+    "estimated_rows_per_unknown": 2.890618533181964,
+    "rows_per_unknown_at_familywise_95_percent_density_lower_bounds": 2.585250880819769,
+    "confidence_note": "The lower-density scenario combines per-block Wilson bounds with Bonferroni correction, giving at least 95% simultaneous coverage for eight independently sampled blocks."
+  }
+}

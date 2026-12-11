@@ -1,0 +1,5 @@
+p,order,anchors,matrix_dimension,largest_value_rank,indicator_rank,best_left_leaves,best_right_leaves,smallest_explicit_root_total
+13,19,4,9,3,9,2,3,6
+31,43,4,21,3,21,3,3,8
+509,541,4,270,3,270,5,5,32
+2039,2113,4,1056,3,1056,6,6,64

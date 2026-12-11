@@ -1,0 +1,4159 @@
+{
+  "complete": true,
+  "records": [
+    {
+      "p": 13,
+      "order": 19,
+      "width": 1,
+      "seed": 73,
+      "encoding": "fold",
+      "target_kind": "positive",
+      "truth": "sat",
+      "status": "sat",
+      "verified": 1,
+      "query_ms_budget": 1500,
+      "query_seconds": 0.03286621905863285,
+      "build_seconds": 0.019018603023141623,
+      "ast_nodes": 451,
+      "field_products": 15,
+      "base_columns": "1/1/1/1",
+      "seed_attempts": 9,
+      "exact_coverage": 0.631578947368421,
+      "reference_setup_seconds": 0.0004088550340384245,
+      "reference_query_seconds": 2.991710789501667e-05,
+      "curve": {
+        "p": 13,
+        "a": 0,
+        "b": 2,
+        "order": 19,
+        "generator": [
+          1,
+          4
+        ]
+      },
+      "target": [
+        12,
+        1
+      ],
+      "intervals": [
+        {
+          "lower": 9,
+          "upper": 10
+        },
+        {
+          "lower": 12,
+          "upper": 13
+        },
+        {
+          "lower": 3,
+          "upper": 4
+        },
+        {
+          "lower": 1,
+          "upper": 2
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "points": [
+          [
+            9,
+            4
+          ],
+          [
+            12,
+            1
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "solver_generation": 0,
+        "reset_after_unknown": false,
+        "representatives": [
+          [
+            9,
+            4
+          ],
+          [
+            12,
+            1
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "signs": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "lift_group_additions": 13,
+        "sqrt_calls": 4,
+        "abscissae": [
+          9,
+          12,
+          3,
+          1
+        ],
+        "middle": [
+          6,
+          9
+        ],
+        "statistics": {
+          "sat mk clause 2ary": 5032,
+          "sat mk clause nary": 13765,
+          "sat mk var": 4054,
+          "sat del clause": 4327,
+          "sat conflicts": 489,
+          "sat decisions": 841,
+          "sat propagations 2ary": 72619,
+          "sat propagations nary": 180305,
+          "sat restarts": 40,
+          "sat minimized lits": 2714,
+          "sat subs resolution dyn": 61,
+          "sat units": 1632,
+          "sat backjumps": 489,
+          "sat elim clauses": 3829,
+          "sat elim literals": 42,
+          "sat subsumed": 62,
+          "sat subs resolution": 42,
+          "sat scc elim vars": 233,
+          "sat scc elim binary": 5,
+          "sat probing assigned": 450,
+          "num allocs": 4833675,
+          "rlimit count": 327937,
+          "max memory": 21.35,
+          "memory": 21.12,
+          "time": 0.019
+        },
+        "seconds": 0.03286621905863285
+      }
+    },
+    {
+      "p": 13,
+      "order": 19,
+      "width": 1,
+      "seed": 73,
+      "encoding": "fold",
+      "target_kind": "absent",
+      "truth": "unsat",
+      "status": "unsat",
+      "verified": 1,
+      "query_ms_budget": 1500,
+      "query_seconds": 0.0024191231932491064,
+      "build_seconds": 0.019018603023141623,
+      "ast_nodes": 451,
+      "field_products": 15,
+      "base_columns": "1/1/1/1",
+      "seed_attempts": 9,
+      "exact_coverage": 0.631578947368421,
+      "reference_setup_seconds": 0.0004088550340384245,
+      "reference_query_seconds": 1.9797123968601227e-05,
+      "curve": {
+        "p": 13,
+        "a": 0,
+        "b": 2,
+        "order": 19,
+        "generator": [
+          1,
+          4
+        ]
+      },
+      "target": [
+        1,
+        4
+      ],
+      "intervals": [
+        {
+          "lower": 9,
+          "upper": 10
+        },
+        {
+          "lower": 12,
+          "upper": 13
+        },
+        {
+          "lower": 3,
+          "upper": 4
+        },
+        {
+          "lower": 1,
+          "upper": 2
+        }
+      ],
+      "result": {
+        "status": "unsat",
+        "reason": "",
+        "points": null,
+        "solver_generation": 0,
+        "reset_after_unknown": false,
+        "statistics": {
+          "sat mk clause 2ary": 5038,
+          "sat mk clause nary": 13785,
+          "sat mk var": 4055,
+          "sat del clause": 4327,
+          "sat conflicts": 512,
+          "sat decisions": 863,
+          "sat propagations 2ary": 79552,
+          "sat propagations nary": 198853,
+          "sat restarts": 40,
+          "sat minimized lits": 2878,
+          "sat subs resolution dyn": 74,
+          "sat units": 1632,
+          "sat backjumps": 511,
+          "sat elim clauses": 3829,
+          "sat elim literals": 42,
+          "sat subsumed": 62,
+          "sat subs resolution": 42,
+          "sat scc elim vars": 233,
+          "sat scc elim binary": 5,
+          "sat probing assigned": 450,
+          "num allocs": 4943241,
+          "rlimit count": 354379,
+          "max memory": 21.35,
+          "memory": 21.22,
+          "time": 0.002
+        },
+        "seconds": 0.0024191231932491064
+      }
+    },
+    {
+      "p": 13,
+      "order": 19,
+      "width": 1,
+      "seed": 73,
+      "encoding": "quotient",
+      "target_kind": "positive",
+      "truth": "sat",
+      "status": "sat",
+      "verified": 1,
+      "query_ms_budget": 1500,
+      "query_seconds": 0.03904918394982815,
+      "build_seconds": 0.01099991099908948,
+      "ast_nodes": 342,
+      "field_products": 15,
+      "base_columns": "1/1/1/1",
+      "seed_attempts": 9,
+      "exact_coverage": 0.631578947368421,
+      "reference_setup_seconds": 0.0004088550340384245,
+      "reference_query_seconds": 4.2490893974900246e-05,
+      "curve": {
+        "p": 13,
+        "a": 0,
+        "b": 2,
+        "order": 19,
+        "generator": [
+          1,
+          4
+        ]
+      },
+      "target": [
+        12,
+        1
+      ],
+      "intervals": [
+        {
+          "lower": 9,
+          "upper": 10
+        },
+        {
+          "lower": 12,
+          "upper": 13
+        },
+        {
+          "lower": 3,
+          "upper": 4
+        },
+        {
+          "lower": 1,
+          "upper": 2
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "points": [
+          [
+            9,
+            9
+          ],
+          [
+            12,
+            1
+          ],
+          [
+            3,
+            9
+          ],
+          [
+            1,
+            9
+          ]
+        ],
+        "solver_generation": 0,
+        "reset_after_unknown": false,
+        "representatives": [
+          [
+            9,
+            4
+          ],
+          [
+            12,
+            1
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            1,
+            4
+          ]
+        ],
+        "signs": [
+          -1,
+          1,
+          -1,
+          -1
+        ],
+        "lift_group_additions": 14,
+        "sqrt_calls": 4,
+        "abscissae": [
+          9,
+          12,
+          3,
+          1
+        ],
+        "middle": [
+          2,
+          9
+        ],
+        "statistics": {
+          "sat mk clause 2ary": 3277,
+          "sat mk clause nary": 14123,
+          "sat mk var": 3524,
+          "sat del clause": 2096,
+          "sat conflicts": 1377,
+          "sat decisions": 2237,
+          "sat propagations 2ary": 83880,
+          "sat propagations nary": 264325,
+          "sat restarts": 68,
+          "sat minimized lits": 5870,
+          "sat subs resolution dyn": 172,
+          "sat units": 1024,
+          "sat backjumps": 1377,
+          "sat elim clauses": 1860,
+          "sat elim literals": 42,
+          "sat subsumed": 48,
+          "sat subs resolution": 42,
+          "sat scc elim vars": 191,
+          "sat scc elim binary": 8,
+          "sat probing assigned": 17,
+          "num allocs": 17468570,
+          "rlimit count": 757994,
+          "max memory": 21.51,
+          "memory": 20.78,
+          "time": 0.029
+        },
+        "seconds": 0.03904918394982815
+      }
+    },
+    {
+      "p": 13,
+      "order": 19,
+      "width": 1,
+      "seed": 73,
+      "encoding": "quotient",
+      "target_kind": "absent",
+      "truth": "unsat",
+      "status": "unsat",
+      "verified": 1,
+      "query_ms_budget": 1500,
+      "query_seconds": 0.023435551906004548,
+      "build_seconds": 0.01099991099908948,
+      "ast_nodes": 342,
+      "field_products": 15,
+      "base_columns": "1/1/1/1",
+      "seed_attempts": 9,
+      "exact_coverage": 0.631578947368421,
+      "reference_setup_seconds": 0.0004088550340384245,
+      "reference_query_seconds": 2.2352905943989754e-05,
+      "curve": {
+        "p": 13,
+        "a": 0,
+        "b": 2,
+        "order": 19,
+        "generator": [
+          1,
+          4
+        ]
+      },
+      "target": [
+        1,
+        4
+      ],
+      "intervals": [
+        {
+          "lower": 9,
+          "upper": 10
+        },
+        {
+          "lower": 12,
+          "upper": 13
+        },
+        {
+          "lower": 3,
+          "upper": 4
+        },
+        {
+          "lower": 1,
+          "upper": 2
+        }
+      ],
+      "result": {
+        "status": "unsat",
+        "reason": "",
+        "points": null,
+        "solver_generation": 0,
+        "reset_after_unknown": false,
+        "statistics": {
+          "sat mk clause 2ary": 3559,
+          "sat mk clause nary": 15048,
+          "sat mk var": 3525,
+          "sat del clause": 4021,
+          "sat conflicts": 2330,
+          "sat decisions": 3701,
+          "sat propagations 2ary": 141564,
+          "sat propagations nary": 431747,
+          "sat restarts": 93,
+          "sat minimized lits": 9321,
+          "sat subs resolution dyn": 296,
+          "sat units": 1043,
+          "sat backjumps": 2329,
+          "sat elim clauses": 3314,
+          "sat elim literals": 177,
+          "sat subsumed": 270,
+          "sat subs resolution": 177,
+          "sat scc elim vars": 288,
+          "sat scc elim binary": 21,
+          "sat probing assigned": 24,
+          "num allocs": 21712679,
+          "rlimit count": 1002784,
+          "max memory": 21.51,
+          "memory": 20.88,
+          "time": 0.022
+        },
+        "seconds": 0.023435551906004548
+      }
+    },
+    {
+      "p": 31,
+      "order": 43,
+      "width": 1,
+      "seed": 73,
+      "encoding": "fold",
+      "target_kind": "positive",
+      "truth": "sat",
+      "status": "sat",
+      "verified": 1,
+      "query_ms_budget": 1500,
+      "query_seconds": 0.022689717821776867,
+      "build_seconds": 0.01068176794797182,
+      "ast_nodes": 363,
+      "field_products": 15,
+      "base_columns": "1/1/1/1",
+      "seed_attempts": 2,
+      "exact_coverage": 0.37209302325581395,
+      "reference_setup_seconds": 0.0003233221359550953,
+      "reference_query_seconds": 6.782892160117626e-05,
+      "curve": {
+        "p": 31,
+        "a": 0,
+        "b": 3,
+        "order": 43,
+        "generator": [
+          1,
+          2
+        ]
+      },
+      "target": [
+        16,
+        21
+      ],
+      "intervals": [
+        {
+          "lower": 18,
+          "upper": 19
+        },
+        {
+          "lower": 5,
+          "upper": 6
+        },
+        {
+          "lower": 14,
+          "upper": 15
+        },
+        {
+          "lower": 9,
+          "upper": 10
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "points": [
+          [
+            18,
+            10
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            14,
+            9
+          ],
+          [
+            9,
+            9
+          ]
+        ],
+        "solver_generation": 0,
+        "reset_after_unknown": false,
+        "representatives": [
+          [
+            18,
+            10
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            14,
+            9
+          ],
+          [
+            9,
+            9
+          ]
+        ],
+        "signs": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "lift_group_additions": 13,
+        "sqrt_calls": 4,
+        "abscissae": [
+          18,
+          5,
+          14,
+          9
+        ],
+        "middle": [
+          17,
+          8
+        ],
+        "statistics": {
+          "sat mk clause 2ary": 6844,
+          "sat mk clause nary": 8528,
+          "sat mk var": 3825,
+          "sat del clause": 2182,
+          "sat conflicts": 201,
+          "sat decisions": 509,
+          "sat propagations 2ary": 53711,
+          "sat propagations nary": 44933,
+          "sat restarts": 13,
+          "sat minimized lits": 1294,
+          "sat subs resolution dyn": 42,
+          "sat units": 930,
+          "sat backjumps": 201,
+          "sat elim clauses": 1759,
+          "sat elim literals": 19,
+          "sat subsumed": 15,
+          "sat subs resolution": 19,
+          "sat scc elim vars": 273,
+          "sat scc elim binary": 46,
+          "sat probing assigned": 7,
+          "num allocs": 43782034,
+          "rlimit count": 1177399,
+          "max memory": 21.51,
+          "memory": 20.76,
+          "time": 0.011
+        },
+        "seconds": 0.022689717821776867
+      }
+    },
+    {
+      "p": 31,
+      "order": 43,
+      "width": 1,
+      "seed": 73,
+      "encoding": "fold",
+      "target_kind": "absent",
+      "truth": "unsat",
+      "status": "unsat",
+      "verified": 1,
+      "query_ms_budget": 1500,
+      "query_seconds": 0.005056671099737287,
+      "build_seconds": 0.01068176794797182,
+      "ast_nodes": 363,
+      "field_products": 15,
+      "base_columns": "1/1/1/1",
+      "seed_attempts": 2,
+      "exact_coverage": 0.37209302325581395,
+      "reference_setup_seconds": 0.0003233221359550953,
+      "reference_query_seconds": 1.8185004591941833e-05,
+      "curve": {
+        "p": 31,
+        "a": 0,
+        "b": 3,
+        "order": 43,
+        "generator": [
+          1,
+          2
+        ]
+      },
+      "target": [
+        1,
+        2
+      ],
+      "intervals": [
+        {
+          "lower": 18,
+          "upper": 19
+        },
+        {
+          "lower": 5,
+          "upper": 6
+        },
+        {
+          "lower": 14,
+          "upper": 15
+        },
+        {
+          "lower": 9,
+          "upper": 10
+        }
+      ],
+      "result": {
+        "status": "unsat",
+        "reason": "",
+        "points": null,
+        "solver_generation": 0,
+        "reset_after_unknown": false,
+        "statistics": {
+          "sat mk clause 2ary": 6851,
+          "sat mk clause nary": 8602,
+          "sat mk var": 3826,
+          "sat del clause": 2182,
+          "sat conflicts": 279,
+          "sat decisions": 594,
+          "sat propagations 2ary": 80632,
+          "sat propagations nary": 87495,
+          "sat restarts": 13,
+          "sat minimized lits": 3165,
+          "sat subs resolution dyn": 85,
+          "sat units": 971,
+          "sat backjumps": 278,
+          "sat elim clauses": 1759,
+          "sat elim literals": 19,
+          "sat subsumed": 15,
+          "sat subs resolution": 19,
+          "sat scc elim vars": 273,
+          "sat scc elim binary": 46,
+          "sat probing assigned": 7,
+          "num allocs": 43782034,
+          "rlimit count": 1246209,
+          "max memory": 21.51,
+          "memory": 20.76,
+          "time": 0.004
+        },
+        "seconds": 0.005056671099737287
+      }
+    },
+    {
+      "p": 31,
+      "order": 43,
+      "width": 1,
+      "seed": 73,
+      "encoding": "quotient",
+      "target_kind": "positive",
+      "truth": "sat",
+      "status": "sat",
+      "verified": 1,
+      "query_ms_budget": 1500,
+      "query_seconds": 0.04668090306222439,
+      "build_seconds": 0.009375283028930426,
+      "ast_nodes": 345,
+      "field_products": 15,
+      "base_columns": "1/1/1/1",
+      "seed_attempts": 2,
+      "exact_coverage": 0.37209302325581395,
+      "reference_setup_seconds": 0.0003233221359550953,
+      "reference_query_seconds": 4.0065962821245193e-05,
+      "curve": {
+        "p": 31,
+        "a": 0,
+        "b": 3,
+        "order": 43,
+        "generator": [
+          1,
+          2
+        ]
+      },
+      "target": [
+        16,
+        21
+      ],
+      "intervals": [
+        {
+          "lower": 18,
+          "upper": 19
+        },
+        {
+          "lower": 5,
+          "upper": 6
+        },
+        {
+          "lower": 14,
+          "upper": 15
+        },
+        {
+          "lower": 9,
+          "upper": 10
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "points": [
+          [
+            18,
+            10
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            14,
+            9
+          ],
+          [
+            9,
+            9
+          ]
+        ],
+        "solver_generation": 0,
+        "reset_after_unknown": false,
+        "representatives": [
+          [
+            18,
+            10
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            14,
+            9
+          ],
+          [
+            9,
+            9
+          ]
+        ],
+        "signs": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "lift_group_additions": 13,
+        "sqrt_calls": 4,
+        "abscissae": [
+          18,
+          5,
+          14,
+          9
+        ],
+        "middle": [
+          17,
+          8
+        ],
+        "statistics": {
+          "sat mk clause 2ary": 6513,
+          "sat mk clause nary": 9588,
+          "sat mk var": 3615,
+          "sat del clause": 1053,
+          "sat conflicts": 2186,
+          "sat decisions": 3754,
+          "sat propagations 2ary": 208568,
+          "sat propagations nary": 277659,
+          "sat restarts": 116,
+          "sat minimized lits": 11587,
+          "sat subs resolution dyn": 1208,
+          "sat units": 827,
+          "sat backjumps": 2186,
+          "sat elim clauses": 825,
+          "sat elim literals": 8,
+          "sat subsumed": 25,
+          "sat subs resolution": 8,
+          "sat scc elim vars": 278,
+          "sat scc elim binary": 29,
+          "sat probing assigned": 30,
+          "num allocs": 70215633,
+          "rlimit count": 1788952,
+          "max memory": 21.51,
+          "memory": 21.03,
+          "time": 0.038
+        },
+        "seconds": 0.04668090306222439
+      }
+    },
+    {
+      "p": 31,
+      "order": 43,
+      "width": 1,
+      "seed": 73,
+      "encoding": "quotient",
+      "target_kind": "absent",
+      "truth": "unsat",
+      "status": "unsat",
+      "verified": 1,
+      "query_ms_budget": 1500,
+      "query_seconds": 0.036357794888317585,
+      "build_seconds": 0.009375283028930426,
+      "ast_nodes": 345,
+      "field_products": 15,
+      "base_columns": "1/1/1/1",
+      "seed_attempts": 2,
+      "exact_coverage": 0.37209302325581395,
+      "reference_setup_seconds": 0.0003233221359550953,
+      "reference_query_seconds": 1.99279747903347e-05,
+      "curve": {
+        "p": 31,
+        "a": 0,
+        "b": 3,
+        "order": 43,
+        "generator": [
+          1,
+          2
+        ]
+      },
+      "target": [
+        1,
+        2
+      ],
+      "intervals": [
+        {
+          "lower": 18,
+          "upper": 19
+        },
+        {
+          "lower": 5,
+          "upper": 6
+        },
+        {
+          "lower": 14,
+          "upper": 15
+        },
+        {
+          "lower": 9,
+          "upper": 10
+        }
+      ],
+      "result": {
+        "status": "unsat",
+        "reason": "",
+        "points": null,
+        "solver_generation": 0,
+        "reset_after_unknown": false,
+        "statistics": {
+          "sat mk clause 2ary": 6960,
+          "sat mk clause nary": 10836,
+          "sat mk var": 3616,
+          "sat del clause": 2715,
+          "sat conflicts": 3465,
+          "sat decisions": 5795,
+          "sat propagations 2ary": 398140,
+          "sat propagations nary": 515757,
+          "sat restarts": 187,
+          "sat minimized lits": 24200,
+          "sat subs resolution dyn": 1708,
+          "sat units": 891,
+          "sat backjumps": 3464,
+          "sat elim clauses": 1990,
+          "sat elim literals": 363,
+          "sat subsumed": 233,
+          "sat subs resolution": 363,
+          "sat scc elim vars": 438,
+          "sat scc elim binary": 37,
+          "sat probing assigned": 49,
+          "num allocs": 77790371,
+          "rlimit count": 2237240,
+          "max memory": 21.82,
+          "memory": 21.14,
+          "time": 0.035
+        },
+        "seconds": 0.036357794888317585
+      }
+    },
+    {
+      "p": 31,
+      "order": 43,
+      "width": 2,
+      "seed": 73,
+      "encoding": "fold",
+      "target_kind": "positive",
+      "truth": "sat",
+      "status": "sat",
+      "verified": 1,
+      "query_ms_budget": 1500,
+      "query_seconds": 0.02463140687905252,
+      "build_seconds": 0.009695669170469046,
+      "ast_nodes": 363,
+      "field_products": 15,
+      "base_columns": "1/2/1/2",
+      "seed_attempts": 2,
+      "exact_coverage": 1.0,
+      "reference_setup_seconds": 0.00036995112895965576,
+      "reference_query_seconds": 1.329486258327961e-05,
+      "curve": {
+        "p": 31,
+        "a": 0,
+        "b": 3,
+        "order": 43,
+        "generator": [
+          1,
+          2
+        ]
+      },
+      "target": [
+        18,
+        21
+      ],
+      "intervals": [
+        {
+          "lower": 18,
+          "upper": 20
+        },
+        {
+          "lower": 4,
+          "upper": 6
+        },
+        {
+          "lower": 14,
+          "upper": 16
+        },
+        {
+          "lower": 8,
+          "upper": 10
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "points": [
+          [
+            18,
+            10
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            14,
+            9
+          ],
+          [
+            8,
+            9
+          ]
+        ],
+        "solver_generation": 0,
+        "reset_after_unknown": false,
+        "representatives": [
+          [
+            18,
+            10
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            14,
+            9
+          ],
+          [
+            8,
+            9
+          ]
+        ],
+        "signs": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "lift_group_additions": 13,
+        "sqrt_calls": 4,
+        "abscissae": [
+          18,
+          4,
+          14,
+          8
+        ],
+        "middle": [
+          23,
+          9
+        ],
+        "statistics": {
+          "sat mk clause 2ary": 6674,
+          "sat mk clause nary": 8637,
+          "sat mk var": 3809,
+          "sat del clause": 724,
+          "sat conflicts": 318,
+          "sat decisions": 594,
+          "sat propagations 2ary": 97837,
+          "sat propagations nary": 93431,
+          "sat restarts": 13,
+          "sat minimized lits": 6280,
+          "sat subs resolution dyn": 223,
+          "sat units": 373,
+          "sat backjumps": 318,
+          "sat elim clauses": 501,
+          "sat elim literals": 10,
+          "sat subsumed": 32,
+          "sat subs resolution": 10,
+          "sat scc elim vars": 152,
+          "sat scc elim binary": 55,
+          "sat probing assigned": 38,
+          "num allocs": 115108777,
+          "rlimit count": 2505498,
+          "max memory": 21.82,
+          "memory": 20.93,
+          "time": 0.017
+        },
+        "seconds": 0.02463140687905252
+      }
+    },
+    {
+      "p": 31,
+      "order": 43,
+      "width": 2,
+      "seed": 73,
+      "encoding": "quotient",
+      "target_kind": "positive",
+      "truth": "sat",
+      "status": "sat",
+      "verified": 1,
+      "query_ms_budget": 1500,
+      "query_seconds": 0.057721870951354504,
+      "build_seconds": 0.009169182972982526,
+      "ast_nodes": 345,
+      "field_products": 15,
+      "base_columns": "1/2/1/2",
+      "seed_attempts": 2,
+      "exact_coverage": 1.0,
+      "reference_setup_seconds": 0.00036995112895965576,
+      "reference_query_seconds": 2.9315007850527763e-05,
+      "curve": {
+        "p": 31,
+        "a": 0,
+        "b": 3,
+        "order": 43,
+        "generator": [
+          1,
+          2
+        ]
+      },
+      "target": [
+        18,
+        21
+      ],
+      "intervals": [
+        {
+          "lower": 18,
+          "upper": 20
+        },
+        {
+          "lower": 4,
+          "upper": 6
+        },
+        {
+          "lower": 14,
+          "upper": 16
+        },
+        {
+          "lower": 8,
+          "upper": 10
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "points": [
+          [
+            18,
+            10
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            14,
+            9
+          ],
+          [
+            8,
+            9
+          ]
+        ],
+        "solver_generation": 0,
+        "reset_after_unknown": false,
+        "representatives": [
+          [
+            18,
+            10
+          ],
+          [
+            4,
+            6
+          ],
+          [
+            14,
+            9
+          ],
+          [
+            8,
+            9
+          ]
+        ],
+        "signs": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "lift_group_additions": 13,
+        "sqrt_calls": 4,
+        "abscissae": [
+          18,
+          4,
+          14,
+          8
+        ],
+        "middle": [
+          23,
+          9
+        ],
+        "statistics": {
+          "sat mk clause 2ary": 6470,
+          "sat mk clause nary": 10078,
+          "sat mk var": 3622,
+          "sat del clause": 504,
+          "sat conflicts": 2750,
+          "sat decisions": 4392,
+          "sat propagations 2ary": 262633,
+          "sat propagations nary": 359963,
+          "sat restarts": 125,
+          "sat minimized lits": 21419,
+          "sat subs resolution dyn": 1295,
+          "sat units": 425,
+          "sat backjumps": 2750,
+          "sat elim clauses": 298,
+          "sat elim literals": 36,
+          "sat subsumed": 23,
+          "sat subs resolution": 36,
+          "sat scc elim vars": 280,
+          "sat scc elim binary": 34,
+          "sat probing assigned": 39,
+          "num allocs": 158398938,
+          "rlimit count": 3186492,
+          "max memory": 21.82,
+          "memory": 21.13,
+          "time": 0.05
+        },
+        "seconds": 0.057721870951354504
+      }
+    },
+    {
+      "p": 509,
+      "order": 541,
+      "width": 1,
+      "seed": 73,
+      "encoding": "fold",
+      "target_kind": "positive",
+      "truth": "sat",
+      "status": "sat",
+      "verified": 1,
+      "query_ms_budget": 1500,
+      "query_seconds": 0.8210576819255948,
+      "build_seconds": 0.011547859059646726,
+      "ast_nodes": 452,
+      "field_products": 15,
+      "base_columns": "1/1/1/1",
+      "seed_attempts": 20,
+      "exact_coverage": 0.029574861367837338,
+      "reference_setup_seconds": 0.0006586480885744095,
+      "reference_query_seconds": 1.7062993720173836e-05,
+      "curve": {
+        "p": 509,
+        "a": 3,
+        "b": 3,
+        "order": 541,
+        "generator": [
+          2,
+          148
+        ]
+      },
+      "target": [
+        84,
+        179
+      ],
+      "intervals": [
+        {
+          "lower": 333,
+          "upper": 334
+        },
+        {
+          "lower": 497,
+          "upper": 498
+        },
+        {
+          "lower": 97,
+          "upper": 98
+        },
+        {
+          "lower": 67,
+          "upper": 68
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "points": [
+          [
+            333,
+            82
+          ],
+          [
+            497,
+            28
+          ],
+          [
+            97,
+            77
+          ],
+          [
+            67,
+            120
+          ]
+        ],
+        "solver_generation": 0,
+        "reset_after_unknown": false,
+        "representatives": [
+          [
+            333,
+            82
+          ],
+          [
+            497,
+            28
+          ],
+          [
+            97,
+            77
+          ],
+          [
+            67,
+            120
+          ]
+        ],
+        "signs": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "lift_group_additions": 13,
+        "sqrt_calls": 4,
+        "abscissae": [
+          333,
+          497,
+          97,
+          67
+        ],
+        "middle": [
+          152,
+          256
+        ],
+        "statistics": {
+          "sat mk clause 2ary": 25864,
+          "sat mk clause nary": 42832,
+          "sat mk var": 14662,
+          "sat del clause": 8520,
+          "sat conflicts": 7373,
+          "sat decisions": 8670,
+          "sat propagations 2ary": 4446880,
+          "sat propagations nary": 6686284,
+          "sat restarts": 897,
+          "sat minimized lits": 251442,
+          "sat subs resolution dyn": 25909,
+          "sat units": 3366,
+          "sat backjumps": 7373,
+          "sat elim clauses": 7259,
+          "sat elim literals": 18,
+          "sat subsumed": 14,
+          "sat subs resolution": 18,
+          "sat scc elim vars": 758,
+          "sat scc elim binary": 34,
+          "sat probing assigned": 42,
+          "num allocs": 379972097,
+          "rlimit count": 14231381,
+          "max memory": 32.41,
+          "memory": 32.41,
+          "time": 0.78
+        },
+        "seconds": 0.8210576819255948
+      }
+    },
+    {
+      "p": 509,
+      "order": 541,
+      "width": 1,
+      "seed": 73,
+      "encoding": "fold",
+      "target_kind": "absent",
+      "truth": "unsat",
+      "status": "unsat",
+      "verified": 1,
+      "query_ms_budget": 1500,
+      "query_seconds": 0.2150892149657011,
+      "build_seconds": 0.011547859059646726,
+      "ast_nodes": 452,
+      "field_products": 15,
+      "base_columns": "1/1/1/1",
+      "seed_attempts": 20,
+      "exact_coverage": 0.029574861367837338,
+      "reference_setup_seconds": 0.0006586480885744095,
+      "reference_query_seconds": 2.255314029753208e-05,
+      "curve": {
+        "p": 509,
+        "a": 3,
+        "b": 3,
+        "order": 541,
+        "generator": [
+          2,
+          148
+        ]
+      },
+      "target": [
+        2,
+        148
+      ],
+      "intervals": [
+        {
+          "lower": 333,
+          "upper": 334
+        },
+        {
+          "lower": 497,
+          "upper": 498
+        },
+        {
+          "lower": 97,
+          "upper": 98
+        },
+        {
+          "lower": 67,
+          "upper": 68
+        }
+      ],
+      "result": {
+        "status": "unsat",
+        "reason": "",
+        "points": null,
+        "solver_generation": 0,
+        "reset_after_unknown": false,
+        "statistics": {
+          "sat mk clause 2ary": 26014,
+          "sat mk clause nary": 43855,
+          "sat mk var": 14663,
+          "sat del clause": 10936,
+          "sat conflicts": 8424,
+          "sat decisions": 10682,
+          "sat propagations 2ary": 5270245,
+          "sat propagations nary": 7793673,
+          "sat restarts": 919,
+          "sat minimized lits": 301944,
+          "sat subs resolution dyn": 26725,
+          "sat units": 3405,
+          "sat backjumps": 8423,
+          "sat elim clauses": 7431,
+          "sat elim literals": 5563,
+          "sat subsumed": 2186,
+          "sat subs resolution": 5563,
+          "sat scc elim vars": 785,
+          "sat scc elim binary": 80,
+          "sat probing assigned": 45,
+          "num allocs": 565990476,
+          "rlimit count": 16263014,
+          "max memory": 38.21,
+          "memory": 32.93,
+          "time": 0.213
+        },
+        "seconds": 0.2150892149657011
+      }
+    },
+    {
+      "p": 509,
+      "order": 541,
+      "width": 1,
+      "seed": 73,
+      "encoding": "quotient",
+      "target_kind": "positive",
+      "truth": "sat",
+      "status": "unknown",
+      "verified": 0,
+      "query_ms_budget": 1500,
+      "query_seconds": 1.5392445079050958,
+      "build_seconds": 0.00962682906538248,
+      "ast_nodes": 343,
+      "field_products": 15,
+      "base_columns": "1/1/1/1",
+      "seed_attempts": 20,
+      "exact_coverage": 0.029574861367837338,
+      "reference_setup_seconds": 0.0006586480885744095,
+      "reference_query_seconds": 4.802108742296696e-05,
+      "curve": {
+        "p": 509,
+        "a": 3,
+        "b": 3,
+        "order": 541,
+        "generator": [
+          2,
+          148
+        ]
+      },
+      "target": [
+        84,
+        179
+      ],
+      "intervals": [
+        {
+          "lower": 333,
+          "upper": 334
+        },
+        {
+          "lower": 497,
+          "upper": 498
+        },
+        {
+          "lower": 97,
+          "upper": 98
+        },
+        {
+          "lower": 67,
+          "upper": 68
+        }
+      ],
+      "result": {
+        "status": "unknown",
+        "reason": "timeout",
+        "points": null,
+        "solver_generation": 0,
+        "reset_after_unknown": true,
+        "statistics": {
+          "sat mk clause 2ary": 22696,
+          "sat mk clause nary": 70897,
+          "sat mk var": 13808,
+          "sat gc clause": 9737,
+          "sat del clause": 13926,
+          "sat conflicts": 34228,
+          "sat decisions": 52640,
+          "sat propagations 2ary": 5203424,
+          "sat propagations nary": 9529298,
+          "sat restarts": 4044,
+          "sat minimized lits": 702942,
+          "sat subs resolution dyn": 53654,
+          "sat units": 2733,
+          "sat backjumps": 34228,
+          "sat elim clauses": 3449,
+          "sat elim literals": 11,
+          "sat subsumed": 27,
+          "sat subs resolution": 11,
+          "sat scc elim vars": 657,
+          "sat scc elim binary": 73,
+          "sat probing assigned": 42,
+          "num allocs": 1066610558,
+          "rlimit count": 30705662,
+          "max memory": 38.21,
+          "memory": 37.02,
+          "time": 1.5
+        },
+        "seconds": 1.5392445079050958
+      }
+    },
+    {
+      "p": 509,
+      "order": 541,
+      "width": 1,
+      "seed": 73,
+      "encoding": "quotient",
+      "target_kind": "absent",
+      "truth": "unsat",
+      "status": "unknown",
+      "verified": 0,
+      "query_ms_budget": 1500,
+      "query_seconds": 1.53928298689425,
+      "build_seconds": 0.00962682906538248,
+      "ast_nodes": 343,
+      "field_products": 15,
+      "base_columns": "1/1/1/1",
+      "seed_attempts": 20,
+      "exact_coverage": 0.029574861367837338,
+      "reference_setup_seconds": 0.0006586480885744095,
+      "reference_query_seconds": 2.213194966316223e-05,
+      "curve": {
+        "p": 509,
+        "a": 3,
+        "b": 3,
+        "order": 541,
+        "generator": [
+          2,
+          148
+        ]
+      },
+      "target": [
+        2,
+        148
+      ],
+      "intervals": [
+        {
+          "lower": 333,
+          "upper": 334
+        },
+        {
+          "lower": 497,
+          "upper": 498
+        },
+        {
+          "lower": 97,
+          "upper": 98
+        },
+        {
+          "lower": 67,
+          "upper": 68
+        }
+      ],
+      "result": {
+        "status": "unknown",
+        "reason": "timeout",
+        "points": null,
+        "solver_generation": 1,
+        "reset_after_unknown": true,
+        "statistics": {
+          "sat mk clause 2ary": 22723,
+          "sat mk clause nary": 65035,
+          "sat mk var": 13819,
+          "sat gc clause": 9760,
+          "sat del clause": 13979,
+          "sat conflicts": 28310,
+          "sat decisions": 52396,
+          "sat propagations 2ary": 7159144,
+          "sat propagations nary": 11882989,
+          "sat restarts": 3702,
+          "sat minimized lits": 699273,
+          "sat subs resolution dyn": 34102,
+          "sat units": 2763,
+          "sat backjumps": 28309,
+          "sat backtracks": 1,
+          "sat elim clauses": 3465,
+          "sat elim literals": 34,
+          "sat subsumed": 28,
+          "sat subs resolution": 34,
+          "sat scc elim vars": 656,
+          "sat scc elim binary": 50,
+          "sat probing assigned": 40,
+          "num allocs": 1729152353,
+          "rlimit count": 49493931,
+          "max memory": 38.21,
+          "memory": 35.21,
+          "time": 1.5
+        },
+        "seconds": 1.53928298689425
+      }
+    },
+    {
+      "p": 509,
+      "order": 541,
+      "width": 3,
+      "seed": 73,
+      "encoding": "fold",
+      "target_kind": "positive",
+      "truth": "sat",
+      "status": "unknown",
+      "verified": 0,
+      "query_ms_budget": 1500,
+      "query_seconds": 1.5594142070040107,
+      "build_seconds": 0.01013638498261571,
+      "ast_nodes": 452,
+      "field_products": 15,
+      "base_columns": "2/1/2/1",
+      "seed_attempts": 1,
+      "exact_coverage": 0.11829944547134935,
+      "reference_setup_seconds": 0.0004614850040525198,
+      "reference_query_seconds": 1.423596404492855e-05,
+      "curve": {
+        "p": 509,
+        "a": 3,
+        "b": 3,
+        "order": 541,
+        "generator": [
+          2,
+          148
+        ]
+      },
+      "target": [
+        411,
+        26
+      ],
+      "intervals": [
+        {
+          "lower": 213,
+          "upper": 216
+        },
+        {
+          "lower": 93,
+          "upper": 96
+        },
+        {
+          "lower": 384,
+          "upper": 387
+        },
+        {
+          "lower": 366,
+          "upper": 369
+        }
+      ],
+      "result": {
+        "status": "unknown",
+        "reason": "timeout",
+        "points": null,
+        "solver_generation": 0,
+        "reset_after_unknown": true,
+        "statistics": {
+          "sat mk clause 2ary": 25476,
+          "sat mk clause nary": 48783,
+          "sat mk var": 14660,
+          "sat del clause": 2536,
+          "sat conflicts": 13385,
+          "sat decisions": 19515,
+          "sat propagations 2ary": 6326652,
+          "sat propagations nary": 9463131,
+          "sat restarts": 1179,
+          "sat minimized lits": 681587,
+          "sat subs resolution dyn": 37629,
+          "sat units": 1271,
+          "sat backjumps": 13385,
+          "sat elim clauses": 1909,
+          "sat elim literals": 19,
+          "sat subsumed": 33,
+          "sat subs resolution": 19,
+          "sat scc elim vars": 409,
+          "sat scc elim binary": 50,
+          "sat probing assigned": 304,
+          "num allocs": 2532041100,
+          "rlimit count": 65269355,
+          "max memory": 38.21,
+          "memory": 35.4,
+          "time": 1.502
+        },
+        "seconds": 1.5594142070040107
+      }
+    },
+    {
+      "p": 509,
+      "order": 541,
+      "width": 3,
+      "seed": 73,
+      "encoding": "fold",
+      "target_kind": "absent",
+      "truth": "unsat",
+      "status": "unknown",
+      "verified": 0,
+      "query_ms_budget": 1500,
+      "query_seconds": 1.5816781660541892,
+      "build_seconds": 0.01013638498261571,
+      "ast_nodes": 452,
+      "field_products": 15,
+      "base_columns": "2/1/2/1",
+      "seed_attempts": 1,
+      "exact_coverage": 0.11829944547134935,
+      "reference_setup_seconds": 0.0004614850040525198,
+      "reference_query_seconds": 3.412389196455479e-05,
+      "curve": {
+        "p": 509,
+        "a": 3,
+        "b": 3,
+        "order": 541,
+        "generator": [
+          2,
+          148
+        ]
+      },
+      "target": [
+        335,
+        484
+      ],
+      "intervals": [
+        {
+          "lower": 213,
+          "upper": 216
+        },
+        {
+          "lower": 93,
+          "upper": 96
+        },
+        {
+          "lower": 384,
+          "upper": 387
+        },
+        {
+          "lower": 366,
+          "upper": 369
+        }
+      ],
+      "result": {
+        "status": "unknown",
+        "reason": "timeout",
+        "points": null,
+        "solver_generation": 1,
+        "reset_after_unknown": true,
+        "statistics": {
+          "sat mk clause 2ary": 25595,
+          "sat mk clause nary": 57861,
+          "sat mk var": 14638,
+          "sat gc clause": 9836,
+          "sat del clause": 12369,
+          "sat conflicts": 22633,
+          "sat decisions": 30191,
+          "sat propagations 2ary": 5291635,
+          "sat propagations nary": 7207966,
+          "sat restarts": 2327,
+          "sat minimized lits": 596231,
+          "sat subs resolution dyn": 43813,
+          "sat units": 1253,
+          "sat backjumps": 22633,
+          "sat elim clauses": 1888,
+          "sat elim literals": 13,
+          "sat subsumed": 47,
+          "sat subs resolution": 13,
+          "sat scc elim vars": 412,
+          "sat scc elim binary": 36,
+          "sat probing assigned": 300,
+          "num allocs": 3529307554,
+          "rlimit count": 77608439,
+          "max memory": 38.21,
+          "memory": 36.04,
+          "time": 1.5
+        },
+        "seconds": 1.5816781660541892
+      }
+    },
+    {
+      "p": 509,
+      "order": 541,
+      "width": 3,
+      "seed": 73,
+      "encoding": "quotient",
+      "target_kind": "positive",
+      "truth": "sat",
+      "status": "unknown",
+      "verified": 0,
+      "query_ms_budget": 1500,
+      "query_seconds": 1.5630839050281793,
+      "build_seconds": 0.016575524816289544,
+      "ast_nodes": 343,
+      "field_products": 15,
+      "base_columns": "2/1/2/1",
+      "seed_attempts": 1,
+      "exact_coverage": 0.11829944547134935,
+      "reference_setup_seconds": 0.0004614850040525198,
+      "reference_query_seconds": 5.176803097128868e-05,
+      "curve": {
+        "p": 509,
+        "a": 3,
+        "b": 3,
+        "order": 541,
+        "generator": [
+          2,
+          148
+        ]
+      },
+      "target": [
+        411,
+        26
+      ],
+      "intervals": [
+        {
+          "lower": 213,
+          "upper": 216
+        },
+        {
+          "lower": 93,
+          "upper": 96
+        },
+        {
+          "lower": 384,
+          "upper": 387
+        },
+        {
+          "lower": 366,
+          "upper": 369
+        }
+      ],
+      "result": {
+        "status": "unknown",
+        "reason": "timeout",
+        "points": null,
+        "solver_generation": 0,
+        "reset_after_unknown": true,
+        "statistics": {
+          "sat mk clause 2ary": 22788,
+          "sat mk clause nary": 72642,
+          "sat mk var": 13826,
+          "sat gc clause": 9851,
+          "sat del clause": 11821,
+          "sat conflicts": 35665,
+          "sat decisions": 45227,
+          "sat propagations 2ary": 4397851,
+          "sat propagations nary": 7513729,
+          "sat restarts": 3492,
+          "sat minimized lits": 607766,
+          "sat subs resolution dyn": 66982,
+          "sat units": 1198,
+          "sat backjumps": 35659,
+          "sat backtracks": 6,
+          "sat elim clauses": 1382,
+          "sat elim literals": 31,
+          "sat subsumed": 53,
+          "sat subs resolution": 31,
+          "sat scc elim vars": 653,
+          "sat scc elim binary": 51,
+          "sat probing assigned": 155,
+          "rlimit count": 89238535,
+          "max memory": 38.21,
+          "memory": 37.42,
+          "num allocs": 4699077695.0,
+          "time": 1.5
+        },
+        "seconds": 1.5630839050281793
+      }
+    },
+    {
+      "p": 509,
+      "order": 541,
+      "width": 3,
+      "seed": 73,
+      "encoding": "quotient",
+      "target_kind": "absent",
+      "truth": "unsat",
+      "status": "unknown",
+      "verified": 0,
+      "query_ms_budget": 1500,
+      "query_seconds": 1.5482277940027416,
+      "build_seconds": 0.016575524816289544,
+      "ast_nodes": 343,
+      "field_products": 15,
+      "base_columns": "2/1/2/1",
+      "seed_attempts": 1,
+      "exact_coverage": 0.11829944547134935,
+      "reference_setup_seconds": 0.0004614850040525198,
+      "reference_query_seconds": 2.159085124731064e-05,
+      "curve": {
+        "p": 509,
+        "a": 3,
+        "b": 3,
+        "order": 541,
+        "generator": [
+          2,
+          148
+        ]
+      },
+      "target": [
+        335,
+        484
+      ],
+      "intervals": [
+        {
+          "lower": 213,
+          "upper": 216
+        },
+        {
+          "lower": 93,
+          "upper": 96
+        },
+        {
+          "lower": 384,
+          "upper": 387
+        },
+        {
+          "lower": 366,
+          "upper": 369
+        }
+      ],
+      "result": {
+        "status": "unknown",
+        "reason": "timeout",
+        "points": null,
+        "solver_generation": 1,
+        "reset_after_unknown": true,
+        "statistics": {
+          "sat mk clause 2ary": 23044,
+          "sat mk clause nary": 72542,
+          "sat mk var": 13815,
+          "sat gc clause": 9736,
+          "sat del clause": 11525,
+          "sat conflicts": 36126,
+          "sat decisions": 55924,
+          "sat propagations 2ary": 5879395,
+          "sat propagations nary": 10051023,
+          "sat restarts": 3237,
+          "sat minimized lits": 725269,
+          "sat subs resolution dyn": 40381,
+          "sat units": 1326,
+          "sat backjumps": 36124,
+          "sat backtracks": 2,
+          "sat elim clauses": 1258,
+          "sat elim literals": 11,
+          "sat subsumed": 25,
+          "sat subs resolution": 11,
+          "sat scc elim vars": 653,
+          "sat scc elim binary": 36,
+          "sat probing assigned": 160,
+          "rlimit count": 104815369,
+          "max memory": 38.21,
+          "memory": 36.76,
+          "num allocs": 6057072115.0,
+          "time": 1.5
+        },
+        "seconds": 1.5482277940027416
+      }
+    },
+    {
+      "p": 2039,
+      "order": 2113,
+      "width": 1,
+      "seed": 73,
+      "encoding": "fold",
+      "target_kind": "positive",
+      "truth": "sat",
+      "status": "sat",
+      "verified": 1,
+      "query_ms_budget": 1500,
+      "query_seconds": 0.8591452010441571,
+      "build_seconds": 0.012583171017467976,
+      "ast_nodes": 454,
+      "field_products": 15,
+      "base_columns": "1/1/1/1",
+      "seed_attempts": 9,
+      "exact_coverage": 0.007572172266919072,
+      "reference_setup_seconds": 0.0004934349562972784,
+      "reference_query_seconds": 3.009708598256111e-05,
+      "curve": {
+        "p": 2039,
+        "a": 1,
+        "b": 8,
+        "order": 2113,
+        "generator": [
+          0,
+          637
+        ]
+      },
+      "target": [
+        977,
+        650
+      ],
+      "intervals": [
+        {
+          "lower": 1751,
+          "upper": 1752
+        },
+        {
+          "lower": 114,
+          "upper": 115
+        },
+        {
+          "lower": 1919,
+          "upper": 1920
+        },
+        {
+          "lower": 542,
+          "upper": 543
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "points": [
+          [
+            1751,
+            83
+          ],
+          [
+            114,
+            125
+          ],
+          [
+            1919,
+            687
+          ],
+          [
+            542,
+            205
+          ]
+        ],
+        "solver_generation": 0,
+        "reset_after_unknown": false,
+        "representatives": [
+          [
+            1751,
+            83
+          ],
+          [
+            114,
+            125
+          ],
+          [
+            1919,
+            687
+          ],
+          [
+            542,
+            205
+          ]
+        ],
+        "signs": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "lift_group_additions": 13,
+        "sqrt_calls": 4,
+        "abscissae": [
+          1751,
+          114,
+          1919,
+          542
+        ],
+        "middle": [
+          1846,
+          85
+        ],
+        "statistics": {
+          "sat mk clause 2ary": 36423,
+          "sat mk clause nary": 46539,
+          "sat mk var": 18464,
+          "sat del clause": 9941,
+          "sat conflicts": 8276,
+          "sat decisions": 11923,
+          "sat propagations 2ary": 5232875,
+          "sat propagations nary": 6406675,
+          "sat restarts": 927,
+          "sat minimized lits": 444303,
+          "sat subs resolution dyn": 16523,
+          "sat units": 4270,
+          "sat backjumps": 8275,
+          "sat backtracks": 1,
+          "sat elim clauses": 8300,
+          "sat elim literals": 7,
+          "sat subsumed": 33,
+          "sat subs resolution": 7,
+          "sat scc elim vars": 1013,
+          "sat scc elim binary": 55,
+          "sat probing assigned": 44,
+          "rlimit count": 116589295,
+          "max memory": 38.21,
+          "memory": 35.86,
+          "num allocs": 7536805454.0,
+          "time": 0.815
+        },
+        "seconds": 0.8591452010441571
+      }
+    },
+    {
+      "p": 2039,
+      "order": 2113,
+      "width": 1,
+      "seed": 73,
+      "encoding": "fold",
+      "target_kind": "absent",
+      "truth": "unsat",
+      "status": "unknown",
+      "verified": 0,
+      "query_ms_budget": 1500,
+      "query_seconds": 1.5166914949659258,
+      "build_seconds": 0.012583171017467976,
+      "ast_nodes": 454,
+      "field_products": 15,
+      "base_columns": "1/1/1/1",
+      "seed_attempts": 9,
+      "exact_coverage": 0.007572172266919072,
+      "reference_setup_seconds": 0.0004934349562972784,
+      "reference_query_seconds": 1.8635066226124763e-05,
+      "curve": {
+        "p": 2039,
+        "a": 1,
+        "b": 8,
+        "order": 2113,
+        "generator": [
+          0,
+          637
+        ]
+      },
+      "target": [
+        0,
+        637
+      ],
+      "intervals": [
+        {
+          "lower": 1751,
+          "upper": 1752
+        },
+        {
+          "lower": 114,
+          "upper": 115
+        },
+        {
+          "lower": 1919,
+          "upper": 1920
+        },
+        {
+          "lower": 542,
+          "upper": 543
+        }
+      ],
+      "result": {
+        "status": "unknown",
+        "reason": "timeout",
+        "points": null,
+        "solver_generation": 0,
+        "reset_after_unknown": true,
+        "statistics": {
+          "sat mk clause 2ary": 36644,
+          "sat mk clause nary": 55978,
+          "sat mk var": 18465,
+          "sat del clause": 11905,
+          "sat conflicts": 17811,
+          "sat decisions": 23453,
+          "sat propagations 2ary": 13790112,
+          "sat propagations nary": 17807796,
+          "sat restarts": 1618,
+          "sat minimized lits": 1048293,
+          "sat subs resolution dyn": 23555,
+          "sat units": 4304,
+          "sat backjumps": 17810,
+          "sat backtracks": 1,
+          "sat elim clauses": 8413,
+          "sat elim literals": 2185,
+          "sat subsumed": 1816,
+          "sat subs resolution": 2185,
+          "sat scc elim vars": 1053,
+          "sat scc elim binary": 94,
+          "sat probing assigned": 51,
+          "rlimit count": 136238522,
+          "max memory": 43.12,
+          "memory": 37.78,
+          "num allocs": 8414438508.0,
+          "time": 1.5
+        },
+        "seconds": 1.5166914949659258
+      }
+    },
+    {
+      "p": 2039,
+      "order": 2113,
+      "width": 1,
+      "seed": 73,
+      "encoding": "quotient",
+      "target_kind": "positive",
+      "truth": "sat",
+      "status": "unknown",
+      "verified": 0,
+      "query_ms_budget": 1500,
+      "query_seconds": 1.6066761929541826,
+      "build_seconds": 0.010334230028092861,
+      "ast_nodes": 345,
+      "field_products": 15,
+      "base_columns": "1/1/1/1",
+      "seed_attempts": 9,
+      "exact_coverage": 0.007572172266919072,
+      "reference_setup_seconds": 0.0004934349562972784,
+      "reference_query_seconds": 8.232612162828445e-05,
+      "curve": {
+        "p": 2039,
+        "a": 1,
+        "b": 8,
+        "order": 2113,
+        "generator": [
+          0,
+          637
+        ]
+      },
+      "target": [
+        977,
+        650
+      ],
+      "intervals": [
+        {
+          "lower": 1751,
+          "upper": 1752
+        },
+        {
+          "lower": 114,
+          "upper": 115
+        },
+        {
+          "lower": 1919,
+          "upper": 1920
+        },
+        {
+          "lower": 542,
+          "upper": 543
+        }
+      ],
+      "result": {
+        "status": "unknown",
+        "reason": "timeout",
+        "points": null,
+        "solver_generation": 0,
+        "reset_after_unknown": true,
+        "statistics": {
+          "sat mk clause 2ary": 34541,
+          "sat mk clause nary": 120657,
+          "sat mk var": 26859,
+          "sat gc clause": 9765,
+          "sat del clause": 15296,
+          "sat conflicts": 29564,
+          "sat decisions": 40363,
+          "sat propagations 2ary": 4388217,
+          "sat propagations nary": 11886246,
+          "sat restarts": 2059,
+          "sat minimized lits": 476909,
+          "sat subs resolution dyn": 51236,
+          "sat units": 2896,
+          "sat backjumps": 29564,
+          "sat elim clauses": 4598,
+          "sat elim literals": 15,
+          "sat subsumed": 19,
+          "sat subs resolution": 15,
+          "sat scc elim vars": 845,
+          "sat scc elim binary": 67,
+          "sat probing assigned": 32,
+          "rlimit count": 152132272,
+          "max memory": 47.28,
+          "memory": 47.27,
+          "num allocs": 11124938116.0,
+          "time": 1.5
+        },
+        "seconds": 1.6066761929541826
+      }
+    },
+    {
+      "p": 2039,
+      "order": 2113,
+      "width": 1,
+      "seed": 73,
+      "encoding": "quotient",
+      "target_kind": "absent",
+      "truth": "unsat",
+      "status": "unknown",
+      "verified": 0,
+      "query_ms_budget": 1500,
+      "query_seconds": 1.5940758578944951,
+      "build_seconds": 0.010334230028092861,
+      "ast_nodes": 345,
+      "field_products": 15,
+      "base_columns": "1/1/1/1",
+      "seed_attempts": 9,
+      "exact_coverage": 0.007572172266919072,
+      "reference_setup_seconds": 0.0004934349562972784,
+      "reference_query_seconds": 2.1251151338219643e-05,
+      "curve": {
+        "p": 2039,
+        "a": 1,
+        "b": 8,
+        "order": 2113,
+        "generator": [
+          0,
+          637
+        ]
+      },
+      "target": [
+        0,
+        637
+      ],
+      "intervals": [
+        {
+          "lower": 1751,
+          "upper": 1752
+        },
+        {
+          "lower": 114,
+          "upper": 115
+        },
+        {
+          "lower": 1919,
+          "upper": 1920
+        },
+        {
+          "lower": 542,
+          "upper": 543
+        }
+      ],
+      "result": {
+        "status": "unknown",
+        "reason": "timeout",
+        "points": null,
+        "solver_generation": 1,
+        "reset_after_unknown": true,
+        "statistics": {
+          "sat mk clause 2ary": 34641,
+          "sat mk clause nary": 123547,
+          "sat mk var": 26821,
+          "sat gc clause": 9735,
+          "sat del clause": 15225,
+          "sat conflicts": 32656,
+          "sat decisions": 44721,
+          "sat propagations 2ary": 4946701,
+          "sat propagations nary": 12173013,
+          "sat restarts": 2994,
+          "sat minimized lits": 686156,
+          "sat subs resolution dyn": 43701,
+          "sat units": 2823,
+          "sat backjumps": 32650,
+          "sat backtracks": 6,
+          "sat elim clauses": 4584,
+          "sat elim literals": 10,
+          "sat subsumed": 23,
+          "sat subs resolution": 10,
+          "sat scc elim vars": 841,
+          "sat scc elim binary": 105,
+          "sat probing assigned": 34,
+          "rlimit count": 168856923,
+          "max memory": 47.78,
+          "memory": 46.56,
+          "num allocs": 14598522262.0,
+          "time": 1.5
+        },
+        "seconds": 1.5940758578944951
+      }
+    },
+    {
+      "p": 2039,
+      "order": 2113,
+      "width": 2,
+      "seed": 73,
+      "encoding": "fold",
+      "target_kind": "positive",
+      "truth": "sat",
+      "status": "unknown",
+      "verified": 0,
+      "query_ms_budget": 1500,
+      "query_seconds": 1.563634729012847,
+      "build_seconds": 0.011487886076793075,
+      "ast_nodes": 454,
+      "field_products": 15,
+      "base_columns": "2/1/2/2",
+      "seed_attempts": 1,
+      "exact_coverage": 0.06057737813535258,
+      "reference_setup_seconds": 0.0006499208975583315,
+      "reference_query_seconds": 5.4993899539113045e-05,
+      "curve": {
+        "p": 2039,
+        "a": 1,
+        "b": 8,
+        "order": 2113,
+        "generator": [
+          0,
+          637
+        ]
+      },
+      "target": [
+        1868,
+        1379
+      ],
+      "intervals": [
+        {
+          "lower": 572,
+          "upper": 574
+        },
+        {
+          "lower": 250,
+          "upper": 252
+        },
+        {
+          "lower": 1028,
+          "upper": 1030
+        },
+        {
+          "lower": 982,
+          "upper": 984
+        }
+      ],
+      "result": {
+        "status": "unknown",
+        "reason": "timeout",
+        "points": null,
+        "solver_generation": 0,
+        "reset_after_unknown": true,
+        "statistics": {
+          "sat mk clause 2ary": 35950,
+          "sat mk clause nary": 51898,
+          "sat mk var": 18474,
+          "sat del clause": 4168,
+          "sat conflicts": 13903,
+          "sat decisions": 20300,
+          "sat propagations 2ary": 8285295,
+          "sat propagations nary": 10385481,
+          "sat restarts": 1581,
+          "sat minimized lits": 1462286,
+          "sat subs resolution dyn": 21891,
+          "sat units": 2216,
+          "sat backjumps": 13903,
+          "sat elim clauses": 3099,
+          "sat elim literals": 19,
+          "sat subsumed": 34,
+          "sat subs resolution": 19,
+          "sat scc elim vars": 693,
+          "sat scc elim binary": 80,
+          "sat probing assigned": 461,
+          "rlimit count": 187656735,
+          "max memory": 47.78,
+          "memory": 38.27,
+          "num allocs": 17541699002.0,
+          "time": 1.501
+        },
+        "seconds": 1.563634729012847
+      }
+    },
+    {
+      "p": 2039,
+      "order": 2113,
+      "width": 2,
+      "seed": 73,
+      "encoding": "fold",
+      "target_kind": "absent",
+      "truth": "unsat",
+      "status": "unknown",
+      "verified": 0,
+      "query_ms_budget": 1500,
+      "query_seconds": 1.5513924399856478,
+      "build_seconds": 0.011487886076793075,
+      "ast_nodes": 454,
+      "field_products": 15,
+      "base_columns": "2/1/2/2",
+      "seed_attempts": 1,
+      "exact_coverage": 0.06057737813535258,
+      "reference_setup_seconds": 0.0006499208975583315,
+      "reference_query_seconds": 4.28010243922472e-05,
+      "curve": {
+        "p": 2039,
+        "a": 1,
+        "b": 8,
+        "order": 2113,
+        "generator": [
+          0,
+          637
+        ]
+      },
+      "target": [
+        0,
+        637
+      ],
+      "intervals": [
+        {
+          "lower": 572,
+          "upper": 574
+        },
+        {
+          "lower": 250,
+          "upper": 252
+        },
+        {
+          "lower": 1028,
+          "upper": 1030
+        },
+        {
+          "lower": 982,
+          "upper": 984
+        }
+      ],
+      "result": {
+        "status": "unknown",
+        "reason": "timeout",
+        "points": null,
+        "solver_generation": 1,
+        "reset_after_unknown": true,
+        "statistics": {
+          "sat mk clause 2ary": 35910,
+          "sat mk clause nary": 53534,
+          "sat mk var": 18471,
+          "sat del clause": 4174,
+          "sat conflicts": 15500,
+          "sat decisions": 20673,
+          "sat propagations 2ary": 7690284,
+          "sat propagations nary": 9942725,
+          "sat restarts": 1498,
+          "sat minimized lits": 1375124,
+          "sat subs resolution dyn": 27991,
+          "sat units": 2224,
+          "sat backjumps": 15500,
+          "sat elim clauses": 3102,
+          "sat elim literals": 54,
+          "sat subsumed": 29,
+          "sat subs resolution": 54,
+          "sat scc elim vars": 698,
+          "sat scc elim binary": 66,
+          "sat probing assigned": 463,
+          "rlimit count": 205417605,
+          "max memory": 47.78,
+          "memory": 38.5,
+          "num allocs": 20373359554.0,
+          "time": 1.501
+        },
+        "seconds": 1.5513924399856478
+      }
+    },
+    {
+      "p": 2039,
+      "order": 2113,
+      "width": 2,
+      "seed": 73,
+      "encoding": "quotient",
+      "target_kind": "positive",
+      "truth": "sat",
+      "status": "unknown",
+      "verified": 0,
+      "query_ms_budget": 1500,
+      "query_seconds": 1.6053085329476744,
+      "build_seconds": 0.011423643911257386,
+      "ast_nodes": 345,
+      "field_products": 15,
+      "base_columns": "2/1/2/2",
+      "seed_attempts": 1,
+      "exact_coverage": 0.06057737813535258,
+      "reference_setup_seconds": 0.0006499208975583315,
+      "reference_query_seconds": 4.0637096390128136e-05,
+      "curve": {
+        "p": 2039,
+        "a": 1,
+        "b": 8,
+        "order": 2113,
+        "generator": [
+          0,
+          637
+        ]
+      },
+      "target": [
+        1868,
+        1379
+      ],
+      "intervals": [
+        {
+          "lower": 572,
+          "upper": 574
+        },
+        {
+          "lower": 250,
+          "upper": 252
+        },
+        {
+          "lower": 1028,
+          "upper": 1030
+        },
+        {
+          "lower": 982,
+          "upper": 984
+        }
+      ],
+      "result": {
+        "status": "unknown",
+        "reason": "timeout",
+        "points": null,
+        "solver_generation": 0,
+        "reset_after_unknown": true,
+        "statistics": {
+          "sat mk clause 2ary": 35078,
+          "sat mk clause nary": 116356,
+          "sat mk var": 26853,
+          "sat gc clause": 9772,
+          "sat del clause": 13736,
+          "sat conflicts": 24841,
+          "sat decisions": 36694,
+          "sat propagations 2ary": 5455938,
+          "sat propagations nary": 11899270,
+          "sat restarts": 2575,
+          "sat minimized lits": 445316,
+          "sat subs resolution dyn": 61110,
+          "sat units": 1927,
+          "sat backjumps": 24828,
+          "sat backtracks": 13,
+          "sat elim clauses": 2938,
+          "sat elim literals": 28,
+          "sat subsumed": 30,
+          "sat subs resolution": 28,
+          "sat scc elim vars": 984,
+          "sat scc elim binary": 70,
+          "sat probing assigned": 172,
+          "rlimit count": 222567302,
+          "max memory": 48.16,
+          "memory": 48.16,
+          "num allocs": 24788546942.0,
+          "time": 1.5
+        },
+        "seconds": 1.6053085329476744
+      }
+    },
+    {
+      "p": 2039,
+      "order": 2113,
+      "width": 2,
+      "seed": 73,
+      "encoding": "quotient",
+      "target_kind": "absent",
+      "truth": "unsat",
+      "status": "unknown",
+      "verified": 0,
+      "query_ms_budget": 1500,
+      "query_seconds": 1.6294838138855994,
+      "build_seconds": 0.011423643911257386,
+      "ast_nodes": 345,
+      "field_products": 15,
+      "base_columns": "2/1/2/2",
+      "seed_attempts": 1,
+      "exact_coverage": 0.06057737813535258,
+      "reference_setup_seconds": 0.0006499208975583315,
+      "reference_query_seconds": 3.351294435560703e-05,
+      "curve": {
+        "p": 2039,
+        "a": 1,
+        "b": 8,
+        "order": 2113,
+        "generator": [
+          0,
+          637
+        ]
+      },
+      "target": [
+        0,
+        637
+      ],
+      "intervals": [
+        {
+          "lower": 572,
+          "upper": 574
+        },
+        {
+          "lower": 250,
+          "upper": 252
+        },
+        {
+          "lower": 1028,
+          "upper": 1030
+        },
+        {
+          "lower": 982,
+          "upper": 984
+        }
+      ],
+      "result": {
+        "status": "unknown",
+        "reason": "timeout",
+        "points": null,
+        "solver_generation": 1,
+        "reset_after_unknown": true,
+        "statistics": {
+          "sat mk clause 2ary": 35333,
+          "sat mk clause nary": 120888,
+          "sat mk var": 26832,
+          "sat gc clause": 9577,
+          "sat del clause": 13368,
+          "sat conflicts": 30085,
+          "sat decisions": 50450,
+          "sat propagations 2ary": 7534054,
+          "sat propagations nary": 13032446,
+          "sat restarts": 1890,
+          "sat minimized lits": 491956,
+          "sat subs resolution dyn": 42480,
+          "sat units": 2448,
+          "sat backjumps": 30074,
+          "sat backtracks": 11,
+          "sat elim clauses": 2749,
+          "sat elim literals": 59,
+          "sat subsumed": 32,
+          "sat subs resolution": 59,
+          "sat scc elim vars": 982,
+          "sat scc elim binary": 69,
+          "sat probing assigned": 177,
+          "rlimit count": 242611395,
+          "max memory": 48.67,
+          "memory": 46.54,
+          "num allocs": 30101647460.0,
+          "time": 1.5
+        },
+        "seconds": 1.6294838138855994
+      }
+    },
+    {
+      "p": 2039,
+      "order": 2113,
+      "width": 4,
+      "seed": 73,
+      "encoding": "fold",
+      "target_kind": "positive",
+      "truth": "sat",
+      "status": "unknown",
+      "verified": 0,
+      "query_ms_budget": 1500,
+      "query_seconds": 1.585417800815776,
+      "build_seconds": 0.015241327928379178,
+      "ast_nodes": 454,
+      "field_products": 15,
+      "base_columns": "4/2/4/4",
+      "seed_attempts": 1,
+      "exact_coverage": 0.6644581164221486,
+      "reference_setup_seconds": 0.007918904069811106,
+      "reference_query_seconds": 9.25248023122549e-05,
+      "curve": {
+        "p": 2039,
+        "a": 1,
+        "b": 8,
+        "order": 2113,
+        "generator": [
+          0,
+          637
+        ]
+      },
+      "target": [
+        1995,
+        137
+      ],
+      "intervals": [
+        {
+          "lower": 572,
+          "upper": 576
+        },
+        {
+          "lower": 248,
+          "upper": 252
+        },
+        {
+          "lower": 1028,
+          "upper": 1032
+        },
+        {
+          "lower": 980,
+          "upper": 984
+        }
+      ],
+      "result": {
+        "status": "unknown",
+        "reason": "timeout",
+        "points": null,
+        "solver_generation": 0,
+        "reset_after_unknown": true,
+        "statistics": {
+          "sat mk clause 2ary": 35748,
+          "sat mk clause nary": 51754,
+          "sat mk var": 18448,
+          "sat del clause": 3752,
+          "sat conflicts": 13665,
+          "sat decisions": 17911,
+          "sat propagations 2ary": 8900942,
+          "sat propagations nary": 10417044,
+          "sat restarts": 2034,
+          "sat minimized lits": 657488,
+          "sat subs resolution dyn": 44491,
+          "sat units": 1731,
+          "sat backjumps": 13663,
+          "sat backtracks": 2,
+          "sat elim clauses": 2750,
+          "sat elim literals": 36,
+          "sat subsumed": 33,
+          "sat subs resolution": 36,
+          "sat scc elim vars": 686,
+          "sat scc elim binary": 78,
+          "sat probing assigned": 165,
+          "rlimit count": 261899607,
+          "max memory": 48.67,
+          "memory": 40.16,
+          "num allocs": 34529167365.0,
+          "time": 1.5
+        },
+        "seconds": 1.585417800815776
+      }
+    },
+    {
+      "p": 2039,
+      "order": 2113,
+      "width": 4,
+      "seed": 73,
+      "encoding": "fold",
+      "target_kind": "absent",
+      "truth": "unsat",
+      "status": "unknown",
+      "verified": 0,
+      "query_ms_budget": 1500,
+      "query_seconds": 1.546655495185405,
+      "build_seconds": 0.015241327928379178,
+      "ast_nodes": 454,
+      "field_products": 15,
+      "base_columns": "4/2/4/4",
+      "seed_attempts": 1,
+      "exact_coverage": 0.6644581164221486,
+      "reference_setup_seconds": 0.007918904069811106,
+      "reference_query_seconds": 2.0789913833141327e-05,
+      "curve": {
+        "p": 2039,
+        "a": 1,
+        "b": 8,
+        "order": 2113,
+        "generator": [
+          0,
+          637
+        ]
+      },
+      "target": [
+        0,
+        637
+      ],
+      "intervals": [
+        {
+          "lower": 572,
+          "upper": 576
+        },
+        {
+          "lower": 248,
+          "upper": 252
+        },
+        {
+          "lower": 1028,
+          "upper": 1032
+        },
+        {
+          "lower": 980,
+          "upper": 984
+        }
+      ],
+      "result": {
+        "status": "unknown",
+        "reason": "timeout",
+        "points": null,
+        "solver_generation": 1,
+        "reset_after_unknown": true,
+        "statistics": {
+          "sat mk clause 2ary": 35913,
+          "sat mk clause nary": 52246,
+          "sat mk var": 18469,
+          "sat del clause": 3746,
+          "sat conflicts": 14249,
+          "sat decisions": 17598,
+          "sat propagations 2ary": 8365628,
+          "sat propagations nary": 9182320,
+          "sat restarts": 1459,
+          "sat minimized lits": 694673,
+          "sat subs resolution dyn": 40285,
+          "sat units": 1741,
+          "sat backjumps": 14249,
+          "sat elim clauses": 2750,
+          "sat elim literals": 9,
+          "sat subsumed": 24,
+          "sat subs resolution": 9,
+          "sat scc elim vars": 689,
+          "sat scc elim binary": 79,
+          "sat probing assigned": 170,
+          "rlimit count": 279496782,
+          "max memory": 48.67,
+          "memory": 39.1,
+          "num allocs": 38690752777.0,
+          "time": 1.5
+        },
+        "seconds": 1.546655495185405
+      }
+    },
+    {
+      "p": 2039,
+      "order": 2113,
+      "width": 4,
+      "seed": 73,
+      "encoding": "quotient",
+      "target_kind": "positive",
+      "truth": "sat",
+      "status": "unknown",
+      "verified": 0,
+      "query_ms_budget": 1500,
+      "query_seconds": 1.5965874278917909,
+      "build_seconds": 0.00916934316046536,
+      "ast_nodes": 345,
+      "field_products": 15,
+      "base_columns": "4/2/4/4",
+      "seed_attempts": 1,
+      "exact_coverage": 0.6644581164221486,
+      "reference_setup_seconds": 0.007918904069811106,
+      "reference_query_seconds": 2.522813156247139e-05,
+      "curve": {
+        "p": 2039,
+        "a": 1,
+        "b": 8,
+        "order": 2113,
+        "generator": [
+          0,
+          637
+        ]
+      },
+      "target": [
+        1995,
+        137
+      ],
+      "intervals": [
+        {
+          "lower": 572,
+          "upper": 576
+        },
+        {
+          "lower": 248,
+          "upper": 252
+        },
+        {
+          "lower": 1028,
+          "upper": 1032
+        },
+        {
+          "lower": 980,
+          "upper": 984
+        }
+      ],
+      "result": {
+        "status": "unknown",
+        "reason": "timeout",
+        "points": null,
+        "solver_generation": 0,
+        "reset_after_unknown": true,
+        "statistics": {
+          "sat mk clause 2ary": 34737,
+          "sat mk clause nary": 115186,
+          "sat mk var": 26818,
+          "sat gc clause": 9800,
+          "sat del clause": 13193,
+          "sat conflicts": 23779,
+          "sat decisions": 30336,
+          "sat propagations 2ary": 7492366,
+          "sat propagations nary": 11143184,
+          "sat restarts": 2330,
+          "sat minimized lits": 422913,
+          "sat subs resolution dyn": 75685,
+          "sat units": 1671,
+          "sat backjumps": 23779,
+          "sat elim clauses": 2444,
+          "sat elim literals": 58,
+          "sat subsumed": 27,
+          "sat subs resolution": 58,
+          "sat scc elim vars": 974,
+          "sat scc elim binary": 82,
+          "sat probing assigned": 90,
+          "rlimit count": 297822502,
+          "max memory": 48.67,
+          "memory": 47.73,
+          "num allocs": 44597343269.0,
+          "time": 1.5
+        },
+        "seconds": 1.5965874278917909
+      }
+    },
+    {
+      "p": 2039,
+      "order": 2113,
+      "width": 4,
+      "seed": 73,
+      "encoding": "quotient",
+      "target_kind": "absent",
+      "truth": "unsat",
+      "status": "unknown",
+      "verified": 0,
+      "query_ms_budget": 1500,
+      "query_seconds": 1.6244634329341352,
+      "build_seconds": 0.00916934316046536,
+      "ast_nodes": 345,
+      "field_products": 15,
+      "base_columns": "4/2/4/4",
+      "seed_attempts": 1,
+      "exact_coverage": 0.6644581164221486,
+      "reference_setup_seconds": 0.007918904069811106,
+      "reference_query_seconds": 2.177199348807335e-05,
+      "curve": {
+        "p": 2039,
+        "a": 1,
+        "b": 8,
+        "order": 2113,
+        "generator": [
+          0,
+          637
+        ]
+      },
+      "target": [
+        0,
+        637
+      ],
+      "intervals": [
+        {
+          "lower": 572,
+          "upper": 576
+        },
+        {
+          "lower": 248,
+          "upper": 252
+        },
+        {
+          "lower": 1028,
+          "upper": 1032
+        },
+        {
+          "lower": 980,
+          "upper": 984
+        }
+      ],
+      "result": {
+        "status": "unknown",
+        "reason": "timeout",
+        "points": null,
+        "solver_generation": 1,
+        "reset_after_unknown": true,
+        "statistics": {
+          "sat mk clause 2ary": 34671,
+          "sat mk clause nary": 115668,
+          "sat mk var": 26843,
+          "sat gc clause": 9740,
+          "sat del clause": 12942,
+          "sat conflicts": 24569,
+          "sat decisions": 34482,
+          "sat propagations 2ary": 5435652,
+          "sat propagations nary": 10365959,
+          "sat restarts": 3721,
+          "sat minimized lits": 511521,
+          "sat subs resolution dyn": 37078,
+          "sat units": 1689,
+          "sat backjumps": 24568,
+          "sat backtracks": 1,
+          "sat elim clauses": 2238,
+          "sat elim literals": 29,
+          "sat subsumed": 40,
+          "sat subs resolution": 29,
+          "sat scc elim vars": 973,
+          "sat scc elim binary": 86,
+          "sat probing assigned": 106,
+          "rlimit count": 313415271,
+          "max memory": 48.67,
+          "memory": 46.71,
+          "num allocs": 51708313764.0,
+          "time": 1.5
+        },
+        "seconds": 1.6244634329341352
+      }
+    },
+    {
+      "p": 8191,
+      "order": 8011,
+      "width": 1,
+      "seed": 73,
+      "encoding": "fold",
+      "target_kind": "positive",
+      "truth": "sat",
+      "status": "unknown",
+      "verified": 0,
+      "query_ms_budget": 1500,
+      "query_seconds": 1.7936403639614582,
+      "build_seconds": 0.0168748430442065,
+      "ast_nodes": 363,
+      "field_products": 15,
+      "base_columns": "1/1/1/1",
+      "seed_attempts": 2,
+      "exact_coverage": 0.0019972537760579202,
+      "reference_setup_seconds": 0.0014692139811813831,
+      "reference_query_seconds": 8.74160323292017e-05,
+      "curve": {
+        "p": 8191,
+        "a": 0,
+        "b": 7,
+        "order": 8011,
+        "generator": [
+          1,
+          256
+        ]
+      },
+      "target": [
+        4949,
+        2391
+      ],
+      "intervals": [
+        {
+          "lower": 4621,
+          "upper": 4622
+        },
+        {
+          "lower": 1500,
+          "upper": 1501
+        },
+        {
+          "lower": 3776,
+          "upper": 3777
+        },
+        {
+          "lower": 2438,
+          "upper": 2439
+        }
+      ],
+      "result": {
+        "status": "unknown",
+        "reason": "timeout",
+        "points": null,
+        "solver_generation": 0,
+        "reset_after_unknown": true,
+        "statistics": {
+          "sat mk clause 2ary": 51037,
+          "sat mk clause nary": 58722,
+          "sat mk var": 23066,
+          "sat del clause": 12279,
+          "sat conflicts": 11291,
+          "sat decisions": 13600,
+          "sat propagations 2ary": 2840583,
+          "sat propagations nary": 3104650,
+          "sat restarts": 794,
+          "sat minimized lits": 135262,
+          "sat subs resolution dyn": 101470,
+          "sat units": 5126,
+          "sat backjumps": 11291,
+          "sat elim clauses": 10063,
+          "sat elim literals": 206,
+          "sat subsumed": 21,
+          "sat subs resolution": 206,
+          "sat scc elim vars": 1408,
+          "sat scc elim binary": 425,
+          "sat probing assigned": 4,
+          "rlimit count": 319506016,
+          "max memory": 48.67,
+          "memory": 43.06,
+          "num allocs": 58498067688.0,
+          "time": 1.5
+        },
+        "seconds": 1.7936403639614582
+      }
+    },
+    {
+      "p": 8191,
+      "order": 8011,
+      "width": 1,
+      "seed": 73,
+      "encoding": "fold",
+      "target_kind": "absent",
+      "truth": "unsat",
+      "status": "unknown",
+      "verified": 0,
+      "query_ms_budget": 1500,
+      "query_seconds": 1.7097572567872703,
+      "build_seconds": 0.0168748430442065,
+      "ast_nodes": 363,
+      "field_products": 15,
+      "base_columns": "1/1/1/1",
+      "seed_attempts": 2,
+      "exact_coverage": 0.0019972537760579202,
+      "reference_setup_seconds": 0.0014692139811813831,
+      "reference_query_seconds": 0.00011347513645887375,
+      "curve": {
+        "p": 8191,
+        "a": 0,
+        "b": 7,
+        "order": 8011,
+        "generator": [
+          1,
+          256
+        ]
+      },
+      "target": [
+        1,
+        256
+      ],
+      "intervals": [
+        {
+          "lower": 4621,
+          "upper": 4622
+        },
+        {
+          "lower": 1500,
+          "upper": 1501
+        },
+        {
+          "lower": 3776,
+          "upper": 3777
+        },
+        {
+          "lower": 2438,
+          "upper": 2439
+        }
+      ],
+      "result": {
+        "status": "unknown",
+        "reason": "timeout",
+        "points": null,
+        "solver_generation": 1,
+        "reset_after_unknown": true,
+        "statistics": {
+          "sat mk clause 2ary": 51258,
+          "sat mk clause nary": 56010,
+          "sat mk var": 23127,
+          "sat del clause": 12282,
+          "sat conflicts": 8426,
+          "sat decisions": 10435,
+          "sat propagations 2ary": 9565236,
+          "sat propagations nary": 10869950,
+          "sat restarts": 770,
+          "sat minimized lits": 224505,
+          "sat subs resolution dyn": 26534,
+          "sat units": 5150,
+          "sat backjumps": 8426,
+          "sat elim clauses": 10065,
+          "sat elim literals": 168,
+          "sat subsumed": 19,
+          "sat subs resolution": 168,
+          "sat scc elim vars": 1410,
+          "sat scc elim binary": 431,
+          "sat probing assigned": 7,
+          "rlimit count": 339440272,
+          "max memory": 48.67,
+          "memory": 40.75,
+          "num allocs": 64873768944.0,
+          "time": 1.5
+        },
+        "seconds": 1.7097572567872703
+      }
+    },
+    {
+      "p": 8191,
+      "order": 8011,
+      "width": 1,
+      "seed": 73,
+      "encoding": "quotient",
+      "target_kind": "positive",
+      "truth": "sat",
+      "status": "unknown",
+      "verified": 0,
+      "query_ms_budget": 1500,
+      "query_seconds": 1.5932376619894058,
+      "build_seconds": 0.009841345949098468,
+      "ast_nodes": 345,
+      "field_products": 15,
+      "base_columns": "1/1/1/1",
+      "seed_attempts": 2,
+      "exact_coverage": 0.0019972537760579202,
+      "reference_setup_seconds": 0.0014692139811813831,
+      "reference_query_seconds": 2.196105197072029e-05,
+      "curve": {
+        "p": 8191,
+        "a": 0,
+        "b": 7,
+        "order": 8011,
+        "generator": [
+          1,
+          256
+        ]
+      },
+      "target": [
+        4949,
+        2391
+      ],
+      "intervals": [
+        {
+          "lower": 4621,
+          "upper": 4622
+        },
+        {
+          "lower": 1500,
+          "upper": 1501
+        },
+        {
+          "lower": 3776,
+          "upper": 3777
+        },
+        {
+          "lower": 2438,
+          "upper": 2439
+        }
+      ],
+      "result": {
+        "status": "unknown",
+        "reason": "timeout",
+        "points": null,
+        "solver_generation": 0,
+        "reset_after_unknown": true,
+        "statistics": {
+          "sat mk clause 2ary": 62541,
+          "sat mk clause nary": 78507,
+          "sat mk var": 30609,
+          "sat del clause": 8371,
+          "sat conflicts": 16903,
+          "sat decisions": 23103,
+          "sat propagations 2ary": 9146900,
+          "sat propagations nary": 9695015,
+          "sat restarts": 2665,
+          "sat minimized lits": 534661,
+          "sat subs resolution dyn": 39567,
+          "sat units": 4088,
+          "sat backjumps": 16903,
+          "sat elim clauses": 7048,
+          "sat elim literals": 104,
+          "sat subsumed": 52,
+          "sat subs resolution": 104,
+          "sat scc elim vars": 1128,
+          "sat scc elim binary": 161,
+          "sat probing assigned": 26,
+          "rlimit count": 358367365,
+          "max memory": 57.55,
+          "memory": 57.55,
+          "num allocs": 72264817419.0,
+          "time": 1.5
+        },
+        "seconds": 1.5932376619894058
+      }
+    },
+    {
+      "p": 8191,
+      "order": 8011,
+      "width": 1,
+      "seed": 73,
+      "encoding": "quotient",
+      "target_kind": "absent",
+      "truth": "unsat",
+      "status": "unknown",
+      "verified": 0,
+      "query_ms_budget": 1500,
+      "query_seconds": 1.5906728100962937,
+      "build_seconds": 0.009841345949098468,
+      "ast_nodes": 345,
+      "field_products": 15,
+      "base_columns": "1/1/1/1",
+      "seed_attempts": 2,
+      "exact_coverage": 0.0019972537760579202,
+      "reference_setup_seconds": 0.0014692139811813831,
+      "reference_query_seconds": 2.1680956706404686e-05,
+      "curve": {
+        "p": 8191,
+        "a": 0,
+        "b": 7,
+        "order": 8011,
+        "generator": [
+          1,
+          256
+        ]
+      },
+      "target": [
+        1,
+        256
+      ],
+      "intervals": [
+        {
+          "lower": 4621,
+          "upper": 4622
+        },
+        {
+          "lower": 1500,
+          "upper": 1501
+        },
+        {
+          "lower": 3776,
+          "upper": 3777
+        },
+        {
+          "lower": 2438,
+          "upper": 2439
+        }
+      ],
+      "result": {
+        "status": "unknown",
+        "reason": "timeout",
+        "points": null,
+        "solver_generation": 1,
+        "reset_after_unknown": true,
+        "statistics": {
+          "sat mk clause 2ary": 63558,
+          "sat mk clause nary": 95205,
+          "sat mk var": 30617,
+          "sat gc clause": 9494,
+          "sat del clause": 17784,
+          "sat conflicts": 34715,
+          "sat decisions": 64635,
+          "sat propagations 2ary": 8931885,
+          "sat propagations nary": 9425754,
+          "sat restarts": 3603,
+          "sat minimized lits": 603668,
+          "sat subs resolution dyn": 58215,
+          "sat units": 4168,
+          "sat backjumps": 34691,
+          "sat backtracks": 24,
+          "sat elim clauses": 6980,
+          "sat elim literals": 109,
+          "sat subsumed": 55,
+          "sat subs resolution": 109,
+          "sat scc elim vars": 1135,
+          "sat scc elim binary": 153,
+          "sat probing assigned": 52,
+          "rlimit count": 376762554,
+          "max memory": 58.0,
+          "memory": 57.53,
+          "num allocs": 80589979742.0,
+          "time": 1.5
+        },
+        "seconds": 1.5906728100962937
+      }
+    },
+    {
+      "p": 8191,
+      "order": 8011,
+      "width": 3,
+      "seed": 73,
+      "encoding": "fold",
+      "target_kind": "positive",
+      "truth": "sat",
+      "status": "unknown",
+      "verified": 0,
+      "query_ms_budget": 1500,
+      "query_seconds": 1.56812745006755,
+      "build_seconds": 0.010100828018039465,
+      "ast_nodes": 363,
+      "field_products": 15,
+      "base_columns": "1/3/1/2",
+      "seed_attempts": 1,
+      "exact_coverage": 0.011983522656347521,
+      "reference_setup_seconds": 0.000716386828571558,
+      "reference_query_seconds": 4.719989374279976e-05,
+      "curve": {
+        "p": 8191,
+        "a": 0,
+        "b": 7,
+        "order": 8011,
+        "generator": [
+          1,
+          256
+        ]
+      },
+      "target": [
+        5045,
+        3126
+      ],
+      "intervals": [
+        {
+          "lower": 3438,
+          "upper": 3441
+        },
+        {
+          "lower": 1500,
+          "upper": 1503
+        },
+        {
+          "lower": 6168,
+          "upper": 6171
+        },
+        {
+          "lower": 5898,
+          "upper": 5901
+        }
+      ],
+      "result": {
+        "status": "unknown",
+        "reason": "timeout",
+        "points": null,
+        "solver_generation": 0,
+        "reset_after_unknown": true,
+        "statistics": {
+          "sat mk clause 2ary": 50978,
+          "sat mk clause nary": 71069,
+          "sat mk var": 23107,
+          "sat gc clause": 9823,
+          "sat del clause": 15191,
+          "sat conflicts": 23717,
+          "sat decisions": 30969,
+          "sat propagations 2ary": 8119809,
+          "sat propagations nary": 9704861,
+          "sat restarts": 3709,
+          "sat minimized lits": 448716,
+          "sat subs resolution dyn": 170773,
+          "sat units": 2630,
+          "sat backjumps": 23717,
+          "sat elim clauses": 3845,
+          "sat elim literals": 263,
+          "sat subsumed": 37,
+          "sat subs resolution": 263,
+          "sat scc elim vars": 980,
+          "sat scc elim binary": 657,
+          "sat probing assigned": 523,
+          "rlimit count": 394163189,
+          "max memory": 58.0,
+          "memory": 53.39,
+          "num allocs": 90131794799.0,
+          "time": 1.5
+        },
+        "seconds": 1.56812745006755
+      }
+    },
+    {
+      "p": 8191,
+      "order": 8011,
+      "width": 3,
+      "seed": 73,
+      "encoding": "fold",
+      "target_kind": "absent",
+      "truth": "unsat",
+      "status": "unknown",
+      "verified": 0,
+      "query_ms_budget": 1500,
+      "query_seconds": 1.5534654771909118,
+      "build_seconds": 0.010100828018039465,
+      "ast_nodes": 363,
+      "field_products": 15,
+      "base_columns": "1/3/1/2",
+      "seed_attempts": 1,
+      "exact_coverage": 0.011983522656347521,
+      "reference_setup_seconds": 0.000716386828571558,
+      "reference_query_seconds": 1.946697011590004e-05,
+      "curve": {
+        "p": 8191,
+        "a": 0,
+        "b": 7,
+        "order": 8011,
+        "generator": [
+          1,
+          256
+        ]
+      },
+      "target": [
+        1,
+        256
+      ],
+      "intervals": [
+        {
+          "lower": 3438,
+          "upper": 3441
+        },
+        {
+          "lower": 1500,
+          "upper": 1503
+        },
+        {
+          "lower": 6168,
+          "upper": 6171
+        },
+        {
+          "lower": 5898,
+          "upper": 5901
+        }
+      ],
+      "result": {
+        "status": "unknown",
+        "reason": "timeout",
+        "points": null,
+        "solver_generation": 1,
+        "reset_after_unknown": true,
+        "statistics": {
+          "sat mk clause 2ary": 50901,
+          "sat mk clause nary": 67521,
+          "sat mk var": 23091,
+          "sat gc clause": 9844,
+          "sat del clause": 15226,
+          "sat conflicts": 20093,
+          "sat decisions": 32409,
+          "sat propagations 2ary": 8837603,
+          "sat propagations nary": 11027755,
+          "sat restarts": 2031,
+          "sat minimized lits": 814227,
+          "sat subs resolution dyn": 71230,
+          "sat units": 2632,
+          "sat backjumps": 20093,
+          "sat elim clauses": 3846,
+          "sat elim literals": 188,
+          "sat subsumed": 56,
+          "sat subs resolution": 188,
+          "sat scc elim vars": 980,
+          "sat scc elim binary": 528,
+          "sat probing assigned": 524,
+          "rlimit count": 413930208,
+          "max memory": 58.0,
+          "memory": 52.51,
+          "num allocs": 99293387332.0,
+          "time": 1.501
+        },
+        "seconds": 1.5534654771909118
+      }
+    },
+    {
+      "p": 8191,
+      "order": 8011,
+      "width": 3,
+      "seed": 73,
+      "encoding": "quotient",
+      "target_kind": "positive",
+      "truth": "sat",
+      "status": "unknown",
+      "verified": 0,
+      "query_ms_budget": 1500,
+      "query_seconds": 1.5984193589538336,
+      "build_seconds": 0.010362664936110377,
+      "ast_nodes": 345,
+      "field_products": 15,
+      "base_columns": "1/3/1/2",
+      "seed_attempts": 1,
+      "exact_coverage": 0.011983522656347521,
+      "reference_setup_seconds": 0.000716386828571558,
+      "reference_query_seconds": 2.977694384753704e-05,
+      "curve": {
+        "p": 8191,
+        "a": 0,
+        "b": 7,
+        "order": 8011,
+        "generator": [
+          1,
+          256
+        ]
+      },
+      "target": [
+        5045,
+        3126
+      ],
+      "intervals": [
+        {
+          "lower": 3438,
+          "upper": 3441
+        },
+        {
+          "lower": 1500,
+          "upper": 1503
+        },
+        {
+          "lower": 6168,
+          "upper": 6171
+        },
+        {
+          "lower": 5898,
+          "upper": 5901
+        }
+      ],
+      "result": {
+        "status": "unknown",
+        "reason": "timeout",
+        "points": null,
+        "solver_generation": 0,
+        "reset_after_unknown": true,
+        "statistics": {
+          "sat mk clause 2ary": 63739,
+          "sat mk clause nary": 87745,
+          "sat mk var": 30609,
+          "sat gc clause": 9679,
+          "sat del clause": 15171,
+          "sat conflicts": 26399,
+          "sat decisions": 43526,
+          "sat propagations 2ary": 8885667,
+          "sat propagations nary": 11221717,
+          "sat restarts": 3621,
+          "sat minimized lits": 543169,
+          "sat subs resolution dyn": 80898,
+          "sat units": 2874,
+          "sat backjumps": 26395,
+          "sat backtracks": 4,
+          "sat elim clauses": 3888,
+          "sat elim literals": 92,
+          "sat subsumed": 59,
+          "sat subs resolution": 92,
+          "sat scc elim vars": 1400,
+          "sat scc elim binary": 129,
+          "sat probing assigned": 370,
+          "rlimit count": 434064082,
+          "max memory": 58.75,
+          "memory": 57.72,
+          "num allocs": 108836083828.0,
+          "time": 1.5
+        },
+        "seconds": 1.5984193589538336
+      }
+    },
+    {
+      "p": 8191,
+      "order": 8011,
+      "width": 3,
+      "seed": 73,
+      "encoding": "quotient",
+      "target_kind": "absent",
+      "truth": "unsat",
+      "status": "unknown",
+      "verified": 0,
+      "query_ms_budget": 1500,
+      "query_seconds": 1.5928203980438411,
+      "build_seconds": 0.010362664936110377,
+      "ast_nodes": 345,
+      "field_products": 15,
+      "base_columns": "1/3/1/2",
+      "seed_attempts": 1,
+      "exact_coverage": 0.011983522656347521,
+      "reference_setup_seconds": 0.000716386828571558,
+      "reference_query_seconds": 3.329315222799778e-05,
+      "curve": {
+        "p": 8191,
+        "a": 0,
+        "b": 7,
+        "order": 8011,
+        "generator": [
+          1,
+          256
+        ]
+      },
+      "target": [
+        1,
+        256
+      ],
+      "intervals": [
+        {
+          "lower": 3438,
+          "upper": 3441
+        },
+        {
+          "lower": 1500,
+          "upper": 1503
+        },
+        {
+          "lower": 6168,
+          "upper": 6171
+        },
+        {
+          "lower": 5898,
+          "upper": 5901
+        }
+      ],
+      "result": {
+        "status": "unknown",
+        "reason": "timeout",
+        "points": null,
+        "solver_generation": 1,
+        "reset_after_unknown": true,
+        "statistics": {
+          "sat mk clause 2ary": 64242,
+          "sat mk clause nary": 95993,
+          "sat mk var": 30610,
+          "sat gc clause": 9595,
+          "sat del clause": 14865,
+          "sat conflicts": 35123,
+          "sat decisions": 71302,
+          "sat propagations 2ary": 5323980,
+          "sat propagations nary": 7867361,
+          "sat restarts": 4215,
+          "sat minimized lits": 853304,
+          "sat subs resolution dyn": 62662,
+          "sat units": 2696,
+          "sat backjumps": 35097,
+          "sat backtracks": 26,
+          "sat elim clauses": 3747,
+          "sat elim literals": 53,
+          "sat subsumed": 42,
+          "sat subs resolution": 53,
+          "sat scc elim vars": 1370,
+          "sat scc elim binary": 148,
+          "sat probing assigned": 441,
+          "rlimit count": 447551531,
+          "max memory": 59.09,
+          "memory": 59.09,
+          "num allocs": 118806723404.0,
+          "time": 1.5
+        },
+        "seconds": 1.5928203980438411
+      }
+    },
+    {
+      "p": 8191,
+      "order": 8011,
+      "width": 6,
+      "seed": 73,
+      "encoding": "fold",
+      "target_kind": "positive",
+      "truth": "sat",
+      "status": "unknown",
+      "verified": 0,
+      "query_ms_budget": 1500,
+      "query_seconds": 1.5775117790326476,
+      "build_seconds": 0.01050014584325254,
+      "ast_nodes": 363,
+      "field_products": 15,
+      "base_columns": "4/3/2/4",
+      "seed_attempts": 1,
+      "exact_coverage": 0.18125078017725627,
+      "reference_setup_seconds": 0.00382965593598783,
+      "reference_query_seconds": 3.89742199331522e-05,
+      "curve": {
+        "p": 8191,
+        "a": 0,
+        "b": 7,
+        "order": 8011,
+        "generator": [
+          1,
+          256
+        ]
+      },
+      "target": [
+        5045,
+        3126
+      ],
+      "intervals": [
+        {
+          "lower": 3438,
+          "upper": 3444
+        },
+        {
+          "lower": 1500,
+          "upper": 1506
+        },
+        {
+          "lower": 6168,
+          "upper": 6174
+        },
+        {
+          "lower": 5898,
+          "upper": 5904
+        }
+      ],
+      "result": {
+        "status": "unknown",
+        "reason": "timeout",
+        "points": null,
+        "solver_generation": 0,
+        "reset_after_unknown": true,
+        "statistics": {
+          "sat mk clause 2ary": 50568,
+          "sat mk clause nary": 71397,
+          "sat mk var": 23054,
+          "sat gc clause": 9855,
+          "sat del clause": 14245,
+          "sat conflicts": 24076,
+          "sat decisions": 29216,
+          "sat propagations 2ary": 6250750,
+          "sat propagations nary": 10087572,
+          "sat restarts": 3674,
+          "sat minimized lits": 1148235,
+          "sat subs resolution dyn": 74465,
+          "sat units": 2212,
+          "sat backjumps": 24076,
+          "sat elim clauses": 3185,
+          "sat elim literals": 313,
+          "sat subsumed": 30,
+          "sat subs resolution": 313,
+          "sat scc elim vars": 812,
+          "sat scc elim binary": 597,
+          "sat probing assigned": 429,
+          "rlimit count": 463875676,
+          "max memory": 59.58,
+          "memory": 53.16,
+          "num allocs": 129091676780.0,
+          "time": 1.501
+        },
+        "seconds": 1.5775117790326476
+      }
+    },
+    {
+      "p": 8191,
+      "order": 8011,
+      "width": 6,
+      "seed": 73,
+      "encoding": "fold",
+      "target_kind": "absent",
+      "truth": "unsat",
+      "status": "unknown",
+      "verified": 0,
+      "query_ms_budget": 1500,
+      "query_seconds": 1.5701514498796314,
+      "build_seconds": 0.01050014584325254,
+      "ast_nodes": 363,
+      "field_products": 15,
+      "base_columns": "4/3/2/4",
+      "seed_attempts": 1,
+      "exact_coverage": 0.18125078017725627,
+      "reference_setup_seconds": 0.00382965593598783,
+      "reference_query_seconds": 1.9777100533246994e-05,
+      "curve": {
+        "p": 8191,
+        "a": 0,
+        "b": 7,
+        "order": 8011,
+        "generator": [
+          1,
+          256
+        ]
+      },
+      "target": [
+        1,
+        256
+      ],
+      "intervals": [
+        {
+          "lower": 3438,
+          "upper": 3444
+        },
+        {
+          "lower": 1500,
+          "upper": 1506
+        },
+        {
+          "lower": 6168,
+          "upper": 6174
+        },
+        {
+          "lower": 5898,
+          "upper": 5904
+        }
+      ],
+      "result": {
+        "status": "unknown",
+        "reason": "timeout",
+        "points": null,
+        "solver_generation": 1,
+        "reset_after_unknown": true,
+        "statistics": {
+          "sat mk clause 2ary": 50443,
+          "sat mk clause nary": 58790,
+          "sat mk var": 23080,
+          "sat del clause": 4392,
+          "sat conflicts": 11278,
+          "sat decisions": 16430,
+          "sat propagations 2ary": 6915204,
+          "sat propagations nary": 10032584,
+          "sat restarts": 994,
+          "sat minimized lits": 748338,
+          "sat subs resolution dyn": 65772,
+          "sat units": 2213,
+          "sat backjumps": 11278,
+          "sat elim clauses": 3186,
+          "sat elim literals": 202,
+          "sat subsumed": 29,
+          "sat subs resolution": 202,
+          "sat scc elim vars": 813,
+          "sat scc elim binary": 578,
+          "sat probing assigned": 428,
+          "rlimit count": 480978538,
+          "max memory": 59.58,
+          "memory": 56.79,
+          "num allocs": 139532392101.0,
+          "time": 1.501
+        },
+        "seconds": 1.5701514498796314
+      }
+    },
+    {
+      "p": 8191,
+      "order": 8011,
+      "width": 6,
+      "seed": 73,
+      "encoding": "quotient",
+      "target_kind": "positive",
+      "truth": "sat",
+      "status": "unknown",
+      "verified": 0,
+      "query_ms_budget": 1500,
+      "query_seconds": 1.5774941199924797,
+      "build_seconds": 0.009938541101291776,
+      "ast_nodes": 345,
+      "field_products": 15,
+      "base_columns": "4/3/2/4",
+      "seed_attempts": 1,
+      "exact_coverage": 0.18125078017725627,
+      "reference_setup_seconds": 0.00382965593598783,
+      "reference_query_seconds": 4.066689871251583e-05,
+      "curve": {
+        "p": 8191,
+        "a": 0,
+        "b": 7,
+        "order": 8011,
+        "generator": [
+          1,
+          256
+        ]
+      },
+      "target": [
+        5045,
+        3126
+      ],
+      "intervals": [
+        {
+          "lower": 3438,
+          "upper": 3444
+        },
+        {
+          "lower": 1500,
+          "upper": 1506
+        },
+        {
+          "lower": 6168,
+          "upper": 6174
+        },
+        {
+          "lower": 5898,
+          "upper": 5904
+        }
+      ],
+      "result": {
+        "status": "unknown",
+        "reason": "timeout",
+        "points": null,
+        "solver_generation": 0,
+        "reset_after_unknown": true,
+        "statistics": {
+          "sat mk clause 2ary": 63913,
+          "sat mk clause nary": 103080,
+          "sat mk var": 30584,
+          "sat gc clause": 24280,
+          "sat del clause": 28491,
+          "sat conflicts": 42354,
+          "sat decisions": 67565,
+          "sat propagations 2ary": 5172417,
+          "sat propagations nary": 7145259,
+          "sat restarts": 4778,
+          "sat minimized lits": 846860,
+          "sat subs resolution dyn": 72082,
+          "sat units": 2267,
+          "sat backjumps": 42338,
+          "sat backtracks": 16,
+          "sat elim clauses": 2999,
+          "sat elim literals": 90,
+          "sat subsumed": 53,
+          "sat subs resolution": 90,
+          "sat scc elim vars": 1201,
+          "sat scc elim binary": 99,
+          "sat probing assigned": 376,
+          "rlimit count": 493489447,
+          "max memory": 59.58,
+          "memory": 59.57,
+          "num allocs": 151082929807.0,
+          "time": 1.501
+        },
+        "seconds": 1.5774941199924797
+      }
+    },
+    {
+      "p": 8191,
+      "order": 8011,
+      "width": 6,
+      "seed": 73,
+      "encoding": "quotient",
+      "target_kind": "absent",
+      "truth": "unsat",
+      "status": "unknown",
+      "verified": 0,
+      "query_ms_budget": 1500,
+      "query_seconds": 1.5717168999835849,
+      "build_seconds": 0.009938541101291776,
+      "ast_nodes": 345,
+      "field_products": 15,
+      "base_columns": "4/3/2/4",
+      "seed_attempts": 1,
+      "exact_coverage": 0.18125078017725627,
+      "reference_setup_seconds": 0.00382965593598783,
+      "reference_query_seconds": 2.8975075110793114e-05,
+      "curve": {
+        "p": 8191,
+        "a": 0,
+        "b": 7,
+        "order": 8011,
+        "generator": [
+          1,
+          256
+        ]
+      },
+      "target": [
+        1,
+        256
+      ],
+      "intervals": [
+        {
+          "lower": 3438,
+          "upper": 3444
+        },
+        {
+          "lower": 1500,
+          "upper": 1506
+        },
+        {
+          "lower": 6168,
+          "upper": 6174
+        },
+        {
+          "lower": 5898,
+          "upper": 5904
+        }
+      ],
+      "result": {
+        "status": "unknown",
+        "reason": "timeout",
+        "points": null,
+        "solver_generation": 1,
+        "reset_after_unknown": true,
+        "statistics": {
+          "sat mk clause 2ary": 63511,
+          "sat mk clause nary": 84909,
+          "sat mk var": 30596,
+          "sat gc clause": 9651,
+          "sat del clause": 14033,
+          "sat conflicts": 23354,
+          "sat decisions": 41509,
+          "sat propagations 2ary": 9706232,
+          "sat propagations nary": 10367095,
+          "sat restarts": 3837,
+          "sat minimized lits": 509469,
+          "sat subs resolution dyn": 46943,
+          "sat units": 2268,
+          "sat backjumps": 23350,
+          "sat backtracks": 4,
+          "sat elim clauses": 3157,
+          "sat elim literals": 131,
+          "sat subsumed": 55,
+          "sat subs resolution": 131,
+          "sat scc elim vars": 1201,
+          "sat scc elim binary": 83,
+          "sat probing assigned": 375,
+          "rlimit count": 513703131,
+          "max memory": 60.04,
+          "memory": 57.43,
+          "num allocs": 163271923938.0,
+          "time": 1.5
+        },
+        "seconds": 1.5717168999835849
+      }
+    }
+  ]
+}

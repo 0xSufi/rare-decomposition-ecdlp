@@ -1,0 +1,74 @@
+{
+  "status": "recovered",
+  "reason": "",
+  "certificate": {
+    "columns": [
+      [
+        5477053,
+        1916268
+      ]
+    ],
+    "U": 811536,
+    "V": 6554775,
+    "scalar": 3336255,
+    "terms": [
+      {
+        "weight": 1,
+        "u": 1850857,
+        "v": 4205773,
+        "row": [
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      {
+        "weight": 8386920,
+        "u": 1039321,
+        "v": 6037919,
+        "row": [
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    ]
+  },
+  "seed": 8407182206,
+  "partitions": 16,
+  "max_steps": 290600,
+  "max_restarts": 32,
+  "timeout_seconds": null,
+  "walk_steps": 1700,
+  "walks_started": 1,
+  "zero_denominators": 0,
+  "setup_draws": 17,
+  "search_state_point_records": 18,
+  "information_rank_gain": 1,
+  "recovery_source": "walk_collision",
+  "seconds": 0.007246328052133322,
+  "group_additions": 2561,
+  "counts": {
+    "input_validation_group_additions": 78,
+    "walk_setup_group_additions": 494,
+    "walk_partition_hashes": 1700,
+    "walk_group_additions": 1700,
+    "certificate_group_additions": 289
+  },
+  "curve": {
+    "p": 8388593,
+    "a": 1,
+    "b": 11,
+    "order": 8386921,
+    "generator": [
+      0,
+      5427114
+    ]
+  },
+  "target": [
+    1105512,
+    2325858
+  ]
+}

@@ -1,0 +1,1467 @@
+{
+  "status": "conditional_m8_m16_frontier_all_roots_solver_open",
+  "curve": "NIST P-256 / secp256r1",
+  "search_scope": {
+    "summand_counts": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "small_prime_factors_used": [
+      2,
+      3,
+      5,
+      5,
+      17,
+      257,
+      641,
+      1531,
+      65537,
+      490463,
+      6700417
+    ],
+    "strict_upper_bound_log2_subgroup_order": 43.5,
+    "selection": "For each m, select the smallest listed-factor product with modeled probability >=99.9% of no isolated factor-base column.",
+    "scope_caveat": "The subgroup search is limited to products of the listed small factors, and the relation/rank model is heuristic.",
+    "relation_count_correction": "Uses the large-B approximation 2^m*B^m/(m!*r); for every selected candidate B is at least 2^19 and m<=16, so the distinct-support falling-factorial correction is below 0.001 bits."
+  },
+  "candidates": [
+    {
+      "summands": 8,
+      "riemann_roch_unknown_count": 7,
+      "riemann_roch_equation_count": 8,
+      "line_bundle_basis": [
+        "1",
+        "x^1",
+        "y",
+        "x^2",
+        "x^1*y",
+        "x^3",
+        "x^2*y",
+        "h_Q=(y+s)/(x-r)"
+      ],
+      "normalized_basis_element": "x^2*y",
+      "monic_support_polynomial": {
+        "norm": "N=U^2-(X^3-3X+b)V^2",
+        "formula": "u=(-1)^(m+1)*N/(X-r)",
+        "degree": 8
+      },
+      "subgroup": {
+        "order": 523175259777,
+        "order_hex": "0x79cfacee81",
+        "prime_factorization": {
+          "3": 1,
+          "17": 1,
+          "1531": 1,
+          "6700417": 1
+        },
+        "divides_p_minus_1": true,
+        "generator_search_base": 2,
+        "exact_order_generator_hex": "0xaab0b579ab6f1587f666741d5ec095f85fb5f292ab5851be8c922602cd426cd9",
+        "subgroup_power_chain": {
+          "quotient_ring_multiplications": 52,
+          "stage_exponents": [
+            78081,
+            6700417
+          ],
+          "stage_binary_multiplications": [
+            20,
+            32
+          ],
+          "method": "successive binary exponentiation by grouped prime-factor products; an explicit upper bound, not a minimal addition-chain proof"
+        },
+        "known_P_x_outside_H": true,
+        "curve_x_density_assumption": 0.5,
+        "factor_base_log2": 37.92850336318845,
+        "density_sample": {
+          "sample_size": 100000,
+          "seed": 20261208,
+          "valid_x_samples": 50089,
+          "zero_rhs_samples": 0,
+          "estimated_density": 0.50089,
+          "wilson_95_interval": [
+            0.49779105508113686,
+            0.5039888765435225
+          ],
+          "status": "sample_only_not_an_exact_subgroup_point_count"
+        }
+      },
+      "relation_model": {
+        "expected_factor_base_only_decompositions_log2": 40.12881888745622,
+        "expected_total_decompositions_with_known_P_anchor_log2": 40.12881888750034,
+        "expected_known_P_anchor_decompositions": 36.76638746449034,
+        "expected_rows_per_factor_base_column": 4.59579843306127,
+        "expected_isolated_factor_base_columns": 2.819538360312517e-05,
+        "modeled_probability_of_no_isolated_columns": 0.9999718050138829,
+        "isolation_model": "B*exp(-mR/B), with R factor-base-only target supports",
+        "known_log_anchor": {
+          "point": "standard P-256 generator P, log_P(P)=1",
+          "selector": "u | (X^d-1)*(X-x_P)",
+          "expected_count": 36.76638746449034,
+          "poisson_probability_of_no_anchor": 1.077856151498372e-16
+        },
+        "rank_caveat": "The no-isolated-column estimate is heuristic and does not prove the augmented B+1 column matrix has full rank."
+      },
+      "work_gate": {
+        "sparse_wiedemann_normal_equation_proxy_log2": 83.81801133290226,
+        "sparse_wiedemann_model": "3N black-box applications of A^T D A, each using one sparse A and one sparse A^T pass, plus O(N^2) Wiedemann scalar work; conditional on full column rank and a random diagonal D",
+        "sparse_wiedemann_normal_operator_products_log2_proxy": 83.81220975285288,
+        "sparse_wiedemann_scalar_overhead_log2_proxy": 75.85700672638792,
+        "random_diagonal_rank_failure_bound": {
+          "bound": "N/R by Schwartz-Zippel, conditional on A having full column rank",
+          "field_order": 115792089210356248762697446949407573529996955224135760342422259061068512044369,
+          "field_order_bits": 255.99999999966408,
+          "unknown_columns_log2_approximation": 37.92850336319396,
+          "probability_log2_approximation": -218.07149663647013,
+          "justification": "Cauchy-Binet writes det(A^T D A) as a nonzero degree-N polynomial in independent diagonal entries of D when A has full column rank."
+        },
+        "preprocessing": {
+          "legendre_power_quotient_multiplications": 381,
+          "quasilinear_model": "M(d)=O(d log d); omits constants and bit costs",
+          "quasilinear_power_log2_proxy": 52.78490552577934,
+          "fast_gcd_log2_proxy": 49.49401331338358,
+          "combined_quasilinear_log2_proxy": 52.925258244943095,
+          "explicit_direct_radix_plus_quadratic_gcd_log2_proxy": 77.87797755995632,
+          "mixed_radix_prime_factors": [
+            3,
+            17,
+            1531,
+            6700417
+          ],
+          "sum_of_prime_radices": 6701968
+        },
+        "output_only_total_work_floor_log2": {
+          "quasilinear_preprocessing_model": 83.818011333626,
+          "explicit_radix_quadratic_gcd_model": 83.84132083754135
+        },
+        "max_one_target_all_roots_solver_cost_log2_under_85": {
+          "quasilinear_preprocessing_model": 84.16158191761807,
+          "explicit_radix_quadratic_gcd_model": 84.14294287643798
+        },
+        "schoolbook_bit_cost_sensitivity": {
+          "assumed_bit_operations_per_field_operation_log2": 16.0,
+          "model": "Grade-school 256x256-bit multiplication plus modular reduction; a sensitivity bound, not a machine benchmark.",
+          "all_roots_solver_field_operation_cap_log2": {
+            "explicit_radix_quadratic_gcd_model": null
+          },
+          "shifted_one_witness_solver_field_operation_cap_per_call_log2": {
+            "explicit_radix_quadratic_gcd_model": null
+          },
+          "all_roots_total_work_floor_bit_log2": {
+            "quasilinear_preprocessing_model": 99.818011333626,
+            "explicit_radix_quadratic_gcd_model": 99.84132083754135
+          },
+          "shifted_total_work_floor_bit_log2": {
+            "quasilinear_preprocessing_model": 99.6713333817776,
+            "explicit_radix_quadratic_gcd_model": 99.69711524567825
+          }
+        },
+        "shifted_target_one_witness_gate": {
+          "relation": "Query one decomposition of Q+jG for distinct known j; each row is sum(sign_i*log(P_i))-log(Q)=j over F_R.",
+          "known_log_generator": "standard P-256 generator G, log_G(G)=1",
+          "rows_per_factor_base_column": 4.149723806004326,
+          "expected_isolated_factor_base_columns": 0.0010000000000000037,
+          "modeled_probability_of_no_isolated_columns": 0.999000499833375,
+          "target_queries_log2": 39.98151868110153,
+          "sparse_wiedemann_log2_proxy": 83.6713333809764,
+          "output_only_total_work_floor_log2": {
+            "quasilinear_preprocessing_model": 83.6713333817776,
+            "explicit_radix_quadratic_gcd_model": 83.69711524567825
+          },
+          "max_one_witness_solver_cost_per_call_log2_under_85": {
+            "quasilinear_preprocessing_model": 44.28599065122612,
+            "explicit_radix_quadratic_gcd_model": 44.26867906546358
+          },
+          "rank_caveat": "The no-isolated-column model does not prove full column rank; distinct target tags only remove the scale ambiguity.",
+          "scope": "Heuristic target coverage and random support rows. Each target shift needs a separate witness-producing solve; its cost and the resulting matrix rank are unknown."
+        },
+        "packed_sparse_relation_matrix_bytes_log2": 45.41422110635707,
+        "full_unordered_support_output_bytes_log2": 48.12881888750034,
+        "scope": "Field-operation proxies; uses 3N scalar Wiedemann applications and O(N^2) sequence arithmetic, but excludes finite-field bit costs, memory traffic, block factors, and the unknown all-roots solver."
+      }
+    },
+    {
+      "summands": 9,
+      "riemann_roch_unknown_count": 8,
+      "riemann_roch_equation_count": 9,
+      "line_bundle_basis": [
+        "1",
+        "x^1",
+        "y",
+        "x^2",
+        "x^1*y",
+        "x^3",
+        "x^2*y",
+        "x^4",
+        "h_Q=(y+s)/(x-r)"
+      ],
+      "normalized_basis_element": "x^4",
+      "monic_support_polynomial": {
+        "norm": "N=U^2-(X^3-3X+b)V^2",
+        "formula": "u=(-1)^(m+1)*N/(X-r)",
+        "degree": 9
+      },
+      "subgroup": {
+        "order": 23579008725,
+        "order_hex": "0x57d6b1ed5",
+        "prime_factorization": {
+          "3": 1,
+          "5": 2,
+          "641": 1,
+          "490463": 1
+        },
+        "divides_p_minus_1": true,
+        "generator_search_base": 2,
+        "exact_order_generator_hex": "0x2dc01622223c3a8119df25494032cdabf2ab573e95b73d5266a64d22b6774dd4",
+        "subgroup_power_chain": {
+          "quotient_ring_multiplications": 42,
+          "stage_exponents": [
+            7356945,
+            5,
+            641
+          ],
+          "stage_binary_multiplications": [
+            28,
+            3,
+            11
+          ],
+          "method": "successive binary exponentiation by grouped prime-factor products; an explicit upper bound, not a minimal addition-chain proof"
+        },
+        "known_P_x_outside_H": true,
+        "curve_x_density_assumption": 0.5,
+        "factor_base_log2": 33.4567840167423,
+        "density_sample": {
+          "sample_size": 100000,
+          "seed": 20261208,
+          "valid_x_samples": 50057,
+          "zero_rhs_samples": 0,
+          "estimated_density": 0.50057,
+          "wilson_95_interval": [
+            0.49747106447781414,
+            0.5036688917312374
+          ],
+          "status": "sample_only_not_an_exact_subgroup_point_count"
+        }
+      },
+      "relation_model": {
+        "expected_factor_base_only_decompositions_log2": 35.641923131186985,
+        "expected_total_decompositions_with_known_P_anchor_log2": 35.641923132288326,
+        "expected_known_P_anchor_decompositions": 40.92935753258349,
+        "expected_rows_per_factor_base_column": 4.547706392509221,
+        "expected_isolated_factor_base_columns": 1.9774313869190442e-08,
+        "modeled_probability_of_no_isolated_columns": 0.9999999802256864,
+        "isolation_model": "B*exp(-mR/B), with R factor-base-only target supports",
+        "known_log_anchor": {
+          "point": "standard P-256 generator P, log_P(P)=1",
+          "selector": "u | (X^d-1)*(X-x_P)",
+          "expected_count": 40.92935753258349,
+          "poisson_probability_of_no_anchor": 1.6772811868222935e-18
+        },
+        "rank_caveat": "The no-isolated-column estimate is heuristic and does not prove the augmented B+1 column matrix has full rank."
+      },
+      "work_gate": {
+        "sparse_wiedemann_normal_equation_proxy_log2": 75.01087534221304,
+        "sparse_wiedemann_model": "3N black-box applications of A^T D A, each using one sparse A and one sparse A^T pass, plus O(N^2) Wiedemann scalar work; conditional on full column rank and a random diagonal D",
+        "sparse_wiedemann_normal_operator_products_log2_proxy": 75.00559774465138,
+        "sparse_wiedemann_scalar_overhead_log2_proxy": 66.91356803372933,
+        "random_diagonal_rank_failure_bound": {
+          "bound": "N/R by Schwartz-Zippel, conditional on A having full column rank",
+          "field_order": 115792089210356248762697446949407573529996955224135760342422259061068512044369,
+          "field_order_bits": 255.99999999966408,
+          "unknown_columns_log2_approximation": 33.45678401686467,
+          "probability_log2_approximation": -222.5432159827994,
+          "justification": "Cauchy-Binet writes det(A^T D A) as a nonzero degree-N polynomial in independent diagonal entries of D when A has full column rank."
+        },
+        "preprocessing": {
+          "legendre_power_quotient_multiplications": 381,
+          "quasilinear_model": "M(d)=O(d log d); omits constants and bit costs",
+          "quasilinear_power_log2_proxy": 48.13714735473081,
+          "fast_gcd_log2_proxy": 44.67021631773268,
+          "combined_quasilinear_log2_proxy": 48.262054772088874,
+          "explicit_direct_radix_plus_quadratic_gcd_log2_proxy": 68.94751190767785,
+          "mixed_radix_prime_factors": [
+            3,
+            5,
+            5,
+            641,
+            490463
+          ],
+          "sum_of_prime_radices": 491117
+        },
+        "output_only_total_work_floor_log2": {
+          "quasilinear_preprocessing_model": 75.01087535500821,
+          "explicit_radix_quadratic_gcd_model": 75.03228911498644
+        },
+        "max_one_target_all_roots_solver_cost_log2_under_85": {
+          "quasilinear_preprocessing_model": 84.9985797586906,
+          "explicit_radix_quadratic_gcd_model": 84.9985585103708
+        },
+        "schoolbook_bit_cost_sensitivity": {
+          "assumed_bit_operations_per_field_operation_log2": 16.0,
+          "model": "Grade-school 256x256-bit multiplication plus modular reduction; a sensitivity bound, not a machine benchmark.",
+          "all_roots_solver_field_operation_cap_log2": {
+            "explicit_radix_quadratic_gcd_model": null
+          },
+          "shifted_one_witness_solver_field_operation_cap_per_call_log2": {
+            "explicit_radix_quadratic_gcd_model": null
+          },
+          "all_roots_total_work_floor_bit_log2": {
+            "quasilinear_preprocessing_model": 91.01087535500821,
+            "explicit_radix_quadratic_gcd_model": 91.03228911498644
+          },
+          "shifted_total_work_floor_bit_log2": {
+            "quasilinear_preprocessing_model": 90.569312502127,
+            "explicit_radix_quadratic_gcd_model": 90.59831735675063
+          }
+        },
+        "shifted_target_one_witness_gate": {
+          "relation": "Query one decomposition of Q+jG for distinct known j; each row is sum(sign_i*log(P_i))-log(Q)=j over F_R.",
+          "known_log_generator": "standard P-256 generator G, log_G(G)=1",
+          "rows_per_factor_base_column": 3.3442478656433448,
+          "expected_isolated_factor_base_columns": 0.0009999999999999968,
+          "modeled_probability_of_no_isolated_columns": 0.999000499833375,
+          "target_queries_log2": 35.19846579636271,
+          "sparse_wiedemann_log2_proxy": 74.56931248475094,
+          "output_only_total_work_floor_log2": {
+            "quasilinear_preprocessing_model": 74.569312502127,
+            "explicit_radix_quadratic_gcd_model": 74.59831735675063
+          },
+          "max_one_witness_solver_cost_per_call_log2_under_85": {
+            "quasilinear_preprocessing_model": 49.80048856384619,
+            "explicit_radix_quadratic_gcd_model": 49.80046732104293
+          },
+          "rank_caveat": "The no-isolated-column model does not prove full column rank; distinct target tags only remove the scale ambiguity.",
+          "scope": "Heuristic target coverage and random support rows. Each target shift needs a separate witness-producing solve; its cost and the resulting matrix rank are unknown."
+        },
+        "packed_sparse_relation_matrix_bytes_log2": 40.94113115055323,
+        "full_unordered_support_output_bytes_log2": 43.811848133730635,
+        "scope": "Field-operation proxies; uses 3N scalar Wiedemann applications and O(N^2) sequence arithmetic, but excludes finite-field bit costs, memory traffic, block factors, and the unknown all-roots solver."
+      }
+    },
+    {
+      "summands": 10,
+      "riemann_roch_unknown_count": 9,
+      "riemann_roch_equation_count": 10,
+      "line_bundle_basis": [
+        "1",
+        "x^1",
+        "y",
+        "x^2",
+        "x^1*y",
+        "x^3",
+        "x^2*y",
+        "x^4",
+        "x^3*y",
+        "h_Q=(y+s)/(x-r)"
+      ],
+      "normalized_basis_element": "x^3*y",
+      "monic_support_polynomial": {
+        "norm": "N=U^2-(X^3-3X+b)V^2",
+        "formula": "u=(-1)^(m+1)*N/(X-r)",
+        "degree": 10
+      },
+      "subgroup": {
+        "order": 2100460850,
+        "order_hex": "0x7d327d32",
+        "prime_factorization": {
+          "2": 1,
+          "5": 2,
+          "641": 1,
+          "65537": 1
+        },
+        "divides_p_minus_1": true,
+        "generator_search_base": 6,
+        "exact_order_generator_hex": "0xfa8bed857b0b4ef33053958db51d3db3071168be7bb871a52ab62e97db9164a3",
+        "subgroup_power_chain": {
+          "quotient_ring_multiplications": 35,
+          "stage_exponents": [
+            131074,
+            25,
+            641
+          ],
+          "stage_binary_multiplications": [
+            18,
+            6,
+            11
+          ],
+          "method": "successive binary exponentiation by grouped prime-factor products; an explicit upper bound, not a minimal addition-chain proof"
+        },
+        "known_P_x_outside_H": true,
+        "curve_x_density_assumption": 0.5,
+        "factor_base_log2": 29.968058750004825,
+        "density_sample": {
+          "sample_size": 100000,
+          "seed": 20261208,
+          "valid_x_samples": 49992,
+          "zero_rhs_samples": 0,
+          "estimated_density": 0.49992,
+          "wilson_95_interval": [
+            0.4968210874724033,
+            0.5030189186736947
+          ],
+          "status": "sample_only_not_an_exact_subgroup_point_count"
+        }
+      },
+      "relation_model": {
+        "expected_factor_base_only_decompositions_log2": 31.88952638566721,
+        "expected_total_decompositions_with_known_P_anchor_log2": 31.889526399404147,
+        "expected_known_P_anchor_decompositions": 37.88082196221668,
+        "expected_rows_per_factor_base_column": 3.7880821962216973,
+        "expected_isolated_factor_base_columns": 3.714091916046967e-08,
+        "modeled_probability_of_no_isolated_columns": 0.9999999628590815,
+        "isolation_model": "B*exp(-mR/B), with R factor-base-only target supports",
+        "known_log_anchor": {
+          "point": "standard P-256 generator P, log_P(P)=1",
+          "selector": "u | (X^d-1)*(X-x_P)",
+          "expected_count": 37.88082196221668,
+          "poisson_probability_of_no_anchor": 3.5364543129171464e-17
+        },
+        "rank_caveat": "The no-isolated-column estimate is heuristic and does not prove the augmented B+1 column matrix has full rank."
+      },
+      "work_gate": {
+        "sparse_wiedemann_normal_equation_proxy_log2": 67.90773822949812,
+        "sparse_wiedemann_model": "3N black-box applications of A^T D A, each using one sparse A and one sparse A^T pass, plus O(N^2) Wiedemann scalar work; conditional on full column rank and a random diagonal D",
+        "sparse_wiedemann_normal_operator_products_log2_proxy": 67.9019792688923,
+        "sparse_wiedemann_scalar_overhead_log2_proxy": 59.936117502757035,
+        "random_diagonal_rank_failure_bound": {
+          "bound": "N/R by Schwartz-Zippel, conditional on A having full column rank",
+          "field_order": 115792089210356248762697446949407573529996955224135760342422259061068512044369,
+          "field_order_bits": 255.99999999966408,
+          "unknown_columns_log2_approximation": 29.968058751378518,
+          "probability_log2_approximation": -226.03194124828556,
+          "justification": "Cauchy-Binet writes det(A^T D A) as a nonzero degree-N polynomial in independent diagonal entries of D when A has full column rank."
+        },
+        "preprocessing": {
+          "legendre_power_quotient_multiplications": 381,
+          "quasilinear_model": "M(d)=O(d log d); omits constants and bit costs",
+          "quasilinear_power_log2_proxy": 44.49441498209105,
+          "fast_gcd_log2_proxy": 40.87347683919063,
+          "combined_quasilinear_log2_proxy": 44.60715646918545,
+          "explicit_direct_radix_plus_quadratic_gcd_log2_proxy": 61.98716733275491,
+          "mixed_radix_prime_factors": [
+            2,
+            5,
+            5,
+            641,
+            65537
+          ],
+          "sum_of_prime_radices": 66190
+        },
+        "output_only_total_work_floor_log2": {
+          "quasilinear_preprocessing_model": 67.90773836915585,
+          "explicit_radix_quadratic_gcd_model": 67.93136174692238
+        },
+        "max_one_target_all_roots_solver_cost_log2_under_85": {
+          "quasilinear_preprocessing_model": 84.99998967493848,
+          "explicit_radix_quadratic_gcd_model": 84.99998950447858
+        },
+        "schoolbook_bit_cost_sensitivity": {
+          "assumed_bit_operations_per_field_operation_log2": 16.0,
+          "model": "Grade-school 256x256-bit multiplication plus modular reduction; a sensitivity bound, not a machine benchmark.",
+          "all_roots_solver_field_operation_cap_log2": {
+            "explicit_radix_quadratic_gcd_model": 68.06552046324661
+          },
+          "shifted_one_witness_solver_field_operation_cap_per_call_log2": {
+            "explicit_radix_quadratic_gcd_model": 36.93945328334297
+          },
+          "all_roots_total_work_floor_bit_log2": {
+            "quasilinear_preprocessing_model": 83.90773836915585,
+            "explicit_radix_quadratic_gcd_model": 83.93136174692238
+          },
+          "shifted_total_work_floor_bit_log2": {
+            "quasilinear_preprocessing_model": 83.45723285473329,
+            "explicit_radix_quadratic_gcd_model": 83.4894186864068
+          }
+        },
+        "shifted_target_one_witness_gate": {
+          "relation": "Query one decomposition of Q+jG for distinct known j; each row is sum(sign_i*log(P_i))-log(Q)=j over F_R.",
+          "known_log_generator": "standard P-256 generator G, log_G(G)=1",
+          "rows_per_factor_base_column": 2.768003070840278,
+          "expected_isolated_factor_base_columns": 0.0010000000000000002,
+          "modeled_probability_of_no_isolated_columns": 0.999000499833375,
+          "target_queries_log2": 31.43690429351544,
+          "sparse_wiedemann_log2_proxy": 67.45723266389598,
+          "output_only_total_work_floor_log2": {
+            "quasilinear_preprocessing_model": 67.45723285473329,
+            "explicit_radix_quadratic_gcd_model": 67.4894186864068
+          },
+          "max_one_witness_solver_cost_per_call_log2_under_85": {
+            "quasilinear_preprocessing_model": 53.563088150752336,
+            "explicit_radix_quadratic_gcd_model": 53.563087980292764
+          },
+          "rank_caveat": "The no-isolated-column model does not prove full column rank; distinct target tags only remove the scale ambiguity.",
+          "scope": "Heuristic target coverage and random support rows. Each target shift needs a separate witness-producing solve; its cost and the resulting matrix rank are unknown."
+        },
+        "packed_sparse_relation_matrix_bytes_log2": 37.16565080330469,
+        "full_unordered_support_output_bytes_log2": 40.21145449429151,
+        "scope": "Field-operation proxies; uses 3N scalar Wiedemann applications and O(N^2) sequence arithmetic, but excludes finite-field bit costs, memory traffic, block factors, and the unknown all-roots solver."
+      }
+    },
+    {
+      "summands": 11,
+      "riemann_roch_unknown_count": 10,
+      "riemann_roch_equation_count": 11,
+      "line_bundle_basis": [
+        "1",
+        "x^1",
+        "y",
+        "x^2",
+        "x^1*y",
+        "x^3",
+        "x^2*y",
+        "x^4",
+        "x^3*y",
+        "x^5",
+        "h_Q=(y+s)/(x-r)"
+      ],
+      "normalized_basis_element": "x^5",
+      "monic_support_polynomial": {
+        "norm": "N=U^2-(X^3-3X+b)V^2",
+        "formula": "u=(-1)^(m+1)*N/(X-r)",
+        "degree": 11
+      },
+      "subgroup": {
+        "order": 301011441,
+        "order_hex": "0x11f111f1",
+        "prime_factorization": {
+          "3": 1,
+          "1531": 1,
+          "65537": 1
+        },
+        "divides_p_minus_1": true,
+        "generator_search_base": 2,
+        "exact_order_generator_hex": "0x993b4a64253156648bf37807308e9c07318d9835ecb5f0eda67dfbaff6dc88cd",
+        "subgroup_power_chain": {
+          "quotient_ring_multiplications": 35,
+          "stage_exponents": [
+            4593,
+            65537
+          ],
+          "stage_binary_multiplications": [
+            18,
+            17
+          ],
+          "method": "successive binary exponentiation by grouped prime-factor products; an explicit upper bound, not a minimal addition-chain proof"
+        },
+        "known_P_x_outside_H": true,
+        "curve_x_density_assumption": 0.5,
+        "factor_base_log2": 27.165243081832305,
+        "density_sample": {
+          "sample_size": 100000,
+          "seed": 20261208,
+          "valid_x_samples": 49882,
+          "zero_rhs_samples": 0,
+          "estimated_density": 0.49882,
+          "wilson_95_interval": [
+            0.49572113831670334,
+            0.5019189523382424
+          ],
+          "status": "sample_only_not_an_exact_subgroup_point_count"
+        }
+      },
+      "relation_model": {
+        "expected_factor_base_only_decompositions_log2": 28.567181167137022,
+        "expected_total_decompositions_with_known_P_anchor_log2": 28.56718127257916,
+        "expected_known_P_anchor_decompositions": 29.06819740705553,
+        "expected_rows_per_factor_base_column": 2.6425634006414067,
+        "expected_isolated_factor_base_columns": 3.5759815908033404e-05,
+        "modeled_probability_of_no_isolated_columns": 0.9999642408234666,
+        "isolation_model": "B*exp(-mR/B), with R factor-base-only target supports",
+        "known_log_anchor": {
+          "point": "standard P-256 generator P, log_P(P)=1",
+          "selector": "u | (X^d-1)*(X-x_P)",
+          "expected_count": 29.06819740705553,
+          "poisson_probability_of_no_anchor": 2.375977191380678e-13
+        },
+        "rank_caveat": "The no-isolated-column estimate is heuristic and does not prove the augmented B+1 column matrix has full rank."
+      },
+      "work_gate": {
+        "sparse_wiedemann_normal_equation_proxy_log2": 61.909912072814784,
+        "sparse_wiedemann_model": "3N black-box applications of A^T D A, each using one sparse A and one sparse A^T pass, plus O(N^2) Wiedemann scalar work; conditional on full column rank and a random diagonal D",
+        "sparse_wiedemann_normal_operator_products_log2_proxy": 61.90234935665257,
+        "sparse_wiedemann_scalar_overhead_log2_proxy": 54.330486182835905,
+        "random_diagonal_rank_failure_bound": {
+          "bound": "N/R by Schwartz-Zippel, conditional on A having full column rank",
+          "field_order": 115792089210356248762697446949407573529996955224135760342422259061068512044369,
+          "field_order_bits": 255.99999999966408,
+          "unknown_columns_log2_approximation": 27.165243091417953,
+          "probability_log2_approximation": -228.83475690824613,
+          "justification": "Cauchy-Binet writes det(A^T D A) as a nonzero degree-N polynomial in independent diagonal entries of D when A has full column rank."
+        },
+        "preprocessing": {
+          "legendre_power_quotient_multiplications": 381,
+          "quasilinear_model": "M(d)=O(d log d); omits constants and bit costs",
+          "quasilinear_power_log2_proxy": 41.554734287110904,
+          "fast_gcd_log2_proxy": 37.79693111740286,
+          "combined_quasilinear_log2_proxy": 41.65762688862226,
+          "explicit_direct_radix_plus_quadratic_gcd_log2_proxy": 56.6578092139811,
+          "mixed_radix_prime_factors": [
+            3,
+            1531,
+            65537
+          ],
+          "sum_of_prime_radices": 67071
+        },
+        "output_only_total_work_floor_log2": {
+          "quasilinear_preprocessing_model": 61.909913228072384,
+          "explicit_radix_quadratic_gcd_model": 61.947279869036755
+        },
+        "max_one_target_all_roots_solver_cost_log2_under_85": {
+          "quasilinear_preprocessing_model": 84.9999998384281,
+          "explicit_radix_quadratic_gcd_model": 84.99999983418863
+        },
+        "schoolbook_bit_cost_sensitivity": {
+          "assumed_bit_operations_per_field_operation_log2": 16.0,
+          "model": "Grade-school 256x256-bit multiplication plus modular reduction; a sensitivity bound, not a machine benchmark.",
+          "all_roots_solver_field_operation_cap_log2": {
+            "explicit_radix_quadratic_gcd_model": 68.98909225508135
+          },
+          "shifted_one_witness_solver_field_operation_cap_per_call_log2": {
+            "explicit_radix_quadratic_gcd_model": 40.59870951053266
+          },
+          "all_roots_total_work_floor_bit_log2": {
+            "quasilinear_preprocessing_model": 77.90991322807238,
+            "explicit_radix_quadratic_gcd_model": 77.94727986903675
+          },
+          "shifted_total_work_floor_bit_log2": {
+            "quasilinear_preprocessing_model": 77.73530641142585,
+            "explicit_radix_quadratic_gcd_model": 77.77741101095873
+          }
+        },
+        "shifted_target_one_witness_gate": {
+          "relation": "Query one decomposition of Q+jG for distinct known j; each row is sum(sign_i*log(P_i))-log(Q)=j over F_R.",
+          "known_log_generator": "standard P-256 generator G, log_G(G)=1",
+          "rows_per_factor_base_column": 2.3397515391254324,
+          "expected_isolated_factor_base_columns": 0.0010000000000000002,
+          "modeled_probability_of_no_isolated_columns": 0.999000499833375,
+          "target_queries_log2": 28.39159841834902,
+          "sparse_wiedemann_log2_proxy": 61.73530510755362,
+          "output_only_total_work_floor_log2": {
+            "quasilinear_preprocessing_model": 61.73530641142586,
+            "explicit_radix_quadratic_gcd_model": 61.77741101095872
+          },
+          "max_one_witness_solver_cost_per_call_log2_under_85": {
+            "quasilinear_preprocessing_model": 56.60840143849683,
+            "explicit_radix_quadratic_gcd_model": 56.60840143425736
+          },
+          "rank_caveat": "The no-isolated-column model does not prove full column rank; distinct target tags only remove the scale ambiguity.",
+          "scope": "Heuristic target coverage and random support rows. Each target shift needs a separate witness-producing solve; its cost and the resulting matrix rank are unknown."
+        },
+        "packed_sparse_relation_matrix_bytes_log2": 33.88459387675838,
+        "full_unordered_support_output_bytes_log2": 37.02661289121646,
+        "scope": "Field-operation proxies; uses 3N scalar Wiedemann applications and O(N^2) sequence arithmetic, but excludes finite-field bit costs, memory traffic, block factors, and the unknown all-roots solver."
+      }
+    },
+    {
+      "summands": 12,
+      "riemann_roch_unknown_count": 11,
+      "riemann_roch_equation_count": 12,
+      "line_bundle_basis": [
+        "1",
+        "x^1",
+        "y",
+        "x^2",
+        "x^1*y",
+        "x^3",
+        "x^2*y",
+        "x^4",
+        "x^3*y",
+        "x^5",
+        "x^4*y",
+        "h_Q=(y+s)/(x-r)"
+      ],
+      "normalized_basis_element": "x^4*y",
+      "monic_support_polynomial": {
+        "norm": "N=U^2-(X^3-3X+b)V^2",
+        "formula": "u=(-1)^(m+1)*N/(X-r)",
+        "degree": 12
+      },
+      "subgroup": {
+        "order": 66889390,
+        "order_hex": "0x3fca6ae",
+        "prime_factorization": {
+          "2": 1,
+          "5": 1,
+          "17": 1,
+          "257": 1,
+          "1531": 1
+        },
+        "divides_p_minus_1": true,
+        "generator_search_base": 6,
+        "exact_order_generator_hex": "0x24b337b601376d8a60616920a3633309b4a2f5b8dbf64ab6be499d0466099b3f",
+        "subgroup_power_chain": {
+          "quotient_ring_multiplications": 35,
+          "stage_exponents": [
+            13377878,
+            5
+          ],
+          "stage_binary_multiplications": [
+            32,
+            3
+          ],
+          "method": "successive binary exponentiation by grouped prime-factor products; an explicit upper bound, not a minimal addition-chain proof"
+        },
+        "known_P_x_outside_H": true,
+        "curve_x_density_assumption": 0.5,
+        "factor_base_log2": 24.995274052831366,
+        "density_sample": {
+          "sample_size": 100000,
+          "seed": 20261208,
+          "valid_x_samples": 50094,
+          "zero_rhs_samples": 0,
+          "estimated_density": 0.50094,
+          "wilson_95_interval": [
+            0.49784105372756216,
+            0.5040388740557864
+          ],
+          "status": "sample_only_not_an_exact_subgroup_point_count"
+        }
+      },
+      "relation_model": {
+        "expected_factor_base_only_decompositions_log2": 27.1078334002369,
+        "expected_total_decompositions_with_known_P_anchor_log2": 27.10783391787766,
+        "expected_known_P_anchor_decompositions": 51.894935587470236,
+        "expected_rows_per_factor_base_column": 4.324577965622536,
+        "expected_isolated_factor_base_columns": 9.697126819699323e-16,
+        "modeled_probability_of_no_isolated_columns": 0.999999999999999,
+        "isolation_model": "B*exp(-mR/B), with R factor-base-only target supports",
+        "known_log_anchor": {
+          "point": "standard P-256 generator P, log_P(P)=1",
+          "selector": "u | (X^d-1)*(X-x_P)",
+          "expected_count": 51.894935587470236,
+          "poisson_probability_of_no_anchor": 2.8994514136550745e-23
+        },
+        "rank_caveat": "The no-isolated-column estimate is heuristic and does not prove the augmented B+1 column matrix has full rank."
+      },
+      "work_gate": {
+        "sparse_wiedemann_normal_equation_proxy_log2": 58.3927808344293,
+        "sparse_wiedemann_model": "3N black-box applications of A^T D A, each using one sparse A and one sparse A^T pass, plus O(N^2) Wiedemann scalar work; conditional on full column rank and a random diagonal D",
+        "sparse_wiedemann_normal_operator_products_log2_proxy": 58.38851019288949,
+        "sparse_wiedemann_scalar_overhead_log2_proxy": 49.990548191936206,
+        "random_diagonal_rank_failure_bound": {
+          "bound": "N/R by Schwartz-Zippel, conditional on A having full column rank",
+          "field_order": 115792089210356248762697446949407573529996955224135760342422259061068512044369,
+          "field_order_bits": 255.99999999966408,
+          "unknown_columns_log2_approximation": 24.995274095968103,
+          "probability_log2_approximation": -231.00472590369597,
+          "justification": "Cauchy-Binet writes det(A^T D A) as a nonzero degree-N polynomial in independent diagonal entries of D when A has full column rank."
+        },
+        "preprocessing": {
+          "legendre_power_quotient_multiplications": 381,
+          "quasilinear_model": "M(d)=O(d log d); omits constants and bit costs",
+          "quasilinear_power_log2_proxy": 39.26909869999376,
+          "fast_gcd_log2_proxy": 35.395628972169526,
+          "combined_quasilinear_log2_proxy": 39.36431974457964,
+          "explicit_direct_radix_plus_quadratic_gcd_log2_proxy": 52.03454904805738,
+          "mixed_radix_prime_factors": [
+            2,
+            5,
+            17,
+            257,
+            1531
+          ],
+          "sum_of_prime_radices": 1812
+        },
+        "output_only_total_work_floor_log2": {
+          "quasilinear_preprocessing_model": 58.392783532947334,
+          "explicit_radix_quadratic_gcd_model": 58.4102600734673
+        },
+        "max_one_target_all_roots_solver_cost_log2_under_85": {
+          "quasilinear_preprocessing_model": 84.99999998588748,
+          "explicit_radix_quadratic_gcd_model": 84.99999998571549
+        },
+        "schoolbook_bit_cost_sensitivity": {
+          "assumed_bit_operations_per_field_operation_log2": 16.0,
+          "model": "Grade-school 256x256-bit multiplication plus modular reduction; a sensitivity bound, not a machine benchmark.",
+          "all_roots_solver_field_operation_cap_log2": {
+            "explicit_radix_quadratic_gcd_model": 68.99906354671542
+          },
+          "shifted_one_witness_solver_field_operation_cap_per_call_log2": {
+            "explicit_radix_quadratic_gcd_model": 42.99033318277584
+          },
+          "all_roots_total_work_floor_bit_log2": {
+            "quasilinear_preprocessing_model": 74.39278353294733,
+            "explicit_radix_quadratic_gcd_model": 74.4102600734673
+          },
+          "shifted_total_work_floor_bit_log2": {
+            "quasilinear_preprocessing_model": 73.2990343206672,
+            "explicit_radix_quadratic_gcd_model": 73.33608122119671
+          }
+        },
+        "shifted_target_one_witness_gate": {
+          "relation": "Query one decomposition of Q+jG for distinct known j; each row is sum(sign_i*log(P_i))-log(Q)=j over F_R.",
+          "known_log_generator": "standard P-256 generator G, log_G(G)=1",
+          "rows_per_factor_base_column": 2.0194299180021127,
+          "expected_isolated_factor_base_columns": 0.0010000000000000002,
+          "modeled_probability_of_no_isolated_columns": 0.999000499833375,
+          "target_queries_log2": 26.00922213266529,
+          "sparse_wiedemann_log2_proxy": 57.299028561896314,
+          "output_only_total_work_floor_log2": {
+            "quasilinear_preprocessing_model": 57.2990343206672,
+            "explicit_radix_quadratic_gcd_model": 57.3360812211967
+          },
+          "max_one_witness_solver_cost_per_call_log2_under_85": {
+            "quasilinear_preprocessing_model": 58.9907778607224,
+            "explicit_radix_quadratic_gcd_model": 58.99077786055041
+          },
+          "rank_caveat": "The no-isolated-column model does not prove full column rank; distinct target tags only remove the scale ambiguity.",
+          "scope": "Heuristic target coverage and random support rows. Each target shift needs a separate witness-producing solve; its cost and the resulting matrix rank are unknown."
+        },
+        "packed_sparse_relation_matrix_bytes_log2": 32.393236093603186,
+        "full_unordered_support_output_bytes_log2": 35.69279641859882,
+        "scope": "Field-operation proxies; uses 3N scalar Wiedemann applications and O(N^2) sequence arithmetic, but excludes finite-field bit costs, memory traffic, block factors, and the unknown all-roots solver."
+      }
+    },
+    {
+      "summands": 13,
+      "riemann_roch_unknown_count": 12,
+      "riemann_roch_equation_count": 13,
+      "line_bundle_basis": [
+        "1",
+        "x^1",
+        "y",
+        "x^2",
+        "x^1*y",
+        "x^3",
+        "x^2*y",
+        "x^4",
+        "x^3*y",
+        "x^5",
+        "x^4*y",
+        "x^6",
+        "h_Q=(y+s)/(x-r)"
+      ],
+      "normalized_basis_element": "x^6",
+      "monic_support_polynomial": {
+        "norm": "N=U^2-(X^3-3X+b)V^2",
+        "formula": "u=(-1)^(m+1)*N/(X-r)",
+        "degree": 13
+      },
+      "subgroup": {
+        "order": 19673350,
+        "order_hex": "0x12c3106",
+        "prime_factorization": {
+          "2": 1,
+          "5": 2,
+          "257": 1,
+          "1531": 1
+        },
+        "divides_p_minus_1": true,
+        "generator_search_base": 6,
+        "exact_order_generator_hex": "0x83d4943c9d6de959898c51bdc0fe5824c9645745201a0d9217738df15a94486c",
+        "subgroup_power_chain": {
+          "quotient_ring_multiplications": 31,
+          "stage_exponents": [
+            76550,
+            257
+          ],
+          "stage_binary_multiplications": [
+            22,
+            9
+          ],
+          "method": "successive binary exponentiation by grouped prime-factor products; an explicit upper bound, not a minimal addition-chain proof"
+        },
+        "known_P_x_outside_H": true,
+        "curve_x_density_assumption": 0.5,
+        "factor_base_log2": 23.229739306468392,
+        "density_sample": {
+          "sample_size": 100000,
+          "seed": 20261208,
+          "valid_x_samples": 49897,
+          "zero_rhs_samples": 0,
+          "estimated_density": 0.49897,
+          "wilson_95_interval": [
+            0.49587113050022935,
+            0.5020689486307828
+          ],
+          "status": "sample_only_not_an_exact_subgroup_point_count"
+        }
+      },
+      "relation_model": {
+        "expected_factor_base_only_decompositions_log2": 26.450716032208533,
+        "expected_total_decompositions_with_known_P_anchor_log2": 26.450717938851085,
+        "expected_known_P_anchor_decompositions": 121.21432910155772,
+        "expected_rows_per_factor_base_column": 9.32417916165841,
+        "expected_isolated_factor_base_columns": 2.2394123363151005e-46,
+        "modeled_probability_of_no_isolated_columns": 1.0,
+        "isolation_model": "B*exp(-mR/B), with R factor-base-only target supports",
+        "known_log_anchor": {
+          "point": "standard P-256 generator P, log_P(P)=1",
+          "selector": "u | (X^d-1)*(X-x_P)",
+          "expected_count": 121.21432910155772,
+          "poisson_probability_of_no_anchor": 2.276594821236549e-53
+        },
+        "rank_caveat": "The no-isolated-column estimate is heuristic and does not prove the augmented B+1 column matrix has full rank."
+      },
+      "work_gate": {
+        "sparse_wiedemann_normal_equation_proxy_log2": 56.07461548048558,
+        "sparse_wiedemann_model": "3N black-box applications of A^T D A, each using one sparse A and one sparse A^T pass, plus O(N^2) Wiedemann scalar work; conditional on full column rank and a random diagonal D",
+        "sparse_wiedemann_normal_operator_products_log2_proxy": 56.07277467857447,
+        "sparse_wiedemann_scalar_overhead_log2_proxy": 46.45947890626659,
+        "random_diagonal_rank_failure_bound": {
+          "bound": "N/R by Schwartz-Zippel, conditional on A having full column rank",
+          "field_order": 115792089210356248762697446949407573529996955224135760342422259061068512044369,
+          "field_order_bits": 255.99999999966408,
+          "unknown_columns_log2_approximation": 23.229739453133295,
+          "probability_log2_approximation": -232.77026054653078,
+          "justification": "Cauchy-Binet writes det(A^T D A) as a nonzero degree-N polynomial in independent diagonal entries of D when A has full column rank."
+        },
+        "preprocessing": {
+          "legendre_power_quotient_multiplications": 381,
+          "quasilinear_model": "M(d)=O(d log d); omits constants and bit costs",
+          "quasilinear_power_log2_proxy": 37.402093471422546,
+          "fast_gcd_log2_proxy": 33.42715326139006,
+          "combined_quasilinear_log2_proxy": 37.49104252932266,
+          "explicit_direct_radix_plus_quadratic_gcd_log2_proxy": 48.60299923243473,
+          "mixed_radix_prime_factors": [
+            2,
+            5,
+            5,
+            257,
+            1531
+          ],
+          "sum_of_prime_radices": 1800
+        },
+        "output_only_total_work_floor_log2": {
+          "quasilinear_preprocessing_model": 56.074619154723415,
+          "explicit_radix_quadratic_gcd_model": 56.08272086220702
+        },
+        "max_one_target_all_roots_solver_cost_log2_under_85": {
+          "quasilinear_preprocessing_model": 84.99999999717012,
+          "explicit_radix_quadratic_gcd_model": 84.99999999715419
+        },
+        "schoolbook_bit_cost_sensitivity": {
+          "assumed_bit_operations_per_field_operation_log2": 16.0,
+          "model": "Grade-school 256x256-bit multiplication plus modular reduction; a sensitivity bound, not a machine benchmark.",
+          "all_roots_solver_field_operation_cap_log2": {
+            "explicit_radix_quadratic_gcd_model": 68.99981348484366
+          },
+          "shifted_one_witness_solver_field_operation_cap_per_call_log2": {
+            "explicit_radix_quadratic_gcd_model": 44.77021968229654
+          },
+          "all_roots_total_work_floor_bit_log2": {
+            "quasilinear_preprocessing_model": 72.07461915472342,
+            "explicit_radix_quadratic_gcd_model": 72.08272086220703
+          },
+          "shifted_total_work_floor_bit_log2": {
+            "quasilinear_preprocessing_model": 69.86037524034566,
+            "explicit_radix_quadratic_gcd_model": 69.89759184040412
+          }
+        },
+        "shifted_target_one_witness_gate": {
+          "relation": "Query one decomposition of Q+jG for distinct known j; each row is sum(sign_i*log(P_i))-log(Q)=j over F_R.",
+          "known_log_generator": "standard P-256 generator G, log_G(G)=1",
+          "rows_per_factor_base_column": 2.0,
+          "expected_isolated_factor_base_columns": 5.0256448315124846e-05,
+          "modeled_probability_of_no_isolated_columns": 0.999949744814519,
+          "target_queries_log2": 24.229739306468392,
+          "sparse_wiedemann_log2_proxy": 53.86035819675171,
+          "output_only_total_work_floor_log2": {
+            "quasilinear_preprocessing_model": 53.860375240345654,
+            "explicit_radix_quadratic_gcd_model": 53.89759184040411
+          },
+          "max_one_witness_solver_cost_per_call_log2_under_85": {
+            "quasilinear_preprocessing_model": 60.77026069292178,
+            "explicit_radix_quadratic_gcd_model": 60.770260692905836
+          },
+          "rank_caveat": "The no-isolated-column model does not prove full column rank; distinct target tags only remove the scale ambiguity.",
+          "scope": "Heuristic target coverage and random support rows. Each target shift needs a separate witness-producing solve; its cost and the resulting matrix rank are unknown."
+        },
+        "packed_sparse_relation_matrix_bytes_log2": 31.79501370010218,
+        "full_unordered_support_output_bytes_log2": 35.151157656992176,
+        "scope": "Field-operation proxies; uses 3N scalar Wiedemann applications and O(N^2) sequence arithmetic, but excludes finite-field bit costs, memory traffic, block factors, and the unknown all-roots solver."
+      }
+    },
+    {
+      "summands": 14,
+      "riemann_roch_unknown_count": 13,
+      "riemann_roch_equation_count": 14,
+      "line_bundle_basis": [
+        "1",
+        "x^1",
+        "y",
+        "x^2",
+        "x^1*y",
+        "x^3",
+        "x^2*y",
+        "x^4",
+        "x^3*y",
+        "x^5",
+        "x^4*y",
+        "x^6",
+        "x^5*y",
+        "h_Q=(y+s)/(x-r)"
+      ],
+      "normalized_basis_element": "x^5*y",
+      "monic_support_polynomial": {
+        "norm": "N=U^2-(X^3-3X+b)V^2",
+        "formula": "u=(-1)^(m+1)*N/(X-r)",
+        "degree": 14
+      },
+      "subgroup": {
+        "order": 5888226,
+        "order_hex": "0x59d8e2",
+        "prime_factorization": {
+          "2": 1,
+          "3": 1,
+          "641": 1,
+          "1531": 1
+        },
+        "divides_p_minus_1": true,
+        "generator_search_base": 3,
+        "exact_order_generator_hex": "0x29c41d7cfe6d01df9a028dda6b244a3aca68153a9d70c46e81b58f1ee5c9d68b",
+        "subgroup_power_chain": {
+          "quotient_ring_multiplications": 30,
+          "stage_exponents": [
+            9186,
+            641
+          ],
+          "stage_binary_multiplications": [
+            19,
+            11
+          ],
+          "method": "successive binary exponentiation by grouped prime-factor products; an explicit upper bound, not a minimal addition-chain proof"
+        },
+        "known_P_x_outside_H": true,
+        "curve_x_density_assumption": 0.5,
+        "factor_base_log2": 21.489401614839686,
+        "density_sample": {
+          "sample_size": 100000,
+          "seed": 20261208,
+          "valid_x_samples": 49777,
+          "zero_rhs_samples": 0,
+          "estimated_density": 0.49777,
+          "wilson_95_interval": [
+            0.4946712008410953,
+            0.5008689704813869
+          ],
+          "status": "sample_only_not_an_exact_subgroup_point_count"
+        }
+      },
+      "relation_model": {
+        "expected_factor_base_only_decompositions_log2": 22.508372733817367,
+        "expected_total_decompositions_with_known_P_anchor_log2": 22.50837959417991,
+        "expected_known_P_anchor_decompositions": 28.370625252920824,
+        "expected_rows_per_factor_base_column": 2.0264732323514054,
+        "expected_isolated_factor_base_columns": 1.4052334510176668e-06,
+        "modeled_probability_of_no_isolated_columns": 0.9999985947675363,
+        "isolation_model": "B*exp(-mR/B), with R factor-base-only target supports",
+        "known_log_anchor": {
+          "point": "standard P-256 generator P, log_P(P)=1",
+          "selector": "u | (X^d-1)*(X-x_P)",
+          "expected_count": 28.370625252920824,
+          "poisson_probability_of_no_anchor": 4.773028246592624e-13
+        },
+        "rank_caveat": "The no-isolated-column estimate is heuristic and does not prove the augmented B+1 column matrix has full rank."
+      },
+      "work_gate": {
+        "sparse_wiedemann_normal_equation_proxy_log2": 50.49752296608136,
+        "sparse_wiedemann_model": "3N black-box applications of A^T D A, each using one sparse A and one sparse A^T pass, plus O(N^2) Wiedemann scalar work; conditional on full column rank and a random diagonal D",
+        "sparse_wiedemann_normal_operator_products_log2_proxy": 50.48963433801976,
+        "sparse_wiedemann_scalar_overhead_log2_proxy": 42.978804209733326,
+        "random_diagonal_rank_failure_bound": {
+          "bound": "N/R by Schwartz-Zippel, conditional on A having full column rank",
+          "field_order": 115792089210356248762697446949407573529996955224135760342422259061068512044369,
+          "field_order_bits": 255.99999999966408,
+          "unknown_columns_log2_approximation": 21.489402104866663,
+          "probability_log2_approximation": -234.51059789479743,
+          "justification": "Cauchy-Binet writes det(A^T D A) as a nonzero degree-N polynomial in independent diagonal entries of D when A has full column rank."
+        },
+        "preprocessing": {
+          "legendre_power_quotient_multiplications": 381,
+          "quasilinear_model": "M(d)=O(d log d); omits constants and bit costs",
+          "quasilinear_power_log2_proxy": 35.554222172440674,
+          "fast_gcd_log2_proxy": 31.471748355055016,
+          "combined_quasilinear_log2_proxy": 35.63696195370587,
+          "explicit_direct_radix_plus_quadratic_gcd_log2_proxy": 45.48738973549142,
+          "mixed_radix_prime_factors": [
+            2,
+            3,
+            641,
+            1531
+          ],
+          "sum_of_prime_radices": 2177
+        },
+        "output_only_total_work_floor_log2": {
+          "quasilinear_preprocessing_model": 50.49757146601151,
+          "explicit_radix_quadratic_gcd_model": 50.541611066517056
+        },
+        "max_one_target_all_roots_solver_cost_log2_under_85": {
+          "quasilinear_preprocessing_model": 84.99999999994073,
+          "explicit_radix_quadratic_gcd_model": 84.99999999993888
+        },
+        "schoolbook_bit_cost_sensitivity": {
+          "assumed_bit_operations_per_field_operation_log2": 16.0,
+          "model": "Grade-school 256x256-bit multiplication plus modular reduction; a sensitivity bound, not a machine benchmark.",
+          "all_roots_solver_field_operation_cap_log2": {
+            "explicit_radix_quadratic_gcd_model": 68.99999599459534
+          },
+          "shifted_one_witness_solver_field_operation_cap_per_call_log2": {
+            "explicit_radix_quadratic_gcd_model": 46.510594430246435
+          },
+          "all_roots_total_work_floor_bit_log2": {
+            "quasilinear_preprocessing_model": 66.49757146601151,
+            "explicit_radix_quadratic_gcd_model": 66.54161106651705
+          },
+          "shifted_total_work_floor_bit_log2": {
+            "quasilinear_preprocessing_model": 66.47869874798948,
+            "explicit_radix_quadratic_gcd_model": 66.52330936583783
+          }
+        },
+        "shifted_target_one_witness_gate": {
+          "relation": "Query one decomposition of Q+jG for distinct known j; each row is sum(sign_i*log(P_i))-log(Q)=j over F_R.",
+          "known_log_generator": "standard P-256 generator G, log_G(G)=1",
+          "rows_per_factor_base_column": 2.0,
+          "expected_isolated_factor_base_columns": 2.035677524204403e-06,
+          "modeled_probability_of_no_isolated_columns": 0.9999979643245478,
+          "target_queries_log2": 22.489401614839686,
+          "sparse_wiedemann_log2_proxy": 50.478649609496884,
+          "output_only_total_work_floor_log2": {
+            "quasilinear_preprocessing_model": 50.47869874798949,
+            "explicit_radix_quadratic_gcd_model": 50.52330936583783
+          },
+          "max_one_witness_solver_cost_per_call_log2_under_85": {
+            "quasilinear_preprocessing_model": 62.51059838510181,
+            "explicit_radix_quadratic_gcd_model": 62.51059838509996
+          },
+          "rank_caveat": "The no-isolated-column model does not prove full column rank; distinct target tags only remove the scale ambiguity.",
+          "scope": "Heuristic target coverage and random support rows. Each target shift needs a separate witness-producing solve; its cost and the resulting matrix rank are unknown."
+        },
+        "packed_sparse_relation_matrix_bytes_log2": 27.839295982269714,
+        "full_unordered_support_output_bytes_log2": 31.315734516237512,
+        "scope": "Field-operation proxies; uses 3N scalar Wiedemann applications and O(N^2) sequence arithmetic, but excludes finite-field bit costs, memory traffic, block factors, and the unknown all-roots solver."
+      }
+    },
+    {
+      "summands": 15,
+      "riemann_roch_unknown_count": 14,
+      "riemann_roch_equation_count": 15,
+      "line_bundle_basis": [
+        "1",
+        "x^1",
+        "y",
+        "x^2",
+        "x^1*y",
+        "x^3",
+        "x^2*y",
+        "x^4",
+        "x^3*y",
+        "x^5",
+        "x^4*y",
+        "x^6",
+        "x^5*y",
+        "x^7",
+        "h_Q=(y+s)/(x-r)"
+      ],
+      "normalized_basis_element": "x^7",
+      "monic_support_polynomial": {
+        "norm": "N=U^2-(X^3-3X+b)V^2",
+        "formula": "u=(-1)^(m+1)*N/(X-r)",
+        "degree": 15
+      },
+      "subgroup": {
+        "order": 2360802,
+        "order_hex": "0x2405e2",
+        "prime_factorization": {
+          "2": 1,
+          "3": 1,
+          "257": 1,
+          "1531": 1
+        },
+        "divides_p_minus_1": true,
+        "generator_search_base": 3,
+        "exact_order_generator_hex": "0x87b729bc235d164332bb1a16882043d07dc8e153c073f941c503fe8980c4b117",
+        "subgroup_power_chain": {
+          "quotient_ring_multiplications": 28,
+          "stage_exponents": [
+            2360802
+          ],
+          "stage_binary_multiplications": [
+            28
+          ],
+          "method": "successive binary exponentiation by grouped prime-factor products; an explicit upper bound, not a minimal addition-chain proof"
+        },
+        "known_P_x_outside_H": true,
+        "curve_x_density_assumption": 0.5,
+        "factor_base_log2": 20.170845617414823,
+        "density_sample": {
+          "sample_size": 100000,
+          "seed": 20261208,
+          "valid_x_samples": 49755,
+          "zero_rhs_samples": 0,
+          "estimated_density": 0.49755,
+          "wilson_95_interval": [
+            0.494451215673092,
+            0.5006489725511597
+          ],
+          "status": "sample_only_not_an_exact_subgroup_point_count"
+        }
+      },
+      "relation_model": {
+        "expected_factor_base_only_decompositions_log2": 21.31254379167561,
+        "expected_total_decompositions_with_known_P_anchor_log2": 21.312562124672713,
+        "expected_known_P_anchor_decompositions": 33.09608745571488,
+        "expected_rows_per_factor_base_column": 2.206405830380871,
+        "expected_isolated_factor_base_columns": 4.995528191001995e-09,
+        "modeled_probability_of_no_isolated_columns": 0.9999999950044718,
+        "isolation_model": "B*exp(-mR/B), with R factor-base-only target supports",
+        "known_log_anchor": {
+          "point": "standard P-256 generator P, log_P(P)=1",
+          "selector": "u | (X^d-1)*(X-x_P)",
+          "expected_count": 33.09608745571488,
+          "poisson_probability_of_no_anchor": 4.232060283745023e-15
+        },
+        "rank_caveat": "The no-isolated-column estimate is heuristic and does not prove the augmented B+1 column matrix has full rank."
+      },
+      "work_gate": {
+        "sparse_wiedemann_normal_equation_proxy_log2": 48.07516532688419,
+        "sparse_wiedemann_model": "3N black-box applications of A^T D A, each using one sparse A and one sparse A^T pass, plus O(N^2) Wiedemann scalar work; conditional on full column rank and a random diagonal D",
+        "sparse_wiedemann_normal_operator_products_log2_proxy": 48.06837031921025,
+        "sparse_wiedemann_scalar_overhead_log2_proxy": 40.341693679243754,
+        "random_diagonal_rank_failure_bound": {
+          "bound": "N/R by Schwartz-Zippel, conditional on A having full column rank",
+          "field_order": 115792089210356248762697446949407573529996955224135760342422259061068512044369,
+          "field_order_bits": 255.99999999966408,
+          "unknown_columns_log2_approximation": 20.170846839621877,
+          "probability_log2_approximation": -235.8291531600422,
+          "justification": "Cauchy-Binet writes det(A^T D A) as a nonzero degree-N polynomial in independent diagonal entries of D when A has full column rank."
+        },
+        "preprocessing": {
+          "legendre_power_quotient_multiplications": 381,
+          "quasilinear_model": "M(d)=O(d log d); omits constants and bit costs",
+          "quasilinear_power_log2_proxy": 34.14849979520082,
+          "fast_gcd_log2_proxy": 29.978859598000177,
+          "combined_quasilinear_log2_proxy": 34.2265172983008,
+          "explicit_direct_radix_plus_quadratic_gcd_log2_proxy": 43.24338322644771,
+          "mixed_radix_prime_factors": [
+            2,
+            3,
+            257,
+            1531
+          ],
+          "sum_of_prime_radices": 1793
+        },
+        "output_only_total_work_floor_log2": {
+          "quasilinear_preprocessing_model": 48.07526313111249,
+          "explicit_radix_quadratic_gcd_model": 48.12495594465565
+        },
+        "max_one_target_all_roots_solver_cost_log2_under_85": {
+          "quasilinear_preprocessing_model": 84.99999999998894,
+          "explicit_radix_quadratic_gcd_model": 84.99999999998856
+        },
+        "schoolbook_bit_cost_sensitivity": {
+          "assumed_bit_operations_per_field_operation_log2": 16.0,
+          "model": "Grade-school 256x256-bit multiplication plus modular reduction; a sensitivity bound, not a machine benchmark.",
+          "all_roots_solver_field_operation_cap_log2": {
+            "explicit_radix_quadratic_gcd_model": 68.99999924982907
+          },
+          "shifted_one_witness_solver_field_operation_cap_per_call_log2": {
+            "explicit_radix_quadratic_gcd_model": 47.82915369990015
+          },
+          "all_roots_total_work_floor_bit_log2": {
+            "quasilinear_preprocessing_model": 64.0752631311125,
+            "explicit_radix_quadratic_gcd_model": 64.12495594465565
+          },
+          "shifted_total_work_floor_bit_log2": {
+            "quasilinear_preprocessing_model": 63.934257345844564,
+            "explicit_radix_quadratic_gcd_model": 63.98895673160621
+          }
+        },
+        "shifted_target_one_witness_gate": {
+          "relation": "Query one decomposition of Q+jG for distinct known j; each row is sum(sign_i*log(P_i))-log(Q)=j over F_R.",
+          "known_log_generator": "standard P-256 generator G, log_G(G)=1",
+          "rows_per_factor_base_column": 2.0,
+          "expected_isolated_factor_base_columns": 1.1045747510041911e-07,
+          "modeled_probability_of_no_isolated_columns": 0.999999889542531,
+          "target_queries_log2": 21.170845617414823,
+          "sparse_wiedemann_log2_proxy": 47.93414950063746,
+          "output_only_total_work_floor_log2": {
+            "quasilinear_preprocessing_model": 47.934257345844564,
+            "explicit_radix_quadratic_gcd_model": 47.98895673160621
+          },
+          "max_one_witness_solver_cost_per_call_log2_under_85": {
+            "quasilinear_preprocessing_model": 63.82915438257514,
+            "explicit_radix_quadratic_gcd_model": 63.82915438257476
+          },
+          "rank_caveat": "The no-isolated-column model does not prove full column rank; distinct target tags only remove the scale ambiguity.",
+          "scope": "Heuristic target coverage and random support rows. Each target shift needs a separate witness-producing solve; its cost and the resulting matrix rank are unknown."
+        },
+        "packed_sparse_relation_matrix_bytes_log2": 26.67888311672597,
+        "full_unordered_support_output_bytes_log2": 30.219452720281232,
+        "scope": "Field-operation proxies; uses 3N scalar Wiedemann applications and O(N^2) sequence arithmetic, but excludes finite-field bit costs, memory traffic, block factors, and the unknown all-roots solver."
+      }
+    },
+    {
+      "summands": 16,
+      "riemann_roch_unknown_count": 15,
+      "riemann_roch_equation_count": 16,
+      "line_bundle_basis": [
+        "1",
+        "x^1",
+        "y",
+        "x^2",
+        "x^1*y",
+        "x^3",
+        "x^2*y",
+        "x^4",
+        "x^3*y",
+        "x^5",
+        "x^4*y",
+        "x^6",
+        "x^5*y",
+        "x^7",
+        "x^6*y",
+        "h_Q=(y+s)/(x-r)"
+      ],
+      "normalized_basis_element": "x^6*y",
+      "monic_support_polynomial": {
+        "norm": "N=U^2-(X^3-3X+b)V^2",
+        "formula": "u=(-1)^(m+1)*N/(X-r)",
+        "degree": 16
+      },
+      "subgroup": {
+        "order": 1114129,
+        "order_hex": "0x110011",
+        "prime_factorization": {
+          "17": 1,
+          "65537": 1
+        },
+        "divides_p_minus_1": true,
+        "generator_search_base": 2,
+        "exact_order_generator_hex": "0x5afe0983de50fb0b84b2ed76c334c2cfeff4c5e3bcab8dafbdd3eaa2c24800c8",
+        "subgroup_power_chain": {
+          "quotient_ring_multiplications": 22,
+          "stage_exponents": [
+            17,
+            65537
+          ],
+          "stage_binary_multiplications": [
+            5,
+            17
+          ],
+          "method": "successive binary exponentiation by grouped prime-factor products; an explicit upper bound, not a minimal addition-chain proof"
+        },
+        "known_P_x_outside_H": true,
+        "curve_x_density_assumption": 0.5,
+        "factor_base_log2": 19.0874848548617,
+        "density_sample": {
+          "sample_size": 100000,
+          "seed": 20261208,
+          "valid_x_samples": 49805,
+          "zero_rhs_samples": 0,
+          "estimated_density": 0.49805,
+          "wilson_95_interval": [
+            0.49495118283169703,
+            0.5011489669794421
+          ],
+          "status": "sample_only_not_an_exact_subgroup_point_count"
+        }
+      },
+      "relation_model": {
+        "expected_factor_base_only_decompositions_log2": 21.14961720824047,
+        "expected_total_decompositions_with_known_P_anchor_log2": 21.149658644715355,
+        "expected_known_P_anchor_decompositions": 66.81649284368893,
+        "expected_rows_per_factor_base_column": 4.176030802730599,
+        "expected_isolated_factor_base_columns": 5.3440601901380644e-24,
+        "modeled_probability_of_no_isolated_columns": 1.0,
+        "isolation_model": "B*exp(-mR/B), with R factor-base-only target supports",
+        "known_log_anchor": {
+          "point": "standard P-256 generator P, log_P(P)=1",
+          "selector": "u | (X^d-1)*(X-x_P)",
+          "expected_count": 66.81649284368893,
+          "poisson_probability_of_no_anchor": 9.593252110198284e-30
+        },
+        "rank_caveat": "The no-isolated-column estimate is heuristic and does not prove the augmented B+1 column matrix has full rank."
+      },
+      "work_gate": {
+        "sparse_wiedemann_normal_equation_proxy_log2": 46.91295190389019,
+        "sparse_wiedemann_model": "3N black-box applications of A^T D A, each using one sparse A and one sparse A^T pass, plus O(N^2) Wiedemann scalar work; conditional on full column rank and a random diagonal D",
+        "sparse_wiedemann_normal_operator_products_log2_proxy": 46.90956899395634,
+        "sparse_wiedemann_scalar_overhead_log2_proxy": 38.17497488935249,
+        "random_diagonal_rank_failure_bound": {
+          "bound": "N/R by Schwartz-Zippel, conditional on A having full column rank",
+          "field_order": 115792089210356248762697446949407573529996955224135760342422259061068512044369,
+          "field_order_bits": 255.99999999966408,
+          "unknown_columns_log2_approximation": 19.087487444676245,
+          "probability_log2_approximation": -236.91251255498784,
+          "justification": "Cauchy-Binet writes det(A^T D A) as a nonzero degree-N polynomial in independent diagonal entries of D when A has full column rank."
+        },
+        "preprocessing": {
+          "legendre_power_quotient_multiplications": 381,
+          "quasilinear_model": "M(d)=O(d log d); omits constants and bit costs",
+          "quasilinear_power_log2_proxy": 32.989357073410375,
+          "fast_gcd_log2_proxy": 28.743934916972407,
+          "combined_quasilinear_log2_proxy": 33.06348302608873,
+          "explicit_direct_radix_plus_quadratic_gcd_log2_proxy": 46.26779188393777,
+          "mixed_radix_prime_factors": [
+            17,
+            65537
+          ],
+          "sum_of_prime_radices": 65554
+        },
+        "output_only_total_work_floor_log2": {
+          "quasilinear_preprocessing_model": 46.91304966515434,
+          "explicit_radix_quadratic_gcd_model": 47.62613906259285
+        },
+        "max_one_target_all_roots_solver_cost_log2_under_85": {
+          "quasilinear_preprocessing_model": 84.99999999999505,
+          "explicit_radix_quadratic_gcd_model": 84.9999999999919
+        },
+        "schoolbook_bit_cost_sensitivity": {
+          "assumed_bit_operations_per_field_operation_log2": 16.0,
+          "model": "Grade-school 256x256-bit multiplication plus modular reduction; a sensitivity bound, not a machine benchmark.",
+          "all_roots_solver_field_operation_cap_log2": {
+            "explicit_radix_quadratic_gcd_model": 68.9999994691139
+          },
+          "shifted_one_witness_solver_field_operation_cap_per_call_log2": {
+            "explicit_radix_quadratic_gcd_model": 48.91251478259885
+          },
+          "all_roots_total_work_floor_bit_log2": {
+            "quasilinear_preprocessing_model": 62.91304966515434,
+            "explicit_radix_quadratic_gcd_model": 63.62613906259285
+          },
+          "shifted_total_work_floor_bit_log2": {
+            "quasilinear_preprocessing_model": 61.85465599037757,
+            "explicit_radix_quadratic_gcd_model": 63.07587478742978
+          }
+        },
+        "shifted_target_one_witness_gate": {
+          "relation": "Query one decomposition of Q+jG for distinct known j; each row is sum(sign_i*log(P_i))-log(Q)=j over F_R.",
+          "known_log_generator": "standard P-256 generator G, log_G(G)=1",
+          "rows_per_factor_base_column": 2.0,
+          "expected_isolated_factor_base_columns": 7.054757049523381e-09,
+          "modeled_probability_of_no_isolated_columns": 0.999999992945243,
+          "target_queries_log2": 20.0874848548617,
+          "sparse_wiedemann_log2_proxy": 45.85445241167664,
+          "output_only_total_work_floor_log2": {
+            "quasilinear_preprocessing_model": 45.85465599037757,
+            "explicit_radix_quadratic_gcd_model": 47.07587478742978
+          },
+          "max_one_witness_solver_cost_per_call_log2_under_85": {
+            "quasilinear_preprocessing_model": 64.91251514513593,
+            "explicit_radix_quadratic_gcd_model": 64.91251514513277
+          },
+          "rank_caveat": "The no-isolated-column model does not prove full column rank; distinct target tags only remove the scale ambiguity.",
+          "scope": "Heuristic target coverage and random support rows. Each target shift needs a separate witness-producing solve; its cost and the resulting matrix rank are unknown."
+        },
+        "packed_sparse_relation_matrix_bytes_log2": 26.541973477749302,
+        "full_unordered_support_output_bytes_log2": 30.149658644715355,
+        "scope": "Field-operation proxies; uses 3N scalar Wiedemann applications and O(N^2) sequence arithmetic, but excludes finite-field bit costs, memory traffic, block factors, and the unknown all-roots solver."
+      }
+    }
+  ],
+  "shared_parameterization": {
+    "divisor_class": "D ~ (m-1)*O + Q; its m zeros sum to Q",
+    "norm": "Clear x-r in the section, take N=U^2-(X^3-3X+b)V^2, then u=(-1)^(m+1)*N/(X-r) is monic degree m",
+    "membership_condition": "u | (X^d-1)*(X-x_P), adding one known-log support orbit",
+    "system": "m remainder equations in m-1 normalized section coefficients",
+    "known_log_anchor": "The standard generator has log 1; the selected x_P is outside each H and its sign is recovered from the section."
+  },
+  "claim_limit": "The frontier shows lower conditional relation-output and sparse linear-algebra work as m rises from 8 to 10, while the section solver gains variables and its actual cost is unknown. No candidate is a demonstrated sub-85-bit ECDLP method."
+}

@@ -1,0 +1,32 @@
+{
+  "reviewed_at_utc": "2026-12-08",
+  "status": "executable_contraction_candidate_found_but_not_a_p256_backend",
+  "candidate": {
+    "repository": "https://github.com/isogeny-labs/crypto",
+    "commit": "1d5f55ca1e846bf3f78b81e7d855ad8e9091a9aa",
+    "description": "Independent Rust transcription of the Akshima hashed-factor-base encoding and OpenAI Appendix D.1/D.4 exact tensor contraction. Upstream Bochum repository itself contains no executable contraction implementation.",
+    "source_files": {
+      "crates/hashed-ecdl-tensor/src/contraction.rs": "07b2225276ca749fd033139c9582a277468a4453aa82b4c313d86aa046f5409d",
+      "crates/hashed-ecdl-tensor/src/contraction/recursive.rs": "119635f0ab2585bc83d15e38ebd69405b397e0be40285fff6b0d3c68474dedd4",
+      "crates/hashed-ecdl-tensor/src/contraction/guards.rs": "79f53ab85ebe872e5adec2a95144a55b55b3bc7843411b770364d3e37779fda8",
+      "crates/hashed-ecdl-tensor/src/admission.rs": "26616ac16eb0d421b26aef1fe368cfe87eaf832643547a852e49f1056939ff2e",
+      "crates/hashed-ecdl-tensor/FINITE_SIZE.md": "2ba399dafb5ff6953aa4a56634d29f58369340b0af86bdf9dc0fa827ace97fa4"
+    }
+  },
+  "local_s5_network_admission": {
+    "source_network_edges": 424,
+    "engine_bipartite_subdivision_edges": 848,
+    "lambda_ceil_log2_size": 10,
+    "root_scale_floor_lambda_over_131072": 0,
+    "engine_branch": "Exact fallback; an arbitrary custom S5 predicate has no built-in functional-program metadata and takes the direct Boolean contraction path.",
+    "unfixed_direct_edge_assignments": "2^424",
+    "interpretation": "This engine implements the recursion, but the stated source guards do not admit it on the project network. The fallback work is an implementation path, not a lower bound on specialized solvers."
+  },
+  "validation": {
+    "forced_small_packet_recursion_matches_independent_direct_contraction": "passed",
+    "native_usize_can_never_reach_nonzero_root_u": "passed",
+    "test_scope": "The first test forces the recursive kernel on tiny fixtures and compares it with direct counting; it bypasses normal size admission. The second verifies the scale cutoff for machine-sized graphs. No P-256 instance was executed.",
+    "build_note": "The sparse checkout initially lacked compile-time research fixtures; after adding the referenced fixture directory, both targeted tests compiled and passed."
+  },
+  "claim_limit": "A runnable implementation of the contraction mechanism has been located and its toy kernel tests pass. It does not provide a finite-cost P-256 S5 oracle, meet the 2^25 total work gate, or recover a P-256 logarithm."
+}

@@ -1,0 +1,30 @@
+{
+  "curve": {
+    "p": 7,
+    "a": 0,
+    "b": 5,
+    "order": 7,
+    "generator": [
+      3,
+      2
+    ]
+  },
+  "target": [
+    5,
+    5
+  ],
+  "certificate": {
+    "columns": [],
+    "U": 2,
+    "V": 1,
+    "scalar": 5,
+    "terms": [
+      {
+        "weight": 1,
+        "u": 2,
+        "v": 1,
+        "row": []
+      }
+    ]
+  }
+}

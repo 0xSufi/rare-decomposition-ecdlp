@@ -1,0 +1,206 @@
+{
+  "status": "toy_solver_scaling_diagnostic_not_a_p256_attack",
+  "curve": {
+    "p": 509,
+    "a": 3,
+    "b": 3,
+    "group_order": 541
+  },
+  "interval_width": 8,
+  "intervals": [
+    {
+      "lower": 136,
+      "upper": 144
+    },
+    {
+      "lower": 56,
+      "upper": 64
+    },
+    {
+      "lower": 256,
+      "upper": 264
+    },
+    {
+      "lower": 240,
+      "upper": 248
+    }
+  ],
+  "factor_base_x_orbit_sizes": [
+    3,
+    4,
+    7,
+    6
+  ],
+  "records": [
+    {
+      "requested_root_count": 5,
+      "expected_root_count": 5,
+      "target": [
+        8,
+        141
+      ],
+      "status": "solved",
+      "algebraic_degree": 5,
+      "rational_roots_returned": 5,
+      "all_roots_verified": true,
+      "root_count_matches_exhaustive_reference": true,
+      "msolve_seconds": 0.6502407900006801,
+      "factor_roots_seconds": 0.0001578899991727667,
+      "verify_roots_seconds": 0.00024243000007118098,
+      "solver_statistics": {
+        "pairs_reduced": 6893,
+        "rows_reduced": 13816,
+        "zero_reductions": 4512,
+        "basis_terms": 72,
+        "max_matrix_entries": 4469610,
+        "max_pair_degree": 12
+      }
+    },
+    {
+      "requested_root_count": 8,
+      "expected_root_count": 8,
+      "target": [
+        24,
+        145
+      ],
+      "status": "solved",
+      "algebraic_degree": 8,
+      "rational_roots_returned": 8,
+      "all_roots_verified": true,
+      "root_count_matches_exhaustive_reference": true,
+      "msolve_seconds": 4.35034619200087,
+      "factor_roots_seconds": 0.0001367090007988736,
+      "verify_roots_seconds": 0.0003544329993019346,
+      "solver_statistics": {
+        "pairs_reduced": 43446,
+        "rows_reduced": 87264,
+        "zero_reductions": 29151,
+        "basis_terms": 1114,
+        "max_matrix_entries": 10474912,
+        "max_pair_degree": 12
+      }
+    },
+    {
+      "requested_root_count": 11,
+      "expected_root_count": 11,
+      "target": [
+        48,
+        89
+      ],
+      "status": "solved",
+      "algebraic_degree": 11,
+      "rational_roots_returned": 11,
+      "all_roots_verified": true,
+      "root_count_matches_exhaustive_reference": true,
+      "msolve_seconds": 6.010230541000055,
+      "factor_roots_seconds": 0.00015180800073721912,
+      "verify_roots_seconds": 0.0004876359998888802,
+      "solver_statistics": {
+        "pairs_reduced": 51550,
+        "rows_reduced": 103540,
+        "zero_reductions": 34419,
+        "basis_terms": 1741,
+        "max_matrix_entries": 234349416,
+        "max_pair_degree": 12
+      }
+    },
+    {
+      "requested_root_count": 14,
+      "expected_root_count": 14,
+      "target": [
+        17,
+        74
+      ],
+      "status": "solved",
+      "algebraic_degree": 14,
+      "rational_roots_returned": 14,
+      "all_roots_verified": true,
+      "root_count_matches_exhaustive_reference": true,
+      "msolve_seconds": 7.637917127000037,
+      "factor_roots_seconds": 0.00016571400010434445,
+      "verify_roots_seconds": 0.0006215100002009422,
+      "solver_statistics": {
+        "pairs_reduced": 59620,
+        "rows_reduced": 119755,
+        "zero_reductions": 39658,
+        "basis_terms": 2628,
+        "max_matrix_entries": 234272960,
+        "max_pair_degree": 12
+      }
+    },
+    {
+      "requested_root_count": 17,
+      "expected_root_count": 17,
+      "target": [
+        40,
+        45
+      ],
+      "status": "solved",
+      "algebraic_degree": 17,
+      "rational_roots_returned": 17,
+      "all_roots_verified": true,
+      "root_count_matches_exhaustive_reference": true,
+      "msolve_seconds": 7.217887512000743,
+      "factor_roots_seconds": 0.00021048000053269789,
+      "verify_roots_seconds": 0.0007134240004234016,
+      "solver_statistics": {
+        "pairs_reduced": 57679,
+        "rows_reduced": 115930,
+        "zero_reductions": 37739,
+        "basis_terms": 3588,
+        "max_matrix_entries": 240264900,
+        "max_pair_degree": 12
+      }
+    },
+    {
+      "requested_root_count": 20,
+      "expected_root_count": 20,
+      "target": [
+        84,
+        179
+      ],
+      "status": "solved",
+      "algebraic_degree": 20,
+      "rational_roots_returned": 20,
+      "all_roots_verified": true,
+      "root_count_matches_exhaustive_reference": true,
+      "msolve_seconds": 5.600203014999352,
+      "factor_roots_seconds": 0.00024447400028293487,
+      "verify_roots_seconds": 0.0008412869992753258,
+      "solver_statistics": {
+        "pairs_reduced": 49542,
+        "rows_reduced": 99617,
+        "zero_reductions": 32487,
+        "basis_terms": 4396,
+        "max_matrix_entries": 234732512,
+        "max_pair_degree": 12
+      }
+    },
+    {
+      "requested_root_count": 26,
+      "expected_root_count": 26,
+      "target": [
+        74,
+        162
+      ],
+      "status": "solved",
+      "algebraic_degree": 26,
+      "rational_roots_returned": 26,
+      "all_roots_verified": true,
+      "root_count_matches_exhaustive_reference": true,
+      "msolve_seconds": 7.289002928999253,
+      "factor_roots_seconds": 0.0002991380006278632,
+      "verify_roots_seconds": 0.0010419979989819694,
+      "solver_statistics": {
+        "pairs_reduced": 57254,
+        "rows_reduced": 115250,
+        "zero_reductions": 37387,
+        "basis_terms": 10116,
+        "max_matrix_entries": 234855225,
+        "max_pair_degree": 12
+      }
+    }
+  ],
+  "log2_solver_time_vs_log2_root_count_slope": 1.2577774271350124,
+  "scope_limit": "The measured exponent is for msolve/F4 on this p=509, four-leaf S_5 toy system. It does not transfer to a seven-leaf P-256 S_8 solver; solver complexity, field size, factor-base encoding, and target-row rank remain different."
+}

@@ -1,0 +1,68 @@
+{
+  "lower": 0,
+  "upper": 8386920,
+  "interval_size": 8386921,
+  "polynomial_roots": 4193460,
+  "giant_records": 1448,
+  "baby_records": 1448,
+  "tail_records": 52,
+  "index_records": 2948,
+  "membership_degree": 1448,
+  "setup_product_multiplications": 1447,
+  "setup_seconds": 0.006911902999945596,
+  "setup_group_additions": 3149,
+  "setup_complete": true,
+  "budget_kind": "cooperative; native operations are not interrupted",
+  "status": "recovered",
+  "interval_membership": true,
+  "certificate": {
+    "columns": [],
+    "U": 6129768,
+    "V": 1,
+    "scalar": 2257153,
+    "terms": [
+      {
+        "weight": 1,
+        "u": 6129768,
+        "v": 1,
+        "row": []
+      }
+    ]
+  },
+  "reason": "",
+  "quadratic_factors": 1448,
+  "query_product_multiplications": 1447,
+  "norm_degree": 2896,
+  "gcd_degree": 1,
+  "gcd_calls": 1,
+  "witness_point_trials": 2,
+  "witness": {
+    "kind": "norm_gcd",
+    "giant_index": 3871952,
+    "baby_index": 661,
+    "giant_sign": -1,
+    "baby_sign": -1,
+    "shifted_target": [
+      4930020,
+      7915165
+    ]
+  },
+  "query_seconds": 0.006638844999997673,
+  "query_group_additions": 182,
+  "group_additions": 3331,
+  "seconds": 0.013592056000106822,
+  "curve": {
+    "p": 8388593,
+    "a": 1,
+    "b": 11,
+    "order": 8386921,
+    "generator": [
+      0,
+      5427114
+    ]
+  },
+  "target": [
+    1824357,
+    3424006
+  ]
+}

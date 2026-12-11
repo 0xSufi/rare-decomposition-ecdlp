@@ -1,0 +1,5115 @@
+{
+  "complete": true,
+  "records": [
+    {
+      "curve": {
+        "p": 509,
+        "a": 3,
+        "b": 3,
+        "order": 541,
+        "generator": [
+          2,
+          148
+        ]
+      },
+      "target": [
+        133,
+        488
+      ],
+      "measurement": {
+        "p": 509,
+        "order": 541,
+        "trial": 0,
+        "seed": 20802206,
+        "method": "rho",
+        "verified": 1,
+        "seconds": 0.0006836762186139822,
+        "group_additions": 362,
+        "search_state_point_records": 18,
+        "walk_steps": 58,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "recovery_source": "walk_collision",
+        "input_validation_group_additions": 28,
+        "walk_setup_group_additions": 165,
+        "walk_partition_hashes": 58,
+        "walk_group_additions": 58,
+        "certificate_group_additions": 111
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            [
+              441,
+              262
+            ]
+          ],
+          "U": 422,
+          "V": 363,
+          "scalar": 51,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 511,
+              "v": 187,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 540,
+              "u": 89,
+              "v": 365,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "seed": 20802206,
+        "partitions": 16,
+        "max_steps": 3300,
+        "max_restarts": 32,
+        "timeout_seconds": null,
+        "walk_steps": 58,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "setup_draws": 17,
+        "search_state_point_records": 18,
+        "information_rank_gain": 1,
+        "recovery_source": "walk_collision",
+        "seconds": 0.0006746191065758467,
+        "group_additions": 362,
+        "counts": {
+          "input_validation_group_additions": 28,
+          "walk_setup_group_additions": 165,
+          "walk_partition_hashes": 58,
+          "walk_group_additions": 58,
+          "certificate_group_additions": 111
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 509,
+        "a": 3,
+        "b": 3,
+        "order": 541,
+        "generator": [
+          2,
+          148
+        ]
+      },
+      "target": [
+        133,
+        488
+      ],
+      "measurement": {
+        "p": 509,
+        "order": 541,
+        "trial": 0,
+        "seed": 20802206,
+        "method": "bsgs",
+        "verified": 1,
+        "seconds": 9.802589192986488e-05,
+        "group_additions": 63,
+        "search_state_point_records": 26,
+        "walk_steps": 0,
+        "walks_started": 0,
+        "zero_denominators": 0,
+        "recovery_source": "bsgs",
+        "input_validation_group_additions": 28,
+        "preprocessing_hash_probes": 24,
+        "preprocessing_group_additions": 24,
+        "query_hash_probes": 3,
+        "query_group_additions": 2,
+        "certificate_group_additions": 9
+      },
+      "result": {
+        "scalar": 51,
+        "group_additions": 63,
+        "counts": {
+          "input_validation_group_additions": 28,
+          "preprocessing_hash_probes": 24,
+          "preprocessing_group_additions": 24,
+          "query_hash_probes": 3,
+          "query_group_additions": 2,
+          "certificate_group_additions": 9
+        },
+        "oracle_peak_point_records": 24
+      }
+    },
+    {
+      "curve": {
+        "p": 509,
+        "a": 3,
+        "b": 3,
+        "order": 541,
+        "generator": [
+          2,
+          148
+        ]
+      },
+      "target": [
+        287,
+        184
+      ],
+      "measurement": {
+        "p": 509,
+        "order": 541,
+        "trial": 1,
+        "seed": 20802207,
+        "method": "rho",
+        "verified": 1,
+        "seconds": 0.0006690879818052053,
+        "group_additions": 379,
+        "search_state_point_records": 18,
+        "walk_steps": 56,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "recovery_source": "walk_collision",
+        "input_validation_group_additions": 28,
+        "walk_setup_group_additions": 187,
+        "walk_partition_hashes": 56,
+        "walk_group_additions": 56,
+        "certificate_group_additions": 108
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            [
+              220,
+              376
+            ]
+          ],
+          "U": 434,
+          "V": 192,
+          "scalar": 71,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 339,
+              "v": 243,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 540,
+              "u": 446,
+              "v": 51,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "seed": 20802207,
+        "partitions": 16,
+        "max_steps": 3300,
+        "max_restarts": 32,
+        "timeout_seconds": null,
+        "walk_steps": 56,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "setup_draws": 17,
+        "search_state_point_records": 18,
+        "information_rank_gain": 1,
+        "recovery_source": "walk_collision",
+        "seconds": 0.0006569060496985912,
+        "group_additions": 379,
+        "counts": {
+          "input_validation_group_additions": 28,
+          "walk_setup_group_additions": 187,
+          "walk_partition_hashes": 56,
+          "walk_group_additions": 56,
+          "certificate_group_additions": 108
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 509,
+        "a": 3,
+        "b": 3,
+        "order": 541,
+        "generator": [
+          2,
+          148
+        ]
+      },
+      "target": [
+        287,
+        184
+      ],
+      "measurement": {
+        "p": 509,
+        "order": 541,
+        "trial": 1,
+        "seed": 20802207,
+        "method": "bsgs",
+        "verified": 1,
+        "seconds": 0.00011333520524203777,
+        "group_additions": 64,
+        "search_state_point_records": 26,
+        "walk_steps": 0,
+        "walks_started": 0,
+        "zero_denominators": 0,
+        "recovery_source": "bsgs",
+        "input_validation_group_additions": 28,
+        "preprocessing_hash_probes": 24,
+        "preprocessing_group_additions": 24,
+        "query_hash_probes": 3,
+        "query_group_additions": 2,
+        "certificate_group_additions": 10
+      },
+      "result": {
+        "scalar": 71,
+        "group_additions": 64,
+        "counts": {
+          "input_validation_group_additions": 28,
+          "preprocessing_hash_probes": 24,
+          "preprocessing_group_additions": 24,
+          "query_hash_probes": 3,
+          "query_group_additions": 2,
+          "certificate_group_additions": 10
+        },
+        "oracle_peak_point_records": 24
+      }
+    },
+    {
+      "curve": {
+        "p": 509,
+        "a": 3,
+        "b": 3,
+        "order": 541,
+        "generator": [
+          2,
+          148
+        ]
+      },
+      "target": [
+        117,
+        12
+      ],
+      "measurement": {
+        "p": 509,
+        "order": 541,
+        "trial": 2,
+        "seed": 20802208,
+        "method": "rho",
+        "verified": 1,
+        "seconds": 0.0005544607993215322,
+        "group_additions": 361,
+        "search_state_point_records": 18,
+        "walk_steps": 31,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "recovery_source": "walk_collision",
+        "input_validation_group_additions": 28,
+        "walk_setup_group_additions": 194,
+        "walk_partition_hashes": 31,
+        "walk_group_additions": 31,
+        "certificate_group_additions": 108
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            [
+              215,
+              17
+            ]
+          ],
+          "U": 237,
+          "V": 88,
+          "scalar": 151,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 498,
+              "v": 206,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 540,
+              "u": 261,
+              "v": 118,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "seed": 20802208,
+        "partitions": 16,
+        "max_steps": 3300,
+        "max_restarts": 32,
+        "timeout_seconds": null,
+        "walk_steps": 31,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "setup_draws": 17,
+        "search_state_point_records": 18,
+        "information_rank_gain": 1,
+        "recovery_source": "walk_collision",
+        "seconds": 0.00054894108325243,
+        "group_additions": 361,
+        "counts": {
+          "input_validation_group_additions": 28,
+          "walk_setup_group_additions": 194,
+          "walk_partition_hashes": 31,
+          "walk_group_additions": 31,
+          "certificate_group_additions": 108
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 509,
+        "a": 3,
+        "b": 3,
+        "order": 541,
+        "generator": [
+          2,
+          148
+        ]
+      },
+      "target": [
+        117,
+        12
+      ],
+      "measurement": {
+        "p": 509,
+        "order": 541,
+        "trial": 2,
+        "seed": 20802208,
+        "method": "bsgs",
+        "verified": 1,
+        "seconds": 0.00010369694791734219,
+        "group_additions": 70,
+        "search_state_point_records": 26,
+        "walk_steps": 0,
+        "walks_started": 0,
+        "zero_denominators": 0,
+        "recovery_source": "bsgs",
+        "input_validation_group_additions": 28,
+        "preprocessing_hash_probes": 24,
+        "preprocessing_group_additions": 24,
+        "query_hash_probes": 7,
+        "query_group_additions": 6,
+        "certificate_group_additions": 12
+      },
+      "result": {
+        "scalar": 151,
+        "group_additions": 70,
+        "counts": {
+          "input_validation_group_additions": 28,
+          "preprocessing_hash_probes": 24,
+          "preprocessing_group_additions": 24,
+          "query_hash_probes": 7,
+          "query_group_additions": 6,
+          "certificate_group_additions": 12
+        },
+        "oracle_peak_point_records": 24
+      }
+    },
+    {
+      "curve": {
+        "p": 509,
+        "a": 3,
+        "b": 3,
+        "order": 541,
+        "generator": [
+          2,
+          148
+        ]
+      },
+      "target": [
+        194,
+        131
+      ],
+      "measurement": {
+        "p": 509,
+        "order": 541,
+        "trial": 3,
+        "seed": 20802209,
+        "method": "rho",
+        "verified": 1,
+        "seconds": 0.0004838069435209036,
+        "group_additions": 332,
+        "search_state_point_records": 18,
+        "walk_steps": 19,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "recovery_source": "walk_collision",
+        "input_validation_group_additions": 28,
+        "walk_setup_group_additions": 178,
+        "walk_partition_hashes": 19,
+        "walk_group_additions": 19,
+        "certificate_group_additions": 107
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            [
+              399,
+              352
+            ]
+          ],
+          "U": 255,
+          "V": 20,
+          "scalar": 393,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 468,
+              "v": 320,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 540,
+              "u": 213,
+              "v": 300,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "seed": 20802209,
+        "partitions": 16,
+        "max_steps": 3300,
+        "max_restarts": 32,
+        "timeout_seconds": null,
+        "walk_steps": 19,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "setup_draws": 17,
+        "search_state_point_records": 18,
+        "information_rank_gain": 1,
+        "recovery_source": "walk_collision",
+        "seconds": 0.00047933892346918583,
+        "group_additions": 332,
+        "counts": {
+          "input_validation_group_additions": 28,
+          "walk_setup_group_additions": 178,
+          "walk_partition_hashes": 19,
+          "walk_group_additions": 19,
+          "certificate_group_additions": 107
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 509,
+        "a": 3,
+        "b": 3,
+        "order": 541,
+        "generator": [
+          2,
+          148
+        ]
+      },
+      "target": [
+        194,
+        131
+      ],
+      "measurement": {
+        "p": 509,
+        "order": 541,
+        "trial": 3,
+        "seed": 20802209,
+        "method": "bsgs",
+        "verified": 1,
+        "seconds": 0.00013187993317842484,
+        "group_additions": 80,
+        "search_state_point_records": 26,
+        "walk_steps": 0,
+        "walks_started": 0,
+        "zero_denominators": 0,
+        "recovery_source": "bsgs",
+        "input_validation_group_additions": 28,
+        "preprocessing_hash_probes": 24,
+        "preprocessing_group_additions": 24,
+        "query_hash_probes": 17,
+        "query_group_additions": 16,
+        "certificate_group_additions": 12
+      },
+      "result": {
+        "scalar": 393,
+        "group_additions": 80,
+        "counts": {
+          "input_validation_group_additions": 28,
+          "preprocessing_hash_probes": 24,
+          "preprocessing_group_additions": 24,
+          "query_hash_probes": 17,
+          "query_group_additions": 16,
+          "certificate_group_additions": 12
+        },
+        "oracle_peak_point_records": 24
+      }
+    },
+    {
+      "curve": {
+        "p": 509,
+        "a": 3,
+        "b": 3,
+        "order": 541,
+        "generator": [
+          2,
+          148
+        ]
+      },
+      "target": [
+        373,
+        331
+      ],
+      "measurement": {
+        "p": 509,
+        "order": 541,
+        "trial": 4,
+        "seed": 20802210,
+        "method": "rho",
+        "verified": 1,
+        "seconds": 0.0006108179222792387,
+        "group_additions": 376,
+        "search_state_point_records": 18,
+        "walk_steps": 61,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "recovery_source": "walk_collision",
+        "input_validation_group_additions": 28,
+        "walk_setup_group_additions": 183,
+        "walk_partition_hashes": 61,
+        "walk_group_additions": 61,
+        "certificate_group_additions": 104
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            [
+              306,
+              489
+            ]
+          ],
+          "U": 46,
+          "V": 451,
+          "scalar": 265,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 178,
+              "v": 438,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 540,
+              "u": 132,
+              "v": 528,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "seed": 20802210,
+        "partitions": 16,
+        "max_steps": 3300,
+        "max_restarts": 32,
+        "timeout_seconds": null,
+        "walk_steps": 61,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "setup_draws": 17,
+        "search_state_point_records": 18,
+        "information_rank_gain": 1,
+        "recovery_source": "walk_collision",
+        "seconds": 0.0006068199872970581,
+        "group_additions": 376,
+        "counts": {
+          "input_validation_group_additions": 28,
+          "walk_setup_group_additions": 183,
+          "walk_partition_hashes": 61,
+          "walk_group_additions": 61,
+          "certificate_group_additions": 104
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 509,
+        "a": 3,
+        "b": 3,
+        "order": 541,
+        "generator": [
+          2,
+          148
+        ]
+      },
+      "target": [
+        373,
+        331
+      ],
+      "measurement": {
+        "p": 509,
+        "order": 541,
+        "trial": 4,
+        "seed": 20802210,
+        "method": "bsgs",
+        "verified": 1,
+        "seconds": 0.00010257400572299957,
+        "group_additions": 74,
+        "search_state_point_records": 26,
+        "walk_steps": 0,
+        "walks_started": 0,
+        "zero_denominators": 0,
+        "recovery_source": "bsgs",
+        "input_validation_group_additions": 28,
+        "preprocessing_hash_probes": 24,
+        "preprocessing_group_additions": 24,
+        "query_hash_probes": 12,
+        "query_group_additions": 11,
+        "certificate_group_additions": 11
+      },
+      "result": {
+        "scalar": 265,
+        "group_additions": 74,
+        "counts": {
+          "input_validation_group_additions": 28,
+          "preprocessing_hash_probes": 24,
+          "preprocessing_group_additions": 24,
+          "query_hash_probes": 12,
+          "query_group_additions": 11,
+          "certificate_group_additions": 11
+        },
+        "oracle_peak_point_records": 24
+      }
+    },
+    {
+      "curve": {
+        "p": 2039,
+        "a": 1,
+        "b": 8,
+        "order": 2113,
+        "generator": [
+          0,
+          637
+        ]
+      },
+      "target": [
+        748,
+        706
+      ],
+      "measurement": {
+        "p": 2039,
+        "order": 2113,
+        "trial": 0,
+        "seed": 22374206,
+        "method": "rho",
+        "verified": 1,
+        "seconds": 0.0007909201085567474,
+        "group_additions": 473,
+        "search_state_point_records": 18,
+        "walk_steps": 70,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "recovery_source": "walk_collision",
+        "input_validation_group_additions": 28,
+        "walk_setup_group_additions": 251,
+        "walk_partition_hashes": 70,
+        "walk_group_additions": 70,
+        "certificate_group_additions": 124
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            [
+              1939,
+              767
+            ]
+          ],
+          "U": 1696,
+          "V": 1239,
+          "scalar": 998,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 1384,
+              "v": 489,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 2112,
+              "u": 1801,
+              "v": 1363,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "seed": 22374206,
+        "partitions": 16,
+        "max_steps": 5500,
+        "max_restarts": 32,
+        "timeout_seconds": null,
+        "walk_steps": 70,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "setup_draws": 17,
+        "search_state_point_records": 18,
+        "information_rank_gain": 1,
+        "recovery_source": "walk_collision",
+        "seconds": 0.0007863410282880068,
+        "group_additions": 473,
+        "counts": {
+          "input_validation_group_additions": 28,
+          "walk_setup_group_additions": 251,
+          "walk_partition_hashes": 70,
+          "walk_group_additions": 70,
+          "certificate_group_additions": 124
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 2039,
+        "a": 1,
+        "b": 8,
+        "order": 2113,
+        "generator": [
+          0,
+          637
+        ]
+      },
+      "target": [
+        748,
+        706
+      ],
+      "measurement": {
+        "p": 2039,
+        "order": 2113,
+        "trial": 0,
+        "seed": 22374206,
+        "method": "bsgs",
+        "verified": 1,
+        "seconds": 0.00016001402400434017,
+        "group_additions": 111,
+        "search_state_point_records": 48,
+        "walk_steps": 0,
+        "walks_started": 0,
+        "zero_denominators": 0,
+        "recovery_source": "bsgs",
+        "input_validation_group_additions": 28,
+        "preprocessing_hash_probes": 46,
+        "preprocessing_group_additions": 46,
+        "query_hash_probes": 22,
+        "query_group_additions": 21,
+        "certificate_group_additions": 16
+      },
+      "result": {
+        "scalar": 998,
+        "group_additions": 111,
+        "counts": {
+          "input_validation_group_additions": 28,
+          "preprocessing_hash_probes": 46,
+          "preprocessing_group_additions": 46,
+          "query_hash_probes": 22,
+          "query_group_additions": 21,
+          "certificate_group_additions": 16
+        },
+        "oracle_peak_point_records": 46
+      }
+    },
+    {
+      "curve": {
+        "p": 2039,
+        "a": 1,
+        "b": 8,
+        "order": 2113,
+        "generator": [
+          0,
+          637
+        ]
+      },
+      "target": [
+        110,
+        118
+      ],
+      "measurement": {
+        "p": 2039,
+        "order": 2113,
+        "trial": 1,
+        "seed": 22374207,
+        "method": "rho",
+        "verified": 1,
+        "seconds": 0.0007245230954140425,
+        "group_additions": 450,
+        "search_state_point_records": 18,
+        "walk_steps": 67,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "recovery_source": "walk_collision",
+        "input_validation_group_additions": 28,
+        "walk_setup_group_additions": 239,
+        "walk_partition_hashes": 67,
+        "walk_group_additions": 67,
+        "certificate_group_additions": 116
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            [
+              1945,
+              1539
+            ]
+          ],
+          "U": 601,
+          "V": 485,
+          "scalar": 1162,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 300,
+              "v": 308,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 2112,
+              "u": 1812,
+              "v": 1936,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "seed": 22374207,
+        "partitions": 16,
+        "max_steps": 5500,
+        "max_restarts": 32,
+        "timeout_seconds": null,
+        "walk_steps": 67,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "setup_draws": 17,
+        "search_state_point_records": 18,
+        "information_rank_gain": 1,
+        "recovery_source": "walk_collision",
+        "seconds": 0.0007205558940768242,
+        "group_additions": 450,
+        "counts": {
+          "input_validation_group_additions": 28,
+          "walk_setup_group_additions": 239,
+          "walk_partition_hashes": 67,
+          "walk_group_additions": 67,
+          "certificate_group_additions": 116
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 2039,
+        "a": 1,
+        "b": 8,
+        "order": 2113,
+        "generator": [
+          0,
+          637
+        ]
+      },
+      "target": [
+        110,
+        118
+      ],
+      "measurement": {
+        "p": 2039,
+        "order": 2113,
+        "trial": 1,
+        "seed": 22374207,
+        "method": "bsgs",
+        "verified": 1,
+        "seconds": 0.00016128597781062126,
+        "group_additions": 113,
+        "search_state_point_records": 48,
+        "walk_steps": 0,
+        "walks_started": 0,
+        "zero_denominators": 0,
+        "recovery_source": "bsgs",
+        "input_validation_group_additions": 28,
+        "preprocessing_hash_probes": 46,
+        "preprocessing_group_additions": 46,
+        "query_hash_probes": 26,
+        "query_group_additions": 25,
+        "certificate_group_additions": 14
+      },
+      "result": {
+        "scalar": 1162,
+        "group_additions": 113,
+        "counts": {
+          "input_validation_group_additions": 28,
+          "preprocessing_hash_probes": 46,
+          "preprocessing_group_additions": 46,
+          "query_hash_probes": 26,
+          "query_group_additions": 25,
+          "certificate_group_additions": 14
+        },
+        "oracle_peak_point_records": 46
+      }
+    },
+    {
+      "curve": {
+        "p": 2039,
+        "a": 1,
+        "b": 8,
+        "order": 2113,
+        "generator": [
+          0,
+          637
+        ]
+      },
+      "target": [
+        1078,
+        752
+      ],
+      "measurement": {
+        "p": 2039,
+        "order": 2113,
+        "trial": 2,
+        "seed": 22374208,
+        "method": "rho",
+        "verified": 1,
+        "seconds": 0.0006418770644813776,
+        "group_additions": 422,
+        "search_state_point_records": 18,
+        "walk_steps": 51,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "recovery_source": "walk_collision",
+        "input_validation_group_additions": 28,
+        "walk_setup_group_additions": 221,
+        "walk_partition_hashes": 51,
+        "walk_group_additions": 51,
+        "certificate_group_additions": 122
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            [
+              727,
+              1772
+            ]
+          ],
+          "U": 1592,
+          "V": 1792,
+          "scalar": 367,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 163,
+              "v": 1785,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 2112,
+              "u": 684,
+              "v": 2106,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "seed": 22374208,
+        "partitions": 16,
+        "max_steps": 5500,
+        "max_restarts": 32,
+        "timeout_seconds": null,
+        "walk_steps": 51,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "setup_draws": 17,
+        "search_state_point_records": 18,
+        "information_rank_gain": 1,
+        "recovery_source": "walk_collision",
+        "seconds": 0.0006379398982971907,
+        "group_additions": 422,
+        "counts": {
+          "input_validation_group_additions": 28,
+          "walk_setup_group_additions": 221,
+          "walk_partition_hashes": 51,
+          "walk_group_additions": 51,
+          "certificate_group_additions": 122
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 2039,
+        "a": 1,
+        "b": 8,
+        "order": 2113,
+        "generator": [
+          0,
+          637
+        ]
+      },
+      "target": [
+        1078,
+        752
+      ],
+      "measurement": {
+        "p": 2039,
+        "order": 2113,
+        "trial": 2,
+        "seed": 22374208,
+        "method": "bsgs",
+        "verified": 1,
+        "seconds": 0.00014072703197598457,
+        "group_additions": 96,
+        "search_state_point_records": 48,
+        "walk_steps": 0,
+        "walks_started": 0,
+        "zero_denominators": 0,
+        "recovery_source": "bsgs",
+        "input_validation_group_additions": 28,
+        "preprocessing_hash_probes": 46,
+        "preprocessing_group_additions": 46,
+        "query_hash_probes": 8,
+        "query_group_additions": 7,
+        "certificate_group_additions": 15
+      },
+      "result": {
+        "scalar": 367,
+        "group_additions": 96,
+        "counts": {
+          "input_validation_group_additions": 28,
+          "preprocessing_hash_probes": 46,
+          "preprocessing_group_additions": 46,
+          "query_hash_probes": 8,
+          "query_group_additions": 7,
+          "certificate_group_additions": 15
+        },
+        "oracle_peak_point_records": 46
+      }
+    },
+    {
+      "curve": {
+        "p": 2039,
+        "a": 1,
+        "b": 8,
+        "order": 2113,
+        "generator": [
+          0,
+          637
+        ]
+      },
+      "target": [
+        1990,
+        1462
+      ],
+      "measurement": {
+        "p": 2039,
+        "order": 2113,
+        "trial": 3,
+        "seed": 22374209,
+        "method": "rho",
+        "verified": 1,
+        "seconds": 0.0009704302065074444,
+        "group_additions": 530,
+        "search_state_point_records": 18,
+        "walk_steps": 153,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "recovery_source": "walk_collision",
+        "input_validation_group_additions": 28,
+        "walk_setup_group_additions": 228,
+        "walk_partition_hashes": 153,
+        "walk_group_additions": 153,
+        "certificate_group_additions": 121
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            [
+              2027,
+              1464
+            ]
+          ],
+          "U": 1882,
+          "V": 325,
+          "scalar": 1223,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 1676,
+              "v": 481,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 2112,
+              "u": 1907,
+              "v": 156,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "seed": 22374209,
+        "partitions": 16,
+        "max_steps": 5500,
+        "max_restarts": 32,
+        "timeout_seconds": null,
+        "walk_steps": 153,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "setup_draws": 17,
+        "search_state_point_records": 18,
+        "information_rank_gain": 1,
+        "recovery_source": "walk_collision",
+        "seconds": 0.000966422026976943,
+        "group_additions": 530,
+        "counts": {
+          "input_validation_group_additions": 28,
+          "walk_setup_group_additions": 228,
+          "walk_partition_hashes": 153,
+          "walk_group_additions": 153,
+          "certificate_group_additions": 121
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 2039,
+        "a": 1,
+        "b": 8,
+        "order": 2113,
+        "generator": [
+          0,
+          637
+        ]
+      },
+      "target": [
+        1990,
+        1462
+      ],
+      "measurement": {
+        "p": 2039,
+        "order": 2113,
+        "trial": 3,
+        "seed": 22374209,
+        "method": "bsgs",
+        "verified": 1,
+        "seconds": 0.00016722711734473705,
+        "group_additions": 116,
+        "search_state_point_records": 48,
+        "walk_steps": 0,
+        "walks_started": 0,
+        "zero_denominators": 0,
+        "recovery_source": "bsgs",
+        "input_validation_group_additions": 28,
+        "preprocessing_hash_probes": 46,
+        "preprocessing_group_additions": 46,
+        "query_hash_probes": 27,
+        "query_group_additions": 26,
+        "certificate_group_additions": 16
+      },
+      "result": {
+        "scalar": 1223,
+        "group_additions": 116,
+        "counts": {
+          "input_validation_group_additions": 28,
+          "preprocessing_hash_probes": 46,
+          "preprocessing_group_additions": 46,
+          "query_hash_probes": 27,
+          "query_group_additions": 26,
+          "certificate_group_additions": 16
+        },
+        "oracle_peak_point_records": 46
+      }
+    },
+    {
+      "curve": {
+        "p": 2039,
+        "a": 1,
+        "b": 8,
+        "order": 2113,
+        "generator": [
+          0,
+          637
+        ]
+      },
+      "target": [
+        1440,
+        81
+      ],
+      "measurement": {
+        "p": 2039,
+        "order": 2113,
+        "trial": 4,
+        "seed": 22374210,
+        "method": "rho",
+        "verified": 1,
+        "seconds": 0.0007227200549095869,
+        "group_additions": 446,
+        "search_state_point_records": 18,
+        "walk_steps": 71,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "recovery_source": "walk_collision",
+        "input_validation_group_additions": 28,
+        "walk_setup_group_additions": 221,
+        "walk_partition_hashes": 71,
+        "walk_group_additions": 71,
+        "certificate_group_additions": 126
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            [
+              1301,
+              1842
+            ]
+          ],
+          "U": 64,
+          "V": 1007,
+          "scalar": 791,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 2005,
+              "v": 1211,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 2112,
+              "u": 1941,
+              "v": 204,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "seed": 22374210,
+        "partitions": 16,
+        "max_steps": 5500,
+        "max_restarts": 32,
+        "timeout_seconds": null,
+        "walk_steps": 71,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "setup_draws": 17,
+        "search_state_point_records": 18,
+        "information_rank_gain": 1,
+        "recovery_source": "walk_collision",
+        "seconds": 0.0007187228184193373,
+        "group_additions": 446,
+        "counts": {
+          "input_validation_group_additions": 28,
+          "walk_setup_group_additions": 221,
+          "walk_partition_hashes": 71,
+          "walk_group_additions": 71,
+          "certificate_group_additions": 126
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 2039,
+        "a": 1,
+        "b": 8,
+        "order": 2113,
+        "generator": [
+          0,
+          637
+        ]
+      },
+      "target": [
+        1440,
+        81
+      ],
+      "measurement": {
+        "p": 2039,
+        "order": 2113,
+        "trial": 4,
+        "seed": 22374210,
+        "method": "bsgs",
+        "verified": 1,
+        "seconds": 0.00015198811888694763,
+        "group_additions": 106,
+        "search_state_point_records": 48,
+        "walk_steps": 0,
+        "walks_started": 0,
+        "zero_denominators": 0,
+        "recovery_source": "bsgs",
+        "input_validation_group_additions": 28,
+        "preprocessing_hash_probes": 46,
+        "preprocessing_group_additions": 46,
+        "query_hash_probes": 18,
+        "query_group_additions": 17,
+        "certificate_group_additions": 15
+      },
+      "result": {
+        "scalar": 791,
+        "group_additions": 106,
+        "counts": {
+          "input_validation_group_additions": 28,
+          "preprocessing_hash_probes": 46,
+          "preprocessing_group_additions": 46,
+          "query_hash_probes": 18,
+          "query_group_additions": 17,
+          "certificate_group_additions": 15
+        },
+        "oracle_peak_point_records": 46
+      }
+    },
+    {
+      "curve": {
+        "p": 8191,
+        "a": 0,
+        "b": 7,
+        "order": 8011,
+        "generator": [
+          1,
+          256
+        ]
+      },
+      "target": [
+        6051,
+        1473
+      ],
+      "measurement": {
+        "p": 8191,
+        "order": 8011,
+        "trial": 0,
+        "seed": 28272206,
+        "method": "rho",
+        "verified": 1,
+        "seconds": 0.0010769420769065619,
+        "group_additions": 592,
+        "search_state_point_records": 18,
+        "walk_steps": 143,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "recovery_source": "walk_collision",
+        "input_validation_group_additions": 42,
+        "walk_setup_group_additions": 247,
+        "walk_partition_hashes": 143,
+        "walk_group_additions": 143,
+        "certificate_group_additions": 160
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            [
+              4517,
+              533
+            ]
+          ],
+          "U": 5125,
+          "V": 5318,
+          "scalar": 1522,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 5834,
+              "v": 3418,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 8010,
+              "u": 709,
+              "v": 6111,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "seed": 28272206,
+        "partitions": 16,
+        "max_steps": 9900,
+        "max_restarts": 32,
+        "timeout_seconds": null,
+        "walk_steps": 143,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "setup_draws": 17,
+        "search_state_point_records": 18,
+        "information_rank_gain": 1,
+        "recovery_source": "walk_collision",
+        "seconds": 0.0010727739427238703,
+        "group_additions": 592,
+        "counts": {
+          "input_validation_group_additions": 42,
+          "walk_setup_group_additions": 247,
+          "walk_partition_hashes": 143,
+          "walk_group_additions": 143,
+          "certificate_group_additions": 160
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 8191,
+        "a": 0,
+        "b": 7,
+        "order": 8011,
+        "generator": [
+          1,
+          256
+        ]
+      },
+      "target": [
+        6051,
+        1473
+      ],
+      "measurement": {
+        "p": 8191,
+        "order": 8011,
+        "trial": 0,
+        "seed": 28272206,
+        "method": "bsgs",
+        "verified": 1,
+        "seconds": 0.0002479699905961752,
+        "group_additions": 165,
+        "search_state_point_records": 92,
+        "walk_steps": 0,
+        "walks_started": 0,
+        "zero_denominators": 0,
+        "recovery_source": "bsgs",
+        "input_validation_group_additions": 42,
+        "preprocessing_hash_probes": 90,
+        "preprocessing_group_additions": 90,
+        "query_hash_probes": 17,
+        "query_group_additions": 16,
+        "certificate_group_additions": 17
+      },
+      "result": {
+        "scalar": 1522,
+        "group_additions": 165,
+        "counts": {
+          "input_validation_group_additions": 42,
+          "preprocessing_hash_probes": 90,
+          "preprocessing_group_additions": 90,
+          "query_hash_probes": 17,
+          "query_group_additions": 16,
+          "certificate_group_additions": 17
+        },
+        "oracle_peak_point_records": 90
+      }
+    },
+    {
+      "curve": {
+        "p": 8191,
+        "a": 0,
+        "b": 7,
+        "order": 8011,
+        "generator": [
+          1,
+          256
+        ]
+      },
+      "target": [
+        1821,
+        4526
+      ],
+      "measurement": {
+        "p": 8191,
+        "order": 8011,
+        "trial": 1,
+        "seed": 28272207,
+        "method": "rho",
+        "verified": 1,
+        "seconds": 0.001481608022004366,
+        "group_additions": 725,
+        "search_state_point_records": 18,
+        "walk_steps": 252,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "recovery_source": "walk_collision",
+        "input_validation_group_additions": 42,
+        "walk_setup_group_additions": 274,
+        "walk_partition_hashes": 252,
+        "walk_group_additions": 252,
+        "certificate_group_additions": 157
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            [
+              2578,
+              4739
+            ]
+          ],
+          "U": 2383,
+          "V": 5809,
+          "scalar": 4123,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 6952,
+              "v": 2760,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 8010,
+              "u": 4569,
+              "v": 4962,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "seed": 28272207,
+        "partitions": 16,
+        "max_steps": 9900,
+        "max_restarts": 32,
+        "timeout_seconds": null,
+        "walk_steps": 252,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "setup_draws": 17,
+        "search_state_point_records": 18,
+        "information_rank_gain": 1,
+        "recovery_source": "walk_collision",
+        "seconds": 0.001477499958127737,
+        "group_additions": 725,
+        "counts": {
+          "input_validation_group_additions": 42,
+          "walk_setup_group_additions": 274,
+          "walk_partition_hashes": 252,
+          "walk_group_additions": 252,
+          "certificate_group_additions": 157
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 8191,
+        "a": 0,
+        "b": 7,
+        "order": 8011,
+        "generator": [
+          1,
+          256
+        ]
+      },
+      "target": [
+        1821,
+        4526
+      ],
+      "measurement": {
+        "p": 8191,
+        "order": 8011,
+        "trial": 1,
+        "seed": 28272207,
+        "method": "bsgs",
+        "verified": 1,
+        "seconds": 0.00028219493106007576,
+        "group_additions": 194,
+        "search_state_point_records": 92,
+        "walk_steps": 0,
+        "walks_started": 0,
+        "zero_denominators": 0,
+        "recovery_source": "bsgs",
+        "input_validation_group_additions": 42,
+        "preprocessing_hash_probes": 90,
+        "preprocessing_group_additions": 90,
+        "query_hash_probes": 46,
+        "query_group_additions": 45,
+        "certificate_group_additions": 17
+      },
+      "result": {
+        "scalar": 4123,
+        "group_additions": 194,
+        "counts": {
+          "input_validation_group_additions": 42,
+          "preprocessing_hash_probes": 90,
+          "preprocessing_group_additions": 90,
+          "query_hash_probes": 46,
+          "query_group_additions": 45,
+          "certificate_group_additions": 17
+        },
+        "oracle_peak_point_records": 90
+      }
+    },
+    {
+      "curve": {
+        "p": 8191,
+        "a": 0,
+        "b": 7,
+        "order": 8011,
+        "generator": [
+          1,
+          256
+        ]
+      },
+      "target": [
+        2231,
+        7326
+      ],
+      "measurement": {
+        "p": 8191,
+        "order": 8011,
+        "trial": 2,
+        "seed": 28272208,
+        "method": "rho",
+        "verified": 1,
+        "seconds": 0.0007752599194645882,
+        "group_additions": 496,
+        "search_state_point_records": 18,
+        "walk_steps": 57,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "recovery_source": "walk_collision",
+        "input_validation_group_additions": 42,
+        "walk_setup_group_additions": 242,
+        "walk_partition_hashes": 57,
+        "walk_group_additions": 57,
+        "certificate_group_additions": 155
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            [
+              6757,
+              6095
+            ]
+          ],
+          "U": 613,
+          "V": 6053,
+          "scalar": 4775,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 3573,
+              "v": 890,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 8010,
+              "u": 2960,
+              "v": 2848,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "seed": 28272208,
+        "partitions": 16,
+        "max_steps": 9900,
+        "max_restarts": 32,
+        "timeout_seconds": null,
+        "walk_steps": 57,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "setup_draws": 17,
+        "search_state_point_records": 18,
+        "information_rank_gain": 1,
+        "recovery_source": "walk_collision",
+        "seconds": 0.0007714619860053062,
+        "group_additions": 496,
+        "counts": {
+          "input_validation_group_additions": 42,
+          "walk_setup_group_additions": 242,
+          "walk_partition_hashes": 57,
+          "walk_group_additions": 57,
+          "certificate_group_additions": 155
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 8191,
+        "a": 0,
+        "b": 7,
+        "order": 8011,
+        "generator": [
+          1,
+          256
+        ]
+      },
+      "target": [
+        2231,
+        7326
+      ],
+      "measurement": {
+        "p": 8191,
+        "order": 8011,
+        "trial": 2,
+        "seed": 28272208,
+        "method": "bsgs",
+        "verified": 1,
+        "seconds": 0.0002956199459731579,
+        "group_additions": 204,
+        "search_state_point_records": 92,
+        "walk_steps": 0,
+        "walks_started": 0,
+        "zero_denominators": 0,
+        "recovery_source": "bsgs",
+        "input_validation_group_additions": 42,
+        "preprocessing_hash_probes": 90,
+        "preprocessing_group_additions": 90,
+        "query_hash_probes": 54,
+        "query_group_additions": 53,
+        "certificate_group_additions": 19
+      },
+      "result": {
+        "scalar": 4775,
+        "group_additions": 204,
+        "counts": {
+          "input_validation_group_additions": 42,
+          "preprocessing_hash_probes": 90,
+          "preprocessing_group_additions": 90,
+          "query_hash_probes": 54,
+          "query_group_additions": 53,
+          "certificate_group_additions": 19
+        },
+        "oracle_peak_point_records": 90
+      }
+    },
+    {
+      "curve": {
+        "p": 8191,
+        "a": 0,
+        "b": 7,
+        "order": 8011,
+        "generator": [
+          1,
+          256
+        ]
+      },
+      "target": [
+        1037,
+        3652
+      ],
+      "measurement": {
+        "p": 8191,
+        "order": 8011,
+        "trial": 3,
+        "seed": 28272209,
+        "method": "rho",
+        "verified": 1,
+        "seconds": 0.0015818187966942787,
+        "group_additions": 774,
+        "search_state_point_records": 18,
+        "walk_steps": 305,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "recovery_source": "walk_collision",
+        "input_validation_group_additions": 42,
+        "walk_setup_group_additions": 270,
+        "walk_partition_hashes": 305,
+        "walk_group_additions": 305,
+        "certificate_group_additions": 157
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            [
+              2859,
+              5545
+            ]
+          ],
+          "U": 73,
+          "V": 4079,
+          "scalar": 108,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 4019,
+              "v": 3415,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 8010,
+              "u": 3946,
+              "v": 7347,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "seed": 28272209,
+        "partitions": 16,
+        "max_steps": 9900,
+        "max_restarts": 32,
+        "timeout_seconds": null,
+        "walk_steps": 305,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "setup_draws": 17,
+        "search_state_point_records": 18,
+        "information_rank_gain": 1,
+        "recovery_source": "walk_collision",
+        "seconds": 0.001577530987560749,
+        "group_additions": 774,
+        "counts": {
+          "input_validation_group_additions": 42,
+          "walk_setup_group_additions": 270,
+          "walk_partition_hashes": 305,
+          "walk_group_additions": 305,
+          "certificate_group_additions": 157
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 8191,
+        "a": 0,
+        "b": 7,
+        "order": 8011,
+        "generator": [
+          1,
+          256
+        ]
+      },
+      "target": [
+        1037,
+        3652
+      ],
+      "measurement": {
+        "p": 8191,
+        "order": 8011,
+        "trial": 3,
+        "seed": 28272209,
+        "method": "bsgs",
+        "verified": 1,
+        "seconds": 0.00021431595087051392,
+        "group_additions": 143,
+        "search_state_point_records": 92,
+        "walk_steps": 0,
+        "walks_started": 0,
+        "zero_denominators": 0,
+        "recovery_source": "bsgs",
+        "input_validation_group_additions": 42,
+        "preprocessing_hash_probes": 90,
+        "preprocessing_group_additions": 90,
+        "query_hash_probes": 2,
+        "query_group_additions": 1,
+        "certificate_group_additions": 10
+      },
+      "result": {
+        "scalar": 108,
+        "group_additions": 143,
+        "counts": {
+          "input_validation_group_additions": 42,
+          "preprocessing_hash_probes": 90,
+          "preprocessing_group_additions": 90,
+          "query_hash_probes": 2,
+          "query_group_additions": 1,
+          "certificate_group_additions": 10
+        },
+        "oracle_peak_point_records": 90
+      }
+    },
+    {
+      "curve": {
+        "p": 8191,
+        "a": 0,
+        "b": 7,
+        "order": 8011,
+        "generator": [
+          1,
+          256
+        ]
+      },
+      "target": [
+        2995,
+        268
+      ],
+      "measurement": {
+        "p": 8191,
+        "order": 8011,
+        "trial": 4,
+        "seed": 28272210,
+        "method": "rho",
+        "verified": 1,
+        "seconds": 0.001183162909001112,
+        "group_additions": 631,
+        "search_state_point_records": 18,
+        "walk_steps": 174,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "recovery_source": "walk_collision",
+        "input_validation_group_additions": 42,
+        "walk_setup_group_additions": 264,
+        "walk_partition_hashes": 174,
+        "walk_group_additions": 174,
+        "certificate_group_additions": 151
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            [
+              138,
+              5778
+            ]
+          ],
+          "U": 3933,
+          "V": 265,
+          "scalar": 227,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 2414,
+              "v": 5401,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 8010,
+              "u": 6492,
+              "v": 5136,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "seed": 28272210,
+        "partitions": 16,
+        "max_steps": 9900,
+        "max_restarts": 32,
+        "timeout_seconds": null,
+        "walk_steps": 174,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "setup_draws": 17,
+        "search_state_point_records": 18,
+        "information_rank_gain": 1,
+        "recovery_source": "walk_collision",
+        "seconds": 0.0011792657896876335,
+        "group_additions": 631,
+        "counts": {
+          "input_validation_group_additions": 42,
+          "walk_setup_group_additions": 264,
+          "walk_partition_hashes": 174,
+          "walk_group_additions": 174,
+          "certificate_group_additions": 151
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 8191,
+        "a": 0,
+        "b": 7,
+        "order": 8011,
+        "generator": [
+          1,
+          256
+        ]
+      },
+      "target": [
+        2995,
+        268
+      ],
+      "measurement": {
+        "p": 8191,
+        "order": 8011,
+        "trial": 4,
+        "seed": 28272210,
+        "method": "bsgs",
+        "verified": 1,
+        "seconds": 0.00022146012634038925,
+        "group_additions": 146,
+        "search_state_point_records": 92,
+        "walk_steps": 0,
+        "walks_started": 0,
+        "zero_denominators": 0,
+        "recovery_source": "bsgs",
+        "input_validation_group_additions": 42,
+        "preprocessing_hash_probes": 90,
+        "preprocessing_group_additions": 90,
+        "query_hash_probes": 3,
+        "query_group_additions": 2,
+        "certificate_group_additions": 12
+      },
+      "result": {
+        "scalar": 227,
+        "group_additions": 146,
+        "counts": {
+          "input_validation_group_additions": 42,
+          "preprocessing_hash_probes": 90,
+          "preprocessing_group_additions": 90,
+          "query_hash_probes": 3,
+          "query_group_additions": 2,
+          "certificate_group_additions": 12
+        },
+        "oracle_peak_point_records": 90
+      }
+    },
+    {
+      "curve": {
+        "p": 32749,
+        "a": 2,
+        "b": 7,
+        "order": 32707,
+        "generator": [
+          6,
+          5492
+        ]
+      },
+      "target": [
+        1523,
+        15265
+      ],
+      "measurement": {
+        "p": 32749,
+        "order": 32707,
+        "trial": 0,
+        "seed": 52968206,
+        "method": "rho",
+        "verified": 1,
+        "seconds": 0.001322337193414569,
+        "group_additions": 672,
+        "search_state_point_records": 18,
+        "walk_steps": 152,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "recovery_source": "walk_collision",
+        "input_validation_group_additions": 50,
+        "walk_setup_group_additions": 296,
+        "walk_partition_hashes": 152,
+        "walk_group_additions": 152,
+        "certificate_group_additions": 174
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            [
+              30819,
+              5435
+            ]
+          ],
+          "U": 28879,
+          "V": 9639,
+          "scalar": 1395,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 29152,
+              "v": 20443,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 32706,
+              "u": 273,
+              "v": 10804,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "seed": 52968206,
+        "partitions": 16,
+        "max_steps": 19000,
+        "max_restarts": 32,
+        "timeout_seconds": null,
+        "walk_steps": 152,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "setup_draws": 17,
+        "search_state_point_records": 18,
+        "information_rank_gain": 1,
+        "recovery_source": "walk_collision",
+        "seconds": 0.0013158449437469244,
+        "group_additions": 672,
+        "counts": {
+          "input_validation_group_additions": 50,
+          "walk_setup_group_additions": 296,
+          "walk_partition_hashes": 152,
+          "walk_group_additions": 152,
+          "certificate_group_additions": 174
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 32749,
+        "a": 2,
+        "b": 7,
+        "order": 32707,
+        "generator": [
+          6,
+          5492
+        ]
+      },
+      "target": [
+        1523,
+        15265
+      ],
+      "measurement": {
+        "p": 32749,
+        "order": 32707,
+        "trial": 0,
+        "seed": 52968206,
+        "method": "bsgs",
+        "verified": 1,
+        "seconds": 0.0004188939929008484,
+        "group_additions": 255,
+        "search_state_point_records": 183,
+        "walk_steps": 0,
+        "walks_started": 0,
+        "zero_denominators": 0,
+        "recovery_source": "bsgs",
+        "input_validation_group_additions": 50,
+        "preprocessing_hash_probes": 181,
+        "preprocessing_group_additions": 181,
+        "query_hash_probes": 8,
+        "query_group_additions": 7,
+        "certificate_group_additions": 17
+      },
+      "result": {
+        "scalar": 1395,
+        "group_additions": 255,
+        "counts": {
+          "input_validation_group_additions": 50,
+          "preprocessing_hash_probes": 181,
+          "preprocessing_group_additions": 181,
+          "query_hash_probes": 8,
+          "query_group_additions": 7,
+          "certificate_group_additions": 17
+        },
+        "oracle_peak_point_records": 181
+      }
+    },
+    {
+      "curve": {
+        "p": 32749,
+        "a": 2,
+        "b": 7,
+        "order": 32707,
+        "generator": [
+          6,
+          5492
+        ]
+      },
+      "target": [
+        21267,
+        11625
+      ],
+      "measurement": {
+        "p": 32749,
+        "order": 32707,
+        "trial": 1,
+        "seed": 52968207,
+        "method": "rho",
+        "verified": 1,
+        "seconds": 0.0011559510603547096,
+        "group_additions": 659,
+        "search_state_point_records": 18,
+        "walk_steps": 127,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "recovery_source": "walk_collision",
+        "input_validation_group_additions": 50,
+        "walk_setup_group_additions": 297,
+        "walk_partition_hashes": 127,
+        "walk_group_additions": 127,
+        "certificate_group_additions": 185
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            [
+              7404,
+              27772
+            ]
+          ],
+          "U": 15590,
+          "V": 28979,
+          "scalar": 11778,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 7787,
+              "v": 23623,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 32706,
+              "u": 24904,
+              "v": 27351,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "seed": 52968207,
+        "partitions": 16,
+        "max_steps": 19000,
+        "max_restarts": 32,
+        "timeout_seconds": null,
+        "walk_steps": 127,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "setup_draws": 17,
+        "search_state_point_records": 18,
+        "information_rank_gain": 1,
+        "recovery_source": "walk_collision",
+        "seconds": 0.0011515640653669834,
+        "group_additions": 659,
+        "counts": {
+          "input_validation_group_additions": 50,
+          "walk_setup_group_additions": 297,
+          "walk_partition_hashes": 127,
+          "walk_group_additions": 127,
+          "certificate_group_additions": 185
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 32749,
+        "a": 2,
+        "b": 7,
+        "order": 32707,
+        "generator": [
+          6,
+          5492
+        ]
+      },
+      "target": [
+        21267,
+        11625
+      ],
+      "measurement": {
+        "p": 32749,
+        "order": 32707,
+        "trial": 1,
+        "seed": 52968207,
+        "method": "bsgs",
+        "verified": 1,
+        "seconds": 0.000472355168312788,
+        "group_additions": 314,
+        "search_state_point_records": 183,
+        "walk_steps": 0,
+        "walks_started": 0,
+        "zero_denominators": 0,
+        "recovery_source": "bsgs",
+        "input_validation_group_additions": 50,
+        "preprocessing_hash_probes": 181,
+        "preprocessing_group_additions": 181,
+        "query_hash_probes": 66,
+        "query_group_additions": 65,
+        "certificate_group_additions": 18
+      },
+      "result": {
+        "scalar": 11778,
+        "group_additions": 314,
+        "counts": {
+          "input_validation_group_additions": 50,
+          "preprocessing_hash_probes": 181,
+          "preprocessing_group_additions": 181,
+          "query_hash_probes": 66,
+          "query_group_additions": 65,
+          "certificate_group_additions": 18
+        },
+        "oracle_peak_point_records": 181
+      }
+    },
+    {
+      "curve": {
+        "p": 32749,
+        "a": 2,
+        "b": 7,
+        "order": 32707,
+        "generator": [
+          6,
+          5492
+        ]
+      },
+      "target": [
+        19908,
+        1485
+      ],
+      "measurement": {
+        "p": 32749,
+        "order": 32707,
+        "trial": 2,
+        "seed": 52968208,
+        "method": "rho",
+        "verified": 1,
+        "seconds": 0.002255975967273116,
+        "group_additions": 1018,
+        "search_state_point_records": 18,
+        "walk_steps": 487,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "recovery_source": "walk_collision",
+        "input_validation_group_additions": 50,
+        "walk_setup_group_additions": 309,
+        "walk_partition_hashes": 487,
+        "walk_group_additions": 487,
+        "certificate_group_additions": 172
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            [
+              28303,
+              13777
+            ]
+          ],
+          "U": 25730,
+          "V": 19254,
+          "scalar": 6413,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 836,
+              "v": 24009,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 32706,
+              "u": 7813,
+              "v": 4755,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "seed": 52968208,
+        "partitions": 16,
+        "max_steps": 19000,
+        "max_restarts": 32,
+        "timeout_seconds": null,
+        "walk_steps": 487,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "setup_draws": 17,
+        "search_state_point_records": 18,
+        "information_rank_gain": 1,
+        "recovery_source": "walk_collision",
+        "seconds": 0.0022515179589390755,
+        "group_additions": 1018,
+        "counts": {
+          "input_validation_group_additions": 50,
+          "walk_setup_group_additions": 309,
+          "walk_partition_hashes": 487,
+          "walk_group_additions": 487,
+          "certificate_group_additions": 172
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 32749,
+        "a": 2,
+        "b": 7,
+        "order": 32707,
+        "generator": [
+          6,
+          5492
+        ]
+      },
+      "target": [
+        19908,
+        1485
+      ],
+      "measurement": {
+        "p": 32749,
+        "order": 32707,
+        "trial": 2,
+        "seed": 52968208,
+        "method": "bsgs",
+        "verified": 1,
+        "seconds": 0.00043389201164245605,
+        "group_additions": 284,
+        "search_state_point_records": 183,
+        "walk_steps": 0,
+        "walks_started": 0,
+        "zero_denominators": 0,
+        "recovery_source": "bsgs",
+        "input_validation_group_additions": 50,
+        "preprocessing_hash_probes": 181,
+        "preprocessing_group_additions": 181,
+        "query_hash_probes": 36,
+        "query_group_additions": 35,
+        "certificate_group_additions": 18
+      },
+      "result": {
+        "scalar": 6413,
+        "group_additions": 284,
+        "counts": {
+          "input_validation_group_additions": 50,
+          "preprocessing_hash_probes": 181,
+          "preprocessing_group_additions": 181,
+          "query_hash_probes": 36,
+          "query_group_additions": 35,
+          "certificate_group_additions": 18
+        },
+        "oracle_peak_point_records": 181
+      }
+    },
+    {
+      "curve": {
+        "p": 32749,
+        "a": 2,
+        "b": 7,
+        "order": 32707,
+        "generator": [
+          6,
+          5492
+        ]
+      },
+      "target": [
+        22435,
+        14783
+      ],
+      "measurement": {
+        "p": 32749,
+        "order": 32707,
+        "trial": 3,
+        "seed": 52968209,
+        "method": "rho",
+        "verified": 1,
+        "seconds": 0.0021426621824502945,
+        "group_additions": 1009,
+        "search_state_point_records": 18,
+        "walk_steps": 443,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "recovery_source": "walk_collision",
+        "input_validation_group_additions": 50,
+        "walk_setup_group_additions": 321,
+        "walk_partition_hashes": 443,
+        "walk_group_additions": 443,
+        "certificate_group_additions": 195
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            [
+              7109,
+              22677
+            ]
+          ],
+          "U": 2255,
+          "V": 11431,
+          "scalar": 27774,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 32702,
+              "v": 7464,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 32706,
+              "u": 30447,
+              "v": 28740,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "seed": 52968209,
+        "partitions": 16,
+        "max_steps": 19000,
+        "max_restarts": 32,
+        "timeout_seconds": null,
+        "walk_steps": 443,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "setup_draws": 17,
+        "search_state_point_records": 18,
+        "information_rank_gain": 1,
+        "recovery_source": "walk_collision",
+        "seconds": 0.0021385150030255318,
+        "group_additions": 1009,
+        "counts": {
+          "input_validation_group_additions": 50,
+          "walk_setup_group_additions": 321,
+          "walk_partition_hashes": 443,
+          "walk_group_additions": 443,
+          "certificate_group_additions": 195
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 32749,
+        "a": 2,
+        "b": 7,
+        "order": 32707,
+        "generator": [
+          6,
+          5492
+        ]
+      },
+      "target": [
+        22435,
+        14783
+      ],
+      "measurement": {
+        "p": 32749,
+        "order": 32707,
+        "trial": 3,
+        "seed": 52968209,
+        "method": "bsgs",
+        "verified": 1,
+        "seconds": 0.0006020320579409599,
+        "group_additions": 408,
+        "search_state_point_records": 183,
+        "walk_steps": 0,
+        "walks_started": 0,
+        "zero_denominators": 0,
+        "recovery_source": "bsgs",
+        "input_validation_group_additions": 50,
+        "preprocessing_hash_probes": 181,
+        "preprocessing_group_additions": 181,
+        "query_hash_probes": 154,
+        "query_group_additions": 153,
+        "certificate_group_additions": 24
+      },
+      "result": {
+        "scalar": 27774,
+        "group_additions": 408,
+        "counts": {
+          "input_validation_group_additions": 50,
+          "preprocessing_hash_probes": 181,
+          "preprocessing_group_additions": 181,
+          "query_hash_probes": 154,
+          "query_group_additions": 153,
+          "certificate_group_additions": 24
+        },
+        "oracle_peak_point_records": 181
+      }
+    },
+    {
+      "curve": {
+        "p": 32749,
+        "a": 2,
+        "b": 7,
+        "order": 32707,
+        "generator": [
+          6,
+          5492
+        ]
+      },
+      "target": [
+        20970,
+        6177
+      ],
+      "measurement": {
+        "p": 32749,
+        "order": 32707,
+        "trial": 4,
+        "seed": 52968210,
+        "method": "rho",
+        "verified": 1,
+        "seconds": 0.0016176069620996714,
+        "group_additions": 794,
+        "search_state_point_records": 18,
+        "walk_steps": 241,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "recovery_source": "walk_collision",
+        "input_validation_group_additions": 50,
+        "walk_setup_group_additions": 309,
+        "walk_partition_hashes": 241,
+        "walk_group_additions": 241,
+        "certificate_group_additions": 194
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            [
+              17161,
+              30309
+            ]
+          ],
+          "U": 14181,
+          "V": 1307,
+          "scalar": 12101,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 22011,
+              "v": 31126,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 32706,
+              "u": 7830,
+              "v": 29819,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "seed": 52968210,
+        "partitions": 16,
+        "max_steps": 19000,
+        "max_restarts": 32,
+        "timeout_seconds": null,
+        "walk_steps": 241,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "setup_draws": 17,
+        "search_state_point_records": 18,
+        "information_rank_gain": 1,
+        "recovery_source": "walk_collision",
+        "seconds": 0.0016119459178298712,
+        "group_additions": 794,
+        "counts": {
+          "input_validation_group_additions": 50,
+          "walk_setup_group_additions": 309,
+          "walk_partition_hashes": 241,
+          "walk_group_additions": 241,
+          "certificate_group_additions": 194
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 32749,
+        "a": 2,
+        "b": 7,
+        "order": 32707,
+        "generator": [
+          6,
+          5492
+        ]
+      },
+      "target": [
+        20970,
+        6177
+      ],
+      "measurement": {
+        "p": 32749,
+        "order": 32707,
+        "trial": 4,
+        "seed": 52968210,
+        "method": "bsgs",
+        "verified": 1,
+        "seconds": 0.00047828699462115765,
+        "group_additions": 318,
+        "search_state_point_records": 183,
+        "walk_steps": 0,
+        "walks_started": 0,
+        "zero_denominators": 0,
+        "recovery_source": "bsgs",
+        "input_validation_group_additions": 50,
+        "preprocessing_hash_probes": 181,
+        "preprocessing_group_additions": 181,
+        "query_hash_probes": 67,
+        "query_group_additions": 66,
+        "certificate_group_additions": 21
+      },
+      "result": {
+        "scalar": 12101,
+        "group_additions": 318,
+        "counts": {
+          "input_validation_group_additions": 50,
+          "preprocessing_hash_probes": 181,
+          "preprocessing_group_additions": 181,
+          "query_hash_probes": 67,
+          "query_group_additions": 66,
+          "certificate_group_additions": 21
+        },
+        "oracle_peak_point_records": 181
+      }
+    },
+    {
+      "curve": {
+        "p": 131071,
+        "a": 3,
+        "b": 2,
+        "order": 131321,
+        "generator": [
+          0,
+          512
+        ]
+      },
+      "target": [
+        57202,
+        67424
+      ],
+      "measurement": {
+        "p": 131071,
+        "order": 131321,
+        "trial": 0,
+        "seed": 151582206,
+        "method": "rho",
+        "verified": 1,
+        "seconds": 0.002389959990978241,
+        "group_additions": 1073,
+        "search_state_point_records": 18,
+        "walk_steps": 480,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "recovery_source": "walk_collision",
+        "input_validation_group_additions": 48,
+        "walk_setup_group_additions": 354,
+        "walk_partition_hashes": 480,
+        "walk_group_additions": 480,
+        "certificate_group_additions": 191
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            [
+              59091,
+              115302
+            ]
+          ],
+          "U": 73482,
+          "V": 121783,
+          "scalar": 22560,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 1011,
+              "v": 114035,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 131320,
+              "u": 58850,
+              "v": 123573,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "seed": 151582206,
+        "partitions": 16,
+        "max_steps": 37200,
+        "max_restarts": 32,
+        "timeout_seconds": null,
+        "walk_steps": 480,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "setup_draws": 17,
+        "search_state_point_records": 18,
+        "information_rank_gain": 1,
+        "recovery_source": "walk_collision",
+        "seconds": 0.0023856929037719965,
+        "group_additions": 1073,
+        "counts": {
+          "input_validation_group_additions": 48,
+          "walk_setup_group_additions": 354,
+          "walk_partition_hashes": 480,
+          "walk_group_additions": 480,
+          "certificate_group_additions": 191
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 131071,
+        "a": 3,
+        "b": 2,
+        "order": 131321,
+        "generator": [
+          0,
+          512
+        ]
+      },
+      "target": [
+        57202,
+        67424
+      ],
+      "measurement": {
+        "p": 131071,
+        "order": 131321,
+        "trial": 0,
+        "seed": 151582206,
+        "method": "bsgs",
+        "verified": 1,
+        "seconds": 0.000821337103843689,
+        "group_additions": 491,
+        "search_state_point_records": 365,
+        "walk_steps": 0,
+        "walks_started": 0,
+        "zero_denominators": 0,
+        "recovery_source": "bsgs",
+        "input_validation_group_additions": 48,
+        "preprocessing_hash_probes": 363,
+        "preprocessing_group_additions": 363,
+        "query_hash_probes": 63,
+        "query_group_additions": 62,
+        "certificate_group_additions": 18
+      },
+      "result": {
+        "scalar": 22560,
+        "group_additions": 491,
+        "counts": {
+          "input_validation_group_additions": 48,
+          "preprocessing_hash_probes": 363,
+          "preprocessing_group_additions": 363,
+          "query_hash_probes": 63,
+          "query_group_additions": 62,
+          "certificate_group_additions": 18
+        },
+        "oracle_peak_point_records": 363
+      }
+    },
+    {
+      "curve": {
+        "p": 131071,
+        "a": 3,
+        "b": 2,
+        "order": 131321,
+        "generator": [
+          0,
+          512
+        ]
+      },
+      "target": [
+        3630,
+        157
+      ],
+      "measurement": {
+        "p": 131071,
+        "order": 131321,
+        "trial": 1,
+        "seed": 151582207,
+        "method": "rho",
+        "verified": 1,
+        "seconds": 0.0034039728343486786,
+        "group_additions": 1409,
+        "search_state_point_records": 18,
+        "walk_steps": 805,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "recovery_source": "walk_collision",
+        "input_validation_group_additions": 48,
+        "walk_setup_group_additions": 363,
+        "walk_partition_hashes": 805,
+        "walk_group_additions": 805,
+        "certificate_group_additions": 193
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            [
+              46619,
+              26155
+            ]
+          ],
+          "U": 72769,
+          "V": 60437,
+          "scalar": 78980,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 6666,
+              "v": 55375,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 131320,
+              "u": 65218,
+              "v": 126259,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "seed": 151582207,
+        "partitions": 16,
+        "max_steps": 37200,
+        "max_restarts": 32,
+        "timeout_seconds": null,
+        "walk_steps": 805,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "setup_draws": 17,
+        "search_state_point_records": 18,
+        "information_rank_gain": 1,
+        "recovery_source": "walk_collision",
+        "seconds": 0.0033995851408690214,
+        "group_additions": 1409,
+        "counts": {
+          "input_validation_group_additions": 48,
+          "walk_setup_group_additions": 363,
+          "walk_partition_hashes": 805,
+          "walk_group_additions": 805,
+          "certificate_group_additions": 193
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 131071,
+        "a": 3,
+        "b": 2,
+        "order": 131321,
+        "generator": [
+          0,
+          512
+        ]
+      },
+      "target": [
+        3630,
+        157
+      ],
+      "measurement": {
+        "p": 131071,
+        "order": 131321,
+        "trial": 1,
+        "seed": 151582207,
+        "method": "bsgs",
+        "verified": 1,
+        "seconds": 0.0010533970780670643,
+        "group_additions": 650,
+        "search_state_point_records": 365,
+        "walk_steps": 0,
+        "walks_started": 0,
+        "zero_denominators": 0,
+        "recovery_source": "bsgs",
+        "input_validation_group_additions": 48,
+        "preprocessing_hash_probes": 363,
+        "preprocessing_group_additions": 363,
+        "query_hash_probes": 218,
+        "query_group_additions": 217,
+        "certificate_group_additions": 22
+      },
+      "result": {
+        "scalar": 78980,
+        "group_additions": 650,
+        "counts": {
+          "input_validation_group_additions": 48,
+          "preprocessing_hash_probes": 363,
+          "preprocessing_group_additions": 363,
+          "query_hash_probes": 218,
+          "query_group_additions": 217,
+          "certificate_group_additions": 22
+        },
+        "oracle_peak_point_records": 363
+      }
+    },
+    {
+      "curve": {
+        "p": 131071,
+        "a": 3,
+        "b": 2,
+        "order": 131321,
+        "generator": [
+          0,
+          512
+        ]
+      },
+      "target": [
+        15958,
+        103710
+      ],
+      "measurement": {
+        "p": 131071,
+        "order": 131321,
+        "trial": 2,
+        "seed": 151582208,
+        "method": "rho",
+        "verified": 1,
+        "seconds": 0.004515170119702816,
+        "group_additions": 1747,
+        "search_state_point_records": 18,
+        "walk_steps": 1165,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "recovery_source": "walk_collision",
+        "input_validation_group_additions": 48,
+        "walk_setup_group_additions": 334,
+        "walk_partition_hashes": 1165,
+        "walk_group_additions": 1165,
+        "certificate_group_additions": 200
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            [
+              97308,
+              6493
+            ]
+          ],
+          "U": 80774,
+          "V": 19770,
+          "scalar": 73355,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 12511,
+              "v": 108389,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 131320,
+              "u": 63058,
+              "v": 88619,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "seed": 151582208,
+        "partitions": 16,
+        "max_steps": 37200,
+        "max_restarts": 32,
+        "timeout_seconds": null,
+        "walk_steps": 1165,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "setup_draws": 17,
+        "search_state_point_records": 18,
+        "information_rank_gain": 1,
+        "recovery_source": "walk_collision",
+        "seconds": 0.0045103810261934996,
+        "group_additions": 1747,
+        "counts": {
+          "input_validation_group_additions": 48,
+          "walk_setup_group_additions": 334,
+          "walk_partition_hashes": 1165,
+          "walk_group_additions": 1165,
+          "certificate_group_additions": 200
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 131071,
+        "a": 3,
+        "b": 2,
+        "order": 131321,
+        "generator": [
+          0,
+          512
+        ]
+      },
+      "target": [
+        15958,
+        103710
+      ],
+      "measurement": {
+        "p": 131071,
+        "order": 131321,
+        "trial": 2,
+        "seed": 151582208,
+        "method": "bsgs",
+        "verified": 1,
+        "seconds": 0.0010293510276824236,
+        "group_additions": 638,
+        "search_state_point_records": 365,
+        "walk_steps": 0,
+        "walks_started": 0,
+        "zero_denominators": 0,
+        "recovery_source": "bsgs",
+        "input_validation_group_additions": 48,
+        "preprocessing_hash_probes": 363,
+        "preprocessing_group_additions": 363,
+        "query_hash_probes": 203,
+        "query_group_additions": 202,
+        "certificate_group_additions": 25
+      },
+      "result": {
+        "scalar": 73355,
+        "group_additions": 638,
+        "counts": {
+          "input_validation_group_additions": 48,
+          "preprocessing_hash_probes": 363,
+          "preprocessing_group_additions": 363,
+          "query_hash_probes": 203,
+          "query_group_additions": 202,
+          "certificate_group_additions": 25
+        },
+        "oracle_peak_point_records": 363
+      }
+    },
+    {
+      "curve": {
+        "p": 131071,
+        "a": 3,
+        "b": 2,
+        "order": 131321,
+        "generator": [
+          0,
+          512
+        ]
+      },
+      "target": [
+        57950,
+        123588
+      ],
+      "measurement": {
+        "p": 131071,
+        "order": 131321,
+        "trial": 3,
+        "seed": 151582209,
+        "method": "rho",
+        "verified": 1,
+        "seconds": 0.004157962976023555,
+        "group_additions": 1658,
+        "search_state_point_records": 18,
+        "walk_steps": 1044,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "recovery_source": "walk_collision",
+        "input_validation_group_additions": 48,
+        "walk_setup_group_additions": 361,
+        "walk_partition_hashes": 1044,
+        "walk_group_additions": 1044,
+        "certificate_group_additions": 205
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            [
+              66685,
+              91025
+            ]
+          ],
+          "U": 25546,
+          "V": 95735,
+          "scalar": 71001,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 85601,
+              "v": 91071,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 131320,
+              "u": 60055,
+              "v": 126657,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "seed": 151582209,
+        "partitions": 16,
+        "max_steps": 37200,
+        "max_restarts": 32,
+        "timeout_seconds": null,
+        "walk_steps": 1044,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "setup_draws": 17,
+        "search_state_point_records": 18,
+        "information_rank_gain": 1,
+        "recovery_source": "walk_collision",
+        "seconds": 0.004153735004365444,
+        "group_additions": 1658,
+        "counts": {
+          "input_validation_group_additions": 48,
+          "walk_setup_group_additions": 361,
+          "walk_partition_hashes": 1044,
+          "walk_group_additions": 1044,
+          "certificate_group_additions": 205
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 131071,
+        "a": 3,
+        "b": 2,
+        "order": 131321,
+        "generator": [
+          0,
+          512
+        ]
+      },
+      "target": [
+        57950,
+        123588
+      ],
+      "measurement": {
+        "p": 131071,
+        "order": 131321,
+        "trial": 3,
+        "seed": 151582209,
+        "method": "bsgs",
+        "verified": 1,
+        "seconds": 0.0010130710434168577,
+        "group_additions": 630,
+        "search_state_point_records": 365,
+        "walk_steps": 0,
+        "walks_started": 0,
+        "zero_denominators": 0,
+        "recovery_source": "bsgs",
+        "input_validation_group_additions": 48,
+        "preprocessing_hash_probes": 363,
+        "preprocessing_group_additions": 363,
+        "query_hash_probes": 196,
+        "query_group_additions": 195,
+        "certificate_group_additions": 24
+      },
+      "result": {
+        "scalar": 71001,
+        "group_additions": 630,
+        "counts": {
+          "input_validation_group_additions": 48,
+          "preprocessing_hash_probes": 363,
+          "preprocessing_group_additions": 363,
+          "query_hash_probes": 196,
+          "query_group_additions": 195,
+          "certificate_group_additions": 24
+        },
+        "oracle_peak_point_records": 363
+      }
+    },
+    {
+      "curve": {
+        "p": 131071,
+        "a": 3,
+        "b": 2,
+        "order": 131321,
+        "generator": [
+          0,
+          512
+        ]
+      },
+      "target": [
+        112365,
+        78841
+      ],
+      "measurement": {
+        "p": 131071,
+        "order": 131321,
+        "trial": 4,
+        "seed": 151582210,
+        "method": "rho",
+        "verified": 1,
+        "seconds": 0.003500817110762,
+        "group_additions": 1426,
+        "search_state_point_records": 18,
+        "walk_steps": 819,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "recovery_source": "walk_collision",
+        "input_validation_group_additions": 48,
+        "walk_setup_group_additions": 364,
+        "walk_partition_hashes": 819,
+        "walk_group_additions": 819,
+        "certificate_group_additions": 195
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            [
+              83216,
+              96115
+            ]
+          ],
+          "U": 56787,
+          "V": 85732,
+          "scalar": 79147,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 64575,
+              "v": 24789,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 131320,
+              "u": 7788,
+              "v": 70378,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "seed": 151582210,
+        "partitions": 16,
+        "max_steps": 37200,
+        "max_restarts": 32,
+        "timeout_seconds": null,
+        "walk_steps": 819,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "setup_draws": 17,
+        "search_state_point_records": 18,
+        "information_rank_gain": 1,
+        "recovery_source": "walk_collision",
+        "seconds": 0.003496037796139717,
+        "group_additions": 1426,
+        "counts": {
+          "input_validation_group_additions": 48,
+          "walk_setup_group_additions": 364,
+          "walk_partition_hashes": 819,
+          "walk_group_additions": 819,
+          "certificate_group_additions": 195
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 131071,
+        "a": 3,
+        "b": 2,
+        "order": 131321,
+        "generator": [
+          0,
+          512
+        ]
+      },
+      "target": [
+        112365,
+        78841
+      ],
+      "measurement": {
+        "p": 131071,
+        "order": 131321,
+        "trial": 4,
+        "seed": 151582210,
+        "method": "bsgs",
+        "verified": 1,
+        "seconds": 0.0010639070533216,
+        "group_additions": 654,
+        "search_state_point_records": 365,
+        "walk_steps": 0,
+        "walks_started": 0,
+        "zero_denominators": 0,
+        "recovery_source": "bsgs",
+        "input_validation_group_additions": 48,
+        "preprocessing_hash_probes": 363,
+        "preprocessing_group_additions": 363,
+        "query_hash_probes": 219,
+        "query_group_additions": 218,
+        "certificate_group_additions": 25
+      },
+      "result": {
+        "scalar": 79147,
+        "group_additions": 654,
+        "counts": {
+          "input_validation_group_additions": 48,
+          "preprocessing_hash_probes": 363,
+          "preprocessing_group_additions": 363,
+          "query_hash_probes": 219,
+          "query_group_additions": 218,
+          "certificate_group_additions": 25
+        },
+        "oracle_peak_point_records": 363
+      }
+    },
+    {
+      "curve": {
+        "p": 1048573,
+        "a": 1,
+        "b": 14,
+        "order": 1048193,
+        "generator": [
+          1,
+          1048569
+        ]
+      },
+      "target": [
+        176002,
+        775876
+      ],
+      "measurement": {
+        "p": 1048573,
+        "order": 1048193,
+        "trial": 0,
+        "seed": 1068454206,
+        "method": "rho",
+        "verified": 1,
+        "seconds": 0.004110692068934441,
+        "group_additions": 1633,
+        "search_state_point_records": 18,
+        "walk_steps": 900,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "recovery_source": "walk_collision",
+        "input_validation_group_additions": 64,
+        "walk_setup_group_additions": 429,
+        "walk_partition_hashes": 900,
+        "walk_group_additions": 900,
+        "certificate_group_additions": 240
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            [
+              862864,
+              650246
+            ]
+          ],
+          "U": 1033722,
+          "V": 836971,
+          "scalar": 15349,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 225844,
+              "v": 439890,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 1048192,
+              "u": 240315,
+              "v": 651112,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "seed": 1068454206,
+        "partitions": 16,
+        "max_steps": 103300,
+        "max_restarts": 32,
+        "timeout_seconds": null,
+        "walk_steps": 900,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "setup_draws": 17,
+        "search_state_point_records": 18,
+        "information_rank_gain": 1,
+        "recovery_source": "walk_collision",
+        "seconds": 0.004105372121557593,
+        "group_additions": 1633,
+        "counts": {
+          "input_validation_group_additions": 64,
+          "walk_setup_group_additions": 429,
+          "walk_partition_hashes": 900,
+          "walk_group_additions": 900,
+          "certificate_group_additions": 240
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 1048573,
+        "a": 1,
+        "b": 14,
+        "order": 1048193,
+        "generator": [
+          1,
+          1048569
+        ]
+      },
+      "target": [
+        176002,
+        775876
+      ],
+      "measurement": {
+        "p": 1048573,
+        "order": 1048193,
+        "trial": 0,
+        "seed": 1068454206,
+        "method": "bsgs",
+        "verified": 1,
+        "seconds": 0.0020510379690676928,
+        "group_additions": 1126,
+        "search_state_point_records": 1026,
+        "walk_steps": 0,
+        "walks_started": 0,
+        "zero_denominators": 0,
+        "recovery_source": "bsgs",
+        "input_validation_group_additions": 64,
+        "preprocessing_hash_probes": 1024,
+        "preprocessing_group_additions": 1024,
+        "query_hash_probes": 15,
+        "query_group_additions": 14,
+        "certificate_group_additions": 24
+      },
+      "result": {
+        "scalar": 15349,
+        "group_additions": 1126,
+        "counts": {
+          "input_validation_group_additions": 64,
+          "preprocessing_hash_probes": 1024,
+          "preprocessing_group_additions": 1024,
+          "query_hash_probes": 15,
+          "query_group_additions": 14,
+          "certificate_group_additions": 24
+        },
+        "oracle_peak_point_records": 1024
+      }
+    },
+    {
+      "curve": {
+        "p": 1048573,
+        "a": 1,
+        "b": 14,
+        "order": 1048193,
+        "generator": [
+          1,
+          1048569
+        ]
+      },
+      "target": [
+        219845,
+        295950
+      ],
+      "measurement": {
+        "p": 1048573,
+        "order": 1048193,
+        "trial": 1,
+        "seed": 1068454207,
+        "method": "rho",
+        "verified": 1,
+        "seconds": 0.002399049000814557,
+        "group_additions": 1091,
+        "search_state_point_records": 18,
+        "walk_steps": 358,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "recovery_source": "walk_collision",
+        "input_validation_group_additions": 64,
+        "walk_setup_group_additions": 433,
+        "walk_partition_hashes": 358,
+        "walk_group_additions": 358,
+        "certificate_group_additions": 236
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            [
+              388034,
+              719770
+            ]
+          ],
+          "U": 316358,
+          "V": 180521,
+          "scalar": 497382,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 383192,
+              "v": 327250,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 1048192,
+              "u": 66834,
+              "v": 146729,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "seed": 1068454207,
+        "partitions": 16,
+        "max_steps": 103300,
+        "max_restarts": 32,
+        "timeout_seconds": null,
+        "walk_steps": 358,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "setup_draws": 17,
+        "search_state_point_records": 18,
+        "information_rank_gain": 1,
+        "recovery_source": "walk_collision",
+        "seconds": 0.0023939479142427444,
+        "group_additions": 1091,
+        "counts": {
+          "input_validation_group_additions": 64,
+          "walk_setup_group_additions": 433,
+          "walk_partition_hashes": 358,
+          "walk_group_additions": 358,
+          "certificate_group_additions": 236
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 1048573,
+        "a": 1,
+        "b": 14,
+        "order": 1048193,
+        "generator": [
+          1,
+          1048569
+        ]
+      },
+      "target": [
+        219845,
+        295950
+      ],
+      "measurement": {
+        "p": 1048573,
+        "order": 1048193,
+        "trial": 1,
+        "seed": 1068454207,
+        "method": "bsgs",
+        "verified": 1,
+        "seconds": 0.0027368180453777313,
+        "group_additions": 1603,
+        "search_state_point_records": 1026,
+        "walk_steps": 0,
+        "walks_started": 0,
+        "zero_denominators": 0,
+        "recovery_source": "bsgs",
+        "input_validation_group_additions": 64,
+        "preprocessing_hash_probes": 1024,
+        "preprocessing_group_additions": 1024,
+        "query_hash_probes": 486,
+        "query_group_additions": 485,
+        "certificate_group_additions": 30
+      },
+      "result": {
+        "scalar": 497382,
+        "group_additions": 1603,
+        "counts": {
+          "input_validation_group_additions": 64,
+          "preprocessing_hash_probes": 1024,
+          "preprocessing_group_additions": 1024,
+          "query_hash_probes": 486,
+          "query_group_additions": 485,
+          "certificate_group_additions": 30
+        },
+        "oracle_peak_point_records": 1024
+      }
+    },
+    {
+      "curve": {
+        "p": 1048573,
+        "a": 1,
+        "b": 14,
+        "order": 1048193,
+        "generator": [
+          1,
+          1048569
+        ]
+      },
+      "target": [
+        882298,
+        972986
+      ],
+      "measurement": {
+        "p": 1048573,
+        "order": 1048193,
+        "trial": 2,
+        "seed": 1068454208,
+        "method": "rho",
+        "verified": 1,
+        "seconds": 0.006768732098862529,
+        "group_additions": 2444,
+        "search_state_point_records": 18,
+        "walk_steps": 1718,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "recovery_source": "walk_collision",
+        "input_validation_group_additions": 64,
+        "walk_setup_group_additions": 417,
+        "walk_partition_hashes": 1718,
+        "walk_group_additions": 1718,
+        "certificate_group_additions": 245
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            [
+              958655,
+              320628
+            ]
+          ],
+          "U": 728385,
+          "V": 759456,
+          "scalar": 801526,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 388243,
+              "v": 370975,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 1048192,
+              "u": 708051,
+              "v": 659712,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "seed": 1068454208,
+        "partitions": 16,
+        "max_steps": 103300,
+        "max_restarts": 32,
+        "timeout_seconds": null,
+        "walk_steps": 1718,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "setup_draws": 17,
+        "search_state_point_records": 18,
+        "information_rank_gain": 1,
+        "recovery_source": "walk_collision",
+        "seconds": 0.006764224031940103,
+        "group_additions": 2444,
+        "counts": {
+          "input_validation_group_additions": 64,
+          "walk_setup_group_additions": 417,
+          "walk_partition_hashes": 1718,
+          "walk_group_additions": 1718,
+          "certificate_group_additions": 245
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 1048573,
+        "a": 1,
+        "b": 14,
+        "order": 1048193,
+        "generator": [
+          1,
+          1048569
+        ]
+      },
+      "target": [
+        882298,
+        972986
+      ],
+      "measurement": {
+        "p": 1048573,
+        "order": 1048193,
+        "trial": 2,
+        "seed": 1068454208,
+        "method": "bsgs",
+        "verified": 1,
+        "seconds": 0.0032581959385424852,
+        "group_additions": 1901,
+        "search_state_point_records": 1026,
+        "walk_steps": 0,
+        "walks_started": 0,
+        "zero_denominators": 0,
+        "recovery_source": "bsgs",
+        "input_validation_group_additions": 64,
+        "preprocessing_hash_probes": 1024,
+        "preprocessing_group_additions": 1024,
+        "query_hash_probes": 783,
+        "query_group_additions": 782,
+        "certificate_group_additions": 31
+      },
+      "result": {
+        "scalar": 801526,
+        "group_additions": 1901,
+        "counts": {
+          "input_validation_group_additions": 64,
+          "preprocessing_hash_probes": 1024,
+          "preprocessing_group_additions": 1024,
+          "query_hash_probes": 783,
+          "query_group_additions": 782,
+          "certificate_group_additions": 31
+        },
+        "oracle_peak_point_records": 1024
+      }
+    },
+    {
+      "curve": {
+        "p": 1048573,
+        "a": 1,
+        "b": 14,
+        "order": 1048193,
+        "generator": [
+          1,
+          1048569
+        ]
+      },
+      "target": [
+        846592,
+        571667
+      ],
+      "measurement": {
+        "p": 1048573,
+        "order": 1048193,
+        "trial": 3,
+        "seed": 1068454209,
+        "method": "rho",
+        "verified": 1,
+        "seconds": 0.0052523871418088675,
+        "group_additions": 1957,
+        "search_state_point_records": 18,
+        "walk_steps": 1254,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "recovery_source": "walk_collision",
+        "input_validation_group_additions": 64,
+        "walk_setup_group_additions": 395,
+        "walk_partition_hashes": 1254,
+        "walk_group_additions": 1254,
+        "certificate_group_additions": 244
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            [
+              359779,
+              70204
+            ]
+          ],
+          "U": 45480,
+          "V": 980030,
+          "scalar": 651817,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 590151,
+              "v": 374827,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 1048192,
+              "u": 544671,
+              "v": 442990,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "seed": 1068454209,
+        "partitions": 16,
+        "max_steps": 103300,
+        "max_restarts": 32,
+        "timeout_seconds": null,
+        "walk_steps": 1254,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "setup_draws": 17,
+        "search_state_point_records": 18,
+        "information_rank_gain": 1,
+        "recovery_source": "walk_collision",
+        "seconds": 0.005247659049928188,
+        "group_additions": 1957,
+        "counts": {
+          "input_validation_group_additions": 64,
+          "walk_setup_group_additions": 395,
+          "walk_partition_hashes": 1254,
+          "walk_group_additions": 1254,
+          "certificate_group_additions": 244
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 1048573,
+        "a": 1,
+        "b": 14,
+        "order": 1048193,
+        "generator": [
+          1,
+          1048569
+        ]
+      },
+      "target": [
+        846592,
+        571667
+      ],
+      "measurement": {
+        "p": 1048573,
+        "order": 1048193,
+        "trial": 3,
+        "seed": 1068454209,
+        "method": "bsgs",
+        "verified": 1,
+        "seconds": 0.0030098059214651585,
+        "group_additions": 1753,
+        "search_state_point_records": 1026,
+        "walk_steps": 0,
+        "walks_started": 0,
+        "zero_denominators": 0,
+        "recovery_source": "bsgs",
+        "input_validation_group_additions": 64,
+        "preprocessing_hash_probes": 1024,
+        "preprocessing_group_additions": 1024,
+        "query_hash_probes": 637,
+        "query_group_additions": 636,
+        "certificate_group_additions": 29
+      },
+      "result": {
+        "scalar": 651817,
+        "group_additions": 1753,
+        "counts": {
+          "input_validation_group_additions": 64,
+          "preprocessing_hash_probes": 1024,
+          "preprocessing_group_additions": 1024,
+          "query_hash_probes": 637,
+          "query_group_additions": 636,
+          "certificate_group_additions": 29
+        },
+        "oracle_peak_point_records": 1024
+      }
+    },
+    {
+      "curve": {
+        "p": 1048573,
+        "a": 1,
+        "b": 14,
+        "order": 1048193,
+        "generator": [
+          1,
+          1048569
+        ]
+      },
+      "target": [
+        658186,
+        325058
+      ],
+      "measurement": {
+        "p": 1048573,
+        "order": 1048193,
+        "trial": 4,
+        "seed": 1068454210,
+        "method": "rho",
+        "verified": 1,
+        "seconds": 0.006465657148510218,
+        "group_additions": 2331,
+        "search_state_point_records": 18,
+        "walk_steps": 1616,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "recovery_source": "walk_collision",
+        "input_validation_group_additions": 64,
+        "walk_setup_group_additions": 402,
+        "walk_partition_hashes": 1616,
+        "walk_group_additions": 1616,
+        "certificate_group_additions": 249
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            [
+              190748,
+              1033389
+            ]
+          ],
+          "U": 746219,
+          "V": 709798,
+          "scalar": 571567,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 236735,
+              "v": 519969,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 1048192,
+              "u": 538709,
+              "v": 858364,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "seed": 1068454210,
+        "partitions": 16,
+        "max_steps": 103300,
+        "max_restarts": 32,
+        "timeout_seconds": null,
+        "walk_steps": 1616,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "setup_draws": 17,
+        "search_state_point_records": 18,
+        "information_rank_gain": 1,
+        "recovery_source": "walk_collision",
+        "seconds": 0.006460116943344474,
+        "group_additions": 2331,
+        "counts": {
+          "input_validation_group_additions": 64,
+          "walk_setup_group_additions": 402,
+          "walk_partition_hashes": 1616,
+          "walk_group_additions": 1616,
+          "certificate_group_additions": 249
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 1048573,
+        "a": 1,
+        "b": 14,
+        "order": 1048193,
+        "generator": [
+          1,
+          1048569
+        ]
+      },
+      "target": [
+        658186,
+        325058
+      ],
+      "measurement": {
+        "p": 1048573,
+        "order": 1048193,
+        "trial": 4,
+        "seed": 1068454210,
+        "method": "bsgs",
+        "verified": 1,
+        "seconds": 0.0029009589925408363,
+        "group_additions": 1676,
+        "search_state_point_records": 1026,
+        "walk_steps": 0,
+        "walks_started": 0,
+        "zero_denominators": 0,
+        "recovery_source": "bsgs",
+        "input_validation_group_additions": 64,
+        "preprocessing_hash_probes": 1024,
+        "preprocessing_group_additions": 1024,
+        "query_hash_probes": 559,
+        "query_group_additions": 558,
+        "certificate_group_additions": 30
+      },
+      "result": {
+        "scalar": 571567,
+        "group_additions": 1676,
+        "counts": {
+          "input_validation_group_additions": 64,
+          "preprocessing_hash_probes": 1024,
+          "preprocessing_group_additions": 1024,
+          "query_hash_probes": 559,
+          "query_group_additions": 558,
+          "certificate_group_additions": 30
+        },
+        "oracle_peak_point_records": 1024
+      }
+    },
+    {
+      "curve": {
+        "p": 8388593,
+        "a": 1,
+        "b": 11,
+        "order": 8386921,
+        "generator": [
+          0,
+          5427114
+        ]
+      },
+      "target": [
+        1105512,
+        2325858
+      ],
+      "measurement": {
+        "p": 8388593,
+        "order": 8386921,
+        "trial": 0,
+        "seed": 8407182206,
+        "method": "rho",
+        "verified": 1,
+        "seconds": 0.007260984042659402,
+        "group_additions": 2561,
+        "search_state_point_records": 18,
+        "walk_steps": 1700,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "recovery_source": "walk_collision",
+        "input_validation_group_additions": 78,
+        "walk_setup_group_additions": 494,
+        "walk_partition_hashes": 1700,
+        "walk_group_additions": 1700,
+        "certificate_group_additions": 289
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            [
+              5477053,
+              1916268
+            ]
+          ],
+          "U": 811536,
+          "V": 6554775,
+          "scalar": 3336255,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 1850857,
+              "v": 4205773,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 8386920,
+              "u": 1039321,
+              "v": 6037919,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "seed": 8407182206,
+        "partitions": 16,
+        "max_steps": 290600,
+        "max_restarts": 32,
+        "timeout_seconds": null,
+        "walk_steps": 1700,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "setup_draws": 17,
+        "search_state_point_records": 18,
+        "information_rank_gain": 1,
+        "recovery_source": "walk_collision",
+        "seconds": 0.007246328052133322,
+        "group_additions": 2561,
+        "counts": {
+          "input_validation_group_additions": 78,
+          "walk_setup_group_additions": 494,
+          "walk_partition_hashes": 1700,
+          "walk_group_additions": 1700,
+          "certificate_group_additions": 289
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 8388593,
+        "a": 1,
+        "b": 11,
+        "order": 8386921,
+        "generator": [
+          0,
+          5427114
+        ]
+      },
+      "target": [
+        1105512,
+        2325858
+      ],
+      "measurement": {
+        "p": 8388593,
+        "order": 8386921,
+        "trial": 0,
+        "seed": 8407182206,
+        "method": "bsgs",
+        "verified": 1,
+        "seconds": 0.00821808003820479,
+        "group_additions": 4160,
+        "search_state_point_records": 2899,
+        "walk_steps": 0,
+        "walks_started": 0,
+        "zero_denominators": 0,
+        "recovery_source": "bsgs",
+        "input_validation_group_additions": 78,
+        "preprocessing_hash_probes": 2897,
+        "preprocessing_group_additions": 2897,
+        "query_hash_probes": 1152,
+        "query_group_additions": 1151,
+        "certificate_group_additions": 34
+      },
+      "result": {
+        "scalar": 3336255,
+        "group_additions": 4160,
+        "counts": {
+          "input_validation_group_additions": 78,
+          "preprocessing_hash_probes": 2897,
+          "preprocessing_group_additions": 2897,
+          "query_hash_probes": 1152,
+          "query_group_additions": 1151,
+          "certificate_group_additions": 34
+        },
+        "oracle_peak_point_records": 2897
+      }
+    },
+    {
+      "curve": {
+        "p": 8388593,
+        "a": 1,
+        "b": 11,
+        "order": 8386921,
+        "generator": [
+          0,
+          5427114
+        ]
+      },
+      "target": [
+        4529090,
+        4056797
+      ],
+      "measurement": {
+        "p": 8388593,
+        "order": 8386921,
+        "trial": 1,
+        "seed": 8407182207,
+        "method": "rho",
+        "verified": 1,
+        "seconds": 0.016899687005206943,
+        "group_additions": 5499,
+        "search_state_point_records": 18,
+        "walk_steps": 4686,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "recovery_source": "walk_collision",
+        "input_validation_group_additions": 78,
+        "walk_setup_group_additions": 445,
+        "walk_partition_hashes": 4686,
+        "walk_group_additions": 4686,
+        "certificate_group_additions": 290
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            [
+              8252613,
+              2703042
+            ]
+          ],
+          "U": 1502858,
+          "V": 4889093,
+          "scalar": 7998644,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 5998897,
+              "v": 6228319,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 8386920,
+              "u": 4496039,
+              "v": 1339226,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "seed": 8407182207,
+        "partitions": 16,
+        "max_steps": 290600,
+        "max_restarts": 32,
+        "timeout_seconds": null,
+        "walk_steps": 4686,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "setup_draws": 17,
+        "search_state_point_records": 18,
+        "information_rank_gain": 1,
+        "recovery_source": "walk_collision",
+        "seconds": 0.016869130078703165,
+        "group_additions": 5499,
+        "counts": {
+          "input_validation_group_additions": 78,
+          "walk_setup_group_additions": 445,
+          "walk_partition_hashes": 4686,
+          "walk_group_additions": 4686,
+          "certificate_group_additions": 290
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 8388593,
+        "a": 1,
+        "b": 11,
+        "order": 8386921,
+        "generator": [
+          0,
+          5427114
+        ]
+      },
+      "target": [
+        4529090,
+        4056797
+      ],
+      "measurement": {
+        "p": 8388593,
+        "order": 8386921,
+        "trial": 1,
+        "seed": 8407182207,
+        "method": "bsgs",
+        "verified": 1,
+        "seconds": 0.010142436949536204,
+        "group_additions": 5769,
+        "search_state_point_records": 2899,
+        "walk_steps": 0,
+        "walks_started": 0,
+        "zero_denominators": 0,
+        "recovery_source": "bsgs",
+        "input_validation_group_additions": 78,
+        "preprocessing_hash_probes": 2897,
+        "preprocessing_group_additions": 2897,
+        "query_hash_probes": 2762,
+        "query_group_additions": 2761,
+        "certificate_group_additions": 33
+      },
+      "result": {
+        "scalar": 7998644,
+        "group_additions": 5769,
+        "counts": {
+          "input_validation_group_additions": 78,
+          "preprocessing_hash_probes": 2897,
+          "preprocessing_group_additions": 2897,
+          "query_hash_probes": 2762,
+          "query_group_additions": 2761,
+          "certificate_group_additions": 33
+        },
+        "oracle_peak_point_records": 2897
+      }
+    },
+    {
+      "curve": {
+        "p": 8388593,
+        "a": 1,
+        "b": 11,
+        "order": 8386921,
+        "generator": [
+          0,
+          5427114
+        ]
+      },
+      "target": [
+        2002584,
+        2645161
+      ],
+      "measurement": {
+        "p": 8388593,
+        "order": 8386921,
+        "trial": 2,
+        "seed": 8407182208,
+        "method": "rho",
+        "verified": 1,
+        "seconds": 0.011891133151948452,
+        "group_additions": 4061,
+        "search_state_point_records": 18,
+        "walk_steps": 3181,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "recovery_source": "walk_collision",
+        "input_validation_group_additions": 78,
+        "walk_setup_group_additions": 514,
+        "walk_partition_hashes": 3181,
+        "walk_group_additions": 3181,
+        "certificate_group_additions": 288
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            [
+              495563,
+              6604719
+            ]
+          ],
+          "U": 7689215,
+          "V": 2679088,
+          "scalar": 3389739,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 2404460,
+              "v": 5355086,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 8386920,
+              "u": 3102166,
+              "v": 2675998,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "seed": 8407182208,
+        "partitions": 16,
+        "max_steps": 290600,
+        "max_restarts": 32,
+        "timeout_seconds": null,
+        "walk_steps": 3181,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "setup_draws": 17,
+        "search_state_point_records": 18,
+        "information_rank_gain": 1,
+        "recovery_source": "walk_collision",
+        "seconds": 0.011872126953676343,
+        "group_additions": 4061,
+        "counts": {
+          "input_validation_group_additions": 78,
+          "walk_setup_group_additions": 514,
+          "walk_partition_hashes": 3181,
+          "walk_group_additions": 3181,
+          "certificate_group_additions": 288
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 8388593,
+        "a": 1,
+        "b": 11,
+        "order": 8386921,
+        "generator": [
+          0,
+          5427114
+        ]
+      },
+      "target": [
+        2002584,
+        2645161
+      ],
+      "measurement": {
+        "p": 8388593,
+        "order": 8386921,
+        "trial": 2,
+        "seed": 8407182208,
+        "method": "bsgs",
+        "verified": 1,
+        "seconds": 0.008585185976698995,
+        "group_additions": 4179,
+        "search_state_point_records": 2899,
+        "walk_steps": 0,
+        "walks_started": 0,
+        "zero_denominators": 0,
+        "recovery_source": "bsgs",
+        "input_validation_group_additions": 78,
+        "preprocessing_hash_probes": 2897,
+        "preprocessing_group_additions": 2897,
+        "query_hash_probes": 1171,
+        "query_group_additions": 1170,
+        "certificate_group_additions": 34
+      },
+      "result": {
+        "scalar": 3389739,
+        "group_additions": 4179,
+        "counts": {
+          "input_validation_group_additions": 78,
+          "preprocessing_hash_probes": 2897,
+          "preprocessing_group_additions": 2897,
+          "query_hash_probes": 1171,
+          "query_group_additions": 1170,
+          "certificate_group_additions": 34
+        },
+        "oracle_peak_point_records": 2897
+      }
+    },
+    {
+      "curve": {
+        "p": 8388593,
+        "a": 1,
+        "b": 11,
+        "order": 8386921,
+        "generator": [
+          0,
+          5427114
+        ]
+      },
+      "target": [
+        3050778,
+        1525185
+      ],
+      "measurement": {
+        "p": 8388593,
+        "order": 8386921,
+        "trial": 3,
+        "seed": 8407182209,
+        "method": "rho",
+        "verified": 1,
+        "seconds": 0.027867099037393928,
+        "group_additions": 8382,
+        "search_state_point_records": 18,
+        "walk_steps": 7533,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "recovery_source": "walk_collision",
+        "input_validation_group_additions": 78,
+        "walk_setup_group_additions": 485,
+        "walk_partition_hashes": 7533,
+        "walk_group_additions": 7533,
+        "certificate_group_additions": 286
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            [
+              2781109,
+              2168706
+            ]
+          ],
+          "U": 4477795,
+          "V": 4484837,
+          "scalar": 2496475,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 3197389,
+              "v": 397723,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 8386920,
+              "u": 7106515,
+              "v": 4299807,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "seed": 8407182209,
+        "partitions": 16,
+        "max_steps": 290600,
+        "max_restarts": 32,
+        "timeout_seconds": null,
+        "walk_steps": 7533,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "setup_draws": 17,
+        "search_state_point_records": 18,
+        "information_rank_gain": 1,
+        "recovery_source": "walk_collision",
+        "seconds": 0.027850076090544462,
+        "group_additions": 8382,
+        "counts": {
+          "input_validation_group_additions": 78,
+          "walk_setup_group_additions": 485,
+          "walk_partition_hashes": 7533,
+          "walk_group_additions": 7533,
+          "certificate_group_additions": 286
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 8388593,
+        "a": 1,
+        "b": 11,
+        "order": 8386921,
+        "generator": [
+          0,
+          5427114
+        ]
+      },
+      "target": [
+        3050778,
+        1525185
+      ],
+      "measurement": {
+        "p": 8388593,
+        "order": 8386921,
+        "trial": 3,
+        "seed": 8407182209,
+        "method": "bsgs",
+        "verified": 1,
+        "seconds": 0.00779090984724462,
+        "group_additions": 3870,
+        "search_state_point_records": 2899,
+        "walk_steps": 0,
+        "walks_started": 0,
+        "zero_denominators": 0,
+        "recovery_source": "bsgs",
+        "input_validation_group_additions": 78,
+        "preprocessing_hash_probes": 2897,
+        "preprocessing_group_additions": 2897,
+        "query_hash_probes": 862,
+        "query_group_additions": 861,
+        "certificate_group_additions": 34
+      },
+      "result": {
+        "scalar": 2496475,
+        "group_additions": 3870,
+        "counts": {
+          "input_validation_group_additions": 78,
+          "preprocessing_hash_probes": 2897,
+          "preprocessing_group_additions": 2897,
+          "query_hash_probes": 862,
+          "query_group_additions": 861,
+          "certificate_group_additions": 34
+        },
+        "oracle_peak_point_records": 2897
+      }
+    },
+    {
+      "curve": {
+        "p": 8388593,
+        "a": 1,
+        "b": 11,
+        "order": 8386921,
+        "generator": [
+          0,
+          5427114
+        ]
+      },
+      "target": [
+        3176136,
+        1844427
+      ],
+      "measurement": {
+        "p": 8388593,
+        "order": 8386921,
+        "trial": 4,
+        "seed": 8407182210,
+        "method": "rho",
+        "verified": 1,
+        "seconds": 0.0075297539588063955,
+        "group_additions": 2498,
+        "search_state_point_records": 18,
+        "walk_steps": 1645,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "recovery_source": "walk_collision",
+        "input_validation_group_additions": 78,
+        "walk_setup_group_additions": 490,
+        "walk_partition_hashes": 1645,
+        "walk_group_additions": 1645,
+        "certificate_group_additions": 285
+      },
+      "result": {
+        "status": "recovered",
+        "reason": "",
+        "certificate": {
+          "columns": [
+            [
+              1965273,
+              4137308
+            ]
+          ],
+          "U": 2039112,
+          "V": 7564045,
+          "scalar": 8067459,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 1254639,
+              "v": 3360057,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            },
+            {
+              "weight": 8386920,
+              "u": 7602448,
+              "v": 4182933,
+              "row": [
+                [
+                  0,
+                  1
+                ]
+              ]
+            }
+          ]
+        },
+        "seed": 8407182210,
+        "partitions": 16,
+        "max_steps": 290600,
+        "max_restarts": 32,
+        "timeout_seconds": null,
+        "walk_steps": 1645,
+        "walks_started": 1,
+        "zero_denominators": 0,
+        "setup_draws": 17,
+        "search_state_point_records": 18,
+        "information_rank_gain": 1,
+        "recovery_source": "walk_collision",
+        "seconds": 0.007515828125178814,
+        "group_additions": 2498,
+        "counts": {
+          "input_validation_group_additions": 78,
+          "walk_setup_group_additions": 490,
+          "walk_partition_hashes": 1645,
+          "walk_group_additions": 1645,
+          "certificate_group_additions": 285
+        }
+      }
+    },
+    {
+      "curve": {
+        "p": 8388593,
+        "a": 1,
+        "b": 11,
+        "order": 8386921,
+        "generator": [
+          0,
+          5427114
+        ]
+      },
+      "target": [
+        3176136,
+        1844427
+      ],
+      "measurement": {
+        "p": 8388593,
+        "order": 8386921,
+        "trial": 4,
+        "seed": 8407182210,
+        "method": "bsgs",
+        "verified": 1,
+        "seconds": 0.010956440819427371,
+        "group_additions": 5793,
+        "search_state_point_records": 2899,
+        "walk_steps": 0,
+        "walks_started": 0,
+        "zero_denominators": 0,
+        "recovery_source": "bsgs",
+        "input_validation_group_additions": 78,
+        "preprocessing_hash_probes": 2897,
+        "preprocessing_group_additions": 2897,
+        "query_hash_probes": 2785,
+        "query_group_additions": 2784,
+        "certificate_group_additions": 34
+      },
+      "result": {
+        "scalar": 8067459,
+        "group_additions": 5793,
+        "counts": {
+          "input_validation_group_additions": 78,
+          "preprocessing_hash_probes": 2897,
+          "preprocessing_group_additions": 2897,
+          "query_hash_probes": 2785,
+          "query_group_additions": 2784,
+          "certificate_group_additions": 34
+        },
+        "oracle_peak_point_records": 2897
+      }
+    }
+  ]
+}

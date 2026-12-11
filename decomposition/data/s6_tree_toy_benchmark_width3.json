@@ -1,0 +1,59 @@
+{
+  "status": "toy_s6_binary_tree_solver_diagnostic_not_p256",
+  "curve": {
+    "p": 509,
+    "a": 3,
+    "b": 3,
+    "group_order": 541
+  },
+  "leaf_count": 6,
+  "interval_width": 3,
+  "intervals": [
+    [
+      261,
+      264
+    ],
+    [
+      246,
+      249
+    ],
+    [
+      483,
+      486
+    ],
+    [
+      156,
+      159
+    ],
+    [
+      291,
+      294
+    ],
+    [
+      489,
+      492
+    ]
+  ],
+  "system_variables": 11,
+  "s3_equations": 5,
+  "target_models_found": 247,
+  "target_selections": "max",
+  "records": [
+    {
+      "target_selection": "max",
+      "status": "unknown",
+      "target_x": 293,
+      "expected_tree_models": 6,
+      "algebraic_degree": 0,
+      "rational_roots_returned": 0,
+      "all_roots_match_exact_reference": null,
+      "all_roots_are_valid": null,
+      "target_only_log_recovery_verified": null,
+      "solver_reason": "wall_timeout",
+      "msolve_seconds": 30.03817004099983,
+      "formula_bytes": 882,
+      "solver_statistics": {}
+    }
+  ],
+  "scope_limit": "This tests a witness-producing six-summand Semaev tree only on a tiny p=509 curve. It does not measure P-256 cost, high-degree factor-base membership, or target coverage at cryptographic size."
+}

@@ -1,0 +1,45 @@
+{
+  "domain": "E: y^2 = x^3 + x over F_p, with #E(F_p)=p+1=4r",
+  "embedding_degree": 2,
+  "p_bits": 258,
+  "subgroup_order_bits": 256,
+  "pairing_field_bits": 515,
+  "probable_prime_checks": "python-flint fmpz.is_prime; no certificates included",
+  "candidate_pairs_checked": 18891,
+  "target_scalar_disclosed": false,
+  "curve_relation_checked_during_generation": true,
+  "pairing_relation_checked_during_generation": true,
+  "mov_reduction": {
+    "method": "MOV reduced Tate pairing, embedding degree 2",
+    "p": 281180042355619377436783627973930742664251607842928871664241091345324246661427,
+    "order": 70295010588904844359195906993482685666062901960732217916060272836331061665357,
+    "field_modulus": [
+      1,
+      0,
+      1
+    ],
+    "embedding_degree": 2,
+    "generator_pairing": [
+      271130144943724994621141289929135471654603665750368371180816481859821548463186,
+      256237782598600739491851409338812338675623128254075373913895743650673565707989
+    ],
+    "target_pairing": [
+      3298980975386261509299391599857068488231561338837702934458552942874420294279,
+      181271199064490618437843918136152154105689661591257116737242861062379333694049
+    ],
+    "pairing_order_check": true,
+    "target_pairing_order_check": true,
+    "field_bits": 515,
+    "bsgs_entries_cap": 2000000,
+    "status": "reduced_only",
+    "reason": "BSGS table cap exceeded; pairing reduction is still returned",
+    "relation_verified": false
+  },
+  "classical_nfs_heuristic": {
+    "expression": "L_q(1/3, (64/9)^(1/3) + o(1)), q=p^2",
+    "bits_with_o1_omitted": 64.07196742672527,
+    "interpretation": "asymptotic work-exponent proxy only; not an NFS computation or a finite-size bound"
+  },
+  "scope": "deliberately weak custom curve; this does not apply to secp256k1 or P-256",
+  "finite_field_dlog_solved": false
+}

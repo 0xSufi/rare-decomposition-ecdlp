@@ -1,0 +1,110 @@
+{
+  "status": "toy_s6_binary_tree_solver_diagnostic_not_p256",
+  "curve": {
+    "p": 509,
+    "a": 3,
+    "b": 3,
+    "group_order": 541
+  },
+  "leaf_count": 6,
+  "interval_width": 2,
+  "intervals": [
+    [
+      104,
+      106
+    ],
+    [
+      358,
+      360
+    ],
+    [
+      194,
+      196
+    ],
+    [
+      326,
+      328
+    ],
+    [
+      260,
+      262
+    ],
+    [
+      22,
+      24
+    ]
+  ],
+  "system_variables": 11,
+  "s3_equations": 5,
+  "target_models_found": 168,
+  "target_selections": "all",
+  "records": [
+    {
+      "target_selection": "min",
+      "status": "solved",
+      "target_x": 6,
+      "expected_tree_models": 1,
+      "algebraic_degree": 1,
+      "rational_roots_returned": 1,
+      "all_roots_match_exact_reference": true,
+      "all_roots_are_valid": true,
+      "target_only_log_recovery_verified": true,
+      "solver_reason": "",
+      "msolve_seconds": 0.12304000299991458,
+      "formula_bytes": 831,
+      "solver_statistics": {
+        "pairs_reduced": 3511,
+        "rows_reduced": 7071,
+        "zero_reductions": 2664,
+        "basis_terms": 22,
+        "max_matrix_entries": 12203672,
+        "max_pair_degree": 6
+      }
+    },
+    {
+      "target_selection": "median",
+      "status": "solved",
+      "target_x": 462,
+      "expected_tree_models": 1,
+      "algebraic_degree": 1,
+      "rational_roots_returned": 1,
+      "all_roots_match_exact_reference": true,
+      "all_roots_are_valid": true,
+      "target_only_log_recovery_verified": true,
+      "solver_reason": "",
+      "msolve_seconds": 0.12340652800048701,
+      "formula_bytes": 833,
+      "solver_statistics": {
+        "pairs_reduced": 3511,
+        "rows_reduced": 7071,
+        "zero_reductions": 2664,
+        "basis_terms": 22,
+        "max_matrix_entries": 12203672,
+        "max_pair_degree": 6
+      }
+    },
+    {
+      "target_selection": "max",
+      "status": "solved",
+      "target_x": 228,
+      "expected_tree_models": 4,
+      "algebraic_degree": 4,
+      "rational_roots_returned": 4,
+      "all_roots_match_exact_reference": true,
+      "all_roots_are_valid": true,
+      "target_only_log_recovery_verified": true,
+      "solver_reason": "",
+      "msolve_seconds": 1.0235676819993387,
+      "formula_bytes": 833,
+      "solver_statistics": {
+        "pairs_reduced": 28887,
+        "rows_reduced": 58572,
+        "zero_reductions": 22188,
+        "basis_terms": 344,
+        "max_matrix_entries": 12551624,
+        "max_pair_degree": 6
+      }
+    }
+  ],
+  "scope_limit": "This tests a witness-producing six-summand Semaev tree only on a tiny p=509 curve. It does not measure P-256 cost, high-degree factor-base membership, or target coverage at cryptographic size."
+}

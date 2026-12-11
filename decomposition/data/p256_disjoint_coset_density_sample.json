@@ -1,0 +1,135 @@
+{
+  "status": "empirical_density_sample_not_exact_count",
+  "curve": "NIST P-256 / secp256r1",
+  "seed": 20261208,
+  "samples_per_coset": 30000,
+  "blocks": [
+    {
+      "representative": 1,
+      "samples": 30000,
+      "valid_x_count": 15080,
+      "estimated_density": 0.5026666666666667,
+      "wilson_95": [
+        0.4970088392406503,
+        0.508323811254107
+      ],
+      "wilson_95_familywise_bonferroni": [
+        0.4947736551185929,
+        0.5105583493419016
+      ],
+      "estimated_factor_base_size_log2": 36.22999269099069
+    },
+    {
+      "representative": 2,
+      "samples": 30000,
+      "valid_x_count": 14885,
+      "estimated_density": 0.49616666666666664,
+      "wilson_95": [
+        0.49050975724747414,
+        0.5018245576663122
+      ],
+      "wilson_95_familywise_bonferroni": [
+        0.4882753943574486,
+        0.5040598492305906
+      ],
+      "estimated_factor_base_size_log2": 36.21121548396007
+    },
+    {
+      "representative": 3,
+      "samples": 30000,
+      "valid_x_count": 14999,
+      "estimated_density": 0.49996666666666667,
+      "wilson_95": [
+        0.49430910448681264,
+        0.5056242373820029
+      ],
+      "wilson_95_familywise_bonferroni": [
+        0.4920742156568619,
+        0.5078591342873819
+      ],
+      "estimated_factor_base_size_log2": 36.22222258022975
+    },
+    {
+      "representative": 4,
+      "samples": 30000,
+      "valid_x_count": 15009,
+      "estimated_density": 0.5003,
+      "wilson_95": [
+        0.49464239614839584,
+        0.5059575270322644
+      ],
+      "wilson_95_familywise_bonferroni": [
+        0.4924074673383972,
+        0.5081923831634085
+      ],
+      "estimated_factor_base_size_log2": 36.223184120548524
+    },
+    {
+      "representative": 5,
+      "samples": 30000,
+      "valid_x_count": 14977,
+      "estimated_density": 0.4992333333333333,
+      "wilson_95": [
+        0.49357587168114875,
+        0.5048909913016084
+      ],
+      "wilson_95_familywise_bonferroni": [
+        0.4913410743017275,
+        0.5071259744158803
+      ],
+      "estimated_factor_base_size_log2": 36.22010493300542
+    },
+    {
+      "representative": 6,
+      "samples": 30000,
+      "valid_x_count": 14860,
+      "estimated_density": 0.49533333333333335,
+      "wilson_95": [
+        0.4896766107491875,
+        0.5009912508849872
+      ],
+      "wilson_95_familywise_bonferroni": [
+        0.4874423804465541,
+        0.5032266117475805
+      ],
+      "estimated_factor_base_size_log2": 36.20879037826062
+    },
+    {
+      "representative": 7,
+      "samples": 30000,
+      "valid_x_count": 14857,
+      "estimated_density": 0.49523333333333336,
+      "wilson_95": [
+        0.48957663422546116,
+        0.5008912530151602
+      ],
+      "wilson_95_familywise_bonferroni": [
+        0.48734242025031194,
+        0.5031266217765542
+      ],
+      "estimated_factor_base_size_log2": 36.20849909144585
+    },
+    {
+      "representative": 8,
+      "samples": 30000,
+      "valid_x_count": 15040,
+      "estimated_density": 0.5013333333333333,
+      "wilson_95": [
+        0.49567561627677553,
+        0.506990708970603
+      ],
+      "wilson_95_familywise_bonferroni": [
+        0.49344056983746454,
+        0.5092254323927826
+      ],
+      "estimated_factor_base_size_log2": 36.22616082939967
+    }
+  ],
+  "total_factor_base_log2_estimate": 39.21879187521713,
+  "total_factor_base_log2_wilson_lower_proxy": 39.19578206151314,
+  "estimated_distinct_rows_per_unknown": 2.890618533181964,
+  "estimated_distinct_rows_per_unknown_log2": 1.5313782329593835,
+  "row_ratio_using_each_block_wilson_lower": 2.585250880819769,
+  "row_ratio_using_each_block_wilson_lower_log2": 1.370304290966459,
+  "rank_model": "2^7 * product(B_i) / n distinct rows, divided by sum(B_i) unknowns; Wilson lower bounds are combined conservatively"
+}

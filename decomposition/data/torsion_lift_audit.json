@@ -1,0 +1,7814 @@
+{
+  "complete": true,
+  "status": "relation_preserving_lift_not_scalar_linearization",
+  "censuses": [
+    {
+      "curve": {
+        "p": 5,
+        "a": 2,
+        "b": 1,
+        "order": 7,
+        "generator": [
+          0,
+          1
+        ]
+      },
+      "direction": "constant",
+      "a_linear": 0,
+      "b_linear": 0,
+      "generator_lift": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "generator_tangent": 0,
+      "rows": [
+        {
+          "reference_scalar": 1,
+          "target": [
+            0,
+            1
+          ],
+          "lift": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 6,
+          "root_slope": 2,
+          "query_seconds": 0.00023306200000661192,
+          "query_group_additions": 5,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 1
+        },
+        {
+          "reference_scalar": 2,
+          "target": [
+            1,
+            3
+          ],
+          "lift": [
+            [
+              1,
+              0
+            ],
+            [
+              3,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 6,
+          "root_slope": 4,
+          "query_seconds": 0.0002376909997110488,
+          "query_group_additions": 5,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 2
+        },
+        {
+          "reference_scalar": 3,
+          "target": [
+            3,
+            3
+          ],
+          "lift": [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 6,
+          "root_slope": 2,
+          "query_seconds": 0.00024355200002901256,
+          "query_group_additions": 5,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 3
+        },
+        {
+          "reference_scalar": 4,
+          "target": [
+            3,
+            2
+          ],
+          "lift": [
+            [
+              3,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 6,
+          "root_slope": 3,
+          "query_seconds": 0.00027618399963103,
+          "query_group_additions": 5,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 2
+        },
+        {
+          "reference_scalar": 5,
+          "target": [
+            1,
+            2
+          ],
+          "lift": [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 6,
+          "root_slope": 1,
+          "query_seconds": 0.00022230200011108536,
+          "query_group_additions": 5,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 3
+        },
+        {
+          "reference_scalar": 6,
+          "target": [
+            0,
+            4
+          ],
+          "lift": [
+            [
+              0,
+              0
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 6,
+          "root_slope": 3,
+          "query_seconds": 0.000219065000237606,
+          "query_group_additions": 5,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 4
+        }
+      ]
+    },
+    {
+      "curve": {
+        "p": 5,
+        "a": 2,
+        "b": 1,
+        "order": 7,
+        "generator": [
+          0,
+          1
+        ]
+      },
+      "direction": "a",
+      "a_linear": 1,
+      "b_linear": 0,
+      "generator_lift": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "generator_tangent": 4,
+      "rows": [
+        {
+          "reference_scalar": 1,
+          "target": [
+            0,
+            1
+          ],
+          "lift": [
+            [
+              0,
+              3
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "tangent": 4,
+          "division_recurrence_steps": 6,
+          "root_slope": 2,
+          "query_seconds": 0.00024381300045206444,
+          "query_group_additions": 5,
+          "naive_tangent_ratio": 1,
+          "signed_scalar_residue": 1
+        },
+        {
+          "reference_scalar": 2,
+          "target": [
+            1,
+            3
+          ],
+          "lift": [
+            [
+              1,
+              4
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          "tangent": 4,
+          "division_recurrence_steps": 6,
+          "root_slope": 4,
+          "query_seconds": 0.00024204900000768248,
+          "query_group_additions": 5,
+          "naive_tangent_ratio": 1,
+          "signed_scalar_residue": 2
+        },
+        {
+          "reference_scalar": 3,
+          "target": [
+            3,
+            3
+          ],
+          "lift": [
+            [
+              3,
+              2
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          "tangent": 2,
+          "division_recurrence_steps": 6,
+          "root_slope": 2,
+          "query_seconds": 0.00023963499916135333,
+          "query_group_additions": 5,
+          "naive_tangent_ratio": 3,
+          "signed_scalar_residue": 3
+        },
+        {
+          "reference_scalar": 4,
+          "target": [
+            3,
+            2
+          ],
+          "lift": [
+            [
+              3,
+              2
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          "tangent": 3,
+          "division_recurrence_steps": 6,
+          "root_slope": 3,
+          "query_seconds": 0.00024344200028281193,
+          "query_group_additions": 5,
+          "naive_tangent_ratio": 2,
+          "signed_scalar_residue": 2
+        },
+        {
+          "reference_scalar": 5,
+          "target": [
+            1,
+            2
+          ],
+          "lift": [
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          "tangent": 1,
+          "division_recurrence_steps": 6,
+          "root_slope": 1,
+          "query_seconds": 0.000269340999693668,
+          "query_group_additions": 5,
+          "naive_tangent_ratio": 4,
+          "signed_scalar_residue": 3
+        },
+        {
+          "reference_scalar": 6,
+          "target": [
+            0,
+            4
+          ],
+          "lift": [
+            [
+              0,
+              3
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "tangent": 1,
+          "division_recurrence_steps": 6,
+          "root_slope": 3,
+          "query_seconds": 0.00023465499998565065,
+          "query_group_additions": 5,
+          "naive_tangent_ratio": 4,
+          "signed_scalar_residue": 4
+        }
+      ]
+    },
+    {
+      "curve": {
+        "p": 5,
+        "a": 2,
+        "b": 1,
+        "order": 7,
+        "generator": [
+          0,
+          1
+        ]
+      },
+      "direction": "b",
+      "a_linear": 0,
+      "b_linear": 1,
+      "generator_lift": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          4
+        ]
+      ],
+      "generator_tangent": 3,
+      "rows": [
+        {
+          "reference_scalar": 1,
+          "target": [
+            0,
+            1
+          ],
+          "lift": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              4
+            ]
+          ],
+          "tangent": 3,
+          "division_recurrence_steps": 6,
+          "root_slope": 2,
+          "query_seconds": 0.00022555800023837946,
+          "query_group_additions": 5,
+          "naive_tangent_ratio": 1,
+          "signed_scalar_residue": 1
+        },
+        {
+          "reference_scalar": 2,
+          "target": [
+            1,
+            3
+          ],
+          "lift": [
+            [
+              1,
+              0
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 6,
+          "root_slope": 4,
+          "query_seconds": 0.00022596899998461595,
+          "query_group_additions": 5,
+          "naive_tangent_ratio": 0,
+          "signed_scalar_residue": 2
+        },
+        {
+          "reference_scalar": 3,
+          "target": [
+            3,
+            3
+          ],
+          "lift": [
+            [
+              3,
+              0
+            ],
+            [
+              3,
+              1
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 6,
+          "root_slope": 2,
+          "query_seconds": 0.00022737100061931415,
+          "query_group_additions": 5,
+          "naive_tangent_ratio": 0,
+          "signed_scalar_residue": 3
+        },
+        {
+          "reference_scalar": 4,
+          "target": [
+            3,
+            2
+          ],
+          "lift": [
+            [
+              3,
+              0
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 6,
+          "root_slope": 3,
+          "query_seconds": 0.0002274509997732821,
+          "query_group_additions": 5,
+          "naive_tangent_ratio": 0,
+          "signed_scalar_residue": 2
+        },
+        {
+          "reference_scalar": 5,
+          "target": [
+            1,
+            2
+          ],
+          "lift": [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              4
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 6,
+          "root_slope": 1,
+          "query_seconds": 0.00022125899977254448,
+          "query_group_additions": 5,
+          "naive_tangent_ratio": 0,
+          "signed_scalar_residue": 3
+        },
+        {
+          "reference_scalar": 6,
+          "target": [
+            0,
+            4
+          ],
+          "lift": [
+            [
+              0,
+              1
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          "tangent": 2,
+          "division_recurrence_steps": 6,
+          "root_slope": 3,
+          "query_seconds": 0.00022448599975177785,
+          "query_group_additions": 5,
+          "naive_tangent_ratio": 4,
+          "signed_scalar_residue": 4
+        }
+      ]
+    },
+    {
+      "curve": {
+        "p": 5,
+        "a": 2,
+        "b": 1,
+        "order": 7,
+        "generator": [
+          0,
+          1
+        ]
+      },
+      "direction": "scaling",
+      "a_linear": 3,
+      "b_linear": 1,
+      "generator_lift": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          3
+        ]
+      ],
+      "generator_tangent": 0,
+      "rows": [
+        {
+          "reference_scalar": 1,
+          "target": [
+            0,
+            1
+          ],
+          "lift": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 6,
+          "root_slope": 2,
+          "query_seconds": 0.00023597800009156344,
+          "query_group_additions": 5,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 1
+        },
+        {
+          "reference_scalar": 2,
+          "target": [
+            1,
+            3
+          ],
+          "lift": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "tangent": 2,
+          "division_recurrence_steps": 6,
+          "root_slope": 4,
+          "query_seconds": 0.0002379810002821614,
+          "query_group_additions": 5,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 2
+        },
+        {
+          "reference_scalar": 3,
+          "target": [
+            3,
+            3
+          ],
+          "lift": [
+            [
+              3,
+              1
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "tangent": 1,
+          "division_recurrence_steps": 6,
+          "root_slope": 2,
+          "query_seconds": 0.00023978500030352734,
+          "query_group_additions": 5,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 3
+        },
+        {
+          "reference_scalar": 4,
+          "target": [
+            3,
+            2
+          ],
+          "lift": [
+            [
+              3,
+              1
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "tangent": 4,
+          "division_recurrence_steps": 6,
+          "root_slope": 3,
+          "query_seconds": 0.0002352560004510451,
+          "query_group_additions": 5,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 2
+        },
+        {
+          "reference_scalar": 5,
+          "target": [
+            1,
+            2
+          ],
+          "lift": [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              1
+            ]
+          ],
+          "tangent": 3,
+          "division_recurrence_steps": 6,
+          "root_slope": 1,
+          "query_seconds": 0.00023520600007032044,
+          "query_group_additions": 5,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 3
+        },
+        {
+          "reference_scalar": 6,
+          "target": [
+            0,
+            4
+          ],
+          "lift": [
+            [
+              0,
+              0
+            ],
+            [
+              4,
+              2
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 6,
+          "root_slope": 3,
+          "query_seconds": 0.0003557860000000801,
+          "query_group_additions": 5,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 4
+        }
+      ]
+    },
+    {
+      "curve": {
+        "p": 13,
+        "a": 0,
+        "b": 2,
+        "order": 19,
+        "generator": [
+          1,
+          4
+        ]
+      },
+      "direction": "constant",
+      "a_linear": 0,
+      "b_linear": 0,
+      "generator_lift": [
+        [
+          1,
+          0
+        ],
+        [
+          4,
+          0
+        ]
+      ],
+      "generator_tangent": 0,
+      "rows": [
+        {
+          "reference_scalar": 1,
+          "target": [
+            1,
+            4
+          ],
+          "lift": [
+            [
+              1,
+              0
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 24,
+          "root_slope": 1,
+          "query_seconds": 0.00042890399981843075,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 1
+        },
+        {
+          "reference_scalar": 2,
+          "target": [
+            2,
+            7
+          ],
+          "lift": [
+            [
+              2,
+              0
+            ],
+            [
+              7,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 24,
+          "root_slope": 1,
+          "query_seconds": 0.00034644700008357177,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 2
+        },
+        {
+          "reference_scalar": 3,
+          "target": [
+            6,
+            7
+          ],
+          "lift": [
+            [
+              6,
+              0
+            ],
+            [
+              7,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 24,
+          "root_slope": 9,
+          "query_seconds": 0.00034645699997781776,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 3
+        },
+        {
+          "reference_scalar": 4,
+          "target": [
+            10,
+            1
+          ],
+          "lift": [
+            [
+              10,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 24,
+          "root_slope": 8,
+          "query_seconds": 0.00034176799999841023,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 4
+        },
+        {
+          "reference_scalar": 5,
+          "target": [
+            5,
+            6
+          ],
+          "lift": [
+            [
+              5,
+              0
+            ],
+            [
+              6,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 24,
+          "root_slope": 10,
+          "query_seconds": 0.00034219000008306466,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 5
+        },
+        {
+          "reference_scalar": 6,
+          "target": [
+            4,
+            1
+          ],
+          "lift": [
+            [
+              4,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 24,
+          "root_slope": 7,
+          "query_seconds": 0.00036855999951512786,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 6
+        },
+        {
+          "reference_scalar": 7,
+          "target": [
+            9,
+            4
+          ],
+          "lift": [
+            [
+              9,
+              0
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 24,
+          "root_slope": 3,
+          "query_seconds": 0.00034397299987176666,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 7
+        },
+        {
+          "reference_scalar": 8,
+          "target": [
+            3,
+            9
+          ],
+          "lift": [
+            [
+              3,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 24,
+          "root_slope": 4,
+          "query_seconds": 0.00048798600073496345,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 8
+        },
+        {
+          "reference_scalar": 9,
+          "target": [
+            12,
+            1
+          ],
+          "lift": [
+            [
+              12,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 24,
+          "root_slope": 11,
+          "query_seconds": 0.0003564970002116752,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 9
+        },
+        {
+          "reference_scalar": 10,
+          "target": [
+            12,
+            12
+          ],
+          "lift": [
+            [
+              12,
+              0
+            ],
+            [
+              12,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 24,
+          "root_slope": 2,
+          "query_seconds": 0.0003420789998926921,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 4
+        },
+        {
+          "reference_scalar": 11,
+          "target": [
+            3,
+            4
+          ],
+          "lift": [
+            [
+              3,
+              0
+            ],
+            [
+              4,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 24,
+          "root_slope": 9,
+          "query_seconds": 0.00034912299997813534,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 5
+        },
+        {
+          "reference_scalar": 12,
+          "target": [
+            9,
+            9
+          ],
+          "lift": [
+            [
+              9,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 24,
+          "root_slope": 10,
+          "query_seconds": 0.0003442030001679086,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 6
+        },
+        {
+          "reference_scalar": 13,
+          "target": [
+            4,
+            12
+          ],
+          "lift": [
+            [
+              4,
+              0
+            ],
+            [
+              12,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 24,
+          "root_slope": 6,
+          "query_seconds": 0.00038026099991839146,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 7
+        },
+        {
+          "reference_scalar": 14,
+          "target": [
+            5,
+            7
+          ],
+          "lift": [
+            [
+              5,
+              0
+            ],
+            [
+              7,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 24,
+          "root_slope": 3,
+          "query_seconds": 0.000336258000061207,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 8
+        },
+        {
+          "reference_scalar": 15,
+          "target": [
+            10,
+            12
+          ],
+          "lift": [
+            [
+              10,
+              0
+            ],
+            [
+              12,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 24,
+          "root_slope": 5,
+          "query_seconds": 0.00035877000027539907,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 9
+        },
+        {
+          "reference_scalar": 16,
+          "target": [
+            6,
+            6
+          ],
+          "lift": [
+            [
+              6,
+              0
+            ],
+            [
+              6,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 24,
+          "root_slope": 4,
+          "query_seconds": 0.0003409269993426278,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 10
+        },
+        {
+          "reference_scalar": 17,
+          "target": [
+            2,
+            6
+          ],
+          "lift": [
+            [
+              2,
+              0
+            ],
+            [
+              6,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 24,
+          "root_slope": 12,
+          "query_seconds": 0.0003486319992589415,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 11
+        },
+        {
+          "reference_scalar": 18,
+          "target": [
+            1,
+            9
+          ],
+          "lift": [
+            [
+              1,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 24,
+          "root_slope": 12,
+          "query_seconds": 0.0003402559996175114,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 12
+        }
+      ]
+    },
+    {
+      "curve": {
+        "p": 13,
+        "a": 0,
+        "b": 2,
+        "order": 19,
+        "generator": [
+          1,
+          4
+        ]
+      },
+      "direction": "a",
+      "a_linear": 1,
+      "b_linear": 0,
+      "generator_lift": [
+        [
+          1,
+          11
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "generator_tangent": 3,
+      "rows": [
+        {
+          "reference_scalar": 1,
+          "target": [
+            1,
+            4
+          ],
+          "lift": [
+            [
+              1,
+              11
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          "tangent": 3,
+          "division_recurrence_steps": 24,
+          "root_slope": 1,
+          "query_seconds": 0.0003589709995139856,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": 1,
+          "signed_scalar_residue": 1
+        },
+        {
+          "reference_scalar": 2,
+          "target": [
+            2,
+            7
+          ],
+          "lift": [
+            [
+              2,
+              3
+            ],
+            [
+              7,
+              12
+            ]
+          ],
+          "tangent": 3,
+          "division_recurrence_steps": 24,
+          "root_slope": 1,
+          "query_seconds": 0.0003586210004868917,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": 1,
+          "signed_scalar_residue": 2
+        },
+        {
+          "reference_scalar": 3,
+          "target": [
+            6,
+            7
+          ],
+          "lift": [
+            [
+              6,
+              1
+            ],
+            [
+              7,
+              10
+            ]
+          ],
+          "tangent": 1,
+          "division_recurrence_steps": 24,
+          "root_slope": 9,
+          "query_seconds": 0.0003554939994501183,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": 9,
+          "signed_scalar_residue": 3
+        },
+        {
+          "reference_scalar": 4,
+          "target": [
+            10,
+            1
+          ],
+          "lift": [
+            [
+              10,
+              2
+            ],
+            [
+              1,
+              6
+            ]
+          ],
+          "tangent": 1,
+          "division_recurrence_steps": 24,
+          "root_slope": 8,
+          "query_seconds": 0.0003678979992400855,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": 9,
+          "signed_scalar_residue": 4
+        },
+        {
+          "reference_scalar": 5,
+          "target": [
+            5,
+            6
+          ],
+          "lift": [
+            [
+              5,
+              9
+            ],
+            [
+              6,
+              9
+            ]
+          ],
+          "tangent": 4,
+          "division_recurrence_steps": 24,
+          "root_slope": 10,
+          "query_seconds": 0.0003597630002332153,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": 10,
+          "signed_scalar_residue": 5
+        },
+        {
+          "reference_scalar": 6,
+          "target": [
+            4,
+            1
+          ],
+          "lift": [
+            [
+              4,
+              5
+            ],
+            [
+              1,
+              5
+            ]
+          ],
+          "tangent": 9,
+          "division_recurrence_steps": 24,
+          "root_slope": 7,
+          "query_seconds": 0.0004065410003022407,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": 3,
+          "signed_scalar_residue": 6
+        },
+        {
+          "reference_scalar": 7,
+          "target": [
+            9,
+            4
+          ],
+          "lift": [
+            [
+              9,
+              7
+            ],
+            [
+              4,
+              9
+            ]
+          ],
+          "tangent": 9,
+          "division_recurrence_steps": 24,
+          "root_slope": 3,
+          "query_seconds": 0.00035903099978895625,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": 3,
+          "signed_scalar_residue": 7
+        },
+        {
+          "reference_scalar": 8,
+          "target": [
+            3,
+            9
+          ],
+          "lift": [
+            [
+              3,
+              8
+            ],
+            [
+              9,
+              10
+            ]
+          ],
+          "tangent": 12,
+          "division_recurrence_steps": 24,
+          "root_slope": 4,
+          "query_seconds": 0.0003661050004666322,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": 4,
+          "signed_scalar_residue": 8
+        },
+        {
+          "reference_scalar": 9,
+          "target": [
+            12,
+            1
+          ],
+          "lift": [
+            [
+              12,
+              6
+            ],
+            [
+              1,
+              2
+            ]
+          ],
+          "tangent": 3,
+          "division_recurrence_steps": 24,
+          "root_slope": 11,
+          "query_seconds": 0.0003640200002337224,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": 1,
+          "signed_scalar_residue": 9
+        },
+        {
+          "reference_scalar": 10,
+          "target": [
+            12,
+            12
+          ],
+          "lift": [
+            [
+              12,
+              6
+            ],
+            [
+              12,
+              11
+            ]
+          ],
+          "tangent": 10,
+          "division_recurrence_steps": 24,
+          "root_slope": 2,
+          "query_seconds": 0.00037320800038287416,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": 12,
+          "signed_scalar_residue": 4
+        },
+        {
+          "reference_scalar": 11,
+          "target": [
+            3,
+            4
+          ],
+          "lift": [
+            [
+              3,
+              8
+            ],
+            [
+              4,
+              3
+            ]
+          ],
+          "tangent": 1,
+          "division_recurrence_steps": 24,
+          "root_slope": 9,
+          "query_seconds": 0.00036210700000083307,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": 9,
+          "signed_scalar_residue": 5
+        },
+        {
+          "reference_scalar": 12,
+          "target": [
+            9,
+            9
+          ],
+          "lift": [
+            [
+              9,
+              7
+            ],
+            [
+              9,
+              4
+            ]
+          ],
+          "tangent": 4,
+          "division_recurrence_steps": 24,
+          "root_slope": 10,
+          "query_seconds": 0.00038399899949581595,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": 10,
+          "signed_scalar_residue": 6
+        },
+        {
+          "reference_scalar": 13,
+          "target": [
+            4,
+            12
+          ],
+          "lift": [
+            [
+              4,
+              5
+            ],
+            [
+              12,
+              8
+            ]
+          ],
+          "tangent": 4,
+          "division_recurrence_steps": 24,
+          "root_slope": 6,
+          "query_seconds": 0.0003600230002120952,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": 10,
+          "signed_scalar_residue": 7
+        },
+        {
+          "reference_scalar": 14,
+          "target": [
+            5,
+            7
+          ],
+          "lift": [
+            [
+              5,
+              9
+            ],
+            [
+              7,
+              4
+            ]
+          ],
+          "tangent": 9,
+          "division_recurrence_steps": 24,
+          "root_slope": 3,
+          "query_seconds": 0.00037192499985394534,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": 3,
+          "signed_scalar_residue": 8
+        },
+        {
+          "reference_scalar": 15,
+          "target": [
+            10,
+            12
+          ],
+          "lift": [
+            [
+              10,
+              2
+            ],
+            [
+              12,
+              7
+            ]
+          ],
+          "tangent": 12,
+          "division_recurrence_steps": 24,
+          "root_slope": 5,
+          "query_seconds": 0.00035997299983137054,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": 4,
+          "signed_scalar_residue": 9
+        },
+        {
+          "reference_scalar": 16,
+          "target": [
+            6,
+            6
+          ],
+          "lift": [
+            [
+              6,
+              1
+            ],
+            [
+              6,
+              3
+            ]
+          ],
+          "tangent": 12,
+          "division_recurrence_steps": 24,
+          "root_slope": 4,
+          "query_seconds": 0.0004245950003678445,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": 4,
+          "signed_scalar_residue": 10
+        },
+        {
+          "reference_scalar": 17,
+          "target": [
+            2,
+            6
+          ],
+          "lift": [
+            [
+              2,
+              3
+            ],
+            [
+              6,
+              1
+            ]
+          ],
+          "tangent": 10,
+          "division_recurrence_steps": 24,
+          "root_slope": 12,
+          "query_seconds": 0.00042741100060084136,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": 12,
+          "signed_scalar_residue": 11
+        },
+        {
+          "reference_scalar": 18,
+          "target": [
+            1,
+            9
+          ],
+          "lift": [
+            [
+              1,
+              11
+            ],
+            [
+              9,
+              12
+            ]
+          ],
+          "tangent": 10,
+          "division_recurrence_steps": 24,
+          "root_slope": 12,
+          "query_seconds": 0.00035797900000034133,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": 12,
+          "signed_scalar_residue": 12
+        }
+      ]
+    },
+    {
+      "curve": {
+        "p": 13,
+        "a": 0,
+        "b": 2,
+        "order": 19,
+        "generator": [
+          1,
+          4
+        ]
+      },
+      "direction": "b",
+      "a_linear": 0,
+      "b_linear": 1,
+      "generator_lift": [
+        [
+          1,
+          11
+        ],
+        [
+          4,
+          1
+        ]
+      ],
+      "generator_tangent": 3,
+      "rows": [
+        {
+          "reference_scalar": 1,
+          "target": [
+            1,
+            4
+          ],
+          "lift": [
+            [
+              1,
+              11
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          "tangent": 3,
+          "division_recurrence_steps": 24,
+          "root_slope": 1,
+          "query_seconds": 0.0003937269993912196,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": 1,
+          "signed_scalar_residue": 1
+        },
+        {
+          "reference_scalar": 2,
+          "target": [
+            2,
+            7
+          ],
+          "lift": [
+            [
+              2,
+              9
+            ],
+            [
+              7,
+              5
+            ]
+          ],
+          "tangent": 9,
+          "division_recurrence_steps": 24,
+          "root_slope": 1,
+          "query_seconds": 0.00035104600010527065,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": 3,
+          "signed_scalar_residue": 2
+        },
+        {
+          "reference_scalar": 3,
+          "target": [
+            6,
+            7
+          ],
+          "lift": [
+            [
+              6,
+              1
+            ],
+            [
+              7,
+              5
+            ]
+          ],
+          "tangent": 1,
+          "division_recurrence_steps": 24,
+          "root_slope": 9,
+          "query_seconds": 0.000348401000337617,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": 9,
+          "signed_scalar_residue": 3
+        },
+        {
+          "reference_scalar": 4,
+          "target": [
+            10,
+            1
+          ],
+          "lift": [
+            [
+              10,
+              6
+            ],
+            [
+              1,
+              10
+            ]
+          ],
+          "tangent": 3,
+          "division_recurrence_steps": 24,
+          "root_slope": 8,
+          "query_seconds": 0.0003956099999413709,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": 1,
+          "signed_scalar_residue": 4
+        },
+        {
+          "reference_scalar": 5,
+          "target": [
+            5,
+            6
+          ],
+          "lift": [
+            [
+              5,
+              3
+            ],
+            [
+              6,
+              8
+            ]
+          ],
+          "tangent": 10,
+          "division_recurrence_steps": 24,
+          "root_slope": 10,
+          "query_seconds": 0.00035347100038052304,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": 12,
+          "signed_scalar_residue": 5
+        },
+        {
+          "reference_scalar": 6,
+          "target": [
+            4,
+            1
+          ],
+          "lift": [
+            [
+              4,
+              5
+            ],
+            [
+              1,
+              10
+            ]
+          ],
+          "tangent": 9,
+          "division_recurrence_steps": 24,
+          "root_slope": 7,
+          "query_seconds": 0.0003513269994073198,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": 3,
+          "signed_scalar_residue": 6
+        },
+        {
+          "reference_scalar": 7,
+          "target": [
+            9,
+            4
+          ],
+          "lift": [
+            [
+              9,
+              8
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          "tangent": 1,
+          "division_recurrence_steps": 24,
+          "root_slope": 3,
+          "query_seconds": 0.0004035949996250565,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": 9,
+          "signed_scalar_residue": 7
+        },
+        {
+          "reference_scalar": 8,
+          "target": [
+            3,
+            9
+          ],
+          "lift": [
+            [
+              3,
+              7
+            ],
+            [
+              9,
+              12
+            ]
+          ],
+          "tangent": 4,
+          "division_recurrence_steps": 24,
+          "root_slope": 4,
+          "query_seconds": 0.00042003799990197876,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": 10,
+          "signed_scalar_residue": 8
+        },
+        {
+          "reference_scalar": 9,
+          "target": [
+            12,
+            1
+          ],
+          "lift": [
+            [
+              12,
+              2
+            ],
+            [
+              1,
+              10
+            ]
+          ],
+          "tangent": 1,
+          "division_recurrence_steps": 24,
+          "root_slope": 11,
+          "query_seconds": 0.0003504149999571382,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": 9,
+          "signed_scalar_residue": 9
+        },
+        {
+          "reference_scalar": 10,
+          "target": [
+            12,
+            12
+          ],
+          "lift": [
+            [
+              12,
+              2
+            ],
+            [
+              12,
+              3
+            ]
+          ],
+          "tangent": 12,
+          "division_recurrence_steps": 24,
+          "root_slope": 2,
+          "query_seconds": 0.00039852600002632244,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": 4,
+          "signed_scalar_residue": 4
+        },
+        {
+          "reference_scalar": 11,
+          "target": [
+            3,
+            4
+          ],
+          "lift": [
+            [
+              3,
+              7
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          "tangent": 9,
+          "division_recurrence_steps": 24,
+          "root_slope": 9,
+          "query_seconds": 0.00035161699997843243,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": 3,
+          "signed_scalar_residue": 5
+        },
+        {
+          "reference_scalar": 12,
+          "target": [
+            9,
+            9
+          ],
+          "lift": [
+            [
+              9,
+              8
+            ],
+            [
+              9,
+              12
+            ]
+          ],
+          "tangent": 12,
+          "division_recurrence_steps": 24,
+          "root_slope": 10,
+          "query_seconds": 0.0004184240005997708,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": 4,
+          "signed_scalar_residue": 6
+        },
+        {
+          "reference_scalar": 13,
+          "target": [
+            4,
+            12
+          ],
+          "lift": [
+            [
+              4,
+              5
+            ],
+            [
+              12,
+              3
+            ]
+          ],
+          "tangent": 4,
+          "division_recurrence_steps": 24,
+          "root_slope": 6,
+          "query_seconds": 0.00035737799953494687,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": 10,
+          "signed_scalar_residue": 7
+        },
+        {
+          "reference_scalar": 14,
+          "target": [
+            5,
+            7
+          ],
+          "lift": [
+            [
+              5,
+              3
+            ],
+            [
+              7,
+              5
+            ]
+          ],
+          "tangent": 3,
+          "division_recurrence_steps": 24,
+          "root_slope": 3,
+          "query_seconds": 0.00041216199952032184,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": 1,
+          "signed_scalar_residue": 8
+        },
+        {
+          "reference_scalar": 15,
+          "target": [
+            10,
+            12
+          ],
+          "lift": [
+            [
+              10,
+              6
+            ],
+            [
+              12,
+              3
+            ]
+          ],
+          "tangent": 10,
+          "division_recurrence_steps": 24,
+          "root_slope": 5,
+          "query_seconds": 0.0006261179996727151,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": 12,
+          "signed_scalar_residue": 9
+        },
+        {
+          "reference_scalar": 16,
+          "target": [
+            6,
+            6
+          ],
+          "lift": [
+            [
+              6,
+              1
+            ],
+            [
+              6,
+              8
+            ]
+          ],
+          "tangent": 12,
+          "division_recurrence_steps": 24,
+          "root_slope": 4,
+          "query_seconds": 0.00045767899973725434,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": 4,
+          "signed_scalar_residue": 10
+        },
+        {
+          "reference_scalar": 17,
+          "target": [
+            2,
+            6
+          ],
+          "lift": [
+            [
+              2,
+              9
+            ],
+            [
+              6,
+              8
+            ]
+          ],
+          "tangent": 4,
+          "division_recurrence_steps": 24,
+          "root_slope": 12,
+          "query_seconds": 0.00037355899985414,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": 10,
+          "signed_scalar_residue": 11
+        },
+        {
+          "reference_scalar": 18,
+          "target": [
+            1,
+            9
+          ],
+          "lift": [
+            [
+              1,
+              11
+            ],
+            [
+              9,
+              12
+            ]
+          ],
+          "tangent": 10,
+          "division_recurrence_steps": 24,
+          "root_slope": 12,
+          "query_seconds": 0.00035723800010600826,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": 12,
+          "signed_scalar_residue": 12
+        }
+      ]
+    },
+    {
+      "curve": {
+        "p": 13,
+        "a": 0,
+        "b": 2,
+        "order": 19,
+        "generator": [
+          1,
+          4
+        ]
+      },
+      "direction": "scaling",
+      "a_linear": 0,
+      "b_linear": 12,
+      "generator_lift": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          12
+        ]
+      ],
+      "generator_tangent": 10,
+      "rows": [
+        {
+          "reference_scalar": 1,
+          "target": [
+            1,
+            4
+          ],
+          "lift": [
+            [
+              1,
+              2
+            ],
+            [
+              4,
+              12
+            ]
+          ],
+          "tangent": 10,
+          "division_recurrence_steps": 24,
+          "root_slope": 1,
+          "query_seconds": 0.0003512960001899046,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": 1,
+          "signed_scalar_residue": 1
+        },
+        {
+          "reference_scalar": 2,
+          "target": [
+            2,
+            7
+          ],
+          "lift": [
+            [
+              2,
+              4
+            ],
+            [
+              7,
+              8
+            ]
+          ],
+          "tangent": 4,
+          "division_recurrence_steps": 24,
+          "root_slope": 1,
+          "query_seconds": 0.00039406700034305686,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": 3,
+          "signed_scalar_residue": 2
+        },
+        {
+          "reference_scalar": 3,
+          "target": [
+            6,
+            7
+          ],
+          "lift": [
+            [
+              6,
+              12
+            ],
+            [
+              7,
+              8
+            ]
+          ],
+          "tangent": 12,
+          "division_recurrence_steps": 24,
+          "root_slope": 9,
+          "query_seconds": 0.0003746610000234796,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": 9,
+          "signed_scalar_residue": 3
+        },
+        {
+          "reference_scalar": 4,
+          "target": [
+            10,
+            1
+          ],
+          "lift": [
+            [
+              10,
+              7
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "tangent": 10,
+          "division_recurrence_steps": 24,
+          "root_slope": 8,
+          "query_seconds": 0.0003706739998960984,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": 1,
+          "signed_scalar_residue": 4
+        },
+        {
+          "reference_scalar": 5,
+          "target": [
+            5,
+            6
+          ],
+          "lift": [
+            [
+              5,
+              10
+            ],
+            [
+              6,
+              5
+            ]
+          ],
+          "tangent": 3,
+          "division_recurrence_steps": 24,
+          "root_slope": 10,
+          "query_seconds": 0.00034535499980847817,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": 12,
+          "signed_scalar_residue": 5
+        },
+        {
+          "reference_scalar": 6,
+          "target": [
+            4,
+            1
+          ],
+          "lift": [
+            [
+              4,
+              8
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "tangent": 4,
+          "division_recurrence_steps": 24,
+          "root_slope": 7,
+          "query_seconds": 0.00036824800008616876,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": 3,
+          "signed_scalar_residue": 6
+        },
+        {
+          "reference_scalar": 7,
+          "target": [
+            9,
+            4
+          ],
+          "lift": [
+            [
+              9,
+              5
+            ],
+            [
+              4,
+              12
+            ]
+          ],
+          "tangent": 12,
+          "division_recurrence_steps": 24,
+          "root_slope": 3,
+          "query_seconds": 0.0003666459997475613,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": 9,
+          "signed_scalar_residue": 7
+        },
+        {
+          "reference_scalar": 8,
+          "target": [
+            3,
+            9
+          ],
+          "lift": [
+            [
+              3,
+              6
+            ],
+            [
+              9,
+              1
+            ]
+          ],
+          "tangent": 9,
+          "division_recurrence_steps": 24,
+          "root_slope": 4,
+          "query_seconds": 0.00041193099968950264,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": 10,
+          "signed_scalar_residue": 8
+        },
+        {
+          "reference_scalar": 9,
+          "target": [
+            12,
+            1
+          ],
+          "lift": [
+            [
+              12,
+              11
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "tangent": 12,
+          "division_recurrence_steps": 24,
+          "root_slope": 11,
+          "query_seconds": 0.0003617960001065512,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": 9,
+          "signed_scalar_residue": 9
+        },
+        {
+          "reference_scalar": 10,
+          "target": [
+            12,
+            12
+          ],
+          "lift": [
+            [
+              12,
+              11
+            ],
+            [
+              12,
+              10
+            ]
+          ],
+          "tangent": 1,
+          "division_recurrence_steps": 24,
+          "root_slope": 2,
+          "query_seconds": 0.0003683889999592793,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": 4,
+          "signed_scalar_residue": 4
+        },
+        {
+          "reference_scalar": 11,
+          "target": [
+            3,
+            4
+          ],
+          "lift": [
+            [
+              3,
+              6
+            ],
+            [
+              4,
+              12
+            ]
+          ],
+          "tangent": 4,
+          "division_recurrence_steps": 24,
+          "root_slope": 9,
+          "query_seconds": 0.00036317899957794,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": 3,
+          "signed_scalar_residue": 5
+        },
+        {
+          "reference_scalar": 12,
+          "target": [
+            9,
+            9
+          ],
+          "lift": [
+            [
+              9,
+              5
+            ],
+            [
+              9,
+              1
+            ]
+          ],
+          "tangent": 1,
+          "division_recurrence_steps": 24,
+          "root_slope": 10,
+          "query_seconds": 0.00036523299968393985,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": 4,
+          "signed_scalar_residue": 6
+        },
+        {
+          "reference_scalar": 13,
+          "target": [
+            4,
+            12
+          ],
+          "lift": [
+            [
+              4,
+              8
+            ],
+            [
+              12,
+              10
+            ]
+          ],
+          "tangent": 9,
+          "division_recurrence_steps": 24,
+          "root_slope": 6,
+          "query_seconds": 0.00036558300053002313,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": 10,
+          "signed_scalar_residue": 7
+        },
+        {
+          "reference_scalar": 14,
+          "target": [
+            5,
+            7
+          ],
+          "lift": [
+            [
+              5,
+              10
+            ],
+            [
+              7,
+              8
+            ]
+          ],
+          "tangent": 10,
+          "division_recurrence_steps": 24,
+          "root_slope": 3,
+          "query_seconds": 0.0003773159996853792,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": 1,
+          "signed_scalar_residue": 8
+        },
+        {
+          "reference_scalar": 15,
+          "target": [
+            10,
+            12
+          ],
+          "lift": [
+            [
+              10,
+              7
+            ],
+            [
+              12,
+              10
+            ]
+          ],
+          "tangent": 3,
+          "division_recurrence_steps": 24,
+          "root_slope": 5,
+          "query_seconds": 0.0003942280000046594,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": 12,
+          "signed_scalar_residue": 9
+        },
+        {
+          "reference_scalar": 16,
+          "target": [
+            6,
+            6
+          ],
+          "lift": [
+            [
+              6,
+              12
+            ],
+            [
+              6,
+              5
+            ]
+          ],
+          "tangent": 1,
+          "division_recurrence_steps": 24,
+          "root_slope": 4,
+          "query_seconds": 0.0003590910000639269,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": 4,
+          "signed_scalar_residue": 10
+        },
+        {
+          "reference_scalar": 17,
+          "target": [
+            2,
+            6
+          ],
+          "lift": [
+            [
+              2,
+              4
+            ],
+            [
+              6,
+              5
+            ]
+          ],
+          "tangent": 9,
+          "division_recurrence_steps": 24,
+          "root_slope": 12,
+          "query_seconds": 0.0003546230000210926,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": 10,
+          "signed_scalar_residue": 11
+        },
+        {
+          "reference_scalar": 18,
+          "target": [
+            1,
+            9
+          ],
+          "lift": [
+            [
+              1,
+              2
+            ],
+            [
+              9,
+              1
+            ]
+          ],
+          "tangent": 3,
+          "division_recurrence_steps": 24,
+          "root_slope": 12,
+          "query_seconds": 0.0004959210000379244,
+          "query_group_additions": 7,
+          "naive_tangent_ratio": 12,
+          "signed_scalar_residue": 12
+        }
+      ]
+    },
+    {
+      "curve": {
+        "p": 31,
+        "a": 0,
+        "b": 3,
+        "order": 43,
+        "generator": [
+          1,
+          2
+        ]
+      },
+      "direction": "constant",
+      "a_linear": 0,
+      "b_linear": 0,
+      "generator_lift": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "generator_tangent": 0,
+      "rows": [
+        {
+          "reference_scalar": 1,
+          "target": [
+            1,
+            2
+          ],
+          "lift": [
+            [
+              1,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 42,
+          "root_slope": 11,
+          "query_seconds": 0.00048219499967672164,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 1
+        },
+        {
+          "reference_scalar": 2,
+          "target": [
+            16,
+            10
+          ],
+          "lift": [
+            [
+              16,
+              0
+            ],
+            [
+              10,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 42,
+          "root_slope": 20,
+          "query_seconds": 0.0004937970006722026,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 2
+        },
+        {
+          "reference_scalar": 3,
+          "target": [
+            22,
+            24
+          ],
+          "lift": [
+            [
+              22,
+              0
+            ],
+            [
+              24,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 42,
+          "root_slope": 17,
+          "query_seconds": 0.0005193549995965441,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 3
+        },
+        {
+          "reference_scalar": 4,
+          "target": [
+            24,
+            30
+          ],
+          "lift": [
+            [
+              24,
+              0
+            ],
+            [
+              30,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 42,
+          "root_slope": 4,
+          "query_seconds": 0.0005023929998060339,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 4
+        },
+        {
+          "reference_scalar": 5,
+          "target": [
+            26,
+            8
+          ],
+          "lift": [
+            [
+              26,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 42,
+          "root_slope": 12,
+          "query_seconds": 0.0005329610003173002,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 5
+        },
+        {
+          "reference_scalar": 6,
+          "target": [
+            5,
+            2
+          ],
+          "lift": [
+            [
+              5,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 42,
+          "root_slope": 27,
+          "query_seconds": 0.00048741499995230697,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 6
+        },
+        {
+          "reference_scalar": 7,
+          "target": [
+            25,
+            29
+          ],
+          "lift": [
+            [
+              25,
+              0
+            ],
+            [
+              29,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 42,
+          "root_slope": 7,
+          "query_seconds": 0.0004988269993191352,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 7
+        },
+        {
+          "reference_scalar": 8,
+          "target": [
+            30,
+            8
+          ],
+          "lift": [
+            [
+              30,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 42,
+          "root_slope": 29,
+          "query_seconds": 0.0004860320004809182,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 8
+        },
+        {
+          "reference_scalar": 9,
+          "target": [
+            9,
+            22
+          ],
+          "lift": [
+            [
+              9,
+              0
+            ],
+            [
+              22,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 42,
+          "root_slope": 14,
+          "query_seconds": 0.0005869139995411388,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 9
+        },
+        {
+          "reference_scalar": 10,
+          "target": [
+            4,
+            6
+          ],
+          "lift": [
+            [
+              4,
+              0
+            ],
+            [
+              6,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 42,
+          "root_slope": 25,
+          "query_seconds": 0.0004898600000160513,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 10
+        },
+        {
+          "reference_scalar": 11,
+          "target": [
+            14,
+            22
+          ],
+          "lift": [
+            [
+              14,
+              0
+            ],
+            [
+              22,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 42,
+          "root_slope": 9,
+          "query_seconds": 0.0005235129992797738,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 11
+        },
+        {
+          "reference_scalar": 12,
+          "target": [
+            18,
+            10
+          ],
+          "lift": [
+            [
+              18,
+              0
+            ],
+            [
+              10,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 42,
+          "root_slope": 4,
+          "query_seconds": 0.0004962019993399736,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 12
+        },
+        {
+          "reference_scalar": 13,
+          "target": [
+            6,
+            23
+          ],
+          "lift": [
+            [
+              6,
+              0
+            ],
+            [
+              23,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 42,
+          "root_slope": 10,
+          "query_seconds": 0.0004958509998687077,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 13
+        },
+        {
+          "reference_scalar": 14,
+          "target": [
+            28,
+            21
+          ],
+          "lift": [
+            [
+              28,
+              0
+            ],
+            [
+              21,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 42,
+          "root_slope": 24,
+          "query_seconds": 0.0005696510006600874,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 14
+        },
+        {
+          "reference_scalar": 15,
+          "target": [
+            11,
+            30
+          ],
+          "lift": [
+            [
+              11,
+              0
+            ],
+            [
+              30,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 42,
+          "root_slope": 20,
+          "query_seconds": 0.0005356170004233718,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 15
+        },
+        {
+          "reference_scalar": 16,
+          "target": [
+            7,
+            6
+          ],
+          "lift": [
+            [
+              7,
+              0
+            ],
+            [
+              6,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 42,
+          "root_slope": 1,
+          "query_seconds": 0.0004894989997410448,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 16
+        },
+        {
+          "reference_scalar": 17,
+          "target": [
+            20,
+            6
+          ],
+          "lift": [
+            [
+              20,
+              0
+            ],
+            [
+              6,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 42,
+          "root_slope": 5,
+          "query_seconds": 0.00048615200012136484,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 17
+        },
+        {
+          "reference_scalar": 18,
+          "target": [
+            17,
+            24
+          ],
+          "lift": [
+            [
+              17,
+              0
+            ],
+            [
+              24,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 42,
+          "root_slope": 22,
+          "query_seconds": 0.0005110900001454866,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 18
+        },
+        {
+          "reference_scalar": 19,
+          "target": [
+            27,
+            1
+          ],
+          "lift": [
+            [
+              27,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 42,
+          "root_slope": 24,
+          "query_seconds": 0.0005353260003175819,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 19
+        },
+        {
+          "reference_scalar": 20,
+          "target": [
+            8,
+            9
+          ],
+          "lift": [
+            [
+              8,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 42,
+          "root_slope": 23,
+          "query_seconds": 0.0005463869993036496,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 20
+        },
+        {
+          "reference_scalar": 21,
+          "target": [
+            23,
+            7
+          ],
+          "lift": [
+            [
+              23,
+              0
+            ],
+            [
+              7,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 42,
+          "root_slope": 8,
+          "query_seconds": 0.0004856909999944037,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 21
+        },
+        {
+          "reference_scalar": 22,
+          "target": [
+            23,
+            24
+          ],
+          "lift": [
+            [
+              23,
+              0
+            ],
+            [
+              24,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 42,
+          "root_slope": 23,
+          "query_seconds": 0.0005116199999974924,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 10
+        },
+        {
+          "reference_scalar": 23,
+          "target": [
+            8,
+            22
+          ],
+          "lift": [
+            [
+              8,
+              0
+            ],
+            [
+              22,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 42,
+          "root_slope": 8,
+          "query_seconds": 0.0005230930000834633,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 11
+        },
+        {
+          "reference_scalar": 24,
+          "target": [
+            27,
+            30
+          ],
+          "lift": [
+            [
+              27,
+              0
+            ],
+            [
+              30,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 42,
+          "root_slope": 7,
+          "query_seconds": 0.00048311699993064394,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 12
+        },
+        {
+          "reference_scalar": 25,
+          "target": [
+            17,
+            7
+          ],
+          "lift": [
+            [
+              17,
+              0
+            ],
+            [
+              7,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 42,
+          "root_slope": 9,
+          "query_seconds": 0.0004798800000571646,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 13
+        },
+        {
+          "reference_scalar": 26,
+          "target": [
+            20,
+            25
+          ],
+          "lift": [
+            [
+              20,
+              0
+            ],
+            [
+              25,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 42,
+          "root_slope": 26,
+          "query_seconds": 0.0005775560002803104,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 14
+        },
+        {
+          "reference_scalar": 27,
+          "target": [
+            7,
+            25
+          ],
+          "lift": [
+            [
+              7,
+              0
+            ],
+            [
+              25,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 42,
+          "root_slope": 30,
+          "query_seconds": 0.0005456259996208246,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 15
+        },
+        {
+          "reference_scalar": 28,
+          "target": [
+            11,
+            1
+          ],
+          "lift": [
+            [
+              11,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 42,
+          "root_slope": 11,
+          "query_seconds": 0.00048691399933886714,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 16
+        },
+        {
+          "reference_scalar": 29,
+          "target": [
+            28,
+            10
+          ],
+          "lift": [
+            [
+              28,
+              0
+            ],
+            [
+              10,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 42,
+          "root_slope": 7,
+          "query_seconds": 0.00048362799952883506,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 17
+        },
+        {
+          "reference_scalar": 30,
+          "target": [
+            6,
+            8
+          ],
+          "lift": [
+            [
+              6,
+              0
+            ],
+            [
+              8,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 42,
+          "root_slope": 21,
+          "query_seconds": 0.0005967420001979917,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 18
+        },
+        {
+          "reference_scalar": 31,
+          "target": [
+            18,
+            21
+          ],
+          "lift": [
+            [
+              18,
+              0
+            ],
+            [
+              21,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 42,
+          "root_slope": 27,
+          "query_seconds": 0.000487355000586831,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 19
+        },
+        {
+          "reference_scalar": 32,
+          "target": [
+            14,
+            9
+          ],
+          "lift": [
+            [
+              14,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 42,
+          "root_slope": 22,
+          "query_seconds": 0.0005861730005563004,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 20
+        },
+        {
+          "reference_scalar": 33,
+          "target": [
+            4,
+            25
+          ],
+          "lift": [
+            [
+              4,
+              0
+            ],
+            [
+              25,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 42,
+          "root_slope": 6,
+          "query_seconds": 0.00047745600022608414,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 21
+        },
+        {
+          "reference_scalar": 34,
+          "target": [
+            9,
+            9
+          ],
+          "lift": [
+            [
+              9,
+              0
+            ],
+            [
+              9,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 42,
+          "root_slope": 17,
+          "query_seconds": 0.0005566259997067391,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 22
+        },
+        {
+          "reference_scalar": 35,
+          "target": [
+            30,
+            23
+          ],
+          "lift": [
+            [
+              30,
+              0
+            ],
+            [
+              23,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 42,
+          "root_slope": 2,
+          "query_seconds": 0.0004929860006086528,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 23
+        },
+        {
+          "reference_scalar": 36,
+          "target": [
+            25,
+            2
+          ],
+          "lift": [
+            [
+              25,
+              0
+            ],
+            [
+              2,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 42,
+          "root_slope": 24,
+          "query_seconds": 0.00047839800026849844,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 24
+        },
+        {
+          "reference_scalar": 37,
+          "target": [
+            5,
+            29
+          ],
+          "lift": [
+            [
+              5,
+              0
+            ],
+            [
+              29,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 42,
+          "root_slope": 4,
+          "query_seconds": 0.000527230999978201,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 25
+        },
+        {
+          "reference_scalar": 38,
+          "target": [
+            26,
+            23
+          ],
+          "lift": [
+            [
+              26,
+              0
+            ],
+            [
+              23,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 42,
+          "root_slope": 19,
+          "query_seconds": 0.0005139859995324514,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 26
+        },
+        {
+          "reference_scalar": 39,
+          "target": [
+            24,
+            1
+          ],
+          "lift": [
+            [
+              24,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 42,
+          "root_slope": 27,
+          "query_seconds": 0.00048147399957088055,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 27
+        },
+        {
+          "reference_scalar": 40,
+          "target": [
+            22,
+            7
+          ],
+          "lift": [
+            [
+              22,
+              0
+            ],
+            [
+              7,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 42,
+          "root_slope": 14,
+          "query_seconds": 0.00048431899995193817,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 28
+        },
+        {
+          "reference_scalar": 41,
+          "target": [
+            16,
+            21
+          ],
+          "lift": [
+            [
+              16,
+              0
+            ],
+            [
+              21,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 42,
+          "root_slope": 11,
+          "query_seconds": 0.0004989669996575685,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 29
+        },
+        {
+          "reference_scalar": 42,
+          "target": [
+            1,
+            29
+          ],
+          "lift": [
+            [
+              1,
+              0
+            ],
+            [
+              29,
+              0
+            ]
+          ],
+          "tangent": 0,
+          "division_recurrence_steps": 42,
+          "root_slope": 20,
+          "query_seconds": 0.0005280120003590127,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": null,
+          "signed_scalar_residue": 30
+        }
+      ]
+    },
+    {
+      "curve": {
+        "p": 31,
+        "a": 0,
+        "b": 3,
+        "order": 43,
+        "generator": [
+          1,
+          2
+        ]
+      },
+      "direction": "a",
+      "a_linear": 1,
+      "b_linear": 0,
+      "generator_lift": [
+        [
+          1,
+          6
+        ],
+        [
+          2,
+          28
+        ]
+      ],
+      "generator_tangent": 17,
+      "rows": [
+        {
+          "reference_scalar": 1,
+          "target": [
+            1,
+            2
+          ],
+          "lift": [
+            [
+              1,
+              6
+            ],
+            [
+              2,
+              28
+            ]
+          ],
+          "tangent": 17,
+          "division_recurrence_steps": 42,
+          "root_slope": 11,
+          "query_seconds": 0.0005033150000599562,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 1,
+          "signed_scalar_residue": 1
+        },
+        {
+          "reference_scalar": 2,
+          "target": [
+            16,
+            10
+          ],
+          "lift": [
+            [
+              16,
+              21
+            ],
+            [
+              10,
+              26
+            ]
+          ],
+          "tangent": 15,
+          "division_recurrence_steps": 42,
+          "root_slope": 20,
+          "query_seconds": 0.0005284230001052492,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 10,
+          "signed_scalar_residue": 2
+        },
+        {
+          "reference_scalar": 3,
+          "target": [
+            22,
+            24
+          ],
+          "lift": [
+            [
+              22,
+              15
+            ],
+            [
+              24,
+              6
+            ]
+          ],
+          "tangent": 10,
+          "division_recurrence_steps": 42,
+          "root_slope": 17,
+          "query_seconds": 0.0005527789999177912,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 17,
+          "signed_scalar_residue": 3
+        },
+        {
+          "reference_scalar": 4,
+          "target": [
+            24,
+            30
+          ],
+          "lift": [
+            [
+              24,
+              13
+            ],
+            [
+              30,
+              9
+            ]
+          ],
+          "tangent": 9,
+          "division_recurrence_steps": 42,
+          "root_slope": 4,
+          "query_seconds": 0.0005390630003603292,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 6,
+          "signed_scalar_residue": 4
+        },
+        {
+          "reference_scalar": 5,
+          "target": [
+            26,
+            8
+          ],
+          "lift": [
+            [
+              26,
+              11
+            ],
+            [
+              8,
+              28
+            ]
+          ],
+          "tangent": 22,
+          "division_recurrence_steps": 42,
+          "root_slope": 12,
+          "query_seconds": 0.0005085650000182795,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 25,
+          "signed_scalar_residue": 5
+        },
+        {
+          "reference_scalar": 6,
+          "target": [
+            5,
+            2
+          ],
+          "lift": [
+            [
+              5,
+              26
+            ],
+            [
+              2,
+              16
+            ]
+          ],
+          "tangent": 22,
+          "division_recurrence_steps": 42,
+          "root_slope": 27,
+          "query_seconds": 0.0005495429995789891,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 25,
+          "signed_scalar_residue": 6
+        },
+        {
+          "reference_scalar": 7,
+          "target": [
+            25,
+            29
+          ],
+          "lift": [
+            [
+              25,
+              30
+            ],
+            [
+              29,
+              13
+            ]
+          ],
+          "tangent": 8,
+          "division_recurrence_steps": 42,
+          "root_slope": 7,
+          "query_seconds": 0.0005008300004192279,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 26,
+          "signed_scalar_residue": 7
+        },
+        {
+          "reference_scalar": 8,
+          "target": [
+            30,
+            8
+          ],
+          "lift": [
+            [
+              30,
+              24
+            ],
+            [
+              8,
+              18
+            ]
+          ],
+          "tangent": 17,
+          "division_recurrence_steps": 42,
+          "root_slope": 29,
+          "query_seconds": 0.0005340240004443331,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 1,
+          "signed_scalar_residue": 8
+        },
+        {
+          "reference_scalar": 9,
+          "target": [
+            9,
+            22
+          ],
+          "lift": [
+            [
+              9,
+              9
+            ],
+            [
+              22,
+              2
+            ]
+          ],
+          "tangent": 15,
+          "division_recurrence_steps": 42,
+          "root_slope": 14,
+          "query_seconds": 0.0005082640000182437,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 10,
+          "signed_scalar_residue": 9
+        },
+        {
+          "reference_scalar": 10,
+          "target": [
+            4,
+            6
+          ],
+          "lift": [
+            [
+              4,
+              28
+            ],
+            [
+              6,
+              9
+            ]
+          ],
+          "tangent": 23,
+          "division_recurrence_steps": 42,
+          "root_slope": 25,
+          "query_seconds": 0.0005739789994549938,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 5,
+          "signed_scalar_residue": 10
+        },
+        {
+          "reference_scalar": 11,
+          "target": [
+            14,
+            22
+          ],
+          "lift": [
+            [
+              14,
+              8
+            ],
+            [
+              22,
+              10
+            ]
+          ],
+          "tangent": 3,
+          "division_recurrence_steps": 42,
+          "root_slope": 9,
+          "query_seconds": 0.0005491920001077233,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 2,
+          "signed_scalar_residue": 11
+        },
+        {
+          "reference_scalar": 12,
+          "target": [
+            18,
+            10
+          ],
+          "lift": [
+            [
+              18,
+              29
+            ],
+            [
+              10,
+              6
+            ]
+          ],
+          "tangent": 3,
+          "division_recurrence_steps": 42,
+          "root_slope": 4,
+          "query_seconds": 0.0005084150006950949,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 2,
+          "signed_scalar_residue": 12
+        },
+        {
+          "reference_scalar": 13,
+          "target": [
+            6,
+            23
+          ],
+          "lift": [
+            [
+              6,
+              27
+            ],
+            [
+              23,
+              15
+            ]
+          ],
+          "tangent": 8,
+          "division_recurrence_steps": 42,
+          "root_slope": 10,
+          "query_seconds": 0.0005421489995569573,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 26,
+          "signed_scalar_residue": 13
+        },
+        {
+          "reference_scalar": 14,
+          "target": [
+            28,
+            21
+          ],
+          "lift": [
+            [
+              28,
+              12
+            ],
+            [
+              21,
+              1
+            ]
+          ],
+          "tangent": 18,
+          "division_recurrence_steps": 42,
+          "root_slope": 24,
+          "query_seconds": 0.0005199969991735998,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 12,
+          "signed_scalar_residue": 14
+        },
+        {
+          "reference_scalar": 15,
+          "target": [
+            11,
+            30
+          ],
+          "lift": [
+            [
+              11,
+              3
+            ],
+            [
+              30,
+              8
+            ]
+          ],
+          "tangent": 14,
+          "division_recurrence_steps": 42,
+          "root_slope": 20,
+          "query_seconds": 0.0005089349997433601,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 30,
+          "signed_scalar_residue": 15
+        },
+        {
+          "reference_scalar": 16,
+          "target": [
+            7,
+            6
+          ],
+          "lift": [
+            [
+              7,
+              16
+            ],
+            [
+              6,
+              8
+            ]
+          ],
+          "tangent": 22,
+          "division_recurrence_steps": 42,
+          "root_slope": 1,
+          "query_seconds": 0.0005036059992562514,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 25,
+          "signed_scalar_residue": 16
+        },
+        {
+          "reference_scalar": 17,
+          "target": [
+            20,
+            6
+          ],
+          "lift": [
+            [
+              20,
+              18
+            ],
+            [
+              6,
+              14
+            ]
+          ],
+          "tangent": 17,
+          "division_recurrence_steps": 42,
+          "root_slope": 5,
+          "query_seconds": 0.0006803010001021903,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 1,
+          "signed_scalar_residue": 17
+        },
+        {
+          "reference_scalar": 18,
+          "target": [
+            17,
+            24
+          ],
+          "lift": [
+            [
+              17,
+              3
+            ],
+            [
+              24,
+              30
+            ]
+          ],
+          "tangent": 2,
+          "division_recurrence_steps": 42,
+          "root_slope": 22,
+          "query_seconds": 0.0005135940000400296,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 22,
+          "signed_scalar_residue": 18
+        },
+        {
+          "reference_scalar": 19,
+          "target": [
+            27,
+            1
+          ],
+          "lift": [
+            [
+              27,
+              15
+            ],
+            [
+              1,
+              17
+            ]
+          ],
+          "tangent": 23,
+          "division_recurrence_steps": 42,
+          "root_slope": 24,
+          "query_seconds": 0.0005130829995323438,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 5,
+          "signed_scalar_residue": 19
+        },
+        {
+          "reference_scalar": 20,
+          "target": [
+            8,
+            9
+          ],
+          "lift": [
+            [
+              8,
+              14
+            ],
+            [
+              9,
+              12
+            ]
+          ],
+          "tangent": 18,
+          "division_recurrence_steps": 42,
+          "root_slope": 23,
+          "query_seconds": 0.0005045869993409724,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 12,
+          "signed_scalar_residue": 20
+        },
+        {
+          "reference_scalar": 21,
+          "target": [
+            23,
+            7
+          ],
+          "lift": [
+            [
+              23,
+              13
+            ],
+            [
+              7,
+              5
+            ]
+          ],
+          "tangent": 12,
+          "division_recurrence_steps": 42,
+          "root_slope": 8,
+          "query_seconds": 0.0005656140001519816,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 8,
+          "signed_scalar_residue": 21
+        },
+        {
+          "reference_scalar": 22,
+          "target": [
+            23,
+            24
+          ],
+          "lift": [
+            [
+              23,
+              13
+            ],
+            [
+              24,
+              26
+            ]
+          ],
+          "tangent": 19,
+          "division_recurrence_steps": 42,
+          "root_slope": 23,
+          "query_seconds": 0.0005090360000394867,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 23,
+          "signed_scalar_residue": 10
+        },
+        {
+          "reference_scalar": 23,
+          "target": [
+            8,
+            22
+          ],
+          "lift": [
+            [
+              8,
+              14
+            ],
+            [
+              22,
+              19
+            ]
+          ],
+          "tangent": 13,
+          "division_recurrence_steps": 42,
+          "root_slope": 8,
+          "query_seconds": 0.0005114100003993372,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 19,
+          "signed_scalar_residue": 11
+        },
+        {
+          "reference_scalar": 24,
+          "target": [
+            27,
+            30
+          ],
+          "lift": [
+            [
+              27,
+              15
+            ],
+            [
+              30,
+              14
+            ]
+          ],
+          "tangent": 8,
+          "division_recurrence_steps": 42,
+          "root_slope": 7,
+          "query_seconds": 0.0005024130005040206,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 26,
+          "signed_scalar_residue": 12
+        },
+        {
+          "reference_scalar": 25,
+          "target": [
+            17,
+            7
+          ],
+          "lift": [
+            [
+              17,
+              3
+            ],
+            [
+              7,
+              1
+            ]
+          ],
+          "tangent": 29,
+          "division_recurrence_steps": 42,
+          "root_slope": 9,
+          "query_seconds": 0.0005266489997666213,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 9,
+          "signed_scalar_residue": 13
+        },
+        {
+          "reference_scalar": 26,
+          "target": [
+            20,
+            25
+          ],
+          "lift": [
+            [
+              20,
+              18
+            ],
+            [
+              25,
+              17
+            ]
+          ],
+          "tangent": 14,
+          "division_recurrence_steps": 42,
+          "root_slope": 26,
+          "query_seconds": 0.0005484910006998689,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 30,
+          "signed_scalar_residue": 14
+        },
+        {
+          "reference_scalar": 27,
+          "target": [
+            7,
+            25
+          ],
+          "lift": [
+            [
+              7,
+              16
+            ],
+            [
+              25,
+              23
+            ]
+          ],
+          "tangent": 9,
+          "division_recurrence_steps": 42,
+          "root_slope": 30,
+          "query_seconds": 0.0005184939991522697,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 6,
+          "signed_scalar_residue": 15
+        },
+        {
+          "reference_scalar": 28,
+          "target": [
+            11,
+            1
+          ],
+          "lift": [
+            [
+              11,
+              3
+            ],
+            [
+              1,
+              23
+            ]
+          ],
+          "tangent": 17,
+          "division_recurrence_steps": 42,
+          "root_slope": 11,
+          "query_seconds": 0.0005606730001090909,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 1,
+          "signed_scalar_residue": 16
+        },
+        {
+          "reference_scalar": 29,
+          "target": [
+            28,
+            10
+          ],
+          "lift": [
+            [
+              28,
+              12
+            ],
+            [
+              10,
+              30
+            ]
+          ],
+          "tangent": 13,
+          "division_recurrence_steps": 42,
+          "root_slope": 7,
+          "query_seconds": 0.0005304959995555691,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 19,
+          "signed_scalar_residue": 17
+        },
+        {
+          "reference_scalar": 30,
+          "target": [
+            6,
+            8
+          ],
+          "lift": [
+            [
+              6,
+              27
+            ],
+            [
+              8,
+              16
+            ]
+          ],
+          "tangent": 23,
+          "division_recurrence_steps": 42,
+          "root_slope": 21,
+          "query_seconds": 0.0005301159999362426,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 5,
+          "signed_scalar_residue": 18
+        },
+        {
+          "reference_scalar": 31,
+          "target": [
+            18,
+            21
+          ],
+          "lift": [
+            [
+              18,
+              29
+            ],
+            [
+              21,
+              25
+            ]
+          ],
+          "tangent": 28,
+          "division_recurrence_steps": 42,
+          "root_slope": 27,
+          "query_seconds": 0.0005374900001697824,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 29,
+          "signed_scalar_residue": 19
+        },
+        {
+          "reference_scalar": 32,
+          "target": [
+            14,
+            9
+          ],
+          "lift": [
+            [
+              14,
+              8
+            ],
+            [
+              9,
+              21
+            ]
+          ],
+          "tangent": 28,
+          "division_recurrence_steps": 42,
+          "root_slope": 22,
+          "query_seconds": 0.0005078329995740205,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 29,
+          "signed_scalar_residue": 20
+        },
+        {
+          "reference_scalar": 33,
+          "target": [
+            4,
+            25
+          ],
+          "lift": [
+            [
+              4,
+              28
+            ],
+            [
+              25,
+              22
+            ]
+          ],
+          "tangent": 8,
+          "division_recurrence_steps": 42,
+          "root_slope": 6,
+          "query_seconds": 0.0004972239994458505,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 26,
+          "signed_scalar_residue": 21
+        },
+        {
+          "reference_scalar": 34,
+          "target": [
+            9,
+            9
+          ],
+          "lift": [
+            [
+              9,
+              9
+            ],
+            [
+              9,
+              29
+            ]
+          ],
+          "tangent": 16,
+          "division_recurrence_steps": 42,
+          "root_slope": 17,
+          "query_seconds": 0.0004983959997844067,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 21,
+          "signed_scalar_residue": 22
+        },
+        {
+          "reference_scalar": 35,
+          "target": [
+            30,
+            23
+          ],
+          "lift": [
+            [
+              30,
+              24
+            ],
+            [
+              23,
+              13
+            ]
+          ],
+          "tangent": 14,
+          "division_recurrence_steps": 42,
+          "root_slope": 2,
+          "query_seconds": 0.0005395839998527663,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 30,
+          "signed_scalar_residue": 23
+        },
+        {
+          "reference_scalar": 36,
+          "target": [
+            25,
+            2
+          ],
+          "lift": [
+            [
+              25,
+              30
+            ],
+            [
+              2,
+              18
+            ]
+          ],
+          "tangent": 23,
+          "division_recurrence_steps": 42,
+          "root_slope": 24,
+          "query_seconds": 0.0005384320002121967,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 5,
+          "signed_scalar_residue": 24
+        },
+        {
+          "reference_scalar": 37,
+          "target": [
+            5,
+            29
+          ],
+          "lift": [
+            [
+              5,
+              26
+            ],
+            [
+              29,
+              15
+            ]
+          ],
+          "tangent": 9,
+          "division_recurrence_steps": 42,
+          "root_slope": 4,
+          "query_seconds": 0.0005289539994919323,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 6,
+          "signed_scalar_residue": 25
+        },
+        {
+          "reference_scalar": 38,
+          "target": [
+            26,
+            23
+          ],
+          "lift": [
+            [
+              26,
+              11
+            ],
+            [
+              23,
+              3
+            ]
+          ],
+          "tangent": 9,
+          "division_recurrence_steps": 42,
+          "root_slope": 19,
+          "query_seconds": 0.000494247999995423,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 6,
+          "signed_scalar_residue": 26
+        },
+        {
+          "reference_scalar": 39,
+          "target": [
+            24,
+            1
+          ],
+          "lift": [
+            [
+              24,
+              13
+            ],
+            [
+              1,
+              22
+            ]
+          ],
+          "tangent": 22,
+          "division_recurrence_steps": 42,
+          "root_slope": 27,
+          "query_seconds": 0.00054570500014961,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 25,
+          "signed_scalar_residue": 27
+        },
+        {
+          "reference_scalar": 40,
+          "target": [
+            22,
+            7
+          ],
+          "lift": [
+            [
+              22,
+              15
+            ],
+            [
+              7,
+              25
+            ]
+          ],
+          "tangent": 21,
+          "division_recurrence_steps": 42,
+          "root_slope": 14,
+          "query_seconds": 0.0005093959998703212,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 14,
+          "signed_scalar_residue": 28
+        },
+        {
+          "reference_scalar": 41,
+          "target": [
+            16,
+            21
+          ],
+          "lift": [
+            [
+              16,
+              21
+            ],
+            [
+              21,
+              5
+            ]
+          ],
+          "tangent": 16,
+          "division_recurrence_steps": 42,
+          "root_slope": 11,
+          "query_seconds": 0.0005324700005076011,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 21,
+          "signed_scalar_residue": 29
+        },
+        {
+          "reference_scalar": 42,
+          "target": [
+            1,
+            29
+          ],
+          "lift": [
+            [
+              1,
+              6
+            ],
+            [
+              29,
+              3
+            ]
+          ],
+          "tangent": 14,
+          "division_recurrence_steps": 42,
+          "root_slope": 20,
+          "query_seconds": 0.0005640899998979876,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 30,
+          "signed_scalar_residue": 30
+        }
+      ]
+    },
+    {
+      "curve": {
+        "p": 31,
+        "a": 0,
+        "b": 3,
+        "order": 43,
+        "generator": [
+          1,
+          2
+        ]
+      },
+      "direction": "b",
+      "a_linear": 0,
+      "b_linear": 1,
+      "generator_lift": [
+        [
+          1,
+          7
+        ],
+        [
+          2,
+          21
+        ]
+      ],
+      "generator_tangent": 25,
+      "rows": [
+        {
+          "reference_scalar": 1,
+          "target": [
+            1,
+            2
+          ],
+          "lift": [
+            [
+              1,
+              7
+            ],
+            [
+              2,
+              21
+            ]
+          ],
+          "tangent": 25,
+          "division_recurrence_steps": 42,
+          "root_slope": 11,
+          "query_seconds": 0.0005463759998747264,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 1,
+          "signed_scalar_residue": 1
+        },
+        {
+          "reference_scalar": 2,
+          "target": [
+            16,
+            10
+          ],
+          "lift": [
+            [
+              16,
+              19
+            ],
+            [
+              10,
+              12
+            ]
+          ],
+          "tangent": 18,
+          "division_recurrence_steps": 42,
+          "root_slope": 20,
+          "query_seconds": 0.0005024439997214358,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 28,
+          "signed_scalar_residue": 2
+        },
+        {
+          "reference_scalar": 3,
+          "target": [
+            22,
+            24
+          ],
+          "lift": [
+            [
+              22,
+              30
+            ],
+            [
+              24,
+              4
+            ]
+          ],
+          "tangent": 20,
+          "division_recurrence_steps": 42,
+          "root_slope": 17,
+          "query_seconds": 0.0005769950003013946,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 7,
+          "signed_scalar_residue": 3
+        },
+        {
+          "reference_scalar": 4,
+          "target": [
+            24,
+            30
+          ],
+          "lift": [
+            [
+              24,
+              13
+            ],
+            [
+              30,
+              5
+            ]
+          ],
+          "tangent": 9,
+          "division_recurrence_steps": 42,
+          "root_slope": 4,
+          "query_seconds": 0.0005012410001654644,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 14,
+          "signed_scalar_residue": 4
+        },
+        {
+          "reference_scalar": 5,
+          "target": [
+            26,
+            8
+          ],
+          "lift": [
+            [
+              26,
+              27
+            ],
+            [
+              8,
+              22
+            ]
+          ],
+          "tangent": 23,
+          "division_recurrence_steps": 42,
+          "root_slope": 12,
+          "query_seconds": 0.000491703000079724,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 22,
+          "signed_scalar_residue": 5
+        },
+        {
+          "reference_scalar": 6,
+          "target": [
+            5,
+            2
+          ],
+          "lift": [
+            [
+              5,
+              4
+            ],
+            [
+              2,
+              21
+            ]
+          ],
+          "tangent": 1,
+          "division_recurrence_steps": 42,
+          "root_slope": 27,
+          "query_seconds": 0.0005483209997692029,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 5,
+          "signed_scalar_residue": 6
+        },
+        {
+          "reference_scalar": 7,
+          "target": [
+            25,
+            29
+          ],
+          "lift": [
+            [
+              25,
+              20
+            ],
+            [
+              29,
+              10
+            ]
+          ],
+          "tangent": 26,
+          "division_recurrence_steps": 42,
+          "root_slope": 7,
+          "query_seconds": 0.000594158000239986,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 6,
+          "signed_scalar_residue": 7
+        },
+        {
+          "reference_scalar": 8,
+          "target": [
+            30,
+            8
+          ],
+          "lift": [
+            [
+              30,
+              24
+            ],
+            [
+              8,
+              22
+            ]
+          ],
+          "tangent": 17,
+          "division_recurrence_steps": 42,
+          "root_slope": 29,
+          "query_seconds": 0.0005353460001060739,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 23,
+          "signed_scalar_residue": 8
+        },
+        {
+          "reference_scalar": 9,
+          "target": [
+            9,
+            22
+          ],
+          "lift": [
+            [
+              9,
+              1
+            ],
+            [
+              22,
+              14
+            ]
+          ],
+          "tangent": 12,
+          "division_recurrence_steps": 42,
+          "root_slope": 14,
+          "query_seconds": 0.0005575179993684287,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 29,
+          "signed_scalar_residue": 9
+        },
+        {
+          "reference_scalar": 10,
+          "target": [
+            4,
+            6
+          ],
+          "lift": [
+            [
+              4,
+              28
+            ],
+            [
+              6,
+              1
+            ]
+          ],
+          "tangent": 23,
+          "division_recurrence_steps": 42,
+          "root_slope": 25,
+          "query_seconds": 0.0005038259996581473,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 22,
+          "signed_scalar_residue": 10
+        },
+        {
+          "reference_scalar": 11,
+          "target": [
+            14,
+            22
+          ],
+          "lift": [
+            [
+              14,
+              5
+            ],
+            [
+              22,
+              14
+            ]
+          ],
+          "tangent": 29,
+          "division_recurrence_steps": 42,
+          "root_slope": 9,
+          "query_seconds": 0.0005603129993687617,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 21,
+          "signed_scalar_residue": 11
+        },
+        {
+          "reference_scalar": 12,
+          "target": [
+            18,
+            10
+          ],
+          "lift": [
+            [
+              18,
+              2
+            ],
+            [
+              10,
+              12
+            ]
+          ],
+          "tangent": 28,
+          "division_recurrence_steps": 42,
+          "root_slope": 4,
+          "query_seconds": 0.0005430709998108796,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 16,
+          "signed_scalar_residue": 12
+        },
+        {
+          "reference_scalar": 13,
+          "target": [
+            6,
+            23
+          ],
+          "lift": [
+            [
+              6,
+              11
+            ],
+            [
+              23,
+              9
+            ]
+          ],
+          "tangent": 9,
+          "division_recurrence_steps": 42,
+          "root_slope": 10,
+          "query_seconds": 0.0004984660008631181,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 14,
+          "signed_scalar_residue": 13
+        },
+        {
+          "reference_scalar": 14,
+          "target": [
+            28,
+            21
+          ],
+          "lift": [
+            [
+              28,
+              10
+            ],
+            [
+              21,
+              19
+            ]
+          ],
+          "tangent": 15,
+          "division_recurrence_steps": 42,
+          "root_slope": 24,
+          "query_seconds": 0.0004950089996782481,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 13,
+          "signed_scalar_residue": 14
+        },
+        {
+          "reference_scalar": 15,
+          "target": [
+            11,
+            30
+          ],
+          "lift": [
+            [
+              11,
+              15
+            ],
+            [
+              30,
+              5
+            ]
+          ],
+          "tangent": 8,
+          "division_recurrence_steps": 42,
+          "root_slope": 20,
+          "query_seconds": 0.0005718350003007799,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 9,
+          "signed_scalar_residue": 15
+        },
+        {
+          "reference_scalar": 16,
+          "target": [
+            7,
+            6
+          ],
+          "lift": [
+            [
+              7,
+              18
+            ],
+            [
+              6,
+              1
+            ]
+          ],
+          "tangent": 17,
+          "division_recurrence_steps": 42,
+          "root_slope": 1,
+          "query_seconds": 0.0005713639993700781,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 23,
+          "signed_scalar_residue": 16
+        },
+        {
+          "reference_scalar": 17,
+          "target": [
+            20,
+            6
+          ],
+          "lift": [
+            [
+              20,
+              16
+            ],
+            [
+              6,
+              1
+            ]
+          ],
+          "tangent": 22,
+          "division_recurrence_steps": 42,
+          "root_slope": 5,
+          "query_seconds": 0.0005084049998913542,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 17,
+          "signed_scalar_residue": 17
+        },
+        {
+          "reference_scalar": 18,
+          "target": [
+            17,
+            24
+          ],
+          "lift": [
+            [
+              17,
+              26
+            ],
+            [
+              24,
+              4
+            ]
+          ],
+          "tangent": 7,
+          "division_recurrence_steps": 42,
+          "root_slope": 22,
+          "query_seconds": 0.0004945780001435196,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 4,
+          "signed_scalar_residue": 18
+        },
+        {
+          "reference_scalar": 19,
+          "target": [
+            27,
+            1
+          ],
+          "lift": [
+            [
+              27,
+              3
+            ],
+            [
+              1,
+              26
+            ]
+          ],
+          "tangent": 17,
+          "division_recurrence_steps": 42,
+          "root_slope": 24,
+          "query_seconds": 0.0005143560001670267,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 23,
+          "signed_scalar_residue": 19
+        },
+        {
+          "reference_scalar": 20,
+          "target": [
+            8,
+            9
+          ],
+          "lift": [
+            [
+              8,
+              25
+            ],
+            [
+              9,
+              17
+            ]
+          ],
+          "tangent": 10,
+          "division_recurrence_steps": 42,
+          "root_slope": 23,
+          "query_seconds": 0.0005357069994715857,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 19,
+          "signed_scalar_residue": 20
+        },
+        {
+          "reference_scalar": 21,
+          "target": [
+            23,
+            7
+          ],
+          "lift": [
+            [
+              23,
+              6
+            ],
+            [
+              7,
+              27
+            ]
+          ],
+          "tangent": 27,
+          "division_recurrence_steps": 42,
+          "root_slope": 8,
+          "query_seconds": 0.0005316990000210353,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 11,
+          "signed_scalar_residue": 21
+        },
+        {
+          "reference_scalar": 22,
+          "target": [
+            23,
+            24
+          ],
+          "lift": [
+            [
+              23,
+              6
+            ],
+            [
+              24,
+              4
+            ]
+          ],
+          "tangent": 4,
+          "division_recurrence_steps": 42,
+          "root_slope": 23,
+          "query_seconds": 0.0005379909998737276,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 20,
+          "signed_scalar_residue": 10
+        },
+        {
+          "reference_scalar": 23,
+          "target": [
+            8,
+            22
+          ],
+          "lift": [
+            [
+              8,
+              25
+            ],
+            [
+              22,
+              14
+            ]
+          ],
+          "tangent": 21,
+          "division_recurrence_steps": 42,
+          "root_slope": 8,
+          "query_seconds": 0.0004957009996360284,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 12,
+          "signed_scalar_residue": 11
+        },
+        {
+          "reference_scalar": 24,
+          "target": [
+            27,
+            30
+          ],
+          "lift": [
+            [
+              27,
+              3
+            ],
+            [
+              30,
+              5
+            ]
+          ],
+          "tangent": 14,
+          "division_recurrence_steps": 42,
+          "root_slope": 7,
+          "query_seconds": 0.0005133140002726577,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 8,
+          "signed_scalar_residue": 12
+        },
+        {
+          "reference_scalar": 25,
+          "target": [
+            17,
+            7
+          ],
+          "lift": [
+            [
+              17,
+              26
+            ],
+            [
+              7,
+              27
+            ]
+          ],
+          "tangent": 24,
+          "division_recurrence_steps": 42,
+          "root_slope": 9,
+          "query_seconds": 0.0004976540003553964,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 27,
+          "signed_scalar_residue": 13
+        },
+        {
+          "reference_scalar": 26,
+          "target": [
+            20,
+            25
+          ],
+          "lift": [
+            [
+              20,
+              16
+            ],
+            [
+              25,
+              30
+            ]
+          ],
+          "tangent": 9,
+          "division_recurrence_steps": 42,
+          "root_slope": 26,
+          "query_seconds": 0.0005374299998948118,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 14,
+          "signed_scalar_residue": 14
+        },
+        {
+          "reference_scalar": 27,
+          "target": [
+            7,
+            25
+          ],
+          "lift": [
+            [
+              7,
+              18
+            ],
+            [
+              25,
+              30
+            ]
+          ],
+          "tangent": 14,
+          "division_recurrence_steps": 42,
+          "root_slope": 30,
+          "query_seconds": 0.0005026039998483611,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 8,
+          "signed_scalar_residue": 15
+        },
+        {
+          "reference_scalar": 28,
+          "target": [
+            11,
+            1
+          ],
+          "lift": [
+            [
+              11,
+              15
+            ],
+            [
+              1,
+              26
+            ]
+          ],
+          "tangent": 23,
+          "division_recurrence_steps": 42,
+          "root_slope": 11,
+          "query_seconds": 0.0005045179996159277,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 22,
+          "signed_scalar_residue": 16
+        },
+        {
+          "reference_scalar": 29,
+          "target": [
+            28,
+            10
+          ],
+          "lift": [
+            [
+              28,
+              10
+            ],
+            [
+              10,
+              12
+            ]
+          ],
+          "tangent": 16,
+          "division_recurrence_steps": 42,
+          "root_slope": 7,
+          "query_seconds": 0.0005689499994332436,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 18,
+          "signed_scalar_residue": 17
+        },
+        {
+          "reference_scalar": 30,
+          "target": [
+            6,
+            8
+          ],
+          "lift": [
+            [
+              6,
+              11
+            ],
+            [
+              8,
+              22
+            ]
+          ],
+          "tangent": 22,
+          "division_recurrence_steps": 42,
+          "root_slope": 21,
+          "query_seconds": 0.0004982149994248175,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 17,
+          "signed_scalar_residue": 18
+        },
+        {
+          "reference_scalar": 31,
+          "target": [
+            18,
+            21
+          ],
+          "lift": [
+            [
+              18,
+              2
+            ],
+            [
+              21,
+              19
+            ]
+          ],
+          "tangent": 3,
+          "division_recurrence_steps": 42,
+          "root_slope": 27,
+          "query_seconds": 0.0005417980000856915,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 15,
+          "signed_scalar_residue": 19
+        },
+        {
+          "reference_scalar": 32,
+          "target": [
+            14,
+            9
+          ],
+          "lift": [
+            [
+              14,
+              5
+            ],
+            [
+              9,
+              17
+            ]
+          ],
+          "tangent": 2,
+          "division_recurrence_steps": 42,
+          "root_slope": 22,
+          "query_seconds": 0.0005511459994522738,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 10,
+          "signed_scalar_residue": 20
+        },
+        {
+          "reference_scalar": 33,
+          "target": [
+            4,
+            25
+          ],
+          "lift": [
+            [
+              4,
+              28
+            ],
+            [
+              25,
+              30
+            ]
+          ],
+          "tangent": 8,
+          "division_recurrence_steps": 42,
+          "root_slope": 6,
+          "query_seconds": 0.0005504739992829855,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 9,
+          "signed_scalar_residue": 21
+        },
+        {
+          "reference_scalar": 34,
+          "target": [
+            9,
+            9
+          ],
+          "lift": [
+            [
+              9,
+              1
+            ],
+            [
+              9,
+              17
+            ]
+          ],
+          "tangent": 19,
+          "division_recurrence_steps": 42,
+          "root_slope": 17,
+          "query_seconds": 0.0004940669996358338,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 2,
+          "signed_scalar_residue": 22
+        },
+        {
+          "reference_scalar": 35,
+          "target": [
+            30,
+            23
+          ],
+          "lift": [
+            [
+              30,
+              24
+            ],
+            [
+              23,
+              9
+            ]
+          ],
+          "tangent": 14,
+          "division_recurrence_steps": 42,
+          "root_slope": 2,
+          "query_seconds": 0.0004983249991710181,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 8,
+          "signed_scalar_residue": 23
+        },
+        {
+          "reference_scalar": 36,
+          "target": [
+            25,
+            2
+          ],
+          "lift": [
+            [
+              25,
+              20
+            ],
+            [
+              2,
+              21
+            ]
+          ],
+          "tangent": 5,
+          "division_recurrence_steps": 42,
+          "root_slope": 24,
+          "query_seconds": 0.0005277909995129448,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 25,
+          "signed_scalar_residue": 24
+        },
+        {
+          "reference_scalar": 37,
+          "target": [
+            5,
+            29
+          ],
+          "lift": [
+            [
+              5,
+              4
+            ],
+            [
+              29,
+              10
+            ]
+          ],
+          "tangent": 30,
+          "division_recurrence_steps": 42,
+          "root_slope": 4,
+          "query_seconds": 0.0004963219998899149,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 26,
+          "signed_scalar_residue": 25
+        },
+        {
+          "reference_scalar": 38,
+          "target": [
+            26,
+            23
+          ],
+          "lift": [
+            [
+              26,
+              27
+            ],
+            [
+              23,
+              9
+            ]
+          ],
+          "tangent": 8,
+          "division_recurrence_steps": 42,
+          "root_slope": 19,
+          "query_seconds": 0.0004978850001862156,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 9,
+          "signed_scalar_residue": 26
+        },
+        {
+          "reference_scalar": 39,
+          "target": [
+            24,
+            1
+          ],
+          "lift": [
+            [
+              24,
+              13
+            ],
+            [
+              1,
+              26
+            ]
+          ],
+          "tangent": 22,
+          "division_recurrence_steps": 42,
+          "root_slope": 27,
+          "query_seconds": 0.0004986859994460247,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 17,
+          "signed_scalar_residue": 27
+        },
+        {
+          "reference_scalar": 40,
+          "target": [
+            22,
+            7
+          ],
+          "lift": [
+            [
+              22,
+              30
+            ],
+            [
+              7,
+              27
+            ]
+          ],
+          "tangent": 11,
+          "division_recurrence_steps": 42,
+          "root_slope": 14,
+          "query_seconds": 0.0006068510001568939,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 24,
+          "signed_scalar_residue": 28
+        },
+        {
+          "reference_scalar": 41,
+          "target": [
+            16,
+            21
+          ],
+          "lift": [
+            [
+              16,
+              19
+            ],
+            [
+              21,
+              19
+            ]
+          ],
+          "tangent": 13,
+          "division_recurrence_steps": 42,
+          "root_slope": 11,
+          "query_seconds": 0.0004907909997200477,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 3,
+          "signed_scalar_residue": 29
+        },
+        {
+          "reference_scalar": 42,
+          "target": [
+            1,
+            29
+          ],
+          "lift": [
+            [
+              1,
+              7
+            ],
+            [
+              29,
+              10
+            ]
+          ],
+          "tangent": 6,
+          "division_recurrence_steps": 42,
+          "root_slope": 20,
+          "query_seconds": 0.0004877760002273135,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 30,
+          "signed_scalar_residue": 30
+        }
+      ]
+    },
+    {
+      "curve": {
+        "p": 31,
+        "a": 0,
+        "b": 3,
+        "order": 43,
+        "generator": [
+          1,
+          2
+        ]
+      },
+      "direction": "scaling",
+      "a_linear": 0,
+      "b_linear": 18,
+      "generator_lift": [
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          6
+        ]
+      ],
+      "generator_tangent": 16,
+      "rows": [
+        {
+          "reference_scalar": 1,
+          "target": [
+            1,
+            2
+          ],
+          "lift": [
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              6
+            ]
+          ],
+          "tangent": 16,
+          "division_recurrence_steps": 42,
+          "root_slope": 11,
+          "query_seconds": 0.0005182730001251912,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 1,
+          "signed_scalar_residue": 1
+        },
+        {
+          "reference_scalar": 2,
+          "target": [
+            16,
+            10
+          ],
+          "lift": [
+            [
+              16,
+              1
+            ],
+            [
+              10,
+              30
+            ]
+          ],
+          "tangent": 14,
+          "division_recurrence_steps": 42,
+          "root_slope": 20,
+          "query_seconds": 0.0005351660001906566,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 28,
+          "signed_scalar_residue": 2
+        },
+        {
+          "reference_scalar": 3,
+          "target": [
+            22,
+            24
+          ],
+          "lift": [
+            [
+              22,
+              13
+            ],
+            [
+              24,
+              10
+            ]
+          ],
+          "tangent": 19,
+          "division_recurrence_steps": 42,
+          "root_slope": 17,
+          "query_seconds": 0.000516801000230771,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 7,
+          "signed_scalar_residue": 3
+        },
+        {
+          "reference_scalar": 4,
+          "target": [
+            24,
+            30
+          ],
+          "lift": [
+            [
+              24,
+              17
+            ],
+            [
+              30,
+              28
+            ]
+          ],
+          "tangent": 7,
+          "division_recurrence_steps": 42,
+          "root_slope": 4,
+          "query_seconds": 0.0005108800005473313,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 14,
+          "signed_scalar_residue": 4
+        },
+        {
+          "reference_scalar": 5,
+          "target": [
+            26,
+            8
+          ],
+          "lift": [
+            [
+              26,
+              21
+            ],
+            [
+              8,
+              24
+            ]
+          ],
+          "tangent": 11,
+          "division_recurrence_steps": 42,
+          "root_slope": 12,
+          "query_seconds": 0.0005327110002326663,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 22,
+          "signed_scalar_residue": 5
+        },
+        {
+          "reference_scalar": 6,
+          "target": [
+            5,
+            2
+          ],
+          "lift": [
+            [
+              5,
+              10
+            ],
+            [
+              2,
+              6
+            ]
+          ],
+          "tangent": 18,
+          "division_recurrence_steps": 42,
+          "root_slope": 27,
+          "query_seconds": 0.0005606939994322602,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 5,
+          "signed_scalar_residue": 6
+        },
+        {
+          "reference_scalar": 7,
+          "target": [
+            25,
+            29
+          ],
+          "lift": [
+            [
+              25,
+              19
+            ],
+            [
+              29,
+              25
+            ]
+          ],
+          "tangent": 3,
+          "division_recurrence_steps": 42,
+          "root_slope": 7,
+          "query_seconds": 0.0005008210000596591,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 6,
+          "signed_scalar_residue": 7
+        },
+        {
+          "reference_scalar": 8,
+          "target": [
+            30,
+            8
+          ],
+          "lift": [
+            [
+              30,
+              29
+            ],
+            [
+              8,
+              24
+            ]
+          ],
+          "tangent": 27,
+          "division_recurrence_steps": 42,
+          "root_slope": 29,
+          "query_seconds": 0.0005372499999793945,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 23,
+          "signed_scalar_residue": 8
+        },
+        {
+          "reference_scalar": 9,
+          "target": [
+            9,
+            22
+          ],
+          "lift": [
+            [
+              9,
+              18
+            ],
+            [
+              22,
+              4
+            ]
+          ],
+          "tangent": 30,
+          "division_recurrence_steps": 42,
+          "root_slope": 14,
+          "query_seconds": 0.0005696110001736088,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 29,
+          "signed_scalar_residue": 9
+        },
+        {
+          "reference_scalar": 10,
+          "target": [
+            4,
+            6
+          ],
+          "lift": [
+            [
+              4,
+              8
+            ],
+            [
+              6,
+              18
+            ]
+          ],
+          "tangent": 11,
+          "division_recurrence_steps": 42,
+          "root_slope": 25,
+          "query_seconds": 0.0005071919995316421,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 22,
+          "signed_scalar_residue": 10
+        },
+        {
+          "reference_scalar": 11,
+          "target": [
+            14,
+            22
+          ],
+          "lift": [
+            [
+              14,
+              28
+            ],
+            [
+              22,
+              4
+            ]
+          ],
+          "tangent": 26,
+          "division_recurrence_steps": 42,
+          "root_slope": 9,
+          "query_seconds": 0.000548470000467205,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 21,
+          "signed_scalar_residue": 11
+        },
+        {
+          "reference_scalar": 12,
+          "target": [
+            18,
+            10
+          ],
+          "lift": [
+            [
+              18,
+              5
+            ],
+            [
+              10,
+              30
+            ]
+          ],
+          "tangent": 8,
+          "division_recurrence_steps": 42,
+          "root_slope": 4,
+          "query_seconds": 0.0005475489997479599,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 16,
+          "signed_scalar_residue": 12
+        },
+        {
+          "reference_scalar": 13,
+          "target": [
+            6,
+            23
+          ],
+          "lift": [
+            [
+              6,
+              12
+            ],
+            [
+              23,
+              7
+            ]
+          ],
+          "tangent": 7,
+          "division_recurrence_steps": 42,
+          "root_slope": 10,
+          "query_seconds": 0.0005146069997863378,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 14,
+          "signed_scalar_residue": 13
+        },
+        {
+          "reference_scalar": 14,
+          "target": [
+            28,
+            21
+          ],
+          "lift": [
+            [
+              28,
+              25
+            ],
+            [
+              21,
+              1
+            ]
+          ],
+          "tangent": 22,
+          "division_recurrence_steps": 42,
+          "root_slope": 24,
+          "query_seconds": 0.0005443730005936231,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 13,
+          "signed_scalar_residue": 14
+        },
+        {
+          "reference_scalar": 15,
+          "target": [
+            11,
+            30
+          ],
+          "lift": [
+            [
+              11,
+              22
+            ],
+            [
+              30,
+              28
+            ]
+          ],
+          "tangent": 20,
+          "division_recurrence_steps": 42,
+          "root_slope": 20,
+          "query_seconds": 0.0005385719996411353,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 9,
+          "signed_scalar_residue": 15
+        },
+        {
+          "reference_scalar": 16,
+          "target": [
+            7,
+            6
+          ],
+          "lift": [
+            [
+              7,
+              14
+            ],
+            [
+              6,
+              18
+            ]
+          ],
+          "tangent": 27,
+          "division_recurrence_steps": 42,
+          "root_slope": 1,
+          "query_seconds": 0.0005326709997461876,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 23,
+          "signed_scalar_residue": 16
+        },
+        {
+          "reference_scalar": 17,
+          "target": [
+            20,
+            6
+          ],
+          "lift": [
+            [
+              20,
+              9
+            ],
+            [
+              6,
+              18
+            ]
+          ],
+          "tangent": 24,
+          "division_recurrence_steps": 42,
+          "root_slope": 5,
+          "query_seconds": 0.0004896289992757374,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 17,
+          "signed_scalar_residue": 17
+        },
+        {
+          "reference_scalar": 18,
+          "target": [
+            17,
+            24
+          ],
+          "lift": [
+            [
+              17,
+              3
+            ],
+            [
+              24,
+              10
+            ]
+          ],
+          "tangent": 2,
+          "division_recurrence_steps": 42,
+          "root_slope": 22,
+          "query_seconds": 0.0004952700001013,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 4,
+          "signed_scalar_residue": 18
+        },
+        {
+          "reference_scalar": 19,
+          "target": [
+            27,
+            1
+          ],
+          "lift": [
+            [
+              27,
+              23
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "tangent": 27,
+          "division_recurrence_steps": 42,
+          "root_slope": 24,
+          "query_seconds": 0.0005042760003561852,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 23,
+          "signed_scalar_residue": 19
+        },
+        {
+          "reference_scalar": 20,
+          "target": [
+            8,
+            9
+          ],
+          "lift": [
+            [
+              8,
+              16
+            ],
+            [
+              9,
+              27
+            ]
+          ],
+          "tangent": 25,
+          "division_recurrence_steps": 42,
+          "root_slope": 23,
+          "query_seconds": 0.000582755999857909,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 19,
+          "signed_scalar_residue": 20
+        },
+        {
+          "reference_scalar": 21,
+          "target": [
+            23,
+            7
+          ],
+          "lift": [
+            [
+              23,
+              15
+            ],
+            [
+              7,
+              21
+            ]
+          ],
+          "tangent": 21,
+          "division_recurrence_steps": 42,
+          "root_slope": 8,
+          "query_seconds": 0.0004906209996988764,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 11,
+          "signed_scalar_residue": 21
+        },
+        {
+          "reference_scalar": 22,
+          "target": [
+            23,
+            24
+          ],
+          "lift": [
+            [
+              23,
+              15
+            ],
+            [
+              24,
+              10
+            ]
+          ],
+          "tangent": 10,
+          "division_recurrence_steps": 42,
+          "root_slope": 23,
+          "query_seconds": 0.000493467000524106,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 20,
+          "signed_scalar_residue": 10
+        },
+        {
+          "reference_scalar": 23,
+          "target": [
+            8,
+            22
+          ],
+          "lift": [
+            [
+              8,
+              16
+            ],
+            [
+              22,
+              4
+            ]
+          ],
+          "tangent": 6,
+          "division_recurrence_steps": 42,
+          "root_slope": 8,
+          "query_seconds": 0.0005019629998059827,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 12,
+          "signed_scalar_residue": 11
+        },
+        {
+          "reference_scalar": 24,
+          "target": [
+            27,
+            30
+          ],
+          "lift": [
+            [
+              27,
+              23
+            ],
+            [
+              30,
+              28
+            ]
+          ],
+          "tangent": 4,
+          "division_recurrence_steps": 42,
+          "root_slope": 7,
+          "query_seconds": 0.0005420879997473094,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 8,
+          "signed_scalar_residue": 12
+        },
+        {
+          "reference_scalar": 25,
+          "target": [
+            17,
+            7
+          ],
+          "lift": [
+            [
+              17,
+              3
+            ],
+            [
+              7,
+              21
+            ]
+          ],
+          "tangent": 29,
+          "division_recurrence_steps": 42,
+          "root_slope": 9,
+          "query_seconds": 0.0004952399995090673,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 27,
+          "signed_scalar_residue": 13
+        },
+        {
+          "reference_scalar": 26,
+          "target": [
+            20,
+            25
+          ],
+          "lift": [
+            [
+              20,
+              9
+            ],
+            [
+              25,
+              13
+            ]
+          ],
+          "tangent": 7,
+          "division_recurrence_steps": 42,
+          "root_slope": 26,
+          "query_seconds": 0.0005026839999118238,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 14,
+          "signed_scalar_residue": 14
+        },
+        {
+          "reference_scalar": 27,
+          "target": [
+            7,
+            25
+          ],
+          "lift": [
+            [
+              7,
+              14
+            ],
+            [
+              25,
+              13
+            ]
+          ],
+          "tangent": 4,
+          "division_recurrence_steps": 42,
+          "root_slope": 30,
+          "query_seconds": 0.0005098279998492217,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 8,
+          "signed_scalar_residue": 15
+        },
+        {
+          "reference_scalar": 28,
+          "target": [
+            11,
+            1
+          ],
+          "lift": [
+            [
+              11,
+              22
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "tangent": 11,
+          "division_recurrence_steps": 42,
+          "root_slope": 11,
+          "query_seconds": 0.0005736590001106379,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 22,
+          "signed_scalar_residue": 16
+        },
+        {
+          "reference_scalar": 29,
+          "target": [
+            28,
+            10
+          ],
+          "lift": [
+            [
+              28,
+              25
+            ],
+            [
+              10,
+              30
+            ]
+          ],
+          "tangent": 9,
+          "division_recurrence_steps": 42,
+          "root_slope": 7,
+          "query_seconds": 0.0004980949997843709,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 18,
+          "signed_scalar_residue": 17
+        },
+        {
+          "reference_scalar": 30,
+          "target": [
+            6,
+            8
+          ],
+          "lift": [
+            [
+              6,
+              12
+            ],
+            [
+              8,
+              24
+            ]
+          ],
+          "tangent": 24,
+          "division_recurrence_steps": 42,
+          "root_slope": 21,
+          "query_seconds": 0.0005581790001087938,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 17,
+          "signed_scalar_residue": 18
+        },
+        {
+          "reference_scalar": 31,
+          "target": [
+            18,
+            21
+          ],
+          "lift": [
+            [
+              18,
+              5
+            ],
+            [
+              21,
+              1
+            ]
+          ],
+          "tangent": 23,
+          "division_recurrence_steps": 42,
+          "root_slope": 27,
+          "query_seconds": 0.0005459659996631672,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 15,
+          "signed_scalar_residue": 19
+        },
+        {
+          "reference_scalar": 32,
+          "target": [
+            14,
+            9
+          ],
+          "lift": [
+            [
+              14,
+              28
+            ],
+            [
+              9,
+              27
+            ]
+          ],
+          "tangent": 5,
+          "division_recurrence_steps": 42,
+          "root_slope": 22,
+          "query_seconds": 0.0005112500002724119,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 10,
+          "signed_scalar_residue": 20
+        },
+        {
+          "reference_scalar": 33,
+          "target": [
+            4,
+            25
+          ],
+          "lift": [
+            [
+              4,
+              8
+            ],
+            [
+              25,
+              13
+            ]
+          ],
+          "tangent": 20,
+          "division_recurrence_steps": 42,
+          "root_slope": 6,
+          "query_seconds": 0.0004941679999319604,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 9,
+          "signed_scalar_residue": 21
+        },
+        {
+          "reference_scalar": 34,
+          "target": [
+            9,
+            9
+          ],
+          "lift": [
+            [
+              9,
+              18
+            ],
+            [
+              9,
+              27
+            ]
+          ],
+          "tangent": 1,
+          "division_recurrence_steps": 42,
+          "root_slope": 17,
+          "query_seconds": 0.0004894090006928309,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 2,
+          "signed_scalar_residue": 22
+        },
+        {
+          "reference_scalar": 35,
+          "target": [
+            30,
+            23
+          ],
+          "lift": [
+            [
+              30,
+              29
+            ],
+            [
+              23,
+              7
+            ]
+          ],
+          "tangent": 4,
+          "division_recurrence_steps": 42,
+          "root_slope": 2,
+          "query_seconds": 0.0004920939991279738,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 8,
+          "signed_scalar_residue": 23
+        },
+        {
+          "reference_scalar": 36,
+          "target": [
+            25,
+            2
+          ],
+          "lift": [
+            [
+              25,
+              19
+            ],
+            [
+              2,
+              6
+            ]
+          ],
+          "tangent": 28,
+          "division_recurrence_steps": 42,
+          "root_slope": 24,
+          "query_seconds": 0.0004890379996140837,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 25,
+          "signed_scalar_residue": 24
+        },
+        {
+          "reference_scalar": 37,
+          "target": [
+            5,
+            29
+          ],
+          "lift": [
+            [
+              5,
+              10
+            ],
+            [
+              29,
+              25
+            ]
+          ],
+          "tangent": 13,
+          "division_recurrence_steps": 42,
+          "root_slope": 4,
+          "query_seconds": 0.0004875150007137563,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 26,
+          "signed_scalar_residue": 25
+        },
+        {
+          "reference_scalar": 38,
+          "target": [
+            26,
+            23
+          ],
+          "lift": [
+            [
+              26,
+              21
+            ],
+            [
+              23,
+              7
+            ]
+          ],
+          "tangent": 20,
+          "division_recurrence_steps": 42,
+          "root_slope": 19,
+          "query_seconds": 0.0004930160002913908,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 9,
+          "signed_scalar_residue": 26
+        },
+        {
+          "reference_scalar": 39,
+          "target": [
+            24,
+            1
+          ],
+          "lift": [
+            [
+              24,
+              17
+            ],
+            [
+              1,
+              3
+            ]
+          ],
+          "tangent": 24,
+          "division_recurrence_steps": 42,
+          "root_slope": 27,
+          "query_seconds": 0.000495248999868636,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 17,
+          "signed_scalar_residue": 27
+        },
+        {
+          "reference_scalar": 40,
+          "target": [
+            22,
+            7
+          ],
+          "lift": [
+            [
+              22,
+              13
+            ],
+            [
+              7,
+              21
+            ]
+          ],
+          "tangent": 12,
+          "division_recurrence_steps": 42,
+          "root_slope": 14,
+          "query_seconds": 0.0004886980004812358,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 24,
+          "signed_scalar_residue": 28
+        },
+        {
+          "reference_scalar": 41,
+          "target": [
+            16,
+            21
+          ],
+          "lift": [
+            [
+              16,
+              1
+            ],
+            [
+              21,
+              1
+            ]
+          ],
+          "tangent": 17,
+          "division_recurrence_steps": 42,
+          "root_slope": 11,
+          "query_seconds": 0.0004898899996987893,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 3,
+          "signed_scalar_residue": 29
+        },
+        {
+          "reference_scalar": 42,
+          "target": [
+            1,
+            29
+          ],
+          "lift": [
+            [
+              1,
+              2
+            ],
+            [
+              29,
+              25
+            ]
+          ],
+          "tangent": 15,
+          "division_recurrence_steps": 42,
+          "root_slope": 20,
+          "query_seconds": 0.0004952299996148213,
+          "query_group_additions": 9,
+          "naive_tangent_ratio": 30,
+          "signed_scalar_residue": 30
+        }
+      ]
+    }
+  ],
+  "public_trials": [
+    {
+      "instance": {
+        "curve": {
+          "p": 509,
+          "a": 3,
+          "b": 3,
+          "order": 541,
+          "generator": [
+            2,
+            148
+          ]
+        },
+        "target": [
+          437,
+          271
+        ],
+        "trial": 0
+      },
+      "cases": [
+        {
+          "coefficient_direction": [
+            1,
+            0
+          ],
+          "generator_lift": [
+            [
+              2,
+              286
+            ],
+            [
+              148,
+              269
+            ]
+          ],
+          "target_lift": [
+            [
+              437,
+              68
+            ],
+            [
+              271,
+              400
+            ]
+          ],
+          "generator_info": {
+            "tangent": 197,
+            "division_recurrence_steps": 120,
+            "root_slope": 150,
+            "query_seconds": 0.0011736160004147678,
+            "query_group_additions": 14
+          },
+          "target_info": {
+            "tangent": 218,
+            "division_recurrence_steps": 120,
+            "root_slope": 267,
+            "query_seconds": 0.001205087000016647,
+            "query_group_additions": 14
+          },
+          "setup_seconds": 3.244099934818223e-05,
+          "seconds": 0.0024214139994001016
+        },
+        {
+          "coefficient_direction": [
+            0,
+            1
+          ],
+          "generator_lift": [
+            [
+              2,
+              262
+            ],
+            [
+              148,
+              15
+            ]
+          ],
+          "target_lift": [
+            [
+              437,
+              286
+            ],
+            [
+              271,
+              33
+            ]
+          ],
+          "generator_info": {
+            "tangent": 362,
+            "division_recurrence_steps": 120,
+            "root_slope": 150,
+            "query_seconds": 0.0011679469998853165,
+            "query_group_additions": 14
+          },
+          "target_info": {
+            "tangent": 348,
+            "division_recurrence_steps": 120,
+            "root_slope": 267,
+            "query_seconds": 0.0011035239995180746,
+            "query_group_additions": 14
+          },
+          "setup_seconds": 3.697000011015916e-05,
+          "seconds": 0.0023141520005083294
+        }
+      ],
+      "reference_scalar": 354
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 509,
+          "a": 3,
+          "b": 3,
+          "order": 541,
+          "generator": [
+            2,
+            148
+          ]
+        },
+        "target": [
+          381,
+          458
+        ],
+        "trial": 1
+      },
+      "cases": [
+        {
+          "coefficient_direction": [
+            1,
+            0
+          ],
+          "generator_lift": [
+            [
+              2,
+              286
+            ],
+            [
+              148,
+              269
+            ]
+          ],
+          "target_lift": [
+            [
+              381,
+              25
+            ],
+            [
+              458,
+              404
+            ]
+          ],
+          "generator_info": {
+            "tangent": 197,
+            "division_recurrence_steps": 120,
+            "root_slope": 150,
+            "query_seconds": 0.0011422469997341977,
+            "query_group_additions": 14
+          },
+          "target_info": {
+            "tangent": 384,
+            "division_recurrence_steps": 120,
+            "root_slope": 132,
+            "query_seconds": 0.001133531000050425,
+            "query_group_additions": 14
+          },
+          "setup_seconds": 2.4375999601033982e-05,
+          "seconds": 0.002304632999766909
+        },
+        {
+          "coefficient_direction": [
+            0,
+            1
+          ],
+          "generator_lift": [
+            [
+              2,
+              262
+            ],
+            [
+              148,
+              15
+            ]
+          ],
+          "target_lift": [
+            [
+              381,
+              365
+            ],
+            [
+              458,
+              316
+            ]
+          ],
+          "generator_info": {
+            "tangent": 362,
+            "division_recurrence_steps": 120,
+            "root_slope": 150,
+            "query_seconds": 0.0011330099996484932,
+            "query_group_additions": 14
+          },
+          "target_info": {
+            "tangent": 211,
+            "division_recurrence_steps": 120,
+            "root_slope": 132,
+            "query_seconds": 0.0012467960004869383,
+            "query_group_additions": 14
+          },
+          "setup_seconds": 2.383599985478213e-05,
+          "seconds": 0.002421735000098124
+        }
+      ],
+      "reference_scalar": 342
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 2039,
+          "a": 1,
+          "b": 8,
+          "order": 2113,
+          "generator": [
+            0,
+            637
+          ]
+        },
+        "target": [
+          1764,
+          713
+        ],
+        "trial": 0
+      },
+      "cases": [
+        {
+          "coefficient_direction": [
+            1,
+            0
+          ],
+          "generator_lift": [
+            [
+              0,
+              1250
+            ],
+            [
+              637,
+              65
+            ]
+          ],
+          "target_lift": [
+            [
+              1764,
+              1185
+            ],
+            [
+              713,
+              1155
+            ]
+          ],
+          "generator_info": {
+            "tangent": 65,
+            "division_recurrence_steps": 165,
+            "root_slope": 1290,
+            "query_seconds": 0.0015633259999958682,
+            "query_group_additions": 14
+          },
+          "target_info": {
+            "tangent": 1598,
+            "division_recurrence_steps": 165,
+            "root_slope": 985,
+            "query_seconds": 0.0016280299996651593,
+            "query_group_additions": 14
+          },
+          "setup_seconds": 2.7672999749484006e-05,
+          "seconds": 0.0032301490000463673
+        },
+        {
+          "coefficient_direction": [
+            0,
+            1
+          ],
+          "generator_lift": [
+            [
+              0,
+              1595
+            ],
+            [
+              637,
+              1861
+            ]
+          ],
+          "target_lift": [
+            [
+              1764,
+              1504
+            ],
+            [
+              713,
+              1605
+            ]
+          ],
+          "generator_info": {
+            "tangent": 1184,
+            "division_recurrence_steps": 165,
+            "root_slope": 1290,
+            "query_seconds": 0.002154017000066233,
+            "query_group_additions": 14
+          },
+          "target_info": {
+            "tangent": 1980,
+            "division_recurrence_steps": 165,
+            "root_slope": 985,
+            "query_seconds": 0.0019066969998675631,
+            "query_group_additions": 14
+          },
+          "setup_seconds": 3.8594000216107816e-05,
+          "seconds": 0.004110720000426227
+        }
+      ],
+      "reference_scalar": 2089
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 2039,
+          "a": 1,
+          "b": 8,
+          "order": 2113,
+          "generator": [
+            0,
+            637
+          ]
+        },
+        "target": [
+          1264,
+          1620
+        ],
+        "trial": 1
+      },
+      "cases": [
+        {
+          "coefficient_direction": [
+            1,
+            0
+          ],
+          "generator_lift": [
+            [
+              0,
+              1250
+            ],
+            [
+              637,
+              65
+            ]
+          ],
+          "target_lift": [
+            [
+              1264,
+              650
+            ],
+            [
+              1620,
+              751
+            ]
+          ],
+          "generator_info": {
+            "tangent": 65,
+            "division_recurrence_steps": 165,
+            "root_slope": 1290,
+            "query_seconds": 0.0014746180004294729,
+            "query_group_additions": 14
+          },
+          "target_info": {
+            "tangent": 1391,
+            "division_recurrence_steps": 165,
+            "root_slope": 498,
+            "query_seconds": 0.00158265299978666,
+            "query_group_additions": 14
+          },
+          "setup_seconds": 2.6390000130049884e-05,
+          "seconds": 0.003089923000516137
+        },
+        {
+          "coefficient_direction": [
+            0,
+            1
+          ],
+          "generator_lift": [
+            [
+              0,
+              1595
+            ],
+            [
+              637,
+              1861
+            ]
+          ],
+          "target_lift": [
+            [
+              1264,
+              1018
+            ],
+            [
+              1620,
+              1398
+            ]
+          ],
+          "generator_info": {
+            "tangent": 1184,
+            "division_recurrence_steps": 165,
+            "root_slope": 1290,
+            "query_seconds": 0.0014870009999867762,
+            "query_group_additions": 14
+          },
+          "target_info": {
+            "tangent": 792,
+            "division_recurrence_steps": 165,
+            "root_slope": 498,
+            "query_seconds": 0.0015284600003724336,
+            "query_group_additions": 14
+          },
+          "setup_seconds": 2.720199972827686e-05,
+          "seconds": 0.0030470219999187975
+        }
+      ],
+      "reference_scalar": 560
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 8191,
+          "a": 0,
+          "b": 7,
+          "order": 8011,
+          "generator": [
+            1,
+            256
+          ]
+        },
+        "target": [
+          1879,
+          1171
+        ],
+        "trial": 0
+      },
+      "cases": [
+        {
+          "coefficient_direction": [
+            1,
+            0
+          ],
+          "generator_lift": [
+            [
+              1,
+              15
+            ],
+            [
+              256,
+              736
+            ]
+          ],
+          "target_lift": [
+            [
+              1879,
+              1776
+            ],
+            [
+              1171,
+              7958
+            ]
+          ],
+          "generator_info": {
+            "tangent": 240,
+            "division_recurrence_steps": 219,
+            "root_slope": 398,
+            "query_seconds": 0.0019434169998930884,
+            "query_group_additions": 21
+          },
+          "target_info": {
+            "tangent": 1036,
+            "division_recurrence_steps": 219,
+            "root_slope": 4681,
+            "query_seconds": 0.0021434870004668483,
+            "query_group_additions": 21
+          },
+          "setup_seconds": 3.633899996202672e-05,
+          "seconds": 0.004128102999857219
+        },
+        {
+          "coefficient_direction": [
+            0,
+            1
+          ],
+          "generator_lift": [
+            [
+              1,
+              7801
+            ],
+            [
+              256,
+              5869
+            ]
+          ],
+          "target_lift": [
+            [
+              1879,
+              4380
+            ],
+            [
+              1171,
+              3009
+            ]
+          ],
+          "generator_info": {
+            "tangent": 1951,
+            "division_recurrence_steps": 219,
+            "root_slope": 398,
+            "query_seconds": 0.0019771219995163847,
+            "query_group_additions": 21
+          },
+          "target_info": {
+            "tangent": 2555,
+            "division_recurrence_steps": 219,
+            "root_slope": 4681,
+            "query_seconds": 0.001896308000141289,
+            "query_group_additions": 21
+          },
+          "setup_seconds": 3.752100019482896e-05,
+          "seconds": 0.00391574000059336
+        }
+      ],
+      "reference_scalar": 1132
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 8191,
+          "a": 0,
+          "b": 7,
+          "order": 8011,
+          "generator": [
+            1,
+            256
+          ]
+        },
+        "target": [
+          2034,
+          6153
+        ],
+        "trial": 1
+      },
+      "cases": [
+        {
+          "coefficient_direction": [
+            1,
+            0
+          ],
+          "generator_lift": [
+            [
+              1,
+              15
+            ],
+            [
+              256,
+              736
+            ]
+          ],
+          "target_lift": [
+            [
+              2034,
+              6143
+            ],
+            [
+              6153,
+              5433
+            ]
+          ],
+          "generator_info": {
+            "tangent": 240,
+            "division_recurrence_steps": 219,
+            "root_slope": 398,
+            "query_seconds": 0.001943236999977671,
+            "query_group_additions": 21
+          },
+          "target_info": {
+            "tangent": 105,
+            "division_recurrence_steps": 219,
+            "root_slope": 6742,
+            "query_seconds": 0.001967412999874796,
+            "query_group_additions": 21
+          },
+          "setup_seconds": 3.4996999602299184e-05,
+          "seconds": 0.003951127000618726
+        },
+        {
+          "coefficient_direction": [
+            0,
+            1
+          ],
+          "generator_lift": [
+            [
+              1,
+              7801
+            ],
+            [
+              256,
+              5869
+            ]
+          ],
+          "target_lift": [
+            [
+              2034,
+              1267
+            ],
+            [
+              6153,
+              4535
+            ]
+          ],
+          "generator_info": {
+            "tangent": 1951,
+            "division_recurrence_steps": 219,
+            "root_slope": 398,
+            "query_seconds": 0.0019523350001691142,
+            "query_group_additions": 21
+          },
+          "target_info": {
+            "tangent": 275,
+            "division_recurrence_steps": 219,
+            "root_slope": 6742,
+            "query_seconds": 0.0019264559996372554,
+            "query_group_additions": 21
+          },
+          "setup_seconds": 3.673999981401721e-05,
+          "seconds": 0.003919818000213127
+        }
+      ],
+      "reference_scalar": 7762
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 32749,
+          "a": 2,
+          "b": 7,
+          "order": 32707,
+          "generator": [
+            6,
+            5492
+          ]
+        },
+        "target": [
+          19405,
+          15886
+        ],
+        "trial": 0
+      },
+      "cases": [
+        {
+          "coefficient_direction": [
+            1,
+            0
+          ],
+          "generator_lift": [
+            [
+              6,
+              6082
+            ],
+            [
+              5492,
+              31182
+            ]
+          ],
+          "target_lift": [
+            [
+              19405,
+              9531
+            ],
+            [
+              15886,
+              5436
+            ]
+          ],
+          "generator_info": {
+            "tangent": 23966,
+            "division_recurrence_steps": 258,
+            "root_slope": 5090,
+            "query_seconds": 0.0023796149998815963,
+            "query_group_additions": 25
+          },
+          "target_info": {
+            "tangent": 3778,
+            "division_recurrence_steps": 258,
+            "root_slope": 24349,
+            "query_seconds": 0.002271699999255361,
+            "query_group_additions": 25
+          },
+          "setup_seconds": 4.8982999942381866e-05,
+          "seconds": 0.004706400000031863
+        },
+        {
+          "coefficient_direction": [
+            0,
+            1
+          ],
+          "generator_lift": [
+            [
+              6,
+              19115
+            ],
+            [
+              5492,
+              17845
+            ]
+          ],
+          "target_lift": [
+            [
+              19405,
+              6906
+            ],
+            [
+              15886,
+              18813
+            ]
+          ],
+          "generator_info": {
+            "tangent": 16415,
+            "division_recurrence_steps": 258,
+            "root_slope": 5090,
+            "query_seconds": 0.0023024190004434786,
+            "query_group_additions": 25
+          },
+          "target_info": {
+            "tangent": 9345,
+            "division_recurrence_steps": 258,
+            "root_slope": 24349,
+            "query_seconds": 0.002345760999560298,
+            "query_group_additions": 25
+          },
+          "setup_seconds": 4.970400004822295e-05,
+          "seconds": 0.004704998000306659
+        }
+      ],
+      "reference_scalar": 3737
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 32749,
+          "a": 2,
+          "b": 7,
+          "order": 32707,
+          "generator": [
+            6,
+            5492
+          ]
+        },
+        "target": [
+          24588,
+          6290
+        ],
+        "trial": 1
+      },
+      "cases": [
+        {
+          "coefficient_direction": [
+            1,
+            0
+          ],
+          "generator_lift": [
+            [
+              6,
+              6082
+            ],
+            [
+              5492,
+              31182
+            ]
+          ],
+          "target_lift": [
+            [
+              24588,
+              28776
+            ],
+            [
+              6290,
+              264
+            ]
+          ],
+          "generator_info": {
+            "tangent": 23966,
+            "division_recurrence_steps": 258,
+            "root_slope": 5090,
+            "query_seconds": 0.0023284179997062893,
+            "query_group_additions": 25
+          },
+          "target_info": {
+            "tangent": 7281,
+            "division_recurrence_steps": 258,
+            "root_slope": 21160,
+            "query_seconds": 0.002294494000125269,
+            "query_group_additions": 25
+          },
+          "setup_seconds": 4.992499998479616e-05,
+          "seconds": 0.004678748000515043
+        },
+        {
+          "coefficient_direction": [
+            0,
+            1
+          ],
+          "generator_lift": [
+            [
+              6,
+              19115
+            ],
+            [
+              5492,
+              17845
+            ]
+          ],
+          "target_lift": [
+            [
+              24588,
+              9725
+            ],
+            [
+              6290,
+              399
+            ]
+          ],
+          "generator_info": {
+            "tangent": 16415,
+            "division_recurrence_steps": 258,
+            "root_slope": 5090,
+            "query_seconds": 0.002296558000125515,
+            "query_group_additions": 25
+          },
+          "target_info": {
+            "tangent": 26541,
+            "division_recurrence_steps": 258,
+            "root_slope": 21160,
+            "query_seconds": 0.0022877499995956896,
+            "query_group_additions": 25
+          },
+          "setup_seconds": 4.73000000056345e-05,
+          "seconds": 0.0046383319995584316
+        }
+      ],
+      "reference_scalar": 15455
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 131071,
+          "a": 3,
+          "b": 2,
+          "order": 131321,
+          "generator": [
+            0,
+            512
+          ]
+        },
+        "target": [
+          92408,
+          71960
+        ],
+        "trial": 0
+      },
+      "cases": [
+        {
+          "coefficient_direction": [
+            1,
+            0
+          ],
+          "generator_lift": [
+            [
+              0,
+              51344
+            ],
+            [
+              512,
+              55446
+            ]
+          ],
+          "target_lift": [
+            [
+              92408,
+              127041
+            ],
+            [
+              71960,
+              34455
+            ]
+          ],
+          "generator_info": {
+            "tangent": 18482,
+            "division_recurrence_steps": 318,
+            "root_slope": 115674,
+            "query_seconds": 0.0028770789995178347,
+            "query_group_additions": 24
+          },
+          "target_info": {
+            "tangent": 83249,
+            "division_recurrence_steps": 318,
+            "root_slope": 126250,
+            "query_seconds": 0.0028878000002805493,
+            "query_group_additions": 24
+          },
+          "setup_seconds": 5.720900026062736e-05,
+          "seconds": 0.005828399000165518
+        },
+        {
+          "coefficient_direction": [
+            0,
+            1
+          ],
+          "generator_lift": [
+            [
+              0,
+              79727
+            ],
+            [
+              512,
+              75753
+            ]
+          ],
+          "target_lift": [
+            [
+              92408,
+              106812
+            ],
+            [
+              71960,
+              114606
+            ]
+          ],
+          "generator_info": {
+            "tangent": 112589,
+            "division_recurrence_steps": 318,
+            "root_slope": 115674,
+            "query_seconds": 0.0029303100000106497,
+            "query_group_additions": 24
+          },
+          "target_info": {
+            "tangent": 43158,
+            "division_recurrence_steps": 318,
+            "root_slope": 126250,
+            "query_seconds": 0.0028498079991550185,
+            "query_group_additions": 24
+          },
+          "setup_seconds": 6.0645999838015996e-05,
+          "seconds": 0.00584772599995631
+        }
+      ],
+      "reference_scalar": 43133
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 131071,
+          "a": 3,
+          "b": 2,
+          "order": 131321,
+          "generator": [
+            0,
+            512
+          ]
+        },
+        "target": [
+          7967,
+          29819
+        ],
+        "trial": 1
+      },
+      "cases": [
+        {
+          "coefficient_direction": [
+            1,
+            0
+          ],
+          "generator_lift": [
+            [
+              0,
+              51344
+            ],
+            [
+              512,
+              55446
+            ]
+          ],
+          "target_lift": [
+            [
+              7967,
+              120251
+            ],
+            [
+              29819,
+              8710
+            ]
+          ],
+          "generator_info": {
+            "tangent": 18482,
+            "division_recurrence_steps": 318,
+            "root_slope": 115674,
+            "query_seconds": 0.002836721999301517,
+            "query_group_additions": 24
+          },
+          "target_info": {
+            "tangent": 107959,
+            "division_recurrence_steps": 318,
+            "root_slope": 38203,
+            "query_seconds": 0.0029016759999649366,
+            "query_group_additions": 24
+          },
+          "setup_seconds": 5.607599996437784e-05,
+          "seconds": 0.00580105800054298
+        },
+        {
+          "coefficient_direction": [
+            0,
+            1
+          ],
+          "generator_lift": [
+            [
+              0,
+              79727
+            ],
+            [
+              512,
+              75753
+            ]
+          ],
+          "target_lift": [
+            [
+              7967,
+              33993
+            ],
+            [
+              29819,
+              97048
+            ]
+          ],
+          "generator_info": {
+            "tangent": 112589,
+            "division_recurrence_steps": 318,
+            "root_slope": 115674,
+            "query_seconds": 0.0028764980006599217,
+            "query_group_additions": 24
+          },
+          "target_info": {
+            "tangent": 22508,
+            "division_recurrence_steps": 318,
+            "root_slope": 38203,
+            "query_seconds": 0.002865796999685699,
+            "query_group_additions": 24
+          },
+          "setup_seconds": 6.492299962701509e-05,
+          "seconds": 0.005812207999952079
+        }
+      ],
+      "reference_scalar": 44429
+    }
+  ],
+  "counterexample": {
+    "curve": {
+      "p": 13,
+      "a": 0,
+      "b": 2,
+      "order": 19,
+      "generator": [
+        1,
+        4
+      ]
+    },
+    "target": [
+      2,
+      7
+    ],
+    "reference_scalar": 2,
+    "scale": 4,
+    "coefficient_direction": [
+      0,
+      9
+    ],
+    "lifted_generator": [
+      [
+        1,
+        8
+      ],
+      [
+        4,
+        9
+      ]
+    ],
+    "lifted_target": [
+      [
+        2,
+        3
+      ],
+      [
+        7,
+        6
+      ]
+    ],
+    "generator_tangent": 1,
+    "target_tangent": 3,
+    "tangent_addition_defect": 1,
+    "moving_curve_product": {
+      "value": 0,
+      "x_derivative": 2,
+      "generator_derivative": 7,
+      "labels": "half"
+    },
+    "odd_moving_curve_product": {
+      "value": 0,
+      "x_derivative": 2,
+      "generator_derivative": 7,
+      "labels": "odd"
+    },
+    "fixed_curve_product": {
+      "value": 0,
+      "x_derivative": 2,
+      "generator_derivative": 9,
+      "labels": "half",
+      "factors": 9,
+      "dual_group_additions": 8,
+      "validation_group_additions": 14,
+      "seconds": 0.00014614799965784186,
+      "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+    },
+    "incorrect_family_rejected": true
+  },
+  "source_sha256": "108940066ea240d4d6bc0c6b8a8425bc8b0cd54a47a7c22f1bce906ecf04ad73",
+  "source_url": "https://arxiv.org/pdf/math/0703906v1",
+  "fixture_sha256": "93251a32a625830b76738a71822fef544fdad4bbd11cf5bffc830a41c58b9f5e",
+  "cost_scope": "Each public case charges curve validation and three known-index division recurrences per point, including the final torsion check. Reference BSGS and known-index relation checks are diagnostic and run afterwards. The logarithmic arithmetic bound assumes validated inputs; the prototype uses trial-division primality validation.",
+  "conclusion": "Prime-to-characteristic torsion lifts are cheap and preserve Q=kG. Their coordinate tangents are not additive scalar labels. Changing the curve changes the derivative family, so these values do not implement the fixed-curve kernel-jet oracle."
+}

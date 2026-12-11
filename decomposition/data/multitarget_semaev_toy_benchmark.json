@@ -1,0 +1,117 @@
+{
+  "status": "toy_multitarget_solver_benchmark_not_a_p256_attack",
+  "curve": {
+    "p": 509,
+    "a": 3,
+    "b": 3,
+    "group_order": 541
+  },
+  "interval_width": 8,
+  "intervals": [
+    {
+      "lower": 136,
+      "upper": 144
+    },
+    {
+      "lower": 56,
+      "upper": 64
+    },
+    {
+      "lower": 256,
+      "upper": 264
+    },
+    {
+      "lower": 240,
+      "upper": 248
+    }
+  ],
+  "factor_base_x_orbit_sizes": [
+    3,
+    4,
+    7,
+    6
+  ],
+  "mean_exact_models_per_selected_target": 15.0,
+  "records": [
+    {
+      "batch_size": 1,
+      "target_x_values": [
+        6
+      ],
+      "expected_relation_models": 15,
+      "status": "solved",
+      "algebraic_degree": 15,
+      "rational_roots_returned": 15,
+      "all_models_lift_verified": true,
+      "root_set_matches_exact_reference": true,
+      "msolve_seconds": 8.009186232999127,
+      "factor_roots_seconds": 0.007052465000015218,
+      "solver_statistics": {
+        "pairs_reduced": 64451,
+        "rows_reduced": 129418,
+        "zero_reductions": 42160,
+        "basis_terms": 3323,
+        "max_matrix_entries": 584954412,
+        "max_pair_degree": 12
+      }
+    },
+    {
+      "batch_size": 2,
+      "target_x_values": [
+        6,
+        63
+      ],
+      "expected_relation_models": 30,
+      "status": "unknown",
+      "algebraic_degree": 0,
+      "rational_roots_returned": 0,
+      "all_models_lift_verified": true,
+      "root_set_matches_exact_reference": false,
+      "msolve_seconds": 20.00851350300036,
+      "factor_roots_seconds": 1.4047000149730593e-05,
+      "solver_statistics": {}
+    },
+    {
+      "batch_size": 4,
+      "target_x_values": [
+        6,
+        63,
+        117,
+        152
+      ],
+      "expected_relation_models": 60,
+      "status": "unknown",
+      "algebraic_degree": 0,
+      "rational_roots_returned": 0,
+      "all_models_lift_verified": true,
+      "root_set_matches_exact_reference": false,
+      "msolve_seconds": 20.01892432400018,
+      "factor_roots_seconds": 9.227000191458501e-06,
+      "solver_statistics": {}
+    },
+    {
+      "batch_size": 8,
+      "target_x_values": [
+        6,
+        63,
+        117,
+        152,
+        212,
+        233,
+        243,
+        257
+      ],
+      "expected_relation_models": 120,
+      "status": "unknown",
+      "algebraic_degree": 0,
+      "rational_roots_returned": 0,
+      "all_models_lift_verified": true,
+      "root_set_matches_exact_reference": false,
+      "msolve_seconds": 20.02436476999901,
+      "factor_roots_seconds": 7.72500061430037e-06,
+      "solver_statistics": {}
+    }
+  ],
+  "log2_solver_time_vs_log2_batch_size_slope": null,
+  "scope_limit": "This is msolve/F4 on a p=509, four-leaf S_5 system. It does not transfer to P-256 or predict S_8 cost; it only checks whether adding an M-root target-coordinate polynomial batches outputs sublinearly in this toy setting."
+}

@@ -1,0 +1,3508 @@
+{
+  "complete": true,
+  "status": "exact_half_label_jet_with_square_root_setup",
+  "trials": [
+    {
+      "instance": {
+        "curve": {
+          "p": 509,
+          "a": 3,
+          "b": 3,
+          "order": 541,
+          "generator": [
+            2,
+            148
+          ]
+        },
+        "target": [
+          437,
+          271
+        ],
+        "trial": 0
+      },
+      "runs": [
+        {
+          "polynomial_roots": 270,
+          "giant_records": 12,
+          "baby_records": 11,
+          "tail_records": 6,
+          "index_records": 29,
+          "membership_degree": 12,
+          "setup_seconds": 0.00034453199987183325,
+          "setup_complete": true,
+          "setup_group_additions": 78,
+          "setup_polynomials": {
+            "polynomial_jet_products": 21,
+            "resultant_calls": 1,
+            "extended_gcd_calls": 1,
+            "common_root_degrees": [
+              0
+            ]
+          },
+          "budget_kind": "cooperative; native operations are not interrupted",
+          "status": "recovered",
+          "certificate": {
+            "columns": [],
+            "U": 187,
+            "V": 1,
+            "scalar": 354,
+            "terms": [
+              {
+                "weight": 1,
+                "u": 187,
+                "v": 1,
+                "row": []
+              }
+            ]
+          },
+          "jet": {
+            "value": 0,
+            "x_derivative": 421,
+            "generator_derivative": 55,
+            "labels": "half",
+            "norm_degree": 22,
+            "query_polynomials": {
+              "polynomial_jet_products": 10,
+              "resultant_calls": 1,
+              "extended_gcd_calls": 1,
+              "common_root_degrees": [
+                1
+              ]
+            },
+            "query_seconds": 0.00010126200049853651,
+            "cost_scope": "Exact fixed-curve half-label jet; explicit square-root index records."
+          },
+          "reason": "",
+          "target_validation_group_additions": 14,
+          "residue_mod_p": 322,
+          "signed_candidates": [
+            -187
+          ],
+          "verification_group_additions": 95,
+          "conditional_on": "The specified jet was computed in this run; every setup cost is included.",
+          "seconds": 0.008180013000128383
+        },
+        {
+          "polynomial_roots": 270,
+          "giant_records": 12,
+          "baby_records": 11,
+          "tail_records": 6,
+          "index_records": 29,
+          "membership_degree": 12,
+          "setup_seconds": 0.00017605299944989383,
+          "setup_complete": true,
+          "setup_group_additions": 78,
+          "setup_polynomials": {
+            "polynomial_jet_products": 21,
+            "resultant_calls": 1,
+            "extended_gcd_calls": 1,
+            "common_root_degrees": [
+              0
+            ]
+          },
+          "budget_kind": "cooperative; native operations are not interrupted",
+          "status": "recovered",
+          "certificate": {
+            "columns": [],
+            "U": 187,
+            "V": 1,
+            "scalar": 354,
+            "terms": [
+              {
+                "weight": 1,
+                "u": 187,
+                "v": 1,
+                "row": []
+              }
+            ]
+          },
+          "jet": {
+            "value": 0,
+            "x_derivative": 421,
+            "generator_derivative": 55,
+            "labels": "half",
+            "norm_degree": 22,
+            "query_polynomials": {
+              "polynomial_jet_products": 10,
+              "resultant_calls": 1,
+              "extended_gcd_calls": 1,
+              "common_root_degrees": [
+                1
+              ]
+            },
+            "query_seconds": 6.31299999440671e-05,
+            "cost_scope": "Exact fixed-curve half-label jet; explicit square-root index records."
+          },
+          "reason": "",
+          "target_validation_group_additions": 14,
+          "residue_mod_p": 322,
+          "signed_candidates": [
+            -187
+          ],
+          "verification_group_additions": 95,
+          "conditional_on": "The specified jet was computed in this run; every setup cost is included.",
+          "seconds": 0.00040523700045014266
+        },
+        {
+          "polynomial_roots": 270,
+          "giant_records": 12,
+          "baby_records": 11,
+          "tail_records": 6,
+          "index_records": 29,
+          "membership_degree": 12,
+          "setup_seconds": 0.0001583599996592966,
+          "setup_complete": true,
+          "setup_group_additions": 78,
+          "setup_polynomials": {
+            "polynomial_jet_products": 21,
+            "resultant_calls": 1,
+            "extended_gcd_calls": 1,
+            "common_root_degrees": [
+              0
+            ]
+          },
+          "budget_kind": "cooperative; native operations are not interrupted",
+          "status": "recovered",
+          "certificate": {
+            "columns": [],
+            "U": 187,
+            "V": 1,
+            "scalar": 354,
+            "terms": [
+              {
+                "weight": 1,
+                "u": 187,
+                "v": 1,
+                "row": []
+              }
+            ]
+          },
+          "jet": {
+            "value": 0,
+            "x_derivative": 421,
+            "generator_derivative": 55,
+            "labels": "half",
+            "norm_degree": 22,
+            "query_polynomials": {
+              "polynomial_jet_products": 10,
+              "resultant_calls": 1,
+              "extended_gcd_calls": 1,
+              "common_root_degrees": [
+                1
+              ]
+            },
+            "query_seconds": 5.872099973203149e-05,
+            "cost_scope": "Exact fixed-curve half-label jet; explicit square-root index records."
+          },
+          "reason": "",
+          "target_validation_group_additions": 14,
+          "residue_mod_p": 322,
+          "signed_candidates": [
+            -187
+          ],
+          "verification_group_additions": 95,
+          "conditional_on": "The specified jet was computed in this run; every setup cost is included.",
+          "seconds": 0.0003849889999401057
+        }
+      ],
+      "baseline": [
+        {
+          "scalar": 354,
+          "group_additions": 78,
+          "counts": {
+            "input_validation_group_additions": 28,
+            "preprocessing_hash_probes": 24,
+            "preprocessing_group_additions": 24,
+            "query_hash_probes": 15,
+            "query_group_additions": 14,
+            "certificate_group_additions": 12
+          },
+          "oracle_peak_point_records": 24,
+          "seconds": 0.00012841300031141145
+        },
+        {
+          "scalar": 354,
+          "group_additions": 78,
+          "counts": {
+            "input_validation_group_additions": 28,
+            "preprocessing_hash_probes": 24,
+            "preprocessing_group_additions": 24,
+            "query_hash_probes": 15,
+            "query_group_additions": 14,
+            "certificate_group_additions": 12
+          },
+          "oracle_peak_point_records": 24,
+          "seconds": 0.00012003699976048665
+        },
+        {
+          "scalar": 354,
+          "group_additions": 78,
+          "counts": {
+            "input_validation_group_additions": 28,
+            "preprocessing_hash_probes": 24,
+            "preprocessing_group_additions": 24,
+            "query_hash_probes": 15,
+            "query_group_additions": 14,
+            "certificate_group_additions": 12
+          },
+          "oracle_peak_point_records": 24,
+          "seconds": 0.00011324399929435458
+        }
+      ],
+      "linear_reference_available": true
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 509,
+          "a": 3,
+          "b": 3,
+          "order": 541,
+          "generator": [
+            2,
+            148
+          ]
+        },
+        "target": [
+          381,
+          458
+        ],
+        "trial": 1
+      },
+      "runs": [
+        {
+          "polynomial_roots": 270,
+          "giant_records": 12,
+          "baby_records": 11,
+          "tail_records": 6,
+          "index_records": 29,
+          "membership_degree": 12,
+          "setup_seconds": 0.00017115399987233104,
+          "setup_complete": true,
+          "setup_group_additions": 78,
+          "setup_polynomials": {
+            "polynomial_jet_products": 21,
+            "resultant_calls": 1,
+            "extended_gcd_calls": 1,
+            "common_root_degrees": [
+              0
+            ]
+          },
+          "budget_kind": "cooperative; native operations are not interrupted",
+          "status": "recovered",
+          "certificate": {
+            "columns": [],
+            "U": 199,
+            "V": 1,
+            "scalar": 342,
+            "terms": [
+              {
+                "weight": 1,
+                "u": 199,
+                "v": 1,
+                "row": []
+              }
+            ]
+          },
+          "jet": {
+            "value": 0,
+            "x_derivative": 408,
+            "generator_derivative": 355,
+            "labels": "half",
+            "norm_degree": 22,
+            "query_polynomials": {
+              "polynomial_jet_products": 10,
+              "resultant_calls": 1,
+              "extended_gcd_calls": 1,
+              "common_root_degrees": [
+                1
+              ]
+            },
+            "query_seconds": 6.388100064214086e-05,
+            "cost_scope": "Exact fixed-curve half-label jet; explicit square-root index records."
+          },
+          "reason": "",
+          "target_validation_group_additions": 14,
+          "residue_mod_p": 310,
+          "signed_candidates": [
+            -199
+          ],
+          "verification_group_additions": 96,
+          "conditional_on": "The specified jet was computed in this run; every setup cost is included.",
+          "seconds": 0.00040618899947730824
+        },
+        {
+          "polynomial_roots": 270,
+          "giant_records": 12,
+          "baby_records": 11,
+          "tail_records": 6,
+          "index_records": 29,
+          "membership_degree": 12,
+          "setup_seconds": 0.00016341900027327938,
+          "setup_complete": true,
+          "setup_group_additions": 78,
+          "setup_polynomials": {
+            "polynomial_jet_products": 21,
+            "resultant_calls": 1,
+            "extended_gcd_calls": 1,
+            "common_root_degrees": [
+              0
+            ]
+          },
+          "budget_kind": "cooperative; native operations are not interrupted",
+          "status": "recovered",
+          "certificate": {
+            "columns": [],
+            "U": 199,
+            "V": 1,
+            "scalar": 342,
+            "terms": [
+              {
+                "weight": 1,
+                "u": 199,
+                "v": 1,
+                "row": []
+              }
+            ]
+          },
+          "jet": {
+            "value": 0,
+            "x_derivative": 408,
+            "generator_derivative": 355,
+            "labels": "half",
+            "norm_degree": 22,
+            "query_polynomials": {
+              "polynomial_jet_products": 10,
+              "resultant_calls": 1,
+              "extended_gcd_calls": 1,
+              "common_root_degrees": [
+                1
+              ]
+            },
+            "query_seconds": 5.85409998166142e-05,
+            "cost_scope": "Exact fixed-curve half-label jet; explicit square-root index records."
+          },
+          "reason": "",
+          "target_validation_group_additions": 14,
+          "residue_mod_p": 310,
+          "signed_candidates": [
+            -199
+          ],
+          "verification_group_additions": 96,
+          "conditional_on": "The specified jet was computed in this run; every setup cost is included.",
+          "seconds": 0.0003736469998329994
+        },
+        {
+          "polynomial_roots": 270,
+          "giant_records": 12,
+          "baby_records": 11,
+          "tail_records": 6,
+          "index_records": 29,
+          "membership_degree": 12,
+          "setup_seconds": 0.00014991399984864984,
+          "setup_complete": true,
+          "setup_group_additions": 78,
+          "setup_polynomials": {
+            "polynomial_jet_products": 21,
+            "resultant_calls": 1,
+            "extended_gcd_calls": 1,
+            "common_root_degrees": [
+              0
+            ]
+          },
+          "budget_kind": "cooperative; native operations are not interrupted",
+          "status": "recovered",
+          "certificate": {
+            "columns": [],
+            "U": 199,
+            "V": 1,
+            "scalar": 342,
+            "terms": [
+              {
+                "weight": 1,
+                "u": 199,
+                "v": 1,
+                "row": []
+              }
+            ]
+          },
+          "jet": {
+            "value": 0,
+            "x_derivative": 408,
+            "generator_derivative": 355,
+            "labels": "half",
+            "norm_degree": 22,
+            "query_polynomials": {
+              "polynomial_jet_products": 10,
+              "resultant_calls": 1,
+              "extended_gcd_calls": 1,
+              "common_root_degrees": [
+                1
+              ]
+            },
+            "query_seconds": 5.6846999541448895e-05,
+            "cost_scope": "Exact fixed-curve half-label jet; explicit square-root index records."
+          },
+          "reason": "",
+          "target_validation_group_additions": 14,
+          "residue_mod_p": 310,
+          "signed_candidates": [
+            -199
+          ],
+          "verification_group_additions": 96,
+          "conditional_on": "The specified jet was computed in this run; every setup cost is included.",
+          "seconds": 0.0003567550002117059
+        }
+      ],
+      "baseline": [
+        {
+          "scalar": 342,
+          "group_additions": 79,
+          "counts": {
+            "input_validation_group_additions": 28,
+            "preprocessing_hash_probes": 24,
+            "preprocessing_group_additions": 24,
+            "query_hash_probes": 15,
+            "query_group_additions": 14,
+            "certificate_group_additions": 13
+          },
+          "oracle_peak_point_records": 24,
+          "seconds": 0.00011762199937948026
+        },
+        {
+          "scalar": 342,
+          "group_additions": 79,
+          "counts": {
+            "input_validation_group_additions": 28,
+            "preprocessing_hash_probes": 24,
+            "preprocessing_group_additions": 24,
+            "query_hash_probes": 15,
+            "query_group_additions": 14,
+            "certificate_group_additions": 13
+          },
+          "oracle_peak_point_records": 24,
+          "seconds": 0.00012985600005777087
+        },
+        {
+          "scalar": 342,
+          "group_additions": 79,
+          "counts": {
+            "input_validation_group_additions": 28,
+            "preprocessing_hash_probes": 24,
+            "preprocessing_group_additions": 24,
+            "query_hash_probes": 15,
+            "query_group_additions": 14,
+            "certificate_group_additions": 13
+          },
+          "oracle_peak_point_records": 24,
+          "seconds": 0.00011681099931593053
+        }
+      ],
+      "linear_reference_available": true
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 2039,
+          "a": 1,
+          "b": 8,
+          "order": 2113,
+          "generator": [
+            0,
+            637
+          ]
+        },
+        "target": [
+          1764,
+          713
+        ],
+        "trial": 0
+      },
+      "runs": [
+        {
+          "polynomial_roots": 1056,
+          "giant_records": 24,
+          "baby_records": 22,
+          "tail_records": 0,
+          "index_records": 46,
+          "membership_degree": 24,
+          "setup_seconds": 0.0002503539999452187,
+          "setup_complete": true,
+          "setup_group_additions": 87,
+          "setup_polynomials": {
+            "polynomial_jet_products": 44,
+            "resultant_calls": 1,
+            "extended_gcd_calls": 1,
+            "common_root_degrees": [
+              0
+            ]
+          },
+          "budget_kind": "cooperative; native operations are not interrupted",
+          "status": "recovered",
+          "certificate": {
+            "columns": [],
+            "U": 24,
+            "V": 1,
+            "scalar": 2089,
+            "terms": [
+              {
+                "weight": 1,
+                "u": 24,
+                "v": 1,
+                "row": []
+              }
+            ]
+          },
+          "jet": {
+            "value": 0,
+            "x_derivative": 156,
+            "generator_derivative": 842,
+            "labels": "half",
+            "norm_degree": 44,
+            "query_polynomials": {
+              "polynomial_jet_products": 21,
+              "resultant_calls": 1,
+              "extended_gcd_calls": 1,
+              "common_root_degrees": [
+                1
+              ]
+            },
+            "query_seconds": 0.00011000799986504717,
+            "cost_scope": "Exact fixed-curve half-label jet; explicit square-root index records."
+          },
+          "reason": "",
+          "target_validation_group_additions": 14,
+          "residue_mod_p": 2015,
+          "signed_candidates": [
+            -24
+          ],
+          "verification_group_additions": 94,
+          "conditional_on": "The specified jet was computed in this run; every setup cost is included.",
+          "seconds": 0.0005213870008446975
+        },
+        {
+          "polynomial_roots": 1056,
+          "giant_records": 24,
+          "baby_records": 22,
+          "tail_records": 0,
+          "index_records": 46,
+          "membership_degree": 24,
+          "setup_seconds": 0.0002450740003041574,
+          "setup_complete": true,
+          "setup_group_additions": 87,
+          "setup_polynomials": {
+            "polynomial_jet_products": 44,
+            "resultant_calls": 1,
+            "extended_gcd_calls": 1,
+            "common_root_degrees": [
+              0
+            ]
+          },
+          "budget_kind": "cooperative; native operations are not interrupted",
+          "status": "recovered",
+          "certificate": {
+            "columns": [],
+            "U": 24,
+            "V": 1,
+            "scalar": 2089,
+            "terms": [
+              {
+                "weight": 1,
+                "u": 24,
+                "v": 1,
+                "row": []
+              }
+            ]
+          },
+          "jet": {
+            "value": 0,
+            "x_derivative": 156,
+            "generator_derivative": 842,
+            "labels": "half",
+            "norm_degree": 44,
+            "query_polynomials": {
+              "polynomial_jet_products": 21,
+              "resultant_calls": 1,
+              "extended_gcd_calls": 1,
+              "common_root_degrees": [
+                1
+              ]
+            },
+            "query_seconds": 0.00010631199984345585,
+            "cost_scope": "Exact fixed-curve half-label jet; explicit square-root index records."
+          },
+          "reason": "",
+          "target_validation_group_additions": 14,
+          "residue_mod_p": 2015,
+          "signed_candidates": [
+            -24
+          ],
+          "verification_group_additions": 94,
+          "conditional_on": "The specified jet was computed in this run; every setup cost is included.",
+          "seconds": 0.0005090929998914362
+        },
+        {
+          "polynomial_roots": 1056,
+          "giant_records": 24,
+          "baby_records": 22,
+          "tail_records": 0,
+          "index_records": 46,
+          "membership_degree": 24,
+          "setup_seconds": 0.0002124920001733699,
+          "setup_complete": true,
+          "setup_group_additions": 87,
+          "setup_polynomials": {
+            "polynomial_jet_products": 44,
+            "resultant_calls": 1,
+            "extended_gcd_calls": 1,
+            "common_root_degrees": [
+              0
+            ]
+          },
+          "budget_kind": "cooperative; native operations are not interrupted",
+          "status": "recovered",
+          "certificate": {
+            "columns": [],
+            "U": 24,
+            "V": 1,
+            "scalar": 2089,
+            "terms": [
+              {
+                "weight": 1,
+                "u": 24,
+                "v": 1,
+                "row": []
+              }
+            ]
+          },
+          "jet": {
+            "value": 0,
+            "x_derivative": 156,
+            "generator_derivative": 842,
+            "labels": "half",
+            "norm_degree": 44,
+            "query_polynomials": {
+              "polynomial_jet_products": 21,
+              "resultant_calls": 1,
+              "extended_gcd_calls": 1,
+              "common_root_degrees": [
+                1
+              ]
+            },
+            "query_seconds": 0.00010253400068904739,
+            "cost_scope": "Exact fixed-curve half-label jet; explicit square-root index records."
+          },
+          "reason": "",
+          "target_validation_group_additions": 14,
+          "residue_mod_p": 2015,
+          "signed_candidates": [
+            -24
+          ],
+          "verification_group_additions": 94,
+          "conditional_on": "The specified jet was computed in this run; every setup cost is included.",
+          "seconds": 0.0004693379996751901
+        }
+      ],
+      "baseline": [
+        {
+          "scalar": 2089,
+          "group_additions": 134,
+          "counts": {
+            "input_validation_group_additions": 28,
+            "preprocessing_hash_probes": 46,
+            "preprocessing_group_additions": 46,
+            "query_hash_probes": 46,
+            "query_group_additions": 45,
+            "certificate_group_additions": 15
+          },
+          "oracle_peak_point_records": 46,
+          "seconds": 0.000222620999920764
+        },
+        {
+          "scalar": 2089,
+          "group_additions": 134,
+          "counts": {
+            "input_validation_group_additions": 28,
+            "preprocessing_hash_probes": 46,
+            "preprocessing_group_additions": 46,
+            "query_hash_probes": 46,
+            "query_group_additions": 45,
+            "certificate_group_additions": 15
+          },
+          "oracle_peak_point_records": 46,
+          "seconds": 0.00019156300004397053
+        },
+        {
+          "scalar": 2089,
+          "group_additions": 134,
+          "counts": {
+            "input_validation_group_additions": 28,
+            "preprocessing_hash_probes": 46,
+            "preprocessing_group_additions": 46,
+            "query_hash_probes": 46,
+            "query_group_additions": 45,
+            "certificate_group_additions": 15
+          },
+          "oracle_peak_point_records": 46,
+          "seconds": 0.00018879699928220361
+        }
+      ],
+      "linear_reference_available": true
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 2039,
+          "a": 1,
+          "b": 8,
+          "order": 2113,
+          "generator": [
+            0,
+            637
+          ]
+        },
+        "target": [
+          1264,
+          1620
+        ],
+        "trial": 1
+      },
+      "runs": [
+        {
+          "polynomial_roots": 1056,
+          "giant_records": 24,
+          "baby_records": 22,
+          "tail_records": 0,
+          "index_records": 46,
+          "membership_degree": 24,
+          "setup_seconds": 0.00021545799972955137,
+          "setup_complete": true,
+          "setup_group_additions": 87,
+          "setup_polynomials": {
+            "polynomial_jet_products": 44,
+            "resultant_calls": 1,
+            "extended_gcd_calls": 1,
+            "common_root_degrees": [
+              0
+            ]
+          },
+          "budget_kind": "cooperative; native operations are not interrupted",
+          "status": "recovered",
+          "certificate": {
+            "columns": [],
+            "U": 1553,
+            "V": 1,
+            "scalar": 560,
+            "terms": [
+              {
+                "weight": 1,
+                "u": 1553,
+                "v": 1,
+                "row": []
+              }
+            ]
+          },
+          "jet": {
+            "value": 0,
+            "x_derivative": 1738,
+            "generator_derivative": 484,
+            "labels": "half",
+            "norm_degree": 44,
+            "query_polynomials": {
+              "polynomial_jet_products": 21,
+              "resultant_calls": 1,
+              "extended_gcd_calls": 1,
+              "common_root_degrees": [
+                1
+              ]
+            },
+            "query_seconds": 0.00011516800077515654,
+            "cost_scope": "Exact fixed-curve half-label jet; explicit square-root index records."
+          },
+          "reason": "",
+          "target_validation_group_additions": 14,
+          "residue_mod_p": 560,
+          "signed_candidates": [
+            560
+          ],
+          "verification_group_additions": 96,
+          "conditional_on": "The specified jet was computed in this run; every setup cost is included.",
+          "seconds": 0.0004995560002498678
+        },
+        {
+          "polynomial_roots": 1056,
+          "giant_records": 24,
+          "baby_records": 22,
+          "tail_records": 0,
+          "index_records": 46,
+          "membership_degree": 24,
+          "setup_seconds": 0.00021244199979264522,
+          "setup_complete": true,
+          "setup_group_additions": 87,
+          "setup_polynomials": {
+            "polynomial_jet_products": 44,
+            "resultant_calls": 1,
+            "extended_gcd_calls": 1,
+            "common_root_degrees": [
+              0
+            ]
+          },
+          "budget_kind": "cooperative; native operations are not interrupted",
+          "status": "recovered",
+          "certificate": {
+            "columns": [],
+            "U": 1553,
+            "V": 1,
+            "scalar": 560,
+            "terms": [
+              {
+                "weight": 1,
+                "u": 1553,
+                "v": 1,
+                "row": []
+              }
+            ]
+          },
+          "jet": {
+            "value": 0,
+            "x_derivative": 1738,
+            "generator_derivative": 484,
+            "labels": "half",
+            "norm_degree": 44,
+            "query_polynomials": {
+              "polynomial_jet_products": 21,
+              "resultant_calls": 1,
+              "extended_gcd_calls": 1,
+              "common_root_degrees": [
+                1
+              ]
+            },
+            "query_seconds": 0.00010296500022377586,
+            "cost_scope": "Exact fixed-curve half-label jet; explicit square-root index records."
+          },
+          "reason": "",
+          "target_validation_group_additions": 14,
+          "residue_mod_p": 560,
+          "signed_candidates": [
+            560
+          ],
+          "verification_group_additions": 96,
+          "conditional_on": "The specified jet was computed in this run; every setup cost is included.",
+          "seconds": 0.0004753200000777724
+        },
+        {
+          "polynomial_roots": 1056,
+          "giant_records": 24,
+          "baby_records": 22,
+          "tail_records": 0,
+          "index_records": 46,
+          "membership_degree": 24,
+          "setup_seconds": 0.00020711199977085926,
+          "setup_complete": true,
+          "setup_group_additions": 87,
+          "setup_polynomials": {
+            "polynomial_jet_products": 44,
+            "resultant_calls": 1,
+            "extended_gcd_calls": 1,
+            "common_root_degrees": [
+              0
+            ]
+          },
+          "budget_kind": "cooperative; native operations are not interrupted",
+          "status": "recovered",
+          "certificate": {
+            "columns": [],
+            "U": 1553,
+            "V": 1,
+            "scalar": 560,
+            "terms": [
+              {
+                "weight": 1,
+                "u": 1553,
+                "v": 1,
+                "row": []
+              }
+            ]
+          },
+          "jet": {
+            "value": 0,
+            "x_derivative": 1738,
+            "generator_derivative": 484,
+            "labels": "half",
+            "norm_degree": 44,
+            "query_polynomials": {
+              "polynomial_jet_products": 21,
+              "resultant_calls": 1,
+              "extended_gcd_calls": 1,
+              "common_root_degrees": [
+                1
+              ]
+            },
+            "query_seconds": 0.0001245459998244769,
+            "cost_scope": "Exact fixed-curve half-label jet; explicit square-root index records."
+          },
+          "reason": "",
+          "target_validation_group_additions": 14,
+          "residue_mod_p": 560,
+          "signed_candidates": [
+            560
+          ],
+          "verification_group_additions": 96,
+          "conditional_on": "The specified jet was computed in this run; every setup cost is included.",
+          "seconds": 0.000495497999509098
+        }
+      ],
+      "baseline": [
+        {
+          "scalar": 560,
+          "group_additions": 98,
+          "counts": {
+            "input_validation_group_additions": 28,
+            "preprocessing_hash_probes": 46,
+            "preprocessing_group_additions": 46,
+            "query_hash_probes": 13,
+            "query_group_additions": 12,
+            "certificate_group_additions": 12
+          },
+          "oracle_peak_point_records": 46,
+          "seconds": 0.00015156700010265922
+        },
+        {
+          "scalar": 560,
+          "group_additions": 98,
+          "counts": {
+            "input_validation_group_additions": 28,
+            "preprocessing_hash_probes": 46,
+            "preprocessing_group_additions": 46,
+            "query_hash_probes": 13,
+            "query_group_additions": 12,
+            "certificate_group_additions": 12
+          },
+          "oracle_peak_point_records": 46,
+          "seconds": 0.00014286100031313254
+        },
+        {
+          "scalar": 560,
+          "group_additions": 98,
+          "counts": {
+            "input_validation_group_additions": 28,
+            "preprocessing_hash_probes": 46,
+            "preprocessing_group_additions": 46,
+            "query_hash_probes": 13,
+            "query_group_additions": 12,
+            "certificate_group_additions": 12
+          },
+          "oracle_peak_point_records": 46,
+          "seconds": 0.0001406660003340221
+        }
+      ],
+      "linear_reference_available": true
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 8191,
+          "a": 0,
+          "b": 7,
+          "order": 8011,
+          "generator": [
+            1,
+            256
+          ]
+        },
+        "target": [
+          1879,
+          1171
+        ],
+        "trial": 0
+      },
+      "runs": [
+        {
+          "polynomial_roots": 4005,
+          "giant_records": 45,
+          "baby_records": 44,
+          "tail_records": 45,
+          "index_records": 134,
+          "membership_degree": 45,
+          "setup_seconds": 0.0005646189993058215,
+          "setup_complete": true,
+          "setup_group_additions": 209,
+          "setup_polynomials": {
+            "polynomial_jet_products": 87,
+            "resultant_calls": 1,
+            "extended_gcd_calls": 1,
+            "common_root_degrees": [
+              0
+            ]
+          },
+          "budget_kind": "cooperative; native operations are not interrupted",
+          "status": "recovered",
+          "certificate": {
+            "columns": [],
+            "U": 6879,
+            "V": 1,
+            "scalar": 1132,
+            "terms": [
+              {
+                "weight": 1,
+                "u": 6879,
+                "v": 1,
+                "row": []
+              }
+            ]
+          },
+          "jet": {
+            "value": 0,
+            "x_derivative": 2747,
+            "generator_derivative": 7442,
+            "labels": "half",
+            "norm_degree": 88,
+            "query_polynomials": {
+              "polynomial_jet_products": 43,
+              "resultant_calls": 1,
+              "extended_gcd_calls": 1,
+              "common_root_degrees": [
+                1
+              ]
+            },
+            "query_seconds": 0.00025700700007291744,
+            "cost_scope": "Exact fixed-curve half-label jet; explicit square-root index records."
+          },
+          "reason": "",
+          "target_validation_group_additions": 21,
+          "residue_mod_p": 1132,
+          "signed_candidates": [
+            1132
+          ],
+          "verification_group_additions": 138,
+          "conditional_on": "The specified jet was computed in this run; every setup cost is included.",
+          "seconds": 0.0010559990005276632
+        },
+        {
+          "polynomial_roots": 4005,
+          "giant_records": 45,
+          "baby_records": 44,
+          "tail_records": 45,
+          "index_records": 134,
+          "membership_degree": 45,
+          "setup_seconds": 0.0004830650004805648,
+          "setup_complete": true,
+          "setup_group_additions": 209,
+          "setup_polynomials": {
+            "polynomial_jet_products": 87,
+            "resultant_calls": 1,
+            "extended_gcd_calls": 1,
+            "common_root_degrees": [
+              0
+            ]
+          },
+          "budget_kind": "cooperative; native operations are not interrupted",
+          "status": "recovered",
+          "certificate": {
+            "columns": [],
+            "U": 6879,
+            "V": 1,
+            "scalar": 1132,
+            "terms": [
+              {
+                "weight": 1,
+                "u": 6879,
+                "v": 1,
+                "row": []
+              }
+            ]
+          },
+          "jet": {
+            "value": 0,
+            "x_derivative": 2747,
+            "generator_derivative": 7442,
+            "labels": "half",
+            "norm_degree": 88,
+            "query_polynomials": {
+              "polynomial_jet_products": 43,
+              "resultant_calls": 1,
+              "extended_gcd_calls": 1,
+              "common_root_degrees": [
+                1
+              ]
+            },
+            "query_seconds": 0.00025602499954402447,
+            "cost_scope": "Exact fixed-curve half-label jet; explicit square-root index records."
+          },
+          "reason": "",
+          "target_validation_group_additions": 21,
+          "residue_mod_p": 1132,
+          "signed_candidates": [
+            1132
+          ],
+          "verification_group_additions": 138,
+          "conditional_on": "The specified jet was computed in this run; every setup cost is included.",
+          "seconds": 0.0009728420000101323
+        },
+        {
+          "polynomial_roots": 4005,
+          "giant_records": 45,
+          "baby_records": 44,
+          "tail_records": 45,
+          "index_records": 134,
+          "membership_degree": 45,
+          "setup_seconds": 0.0004919210005027708,
+          "setup_complete": true,
+          "setup_group_additions": 209,
+          "setup_polynomials": {
+            "polynomial_jet_products": 87,
+            "resultant_calls": 1,
+            "extended_gcd_calls": 1,
+            "common_root_degrees": [
+              0
+            ]
+          },
+          "budget_kind": "cooperative; native operations are not interrupted",
+          "status": "recovered",
+          "certificate": {
+            "columns": [],
+            "U": 6879,
+            "V": 1,
+            "scalar": 1132,
+            "terms": [
+              {
+                "weight": 1,
+                "u": 6879,
+                "v": 1,
+                "row": []
+              }
+            ]
+          },
+          "jet": {
+            "value": 0,
+            "x_derivative": 2747,
+            "generator_derivative": 7442,
+            "labels": "half",
+            "norm_degree": 88,
+            "query_polynomials": {
+              "polynomial_jet_products": 43,
+              "resultant_calls": 1,
+              "extended_gcd_calls": 1,
+              "common_root_degrees": [
+                1
+              ]
+            },
+            "query_seconds": 0.00024391099941567518,
+            "cost_scope": "Exact fixed-curve half-label jet; explicit square-root index records."
+          },
+          "reason": "",
+          "target_validation_group_additions": 21,
+          "residue_mod_p": 1132,
+          "signed_candidates": [
+            1132
+          ],
+          "verification_group_additions": 138,
+          "conditional_on": "The specified jet was computed in this run; every setup cost is included.",
+          "seconds": 0.0009639239997341065
+        }
+      ],
+      "baseline": [
+        {
+          "scalar": 1132,
+          "group_additions": 159,
+          "counts": {
+            "input_validation_group_additions": 42,
+            "preprocessing_hash_probes": 90,
+            "preprocessing_group_additions": 90,
+            "query_hash_probes": 13,
+            "query_group_additions": 12,
+            "certificate_group_additions": 15
+          },
+          "oracle_peak_point_records": 90,
+          "seconds": 0.00026256699948135065
+        },
+        {
+          "scalar": 1132,
+          "group_additions": 159,
+          "counts": {
+            "input_validation_group_additions": 42,
+            "preprocessing_hash_probes": 90,
+            "preprocessing_group_additions": 90,
+            "query_hash_probes": 13,
+            "query_group_additions": 12,
+            "certificate_group_additions": 15
+          },
+          "oracle_peak_point_records": 90,
+          "seconds": 0.00023050599975249497
+        },
+        {
+          "scalar": 1132,
+          "group_additions": 159,
+          "counts": {
+            "input_validation_group_additions": 42,
+            "preprocessing_hash_probes": 90,
+            "preprocessing_group_additions": 90,
+            "query_hash_probes": 13,
+            "query_group_additions": 12,
+            "certificate_group_additions": 15
+          },
+          "oracle_peak_point_records": 90,
+          "seconds": 0.00022896399968885817
+        }
+      ],
+      "linear_reference_available": true
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 8191,
+          "a": 0,
+          "b": 7,
+          "order": 8011,
+          "generator": [
+            1,
+            256
+          ]
+        },
+        "target": [
+          2034,
+          6153
+        ],
+        "trial": 1
+      },
+      "runs": [
+        {
+          "polynomial_roots": 4005,
+          "giant_records": 45,
+          "baby_records": 44,
+          "tail_records": 45,
+          "index_records": 134,
+          "membership_degree": 45,
+          "setup_seconds": 0.0004999059992769617,
+          "setup_complete": true,
+          "setup_group_additions": 209,
+          "setup_polynomials": {
+            "polynomial_jet_products": 87,
+            "resultant_calls": 1,
+            "extended_gcd_calls": 1,
+            "common_root_degrees": [
+              0
+            ]
+          },
+          "budget_kind": "cooperative; native operations are not interrupted",
+          "status": "recovered",
+          "certificate": {
+            "columns": [],
+            "U": 249,
+            "V": 1,
+            "scalar": 7762,
+            "terms": [
+              {
+                "weight": 1,
+                "u": 249,
+                "v": 1,
+                "row": []
+              }
+            ]
+          },
+          "jet": {
+            "value": 0,
+            "x_derivative": 1691,
+            "generator_derivative": 7364,
+            "labels": "half",
+            "norm_degree": 88,
+            "query_polynomials": {
+              "polynomial_jet_products": 43,
+              "resultant_calls": 1,
+              "extended_gcd_calls": 1,
+              "common_root_degrees": [
+                1
+              ]
+            },
+            "query_seconds": 0.0002712539999265573,
+            "cost_scope": "Exact fixed-curve half-label jet; explicit square-root index records."
+          },
+          "reason": "",
+          "target_validation_group_additions": 21,
+          "residue_mod_p": 7942,
+          "signed_candidates": [
+            -249
+          ],
+          "verification_group_additions": 137,
+          "conditional_on": "The specified jet was computed in this run; every setup cost is included.",
+          "seconds": 0.0010021970001616864
+        },
+        {
+          "polynomial_roots": 4005,
+          "giant_records": 45,
+          "baby_records": 44,
+          "tail_records": 45,
+          "index_records": 134,
+          "membership_degree": 45,
+          "setup_seconds": 0.0004927820000375505,
+          "setup_complete": true,
+          "setup_group_additions": 209,
+          "setup_polynomials": {
+            "polynomial_jet_products": 87,
+            "resultant_calls": 1,
+            "extended_gcd_calls": 1,
+            "common_root_degrees": [
+              0
+            ]
+          },
+          "budget_kind": "cooperative; native operations are not interrupted",
+          "status": "recovered",
+          "certificate": {
+            "columns": [],
+            "U": 249,
+            "V": 1,
+            "scalar": 7762,
+            "terms": [
+              {
+                "weight": 1,
+                "u": 249,
+                "v": 1,
+                "row": []
+              }
+            ]
+          },
+          "jet": {
+            "value": 0,
+            "x_derivative": 1691,
+            "generator_derivative": 7364,
+            "labels": "half",
+            "norm_degree": 88,
+            "query_polynomials": {
+              "polynomial_jet_products": 43,
+              "resultant_calls": 1,
+              "extended_gcd_calls": 1,
+              "common_root_degrees": [
+                1
+              ]
+            },
+            "query_seconds": 0.00024807999943732284,
+            "cost_scope": "Exact fixed-curve half-label jet; explicit square-root index records."
+          },
+          "reason": "",
+          "target_validation_group_additions": 21,
+          "residue_mod_p": 7942,
+          "signed_candidates": [
+            -249
+          ],
+          "verification_group_additions": 137,
+          "conditional_on": "The specified jet was computed in this run; every setup cost is included.",
+          "seconds": 0.0009677110001575784
+        },
+        {
+          "polynomial_roots": 4005,
+          "giant_records": 45,
+          "baby_records": 44,
+          "tail_records": 45,
+          "index_records": 134,
+          "membership_degree": 45,
+          "setup_seconds": 0.0004935340002703015,
+          "setup_complete": true,
+          "setup_group_additions": 209,
+          "setup_polynomials": {
+            "polynomial_jet_products": 87,
+            "resultant_calls": 1,
+            "extended_gcd_calls": 1,
+            "common_root_degrees": [
+              0
+            ]
+          },
+          "budget_kind": "cooperative; native operations are not interrupted",
+          "status": "recovered",
+          "certificate": {
+            "columns": [],
+            "U": 249,
+            "V": 1,
+            "scalar": 7762,
+            "terms": [
+              {
+                "weight": 1,
+                "u": 249,
+                "v": 1,
+                "row": []
+              }
+            ]
+          },
+          "jet": {
+            "value": 0,
+            "x_derivative": 1691,
+            "generator_derivative": 7364,
+            "labels": "half",
+            "norm_degree": 88,
+            "query_polynomials": {
+              "polynomial_jet_products": 43,
+              "resultant_calls": 1,
+              "extended_gcd_calls": 1,
+              "common_root_degrees": [
+                1
+              ]
+            },
+            "query_seconds": 0.0002441220003674971,
+            "cost_scope": "Exact fixed-curve half-label jet; explicit square-root index records."
+          },
+          "reason": "",
+          "target_validation_group_additions": 21,
+          "residue_mod_p": 7942,
+          "signed_candidates": [
+            -249
+          ],
+          "verification_group_additions": 137,
+          "conditional_on": "The specified jet was computed in this run; every setup cost is included.",
+          "seconds": 0.0009657780001361971
+        }
+      ],
+      "baseline": [
+        {
+          "scalar": 7762,
+          "group_additions": 237,
+          "counts": {
+            "input_validation_group_additions": 42,
+            "preprocessing_hash_probes": 90,
+            "preprocessing_group_additions": 90,
+            "query_hash_probes": 87,
+            "query_group_additions": 86,
+            "certificate_group_additions": 19
+          },
+          "oracle_peak_point_records": 90,
+          "seconds": 0.00035452100019028876
+        },
+        {
+          "scalar": 7762,
+          "group_additions": 237,
+          "counts": {
+            "input_validation_group_additions": 42,
+            "preprocessing_hash_probes": 90,
+            "preprocessing_group_additions": 90,
+            "query_hash_probes": 87,
+            "query_group_additions": 86,
+            "certificate_group_additions": 19
+          },
+          "oracle_peak_point_records": 90,
+          "seconds": 0.0003375389997017919
+        },
+        {
+          "scalar": 7762,
+          "group_additions": 237,
+          "counts": {
+            "input_validation_group_additions": 42,
+            "preprocessing_hash_probes": 90,
+            "preprocessing_group_additions": 90,
+            "query_hash_probes": 87,
+            "query_group_additions": 86,
+            "certificate_group_additions": 19
+          },
+          "oracle_peak_point_records": 90,
+          "seconds": 0.0003382900003998657
+        }
+      ],
+      "linear_reference_available": true
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 32749,
+          "a": 2,
+          "b": 7,
+          "order": 32707,
+          "generator": [
+            6,
+            5492
+          ]
+        },
+        "target": [
+          19405,
+          15886
+        ],
+        "trial": 0
+      },
+      "runs": [
+        {
+          "polynomial_roots": 16353,
+          "giant_records": 90,
+          "baby_records": 90,
+          "tail_records": 153,
+          "index_records": 333,
+          "membership_degree": 90,
+          "setup_seconds": 0.001254875000086031,
+          "setup_complete": true,
+          "setup_group_additions": 422,
+          "setup_polynomials": {
+            "polynomial_jet_products": 178,
+            "resultant_calls": 1,
+            "extended_gcd_calls": 1,
+            "common_root_degrees": [
+              0
+            ]
+          },
+          "budget_kind": "cooperative; native operations are not interrupted",
+          "status": "recovered",
+          "certificate": {
+            "columns": [],
+            "U": 28970,
+            "V": 1,
+            "scalar": 3737,
+            "terms": [
+              {
+                "weight": 1,
+                "u": 28970,
+                "v": 1,
+                "row": []
+              }
+            ]
+          },
+          "jet": {
+            "value": 0,
+            "x_derivative": 2918,
+            "generator_derivative": 20047,
+            "labels": "half",
+            "norm_degree": 180,
+            "query_polynomials": {
+              "polynomial_jet_products": 89,
+              "resultant_calls": 1,
+              "extended_gcd_calls": 1,
+              "common_root_degrees": [
+                1
+              ]
+            },
+            "query_seconds": 0.0006065179995857761,
+            "cost_scope": "Exact fixed-curve half-label jet; explicit square-root index records."
+          },
+          "reason": "",
+          "target_validation_group_additions": 25,
+          "residue_mod_p": 3737,
+          "signed_candidates": [
+            3737
+          ],
+          "verification_group_additions": 159,
+          "conditional_on": "The specified jet was computed in this run; every setup cost is included.",
+          "seconds": 0.0021515130001716898
+        },
+        {
+          "polynomial_roots": 16353,
+          "giant_records": 90,
+          "baby_records": 90,
+          "tail_records": 153,
+          "index_records": 333,
+          "membership_degree": 90,
+          "setup_seconds": 0.0010373840004831436,
+          "setup_complete": true,
+          "setup_group_additions": 422,
+          "setup_polynomials": {
+            "polynomial_jet_products": 178,
+            "resultant_calls": 1,
+            "extended_gcd_calls": 1,
+            "common_root_degrees": [
+              0
+            ]
+          },
+          "budget_kind": "cooperative; native operations are not interrupted",
+          "status": "recovered",
+          "certificate": {
+            "columns": [],
+            "U": 28970,
+            "V": 1,
+            "scalar": 3737,
+            "terms": [
+              {
+                "weight": 1,
+                "u": 28970,
+                "v": 1,
+                "row": []
+              }
+            ]
+          },
+          "jet": {
+            "value": 0,
+            "x_derivative": 2918,
+            "generator_derivative": 20047,
+            "labels": "half",
+            "norm_degree": 180,
+            "query_polynomials": {
+              "polynomial_jet_products": 89,
+              "resultant_calls": 1,
+              "extended_gcd_calls": 1,
+              "common_root_degrees": [
+                1
+              ]
+            },
+            "query_seconds": 0.0006382980000125826,
+            "cost_scope": "Exact fixed-curve half-label jet; explicit square-root index records."
+          },
+          "reason": "",
+          "target_validation_group_additions": 25,
+          "residue_mod_p": 3737,
+          "signed_candidates": [
+            3737
+          ],
+          "verification_group_additions": 159,
+          "conditional_on": "The specified jet was computed in this run; every setup cost is included.",
+          "seconds": 0.001959309000085341
+        },
+        {
+          "polynomial_roots": 16353,
+          "giant_records": 90,
+          "baby_records": 90,
+          "tail_records": 153,
+          "index_records": 333,
+          "membership_degree": 90,
+          "setup_seconds": 0.0010395480003353441,
+          "setup_complete": true,
+          "setup_group_additions": 422,
+          "setup_polynomials": {
+            "polynomial_jet_products": 178,
+            "resultant_calls": 1,
+            "extended_gcd_calls": 1,
+            "common_root_degrees": [
+              0
+            ]
+          },
+          "budget_kind": "cooperative; native operations are not interrupted",
+          "status": "recovered",
+          "certificate": {
+            "columns": [],
+            "U": 28970,
+            "V": 1,
+            "scalar": 3737,
+            "terms": [
+              {
+                "weight": 1,
+                "u": 28970,
+                "v": 1,
+                "row": []
+              }
+            ]
+          },
+          "jet": {
+            "value": 0,
+            "x_derivative": 2918,
+            "generator_derivative": 20047,
+            "labels": "half",
+            "norm_degree": 180,
+            "query_polynomials": {
+              "polynomial_jet_products": 89,
+              "resultant_calls": 1,
+              "extended_gcd_calls": 1,
+              "common_root_degrees": [
+                1
+              ]
+            },
+            "query_seconds": 0.0005872319998161402,
+            "cost_scope": "Exact fixed-curve half-label jet; explicit square-root index records."
+          },
+          "reason": "",
+          "target_validation_group_additions": 25,
+          "residue_mod_p": 3737,
+          "signed_candidates": [
+            3737
+          ],
+          "verification_group_additions": 159,
+          "conditional_on": "The specified jet was computed in this run; every setup cost is included.",
+          "seconds": 0.001915396000185865
+        }
+      ],
+      "baseline": [
+        {
+          "scalar": 3737,
+          "group_additions": 269,
+          "counts": {
+            "input_validation_group_additions": 50,
+            "preprocessing_hash_probes": 181,
+            "preprocessing_group_additions": 181,
+            "query_hash_probes": 21,
+            "query_group_additions": 20,
+            "certificate_group_additions": 18
+          },
+          "oracle_peak_point_records": 181,
+          "seconds": 0.0004116689997317735
+        },
+        {
+          "scalar": 3737,
+          "group_additions": 269,
+          "counts": {
+            "input_validation_group_additions": 50,
+            "preprocessing_hash_probes": 181,
+            "preprocessing_group_additions": 181,
+            "query_hash_probes": 21,
+            "query_group_additions": 20,
+            "certificate_group_additions": 18
+          },
+          "oracle_peak_point_records": 181,
+          "seconds": 0.0004117799999221461
+        },
+        {
+          "scalar": 3737,
+          "group_additions": 269,
+          "counts": {
+            "input_validation_group_additions": 50,
+            "preprocessing_hash_probes": 181,
+            "preprocessing_group_additions": 181,
+            "query_hash_probes": 21,
+            "query_group_additions": 20,
+            "certificate_group_additions": 18
+          },
+          "oracle_peak_point_records": 181,
+          "seconds": 0.0004167789993516635
+        }
+      ],
+      "linear_reference_available": true
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 32749,
+          "a": 2,
+          "b": 7,
+          "order": 32707,
+          "generator": [
+            6,
+            5492
+          ]
+        },
+        "target": [
+          24588,
+          6290
+        ],
+        "trial": 1
+      },
+      "runs": [
+        {
+          "polynomial_roots": 16353,
+          "giant_records": 90,
+          "baby_records": 90,
+          "tail_records": 153,
+          "index_records": 333,
+          "membership_degree": 90,
+          "setup_seconds": 0.001045920000251499,
+          "setup_complete": true,
+          "setup_group_additions": 422,
+          "setup_polynomials": {
+            "polynomial_jet_products": 178,
+            "resultant_calls": 1,
+            "extended_gcd_calls": 1,
+            "common_root_degrees": [
+              0
+            ]
+          },
+          "budget_kind": "cooperative; native operations are not interrupted",
+          "status": "recovered",
+          "certificate": {
+            "columns": [],
+            "U": 17252,
+            "V": 1,
+            "scalar": 15455,
+            "terms": [
+              {
+                "weight": 1,
+                "u": 17252,
+                "v": 1,
+                "row": []
+              }
+            ]
+          },
+          "jet": {
+            "value": 0,
+            "x_derivative": 30510,
+            "generator_derivative": 12070,
+            "labels": "half",
+            "norm_degree": 180,
+            "query_polynomials": {
+              "polynomial_jet_products": 89,
+              "resultant_calls": 1,
+              "extended_gcd_calls": 1,
+              "common_root_degrees": [
+                1
+              ]
+            },
+            "query_seconds": 0.0005925519999436801,
+            "cost_scope": "Exact fixed-curve half-label jet; explicit square-root index records."
+          },
+          "reason": "",
+          "target_validation_group_additions": 25,
+          "residue_mod_p": 15455,
+          "signed_candidates": [
+            15455
+          ],
+          "verification_group_additions": 168,
+          "conditional_on": "The specified jet was computed in this run; every setup cost is included.",
+          "seconds": 0.0019416650002312963
+        },
+        {
+          "polynomial_roots": 16353,
+          "giant_records": 90,
+          "baby_records": 90,
+          "tail_records": 153,
+          "index_records": 333,
+          "membership_degree": 90,
+          "setup_seconds": 0.0010641949993441813,
+          "setup_complete": true,
+          "setup_group_additions": 422,
+          "setup_polynomials": {
+            "polynomial_jet_products": 178,
+            "resultant_calls": 1,
+            "extended_gcd_calls": 1,
+            "common_root_degrees": [
+              0
+            ]
+          },
+          "budget_kind": "cooperative; native operations are not interrupted",
+          "status": "recovered",
+          "certificate": {
+            "columns": [],
+            "U": 17252,
+            "V": 1,
+            "scalar": 15455,
+            "terms": [
+              {
+                "weight": 1,
+                "u": 17252,
+                "v": 1,
+                "row": []
+              }
+            ]
+          },
+          "jet": {
+            "value": 0,
+            "x_derivative": 30510,
+            "generator_derivative": 12070,
+            "labels": "half",
+            "norm_degree": 180,
+            "query_polynomials": {
+              "polynomial_jet_products": 89,
+              "resultant_calls": 1,
+              "extended_gcd_calls": 1,
+              "common_root_degrees": [
+                1
+              ]
+            },
+            "query_seconds": 0.0006001059991831426,
+            "cost_scope": "Exact fixed-curve half-label jet; explicit square-root index records."
+          },
+          "reason": "",
+          "target_validation_group_additions": 25,
+          "residue_mod_p": 15455,
+          "signed_candidates": [
+            15455
+          ],
+          "verification_group_additions": 168,
+          "conditional_on": "The specified jet was computed in this run; every setup cost is included.",
+          "seconds": 0.0019657299999380484
+        },
+        {
+          "polynomial_roots": 16353,
+          "giant_records": 90,
+          "baby_records": 90,
+          "tail_records": 153,
+          "index_records": 333,
+          "membership_degree": 90,
+          "setup_seconds": 0.0010597159998724237,
+          "setup_complete": true,
+          "setup_group_additions": 422,
+          "setup_polynomials": {
+            "polynomial_jet_products": 178,
+            "resultant_calls": 1,
+            "extended_gcd_calls": 1,
+            "common_root_degrees": [
+              0
+            ]
+          },
+          "budget_kind": "cooperative; native operations are not interrupted",
+          "status": "recovered",
+          "certificate": {
+            "columns": [],
+            "U": 17252,
+            "V": 1,
+            "scalar": 15455,
+            "terms": [
+              {
+                "weight": 1,
+                "u": 17252,
+                "v": 1,
+                "row": []
+              }
+            ]
+          },
+          "jet": {
+            "value": 0,
+            "x_derivative": 30510,
+            "generator_derivative": 12070,
+            "labels": "half",
+            "norm_degree": 180,
+            "query_polynomials": {
+              "polynomial_jet_products": 89,
+              "resultant_calls": 1,
+              "extended_gcd_calls": 1,
+              "common_root_degrees": [
+                1
+              ]
+            },
+            "query_seconds": 0.0005987029999232618,
+            "cost_scope": "Exact fixed-curve half-label jet; explicit square-root index records."
+          },
+          "reason": "",
+          "target_validation_group_additions": 25,
+          "residue_mod_p": 15455,
+          "signed_candidates": [
+            15455
+          ],
+          "verification_group_additions": 168,
+          "conditional_on": "The specified jet was computed in this run; every setup cost is included.",
+          "seconds": 0.0019556709994503763
+        }
+      ],
+      "baseline": [
+        {
+          "scalar": 15455,
+          "group_additions": 339,
+          "counts": {
+            "input_validation_group_additions": 50,
+            "preprocessing_hash_probes": 181,
+            "preprocessing_group_additions": 181,
+            "query_hash_probes": 86,
+            "query_group_additions": 85,
+            "certificate_group_additions": 23
+          },
+          "oracle_peak_point_records": 181,
+          "seconds": 0.000565960999665549
+        },
+        {
+          "scalar": 15455,
+          "group_additions": 339,
+          "counts": {
+            "input_validation_group_additions": 50,
+            "preprocessing_hash_probes": 181,
+            "preprocessing_group_additions": 181,
+            "query_hash_probes": 86,
+            "query_group_additions": 85,
+            "certificate_group_additions": 23
+          },
+          "oracle_peak_point_records": 181,
+          "seconds": 0.0006690860000162502
+        },
+        {
+          "scalar": 15455,
+          "group_additions": 339,
+          "counts": {
+            "input_validation_group_additions": 50,
+            "preprocessing_hash_probes": 181,
+            "preprocessing_group_additions": 181,
+            "query_hash_probes": 86,
+            "query_group_additions": 85,
+            "certificate_group_additions": 23
+          },
+          "oracle_peak_point_records": 181,
+          "seconds": 0.0007680529997742269
+        }
+      ],
+      "linear_reference_available": true
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 131071,
+          "a": 3,
+          "b": 2,
+          "order": 131321,
+          "generator": [
+            0,
+            512
+          ]
+        },
+        "target": [
+          92408,
+          71960
+        ],
+        "trial": 0
+      },
+      "runs": [
+        {
+          "polynomial_roots": 65660,
+          "giant_records": 181,
+          "baby_records": 181,
+          "tail_records": 138,
+          "index_records": 500,
+          "membership_degree": 181,
+          "setup_seconds": 0.002743242000178725,
+          "setup_complete": true,
+          "setup_group_additions": 599,
+          "setup_polynomials": {
+            "polynomial_jet_products": 360,
+            "resultant_calls": 1,
+            "extended_gcd_calls": 1,
+            "common_root_degrees": [
+              0
+            ]
+          },
+          "budget_kind": "cooperative; native operations are not interrupted",
+          "status": "recovered",
+          "certificate": {
+            "columns": [],
+            "U": 88188,
+            "V": 1,
+            "scalar": 43133,
+            "terms": [
+              {
+                "weight": 1,
+                "u": 88188,
+                "v": 1,
+                "row": []
+              }
+            ]
+          },
+          "jet": {
+            "value": 0,
+            "x_derivative": 62689,
+            "generator_derivative": 5507,
+            "labels": "half",
+            "norm_degree": 362,
+            "query_polynomials": {
+              "polynomial_jet_products": 180,
+              "resultant_calls": 1,
+              "extended_gcd_calls": 1,
+              "common_root_degrees": [
+                1
+              ]
+            },
+            "query_seconds": 0.0014934570008335868,
+            "cost_scope": "Exact fixed-curve half-label jet; explicit square-root index records."
+          },
+          "reason": "",
+          "target_validation_group_additions": 24,
+          "residue_mod_p": 43133,
+          "signed_candidates": [
+            43133
+          ],
+          "verification_group_additions": 171,
+          "conditional_on": "The specified jet was computed in this run; every setup cost is included.",
+          "seconds": 0.004614505000063218
+        },
+        {
+          "polynomial_roots": 65660,
+          "giant_records": 181,
+          "baby_records": 181,
+          "tail_records": 138,
+          "index_records": 500,
+          "membership_degree": 181,
+          "setup_seconds": 0.0020321769998190575,
+          "setup_complete": true,
+          "setup_group_additions": 599,
+          "setup_polynomials": {
+            "polynomial_jet_products": 360,
+            "resultant_calls": 1,
+            "extended_gcd_calls": 1,
+            "common_root_degrees": [
+              0
+            ]
+          },
+          "budget_kind": "cooperative; native operations are not interrupted",
+          "status": "recovered",
+          "certificate": {
+            "columns": [],
+            "U": 88188,
+            "V": 1,
+            "scalar": 43133,
+            "terms": [
+              {
+                "weight": 1,
+                "u": 88188,
+                "v": 1,
+                "row": []
+              }
+            ]
+          },
+          "jet": {
+            "value": 0,
+            "x_derivative": 62689,
+            "generator_derivative": 5507,
+            "labels": "half",
+            "norm_degree": 362,
+            "query_polynomials": {
+              "polynomial_jet_products": 180,
+              "resultant_calls": 1,
+              "extended_gcd_calls": 1,
+              "common_root_degrees": [
+                1
+              ]
+            },
+            "query_seconds": 0.0014620869997088448,
+            "cost_scope": "Exact fixed-curve half-label jet; explicit square-root index records."
+          },
+          "reason": "",
+          "target_validation_group_additions": 24,
+          "residue_mod_p": 43133,
+          "signed_candidates": [
+            43133
+          ],
+          "verification_group_additions": 171,
+          "conditional_on": "The specified jet was computed in this run; every setup cost is included.",
+          "seconds": 0.003954865999730828
+        },
+        {
+          "polynomial_roots": 65660,
+          "giant_records": 181,
+          "baby_records": 181,
+          "tail_records": 138,
+          "index_records": 500,
+          "membership_degree": 181,
+          "setup_seconds": 0.0024138589997164672,
+          "setup_complete": true,
+          "setup_group_additions": 599,
+          "setup_polynomials": {
+            "polynomial_jet_products": 360,
+            "resultant_calls": 1,
+            "extended_gcd_calls": 1,
+            "common_root_degrees": [
+              0
+            ]
+          },
+          "budget_kind": "cooperative; native operations are not interrupted",
+          "status": "recovered",
+          "certificate": {
+            "columns": [],
+            "U": 88188,
+            "V": 1,
+            "scalar": 43133,
+            "terms": [
+              {
+                "weight": 1,
+                "u": 88188,
+                "v": 1,
+                "row": []
+              }
+            ]
+          },
+          "jet": {
+            "value": 0,
+            "x_derivative": 62689,
+            "generator_derivative": 5507,
+            "labels": "half",
+            "norm_degree": 362,
+            "query_polynomials": {
+              "polynomial_jet_products": 180,
+              "resultant_calls": 1,
+              "extended_gcd_calls": 1,
+              "common_root_degrees": [
+                1
+              ]
+            },
+            "query_seconds": 0.0013715859995500068,
+            "cost_scope": "Exact fixed-curve half-label jet; explicit square-root index records."
+          },
+          "reason": "",
+          "target_validation_group_additions": 24,
+          "residue_mod_p": 43133,
+          "signed_candidates": [
+            43133
+          ],
+          "verification_group_additions": 171,
+          "conditional_on": "The specified jet was computed in this run; every setup cost is included.",
+          "seconds": 0.004200280000077328
+        }
+      ],
+      "baseline": [
+        {
+          "scalar": 43133,
+          "group_additions": 553,
+          "counts": {
+            "input_validation_group_additions": 48,
+            "preprocessing_hash_probes": 363,
+            "preprocessing_group_additions": 363,
+            "query_hash_probes": 119,
+            "query_group_additions": 118,
+            "certificate_group_additions": 24
+          },
+          "oracle_peak_point_records": 363,
+          "seconds": 0.0009202920000461745
+        },
+        {
+          "scalar": 43133,
+          "group_additions": 553,
+          "counts": {
+            "input_validation_group_additions": 48,
+            "preprocessing_hash_probes": 363,
+            "preprocessing_group_additions": 363,
+            "query_hash_probes": 119,
+            "query_group_additions": 118,
+            "certificate_group_additions": 24
+          },
+          "oracle_peak_point_records": 363,
+          "seconds": 0.001109540000470588
+        },
+        {
+          "scalar": 43133,
+          "group_additions": 553,
+          "counts": {
+            "input_validation_group_additions": 48,
+            "preprocessing_hash_probes": 363,
+            "preprocessing_group_additions": 363,
+            "query_hash_probes": 119,
+            "query_group_additions": 118,
+            "certificate_group_additions": 24
+          },
+          "oracle_peak_point_records": 363,
+          "seconds": 0.0009595360006642295
+        }
+      ],
+      "linear_reference_available": true
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 131071,
+          "a": 3,
+          "b": 2,
+          "order": 131321,
+          "generator": [
+            0,
+            512
+          ]
+        },
+        "target": [
+          7967,
+          29819
+        ],
+        "trial": 1
+      },
+      "runs": [
+        {
+          "polynomial_roots": 65660,
+          "giant_records": 181,
+          "baby_records": 181,
+          "tail_records": 138,
+          "index_records": 500,
+          "membership_degree": 181,
+          "setup_seconds": 0.002357661999667471,
+          "setup_complete": true,
+          "setup_group_additions": 599,
+          "setup_polynomials": {
+            "polynomial_jet_products": 360,
+            "resultant_calls": 1,
+            "extended_gcd_calls": 1,
+            "common_root_degrees": [
+              0
+            ]
+          },
+          "budget_kind": "cooperative; native operations are not interrupted",
+          "status": "recovered",
+          "certificate": {
+            "columns": [],
+            "U": 86892,
+            "V": 1,
+            "scalar": 44429,
+            "terms": [
+              {
+                "weight": 1,
+                "u": 86892,
+                "v": 1,
+                "row": []
+              }
+            ]
+          },
+          "jet": {
+            "value": 0,
+            "x_derivative": 13043,
+            "generator_derivative": 118016,
+            "labels": "half",
+            "norm_degree": 362,
+            "query_polynomials": {
+              "polynomial_jet_products": 180,
+              "resultant_calls": 1,
+              "extended_gcd_calls": 1,
+              "common_root_degrees": [
+                1
+              ]
+            },
+            "query_seconds": 0.001317954000114696,
+            "cost_scope": "Exact fixed-curve half-label jet; explicit square-root index records."
+          },
+          "reason": "",
+          "target_validation_group_additions": 24,
+          "residue_mod_p": 44429,
+          "signed_candidates": [
+            44429
+          ],
+          "verification_group_additions": 171,
+          "conditional_on": "The specified jet was computed in this run; every setup cost is included.",
+          "seconds": 0.004045245999805047
+        },
+        {
+          "polynomial_roots": 65660,
+          "giant_records": 181,
+          "baby_records": 181,
+          "tail_records": 138,
+          "index_records": 500,
+          "membership_degree": 181,
+          "setup_seconds": 0.0020093029997951817,
+          "setup_complete": true,
+          "setup_group_additions": 599,
+          "setup_polynomials": {
+            "polynomial_jet_products": 360,
+            "resultant_calls": 1,
+            "extended_gcd_calls": 1,
+            "common_root_degrees": [
+              0
+            ]
+          },
+          "budget_kind": "cooperative; native operations are not interrupted",
+          "status": "recovered",
+          "certificate": {
+            "columns": [],
+            "U": 86892,
+            "V": 1,
+            "scalar": 44429,
+            "terms": [
+              {
+                "weight": 1,
+                "u": 86892,
+                "v": 1,
+                "row": []
+              }
+            ]
+          },
+          "jet": {
+            "value": 0,
+            "x_derivative": 13043,
+            "generator_derivative": 118016,
+            "labels": "half",
+            "norm_degree": 362,
+            "query_polynomials": {
+              "polynomial_jet_products": 180,
+              "resultant_calls": 1,
+              "extended_gcd_calls": 1,
+              "common_root_degrees": [
+                1
+              ]
+            },
+            "query_seconds": 0.001338342999588349,
+            "cost_scope": "Exact fixed-curve half-label jet; explicit square-root index records."
+          },
+          "reason": "",
+          "target_validation_group_additions": 24,
+          "residue_mod_p": 44429,
+          "signed_candidates": [
+            44429
+          ],
+          "verification_group_additions": 171,
+          "conditional_on": "The specified jet was computed in this run; every setup cost is included.",
+          "seconds": 0.0037002839999331627
+        },
+        {
+          "polynomial_roots": 65660,
+          "giant_records": 181,
+          "baby_records": 181,
+          "tail_records": 138,
+          "index_records": 500,
+          "membership_degree": 181,
+          "setup_seconds": 0.0020166670001344755,
+          "setup_complete": true,
+          "setup_group_additions": 599,
+          "setup_polynomials": {
+            "polynomial_jet_products": 360,
+            "resultant_calls": 1,
+            "extended_gcd_calls": 1,
+            "common_root_degrees": [
+              0
+            ]
+          },
+          "budget_kind": "cooperative; native operations are not interrupted",
+          "status": "recovered",
+          "certificate": {
+            "columns": [],
+            "U": 86892,
+            "V": 1,
+            "scalar": 44429,
+            "terms": [
+              {
+                "weight": 1,
+                "u": 86892,
+                "v": 1,
+                "row": []
+              }
+            ]
+          },
+          "jet": {
+            "value": 0,
+            "x_derivative": 13043,
+            "generator_derivative": 118016,
+            "labels": "half",
+            "norm_degree": 362,
+            "query_polynomials": {
+              "polynomial_jet_products": 180,
+              "resultant_calls": 1,
+              "extended_gcd_calls": 1,
+              "common_root_degrees": [
+                1
+              ]
+            },
+            "query_seconds": 0.0016092059995571617,
+            "cost_scope": "Exact fixed-curve half-label jet; explicit square-root index records."
+          },
+          "reason": "",
+          "target_validation_group_additions": 24,
+          "residue_mod_p": 44429,
+          "signed_candidates": [
+            44429
+          ],
+          "verification_group_additions": 171,
+          "conditional_on": "The specified jet was computed in this run; every setup cost is included.",
+          "seconds": 0.0041676589999042335
+        }
+      ],
+      "baseline": [
+        {
+          "scalar": 44429,
+          "group_additions": 557,
+          "counts": {
+            "input_validation_group_additions": 48,
+            "preprocessing_hash_probes": 363,
+            "preprocessing_group_additions": 363,
+            "query_hash_probes": 123,
+            "query_group_additions": 122,
+            "certificate_group_additions": 24
+          },
+          "oracle_peak_point_records": 363,
+          "seconds": 0.001403956999638467
+        },
+        {
+          "scalar": 44429,
+          "group_additions": 557,
+          "counts": {
+            "input_validation_group_additions": 48,
+            "preprocessing_hash_probes": 363,
+            "preprocessing_group_additions": 363,
+            "query_hash_probes": 123,
+            "query_group_additions": 122,
+            "certificate_group_additions": 24
+          },
+          "oracle_peak_point_records": 363,
+          "seconds": 0.0011334349992466741
+        },
+        {
+          "scalar": 44429,
+          "group_additions": 557,
+          "counts": {
+            "input_validation_group_additions": 48,
+            "preprocessing_hash_probes": 363,
+            "preprocessing_group_additions": 363,
+            "query_hash_probes": 123,
+            "query_group_additions": 122,
+            "certificate_group_additions": 24
+          },
+          "oracle_peak_point_records": 363,
+          "seconds": 0.001335005999862915
+        }
+      ],
+      "linear_reference_available": true
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 1048573,
+          "a": 1,
+          "b": 14,
+          "order": 1048193,
+          "generator": [
+            1,
+            1048569
+          ]
+        },
+        "target": [
+          714643,
+          725735
+        ],
+        "trial": 0
+      },
+      "runs": [
+        {
+          "polynomial_roots": 524096,
+          "giant_records": 512,
+          "baby_records": 511,
+          "tail_records": 832,
+          "index_records": 1855,
+          "membership_degree": 512,
+          "setup_seconds": 0.008689977999893017,
+          "setup_complete": true,
+          "setup_group_additions": 1979,
+          "setup_polynomials": {
+            "polynomial_jet_products": 1021,
+            "resultant_calls": 1,
+            "extended_gcd_calls": 1,
+            "common_root_degrees": [
+              0
+            ]
+          },
+          "budget_kind": "cooperative; native operations are not interrupted",
+          "status": "recovered",
+          "certificate": {
+            "columns": [],
+            "U": 124687,
+            "V": 1,
+            "scalar": 923506,
+            "terms": [
+              {
+                "weight": 1,
+                "u": 124687,
+                "v": 1,
+                "row": []
+              }
+            ]
+          },
+          "jet": {
+            "value": 0,
+            "x_derivative": 44244,
+            "generator_derivative": 295845,
+            "labels": "half",
+            "norm_degree": 1022,
+            "query_polynomials": {
+              "polynomial_jet_products": 510,
+              "resultant_calls": 1,
+              "extended_gcd_calls": 1,
+              "common_root_degrees": [
+                1
+              ]
+            },
+            "query_seconds": 0.006523657999423449,
+            "cost_scope": "Exact fixed-curve half-label jet; explicit square-root index records."
+          },
+          "reason": "",
+          "target_validation_group_additions": 32,
+          "residue_mod_p": 923886,
+          "signed_candidates": [
+            -124687
+          ],
+          "verification_group_additions": 217,
+          "conditional_on": "The specified jet was computed in this run; every setup cost is included.",
+          "seconds": 0.01589349299956666
+        },
+        {
+          "polynomial_roots": 524096,
+          "giant_records": 512,
+          "baby_records": 511,
+          "tail_records": 832,
+          "index_records": 1855,
+          "membership_degree": 512,
+          "setup_seconds": 0.009313958999882743,
+          "setup_complete": true,
+          "setup_group_additions": 1979,
+          "setup_polynomials": {
+            "polynomial_jet_products": 1021,
+            "resultant_calls": 1,
+            "extended_gcd_calls": 1,
+            "common_root_degrees": [
+              0
+            ]
+          },
+          "budget_kind": "cooperative; native operations are not interrupted",
+          "status": "recovered",
+          "certificate": {
+            "columns": [],
+            "U": 124687,
+            "V": 1,
+            "scalar": 923506,
+            "terms": [
+              {
+                "weight": 1,
+                "u": 124687,
+                "v": 1,
+                "row": []
+              }
+            ]
+          },
+          "jet": {
+            "value": 0,
+            "x_derivative": 44244,
+            "generator_derivative": 295845,
+            "labels": "half",
+            "norm_degree": 1022,
+            "query_polynomials": {
+              "polynomial_jet_products": 510,
+              "resultant_calls": 1,
+              "extended_gcd_calls": 1,
+              "common_root_degrees": [
+                1
+              ]
+            },
+            "query_seconds": 0.006606294000448543,
+            "cost_scope": "Exact fixed-curve half-label jet; explicit square-root index records."
+          },
+          "reason": "",
+          "target_validation_group_additions": 32,
+          "residue_mod_p": 923886,
+          "signed_candidates": [
+            -124687
+          ],
+          "verification_group_additions": 217,
+          "conditional_on": "The specified jet was computed in this run; every setup cost is included.",
+          "seconds": 0.016554243999962637
+        },
+        {
+          "polynomial_roots": 524096,
+          "giant_records": 512,
+          "baby_records": 511,
+          "tail_records": 832,
+          "index_records": 1855,
+          "membership_degree": 512,
+          "setup_seconds": 0.00792824699965422,
+          "setup_complete": true,
+          "setup_group_additions": 1979,
+          "setup_polynomials": {
+            "polynomial_jet_products": 1021,
+            "resultant_calls": 1,
+            "extended_gcd_calls": 1,
+            "common_root_degrees": [
+              0
+            ]
+          },
+          "budget_kind": "cooperative; native operations are not interrupted",
+          "status": "recovered",
+          "certificate": {
+            "columns": [],
+            "U": 124687,
+            "V": 1,
+            "scalar": 923506,
+            "terms": [
+              {
+                "weight": 1,
+                "u": 124687,
+                "v": 1,
+                "row": []
+              }
+            ]
+          },
+          "jet": {
+            "value": 0,
+            "x_derivative": 44244,
+            "generator_derivative": 295845,
+            "labels": "half",
+            "norm_degree": 1022,
+            "query_polynomials": {
+              "polynomial_jet_products": 510,
+              "resultant_calls": 1,
+              "extended_gcd_calls": 1,
+              "common_root_degrees": [
+                1
+              ]
+            },
+            "query_seconds": 0.005878968000615714,
+            "cost_scope": "Exact fixed-curve half-label jet; explicit square-root index records."
+          },
+          "reason": "",
+          "target_validation_group_additions": 32,
+          "residue_mod_p": 923886,
+          "signed_candidates": [
+            -124687
+          ],
+          "verification_group_additions": 217,
+          "conditional_on": "The specified jet was computed in this run; every setup cost is included.",
+          "seconds": 0.014470961000370153
+        }
+      ],
+      "baseline": [
+        {
+          "scalar": 923506,
+          "group_additions": 2019,
+          "counts": {
+            "input_validation_group_additions": 64,
+            "preprocessing_hash_probes": 1024,
+            "preprocessing_group_additions": 1024,
+            "query_hash_probes": 902,
+            "query_group_additions": 901,
+            "certificate_group_additions": 30
+          },
+          "oracle_peak_point_records": 1024,
+          "seconds": 0.003929176999918127
+        },
+        {
+          "scalar": 923506,
+          "group_additions": 2019,
+          "counts": {
+            "input_validation_group_additions": 64,
+            "preprocessing_hash_probes": 1024,
+            "preprocessing_group_additions": 1024,
+            "query_hash_probes": 902,
+            "query_group_additions": 901,
+            "certificate_group_additions": 30
+          },
+          "oracle_peak_point_records": 1024,
+          "seconds": 0.003451724000115064
+        },
+        {
+          "scalar": 923506,
+          "group_additions": 2019,
+          "counts": {
+            "input_validation_group_additions": 64,
+            "preprocessing_hash_probes": 1024,
+            "preprocessing_group_additions": 1024,
+            "query_hash_probes": 902,
+            "query_group_additions": 901,
+            "certificate_group_additions": 30
+          },
+          "oracle_peak_point_records": 1024,
+          "seconds": 0.003289706000032311
+        }
+      ],
+      "linear_reference_available": false
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 1048573,
+          "a": 1,
+          "b": 14,
+          "order": 1048193,
+          "generator": [
+            1,
+            1048569
+          ]
+        },
+        "target": [
+          901675,
+          290615
+        ],
+        "trial": 1
+      },
+      "runs": [
+        {
+          "polynomial_roots": 524096,
+          "giant_records": 512,
+          "baby_records": 511,
+          "tail_records": 832,
+          "index_records": 1855,
+          "membership_degree": 512,
+          "setup_seconds": 0.007811205000507471,
+          "setup_complete": true,
+          "setup_group_additions": 1979,
+          "setup_polynomials": {
+            "polynomial_jet_products": 1021,
+            "resultant_calls": 1,
+            "extended_gcd_calls": 1,
+            "common_root_degrees": [
+              0
+            ]
+          },
+          "budget_kind": "cooperative; native operations are not interrupted",
+          "status": "recovered",
+          "certificate": {
+            "columns": [],
+            "U": 610563,
+            "V": 1,
+            "scalar": 437630,
+            "terms": [
+              {
+                "weight": 1,
+                "u": 610563,
+                "v": 1,
+                "row": []
+              }
+            ]
+          },
+          "jet": {
+            "value": 0,
+            "x_derivative": 687125,
+            "generator_derivative": 186031,
+            "labels": "half",
+            "norm_degree": 1022,
+            "query_polynomials": {
+              "polynomial_jet_products": 510,
+              "resultant_calls": 1,
+              "extended_gcd_calls": 1,
+              "common_root_degrees": [
+                1
+              ]
+            },
+            "query_seconds": 0.005955122000159463,
+            "cost_scope": "Exact fixed-curve half-label jet; explicit square-root index records."
+          },
+          "reason": "",
+          "target_validation_group_additions": 32,
+          "residue_mod_p": 437630,
+          "signed_candidates": [
+            437630
+          ],
+          "verification_group_additions": 218,
+          "conditional_on": "The specified jet was computed in this run; every setup cost is included.",
+          "seconds": 0.014348237999911362
+        },
+        {
+          "polynomial_roots": 524096,
+          "giant_records": 512,
+          "baby_records": 511,
+          "tail_records": 832,
+          "index_records": 1855,
+          "membership_degree": 512,
+          "setup_seconds": 0.007565019000139728,
+          "setup_complete": true,
+          "setup_group_additions": 1979,
+          "setup_polynomials": {
+            "polynomial_jet_products": 1021,
+            "resultant_calls": 1,
+            "extended_gcd_calls": 1,
+            "common_root_degrees": [
+              0
+            ]
+          },
+          "budget_kind": "cooperative; native operations are not interrupted",
+          "status": "recovered",
+          "certificate": {
+            "columns": [],
+            "U": 610563,
+            "V": 1,
+            "scalar": 437630,
+            "terms": [
+              {
+                "weight": 1,
+                "u": 610563,
+                "v": 1,
+                "row": []
+              }
+            ]
+          },
+          "jet": {
+            "value": 0,
+            "x_derivative": 687125,
+            "generator_derivative": 186031,
+            "labels": "half",
+            "norm_degree": 1022,
+            "query_polynomials": {
+              "polynomial_jet_products": 510,
+              "resultant_calls": 1,
+              "extended_gcd_calls": 1,
+              "common_root_degrees": [
+                1
+              ]
+            },
+            "query_seconds": 0.005737880999731715,
+            "cost_scope": "Exact fixed-curve half-label jet; explicit square-root index records."
+          },
+          "reason": "",
+          "target_validation_group_additions": 32,
+          "residue_mod_p": 437630,
+          "signed_candidates": [
+            437630
+          ],
+          "verification_group_additions": 218,
+          "conditional_on": "The specified jet was computed in this run; every setup cost is included.",
+          "seconds": 0.013993997999932617
+        },
+        {
+          "polynomial_roots": 524096,
+          "giant_records": 512,
+          "baby_records": 511,
+          "tail_records": 832,
+          "index_records": 1855,
+          "membership_degree": 512,
+          "setup_seconds": 0.007774145000439603,
+          "setup_complete": true,
+          "setup_group_additions": 1979,
+          "setup_polynomials": {
+            "polynomial_jet_products": 1021,
+            "resultant_calls": 1,
+            "extended_gcd_calls": 1,
+            "common_root_degrees": [
+              0
+            ]
+          },
+          "budget_kind": "cooperative; native operations are not interrupted",
+          "status": "recovered",
+          "certificate": {
+            "columns": [],
+            "U": 610563,
+            "V": 1,
+            "scalar": 437630,
+            "terms": [
+              {
+                "weight": 1,
+                "u": 610563,
+                "v": 1,
+                "row": []
+              }
+            ]
+          },
+          "jet": {
+            "value": 0,
+            "x_derivative": 687125,
+            "generator_derivative": 186031,
+            "labels": "half",
+            "norm_degree": 1022,
+            "query_polynomials": {
+              "polynomial_jet_products": 510,
+              "resultant_calls": 1,
+              "extended_gcd_calls": 1,
+              "common_root_degrees": [
+                1
+              ]
+            },
+            "query_seconds": 0.00588373699974909,
+            "cost_scope": "Exact fixed-curve half-label jet; explicit square-root index records."
+          },
+          "reason": "",
+          "target_validation_group_additions": 32,
+          "residue_mod_p": 437630,
+          "signed_candidates": [
+            437630
+          ],
+          "verification_group_additions": 218,
+          "conditional_on": "The specified jet was computed in this run; every setup cost is included.",
+          "seconds": 0.01430807199994888
+        }
+      ],
+      "baseline": [
+        {
+          "scalar": 437630,
+          "group_additions": 1546,
+          "counts": {
+            "input_validation_group_additions": 64,
+            "preprocessing_hash_probes": 1024,
+            "preprocessing_group_additions": 1024,
+            "query_hash_probes": 428,
+            "query_group_additions": 427,
+            "certificate_group_additions": 31
+          },
+          "oracle_peak_point_records": 1024,
+          "seconds": 0.002666016999683052
+        },
+        {
+          "scalar": 437630,
+          "group_additions": 1546,
+          "counts": {
+            "input_validation_group_additions": 64,
+            "preprocessing_hash_probes": 1024,
+            "preprocessing_group_additions": 1024,
+            "query_hash_probes": 428,
+            "query_group_additions": 427,
+            "certificate_group_additions": 31
+          },
+          "oracle_peak_point_records": 1024,
+          "seconds": 0.002511263000087638
+        },
+        {
+          "scalar": 437630,
+          "group_additions": 1546,
+          "counts": {
+            "input_validation_group_additions": 64,
+            "preprocessing_hash_probes": 1024,
+            "preprocessing_group_additions": 1024,
+            "query_hash_probes": 428,
+            "query_group_additions": 427,
+            "certificate_group_additions": 31
+          },
+          "oracle_peak_point_records": 1024,
+          "seconds": 0.00262025000029098
+        }
+      ],
+      "linear_reference_available": false
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 8388593,
+          "a": 1,
+          "b": 11,
+          "order": 8386921,
+          "generator": [
+            0,
+            5427114
+          ]
+        },
+        "target": [
+          2117061,
+          6900202
+        ],
+        "trial": 0
+      },
+      "runs": [
+        {
+          "polynomial_roots": 4193460,
+          "giant_records": 1448,
+          "baby_records": 1448,
+          "tail_records": 52,
+          "index_records": 2948,
+          "membership_degree": 1448,
+          "setup_seconds": 0.03195740899991506,
+          "setup_complete": true,
+          "setup_group_additions": 3089,
+          "setup_polynomials": {
+            "polynomial_jet_products": 2894,
+            "resultant_calls": 1,
+            "extended_gcd_calls": 1,
+            "common_root_degrees": [
+              0
+            ]
+          },
+          "budget_kind": "cooperative; native operations are not interrupted",
+          "status": "recovered",
+          "certificate": {
+            "columns": [],
+            "U": 4572168,
+            "V": 1,
+            "scalar": 3814753,
+            "terms": [
+              {
+                "weight": 1,
+                "u": 4572168,
+                "v": 1,
+                "row": []
+              }
+            ]
+          },
+          "jet": {
+            "value": 0,
+            "x_derivative": 2241904,
+            "generator_derivative": 5609644,
+            "labels": "half",
+            "norm_degree": 2896,
+            "query_polynomials": {
+              "polynomial_jet_products": 1447,
+              "resultant_calls": 1,
+              "extended_gcd_calls": 1,
+              "common_root_degrees": [
+                1
+              ]
+            },
+            "query_seconds": 0.024995050999677915,
+            "cost_scope": "Exact fixed-curve half-label jet; explicit square-root index records."
+          },
+          "reason": "",
+          "target_validation_group_additions": 39,
+          "residue_mod_p": 3814753,
+          "signed_candidates": [
+            3814753
+          ],
+          "verification_group_additions": 251,
+          "conditional_on": "The specified jet was computed in this run; every setup cost is included.",
+          "seconds": 0.05809492299977137
+        },
+        {
+          "polynomial_roots": 4193460,
+          "giant_records": 1448,
+          "baby_records": 1448,
+          "tail_records": 52,
+          "index_records": 2948,
+          "membership_degree": 1448,
+          "setup_seconds": 0.02693557300062821,
+          "setup_complete": true,
+          "setup_group_additions": 3089,
+          "setup_polynomials": {
+            "polynomial_jet_products": 2894,
+            "resultant_calls": 1,
+            "extended_gcd_calls": 1,
+            "common_root_degrees": [
+              0
+            ]
+          },
+          "budget_kind": "cooperative; native operations are not interrupted",
+          "status": "recovered",
+          "certificate": {
+            "columns": [],
+            "U": 4572168,
+            "V": 1,
+            "scalar": 3814753,
+            "terms": [
+              {
+                "weight": 1,
+                "u": 4572168,
+                "v": 1,
+                "row": []
+              }
+            ]
+          },
+          "jet": {
+            "value": 0,
+            "x_derivative": 2241904,
+            "generator_derivative": 5609644,
+            "labels": "half",
+            "norm_degree": 2896,
+            "query_polynomials": {
+              "polynomial_jet_products": 1447,
+              "resultant_calls": 1,
+              "extended_gcd_calls": 1,
+              "common_root_degrees": [
+                1
+              ]
+            },
+            "query_seconds": 0.024788879999505298,
+            "cost_scope": "Exact fixed-curve half-label jet; explicit square-root index records."
+          },
+          "reason": "",
+          "target_validation_group_additions": 39,
+          "residue_mod_p": 3814753,
+          "signed_candidates": [
+            3814753
+          ],
+          "verification_group_additions": 251,
+          "conditional_on": "The specified jet was computed in this run; every setup cost is included.",
+          "seconds": 0.052858791000289784
+        },
+        {
+          "polynomial_roots": 4193460,
+          "giant_records": 1448,
+          "baby_records": 1448,
+          "tail_records": 52,
+          "index_records": 2948,
+          "membership_degree": 1448,
+          "setup_seconds": 0.026672564999898896,
+          "setup_complete": true,
+          "setup_group_additions": 3089,
+          "setup_polynomials": {
+            "polynomial_jet_products": 2894,
+            "resultant_calls": 1,
+            "extended_gcd_calls": 1,
+            "common_root_degrees": [
+              0
+            ]
+          },
+          "budget_kind": "cooperative; native operations are not interrupted",
+          "status": "recovered",
+          "certificate": {
+            "columns": [],
+            "U": 4572168,
+            "V": 1,
+            "scalar": 3814753,
+            "terms": [
+              {
+                "weight": 1,
+                "u": 4572168,
+                "v": 1,
+                "row": []
+              }
+            ]
+          },
+          "jet": {
+            "value": 0,
+            "x_derivative": 2241904,
+            "generator_derivative": 5609644,
+            "labels": "half",
+            "norm_degree": 2896,
+            "query_polynomials": {
+              "polynomial_jet_products": 1447,
+              "resultant_calls": 1,
+              "extended_gcd_calls": 1,
+              "common_root_degrees": [
+                1
+              ]
+            },
+            "query_seconds": 0.024535851999644365,
+            "cost_scope": "Exact fixed-curve half-label jet; explicit square-root index records."
+          },
+          "reason": "",
+          "target_validation_group_additions": 39,
+          "residue_mod_p": 3814753,
+          "signed_candidates": [
+            3814753
+          ],
+          "verification_group_additions": 251,
+          "conditional_on": "The specified jet was computed in this run; every setup cost is included.",
+          "seconds": 0.05222487099945283
+        }
+      ],
+      "baseline": [
+        {
+          "scalar": 3814753,
+          "group_additions": 4323,
+          "counts": {
+            "input_validation_group_additions": 78,
+            "preprocessing_hash_probes": 2897,
+            "preprocessing_group_additions": 2897,
+            "query_hash_probes": 1317,
+            "query_group_additions": 1316,
+            "certificate_group_additions": 32
+          },
+          "oracle_peak_point_records": 2897,
+          "seconds": 0.007907095999144076
+        },
+        {
+          "scalar": 3814753,
+          "group_additions": 4323,
+          "counts": {
+            "input_validation_group_additions": 78,
+            "preprocessing_hash_probes": 2897,
+            "preprocessing_group_additions": 2897,
+            "query_hash_probes": 1317,
+            "query_group_additions": 1316,
+            "certificate_group_additions": 32
+          },
+          "oracle_peak_point_records": 2897,
+          "seconds": 0.007649879999917175
+        },
+        {
+          "scalar": 3814753,
+          "group_additions": 4323,
+          "counts": {
+            "input_validation_group_additions": 78,
+            "preprocessing_hash_probes": 2897,
+            "preprocessing_group_additions": 2897,
+            "query_hash_probes": 1317,
+            "query_group_additions": 1316,
+            "certificate_group_additions": 32
+          },
+          "oracle_peak_point_records": 2897,
+          "seconds": 0.008691572000316228
+        }
+      ],
+      "linear_reference_available": false
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 8388593,
+          "a": 1,
+          "b": 11,
+          "order": 8386921,
+          "generator": [
+            0,
+            5427114
+          ]
+        },
+        "target": [
+          1824357,
+          3424006
+        ],
+        "trial": 1
+      },
+      "runs": [
+        {
+          "polynomial_roots": 4193460,
+          "giant_records": 1448,
+          "baby_records": 1448,
+          "tail_records": 52,
+          "index_records": 2948,
+          "membership_degree": 1448,
+          "setup_seconds": 0.026499919000343652,
+          "setup_complete": true,
+          "setup_group_additions": 3089,
+          "setup_polynomials": {
+            "polynomial_jet_products": 2894,
+            "resultant_calls": 1,
+            "extended_gcd_calls": 1,
+            "common_root_degrees": [
+              0
+            ]
+          },
+          "budget_kind": "cooperative; native operations are not interrupted",
+          "status": "recovered",
+          "certificate": {
+            "columns": [],
+            "U": 6129768,
+            "V": 1,
+            "scalar": 2257153,
+            "terms": [
+              {
+                "weight": 1,
+                "u": 6129768,
+                "v": 1,
+                "row": []
+              }
+            ]
+          },
+          "jet": {
+            "value": 0,
+            "x_derivative": 177726,
+            "generator_derivative": 7139967,
+            "labels": "half",
+            "norm_degree": 2896,
+            "query_polynomials": {
+              "polynomial_jet_products": 1447,
+              "resultant_calls": 1,
+              "extended_gcd_calls": 1,
+              "common_root_degrees": [
+                1
+              ]
+            },
+            "query_seconds": 0.028443236999919463,
+            "cost_scope": "Exact fixed-curve half-label jet; explicit square-root index records."
+          },
+          "reason": "",
+          "target_validation_group_additions": 39,
+          "residue_mod_p": 2257153,
+          "signed_candidates": [
+            2257153
+          ],
+          "verification_group_additions": 246,
+          "conditional_on": "The specified jet was computed in this run; every setup cost is included.",
+          "seconds": 0.05608259399923554
+        },
+        {
+          "polynomial_roots": 4193460,
+          "giant_records": 1448,
+          "baby_records": 1448,
+          "tail_records": 52,
+          "index_records": 2948,
+          "membership_degree": 1448,
+          "setup_seconds": 0.0282520860000659,
+          "setup_complete": true,
+          "setup_group_additions": 3089,
+          "setup_polynomials": {
+            "polynomial_jet_products": 2894,
+            "resultant_calls": 1,
+            "extended_gcd_calls": 1,
+            "common_root_degrees": [
+              0
+            ]
+          },
+          "budget_kind": "cooperative; native operations are not interrupted",
+          "status": "recovered",
+          "certificate": {
+            "columns": [],
+            "U": 6129768,
+            "V": 1,
+            "scalar": 2257153,
+            "terms": [
+              {
+                "weight": 1,
+                "u": 6129768,
+                "v": 1,
+                "row": []
+              }
+            ]
+          },
+          "jet": {
+            "value": 0,
+            "x_derivative": 177726,
+            "generator_derivative": 7139967,
+            "labels": "half",
+            "norm_degree": 2896,
+            "query_polynomials": {
+              "polynomial_jet_products": 1447,
+              "resultant_calls": 1,
+              "extended_gcd_calls": 1,
+              "common_root_degrees": [
+                1
+              ]
+            },
+            "query_seconds": 0.024311748000400257,
+            "cost_scope": "Exact fixed-curve half-label jet; explicit square-root index records."
+          },
+          "reason": "",
+          "target_validation_group_additions": 39,
+          "residue_mod_p": 2257153,
+          "signed_candidates": [
+            2257153
+          ],
+          "verification_group_additions": 246,
+          "conditional_on": "The specified jet was computed in this run; every setup cost is included.",
+          "seconds": 0.053915221000352176
+        },
+        {
+          "polynomial_roots": 4193460,
+          "giant_records": 1448,
+          "baby_records": 1448,
+          "tail_records": 52,
+          "index_records": 2948,
+          "membership_degree": 1448,
+          "setup_seconds": 0.028133109999544104,
+          "setup_complete": true,
+          "setup_group_additions": 3089,
+          "setup_polynomials": {
+            "polynomial_jet_products": 2894,
+            "resultant_calls": 1,
+            "extended_gcd_calls": 1,
+            "common_root_degrees": [
+              0
+            ]
+          },
+          "budget_kind": "cooperative; native operations are not interrupted",
+          "status": "recovered",
+          "certificate": {
+            "columns": [],
+            "U": 6129768,
+            "V": 1,
+            "scalar": 2257153,
+            "terms": [
+              {
+                "weight": 1,
+                "u": 6129768,
+                "v": 1,
+                "row": []
+              }
+            ]
+          },
+          "jet": {
+            "value": 0,
+            "x_derivative": 177726,
+            "generator_derivative": 7139967,
+            "labels": "half",
+            "norm_degree": 2896,
+            "query_polynomials": {
+              "polynomial_jet_products": 1447,
+              "resultant_calls": 1,
+              "extended_gcd_calls": 1,
+              "common_root_degrees": [
+                1
+              ]
+            },
+            "query_seconds": 0.02510186299969064,
+            "cost_scope": "Exact fixed-curve half-label jet; explicit square-root index records."
+          },
+          "reason": "",
+          "target_validation_group_additions": 39,
+          "residue_mod_p": 2257153,
+          "signed_candidates": [
+            2257153
+          ],
+          "verification_group_additions": 246,
+          "conditional_on": "The specified jet was computed in this run; every setup cost is included.",
+          "seconds": 0.05446739699982572
+        }
+      ],
+      "baseline": [
+        {
+          "scalar": 2257153,
+          "group_additions": 3782,
+          "counts": {
+            "input_validation_group_additions": 78,
+            "preprocessing_hash_probes": 2897,
+            "preprocessing_group_additions": 2897,
+            "query_hash_probes": 780,
+            "query_group_additions": 779,
+            "certificate_group_additions": 28
+          },
+          "oracle_peak_point_records": 2897,
+          "seconds": 0.006707085000016377
+        },
+        {
+          "scalar": 2257153,
+          "group_additions": 3782,
+          "counts": {
+            "input_validation_group_additions": 78,
+            "preprocessing_hash_probes": 2897,
+            "preprocessing_group_additions": 2897,
+            "query_hash_probes": 780,
+            "query_group_additions": 779,
+            "certificate_group_additions": 28
+          },
+          "oracle_peak_point_records": 2897,
+          "seconds": 0.006571848999556096
+        },
+        {
+          "scalar": 2257153,
+          "group_additions": 3782,
+          "counts": {
+            "input_validation_group_additions": 78,
+            "preprocessing_hash_probes": 2897,
+            "preprocessing_group_additions": 2897,
+            "query_hash_probes": 780,
+            "query_group_additions": 779,
+            "certificate_group_additions": 28
+          },
+          "oracle_peak_point_records": 2897,
+          "seconds": 0.006533295999361144
+        }
+      ],
+      "linear_reference_available": false
+    }
+  ],
+  "repeats": 3,
+  "search_ms": 2000,
+  "python_flint_version": "0.6.0",
+  "recovered": 42,
+  "unknown": 0,
+  "exact_linear_jet_comparisons": 30,
+  "instances_sha256": "de83591ca7a61cbe160689bcc9a2a8b60128c496c453c3b828cef5d500f00975",
+  "linear_audit_sha256": "531ce35e7ea12c07c4826a11f9ab63c4e3f281d23c1e2a0a93d1615e3bcd4a15",
+  "source": {
+    "url": "https://velusqrt.isogeny.org/velusqrt-20200616.pdf",
+    "sha256": "d18c20ebca34b14e51055f7367ff5577435191c245dc98ae0c1443dfcb73490a",
+    "local_copy_verified": true,
+    "scope": "Lemma 4.9 resultant identity, Theorem 4.11 cost, Example 4.13 target jets; the fixed-curve generator lift and shifted index sets are checked here."
+  },
+  "cost_scope": "Every run includes fresh curve/target validation, point construction, all polynomial jets and denominator setup, derivative evaluation, candidate extraction, and full relation verification. Independently run BSGS includes its own setup and verification. Fixture preparation and post-run audit comparisons are excluded from both. Point counts exclude public points, polynomial coefficients, and native workspace. Trial-division primality validation is included in timings; the quasi-square-root arithmetic claim assumes validated inputs. The cooperative deadline cannot interrupt a native operation.",
+  "conclusion": "The exact half-label generator derivative is now implemented with quasi-square-root arithmetic rather than a linear product. Its explicit index records still number at least sqrt(r-1). This does not satisfy the below-square-root total-work objective."
+}

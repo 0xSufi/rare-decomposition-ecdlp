@@ -1,0 +1,4080 @@
+{
+  "complete": true,
+  "status": "conditional_derivative_reduction_with_linear_evaluator",
+  "diagnostics": [
+    {
+      "curve": {
+        "p": 5,
+        "a": 2,
+        "b": 1,
+        "order": 7,
+        "generator": [
+          0,
+          1
+        ]
+      },
+      "base_coefficients": [
+        0,
+        3,
+        1,
+        1
+      ],
+      "rows": [
+        {
+          "reference_scalar": 1,
+          "target": [
+            0,
+            1
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 3,
+            "generator_derivative": 4,
+            "labels": "half",
+            "factors": 3,
+            "dual_group_additions": 2,
+            "validation_group_additions": 10,
+            "seconds": 7.320900022023125e-05,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 3,
+            "generator_derivative": 4,
+            "labels": "odd",
+            "factors": 3,
+            "dual_group_additions": 3,
+            "validation_group_additions": 10,
+            "seconds": 7.009299952187575e-05,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 6,
+              "V": 1,
+              "scalar": 1,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 6,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 1,
+            "signed_candidates": [
+              1
+            ],
+            "verification_group_additions": 28,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 2,
+          "target": [
+            1,
+            3
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 3,
+            "generator_derivative": 4,
+            "labels": "half",
+            "factors": 3,
+            "dual_group_additions": 2,
+            "validation_group_additions": 10,
+            "seconds": 5.271999998512911e-05,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 3,
+            "generator_derivative": 0,
+            "labels": "odd",
+            "factors": 3,
+            "dual_group_additions": 3,
+            "validation_group_additions": 10,
+            "seconds": 6.650599971180782e-05,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 5,
+              "V": 1,
+              "scalar": 2,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 5,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 2,
+            "signed_candidates": [
+              -3,
+              2
+            ],
+            "verification_group_additions": 33,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 3,
+          "target": [
+            3,
+            3
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 1,
+            "generator_derivative": 2,
+            "labels": "half",
+            "factors": 3,
+            "dual_group_additions": 2,
+            "validation_group_additions": 10,
+            "seconds": 5.1607999921543524e-05,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 1,
+            "generator_derivative": 2,
+            "labels": "odd",
+            "factors": 3,
+            "dual_group_additions": 3,
+            "validation_group_additions": 10,
+            "seconds": 6.524400032503763e-05,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 4,
+              "V": 1,
+              "scalar": 3,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 4,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 3,
+            "signed_candidates": [
+              -2,
+              3
+            ],
+            "verification_group_additions": 35,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 4,
+          "target": [
+            3,
+            2
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 1,
+            "generator_derivative": 2,
+            "labels": "half",
+            "factors": 3,
+            "dual_group_additions": 2,
+            "validation_group_additions": 10,
+            "seconds": 5.035499998484738e-05,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 1,
+            "generator_derivative": 2,
+            "labels": "odd",
+            "factors": 3,
+            "dual_group_additions": 3,
+            "validation_group_additions": 10,
+            "seconds": 6.47530005153385e-05,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 3,
+              "V": 1,
+              "scalar": 4,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 3,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 2,
+            "signed_candidates": [
+              -3,
+              2
+            ],
+            "verification_group_additions": 33,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 5,
+          "target": [
+            1,
+            2
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 3,
+            "generator_derivative": 4,
+            "labels": "half",
+            "factors": 3,
+            "dual_group_additions": 2,
+            "validation_group_additions": 10,
+            "seconds": 4.9883999963640235e-05,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 3,
+            "generator_derivative": 0,
+            "labels": "odd",
+            "factors": 3,
+            "dual_group_additions": 3,
+            "validation_group_additions": 10,
+            "seconds": 6.466200011345791e-05,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 2,
+              "V": 1,
+              "scalar": 5,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 2,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 3,
+            "signed_candidates": [
+              -2,
+              3
+            ],
+            "verification_group_additions": 35,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 6,
+          "target": [
+            0,
+            4
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 3,
+            "generator_derivative": 4,
+            "labels": "half",
+            "factors": 3,
+            "dual_group_additions": 2,
+            "validation_group_additions": 10,
+            "seconds": 5.078599951957585e-05,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 3,
+            "generator_derivative": 4,
+            "labels": "odd",
+            "factors": 3,
+            "dual_group_additions": 3,
+            "validation_group_additions": 10,
+            "seconds": 6.480299998656847e-05,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 1,
+              "V": 1,
+              "scalar": 6,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 1,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 4,
+            "signed_candidates": [
+              -1
+            ],
+            "verification_group_additions": 31,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        }
+      ],
+      "different_generator_derivatives": 2
+    },
+    {
+      "curve": {
+        "p": 13,
+        "a": 0,
+        "b": 2,
+        "order": 19,
+        "generator": [
+          1,
+          4
+        ]
+      },
+      "base_coefficients": [
+        8,
+        0,
+        0,
+        12,
+        0,
+        0,
+        5,
+        0,
+        0,
+        1
+      ],
+      "rows": [
+        {
+          "reference_scalar": 1,
+          "target": [
+            1,
+            4
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 10,
+            "generator_derivative": 11,
+            "labels": "half",
+            "factors": 9,
+            "dual_group_additions": 8,
+            "validation_group_additions": 14,
+            "seconds": 0.00016053499984991504,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 10,
+            "generator_derivative": 11,
+            "labels": "odd",
+            "factors": 9,
+            "dual_group_additions": 9,
+            "validation_group_additions": 14,
+            "seconds": 0.00016852999942784663,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 18,
+              "V": 1,
+              "scalar": 1,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 18,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 1,
+            "signed_candidates": [
+              1
+            ],
+            "verification_group_additions": 38,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 2,
+          "target": [
+            2,
+            7
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 2,
+            "generator_derivative": 9,
+            "labels": "half",
+            "factors": 9,
+            "dual_group_additions": 8,
+            "validation_group_additions": 14,
+            "seconds": 0.0001576690001456882,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 2,
+            "generator_derivative": 8,
+            "labels": "odd",
+            "factors": 9,
+            "dual_group_additions": 9,
+            "validation_group_additions": 14,
+            "seconds": 0.00016743800006224774,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 17,
+              "V": 1,
+              "scalar": 2,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 17,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 2,
+            "signed_candidates": [
+              2
+            ],
+            "verification_group_additions": 40,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 3,
+          "target": [
+            6,
+            7
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 5,
+            "generator_derivative": 11,
+            "labels": "half",
+            "factors": 9,
+            "dual_group_additions": 8,
+            "validation_group_additions": 14,
+            "seconds": 0.00014676800037705107,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 5,
+            "generator_derivative": 11,
+            "labels": "odd",
+            "factors": 9,
+            "dual_group_additions": 9,
+            "validation_group_additions": 14,
+            "seconds": 0.00015728800008218968,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 16,
+              "V": 1,
+              "scalar": 3,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 16,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 3,
+            "signed_candidates": [
+              3
+            ],
+            "verification_group_additions": 41,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 4,
+          "target": [
+            10,
+            1
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 5,
+            "generator_derivative": 12,
+            "labels": "half",
+            "factors": 9,
+            "dual_group_additions": 8,
+            "validation_group_additions": 14,
+            "seconds": 0.00014272099997469923,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 5,
+            "generator_derivative": 7,
+            "labels": "odd",
+            "factors": 9,
+            "dual_group_additions": 9,
+            "validation_group_additions": 14,
+            "seconds": 0.00015618699944752734,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 15,
+              "V": 1,
+              "scalar": 4,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 15,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 4,
+            "signed_candidates": [
+              -9,
+              4
+            ],
+            "verification_group_additions": 48,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 5,
+          "target": [
+            5,
+            6
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 6,
+            "generator_derivative": 4,
+            "labels": "half",
+            "factors": 9,
+            "dual_group_additions": 8,
+            "validation_group_additions": 14,
+            "seconds": 0.00014308200024970574,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 6,
+            "generator_derivative": 4,
+            "labels": "odd",
+            "factors": 9,
+            "dual_group_additions": 9,
+            "validation_group_additions": 14,
+            "seconds": 0.00015668700052628992,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 14,
+              "V": 1,
+              "scalar": 5,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 14,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 5,
+            "signed_candidates": [
+              -8,
+              5
+            ],
+            "verification_group_additions": 50,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 6,
+          "target": [
+            4,
+            1
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 6,
+            "generator_derivative": 6,
+            "labels": "half",
+            "factors": 9,
+            "dual_group_additions": 8,
+            "validation_group_additions": 14,
+            "seconds": 0.00014535599984810688,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 6,
+            "generator_derivative": 0,
+            "labels": "odd",
+            "factors": 9,
+            "dual_group_additions": 9,
+            "validation_group_additions": 14,
+            "seconds": 0.0001562670004204847,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 13,
+              "V": 1,
+              "scalar": 6,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 13,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 6,
+            "signed_candidates": [
+              -7,
+              6
+            ],
+            "verification_group_additions": 49,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 7,
+          "target": [
+            9,
+            4
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 4,
+            "generator_derivative": 10,
+            "labels": "half",
+            "factors": 9,
+            "dual_group_additions": 8,
+            "validation_group_additions": 14,
+            "seconds": 0.0001423800003976794,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 4,
+            "generator_derivative": 10,
+            "labels": "odd",
+            "factors": 9,
+            "dual_group_additions": 9,
+            "validation_group_additions": 14,
+            "seconds": 0.00015857200014579576,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 12,
+              "V": 1,
+              "scalar": 7,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 12,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 7,
+            "signed_candidates": [
+              -6,
+              7
+            ],
+            "verification_group_additions": 51,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 8,
+          "target": [
+            3,
+            9
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 12,
+            "generator_derivative": 1,
+            "labels": "half",
+            "factors": 9,
+            "dual_group_additions": 8,
+            "validation_group_additions": 14,
+            "seconds": 0.00014257000020734267,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 12,
+            "generator_derivative": 10,
+            "labels": "odd",
+            "factors": 9,
+            "dual_group_additions": 9,
+            "validation_group_additions": 14,
+            "seconds": 0.00017635499989410164,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 11,
+              "V": 1,
+              "scalar": 8,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 11,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 8,
+            "signed_candidates": [
+              -5,
+              8
+            ],
+            "verification_group_additions": 50,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 9,
+          "target": [
+            12,
+            1
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 2,
+            "generator_derivative": 3,
+            "labels": "half",
+            "factors": 9,
+            "dual_group_additions": 8,
+            "validation_group_additions": 14,
+            "seconds": 0.00014302099953056313,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 2,
+            "generator_derivative": 3,
+            "labels": "odd",
+            "factors": 9,
+            "dual_group_additions": 9,
+            "validation_group_additions": 14,
+            "seconds": 0.00015592599993397016,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 10,
+              "V": 1,
+              "scalar": 9,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 10,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 9,
+            "signed_candidates": [
+              -4,
+              9
+            ],
+            "verification_group_additions": 52,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 10,
+          "target": [
+            12,
+            12
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 2,
+            "generator_derivative": 3,
+            "labels": "half",
+            "factors": 9,
+            "dual_group_additions": 8,
+            "validation_group_additions": 14,
+            "seconds": 0.00014320199989015236,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 2,
+            "generator_derivative": 3,
+            "labels": "odd",
+            "factors": 9,
+            "dual_group_additions": 9,
+            "validation_group_additions": 14,
+            "seconds": 0.00015284999972209334,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 9,
+              "V": 1,
+              "scalar": 10,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 9,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 4,
+            "signed_candidates": [
+              -9,
+              4
+            ],
+            "verification_group_additions": 48,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 11,
+          "target": [
+            3,
+            4
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 12,
+            "generator_derivative": 1,
+            "labels": "half",
+            "factors": 9,
+            "dual_group_additions": 8,
+            "validation_group_additions": 14,
+            "seconds": 0.00013940499957243446,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 12,
+            "generator_derivative": 10,
+            "labels": "odd",
+            "factors": 9,
+            "dual_group_additions": 9,
+            "validation_group_additions": 14,
+            "seconds": 0.00015631699989171466,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 8,
+              "V": 1,
+              "scalar": 11,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 8,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 5,
+            "signed_candidates": [
+              -8,
+              5
+            ],
+            "verification_group_additions": 50,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 12,
+          "target": [
+            9,
+            9
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 4,
+            "generator_derivative": 10,
+            "labels": "half",
+            "factors": 9,
+            "dual_group_additions": 8,
+            "validation_group_additions": 14,
+            "seconds": 0.00013891399976273533,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 4,
+            "generator_derivative": 10,
+            "labels": "odd",
+            "factors": 9,
+            "dual_group_additions": 9,
+            "validation_group_additions": 14,
+            "seconds": 0.0001526300002296921,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 7,
+              "V": 1,
+              "scalar": 12,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 7,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 6,
+            "signed_candidates": [
+              -7,
+              6
+            ],
+            "verification_group_additions": 49,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 13,
+          "target": [
+            4,
+            12
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 6,
+            "generator_derivative": 6,
+            "labels": "half",
+            "factors": 9,
+            "dual_group_additions": 8,
+            "validation_group_additions": 14,
+            "seconds": 0.00014684899997519096,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 6,
+            "generator_derivative": 0,
+            "labels": "odd",
+            "factors": 9,
+            "dual_group_additions": 9,
+            "validation_group_additions": 14,
+            "seconds": 0.00015389200052595697,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 6,
+              "V": 1,
+              "scalar": 13,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 6,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 7,
+            "signed_candidates": [
+              -6,
+              7
+            ],
+            "verification_group_additions": 51,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 14,
+          "target": [
+            5,
+            7
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 6,
+            "generator_derivative": 4,
+            "labels": "half",
+            "factors": 9,
+            "dual_group_additions": 8,
+            "validation_group_additions": 14,
+            "seconds": 0.0001405869998052367,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 6,
+            "generator_derivative": 4,
+            "labels": "odd",
+            "factors": 9,
+            "dual_group_additions": 9,
+            "validation_group_additions": 14,
+            "seconds": 0.00015565600006084424,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 5,
+              "V": 1,
+              "scalar": 14,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 5,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 8,
+            "signed_candidates": [
+              -5,
+              8
+            ],
+            "verification_group_additions": 50,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 15,
+          "target": [
+            10,
+            12
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 5,
+            "generator_derivative": 12,
+            "labels": "half",
+            "factors": 9,
+            "dual_group_additions": 8,
+            "validation_group_additions": 14,
+            "seconds": 0.0001391040004818933,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 5,
+            "generator_derivative": 7,
+            "labels": "odd",
+            "factors": 9,
+            "dual_group_additions": 9,
+            "validation_group_additions": 14,
+            "seconds": 0.00015779000023030676,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 4,
+              "V": 1,
+              "scalar": 15,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 4,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 9,
+            "signed_candidates": [
+              -4,
+              9
+            ],
+            "verification_group_additions": 52,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 16,
+          "target": [
+            6,
+            6
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 5,
+            "generator_derivative": 11,
+            "labels": "half",
+            "factors": 9,
+            "dual_group_additions": 8,
+            "validation_group_additions": 14,
+            "seconds": 0.00013876400043955073,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 5,
+            "generator_derivative": 11,
+            "labels": "odd",
+            "factors": 9,
+            "dual_group_additions": 9,
+            "validation_group_additions": 14,
+            "seconds": 0.000152929999785556,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 3,
+              "V": 1,
+              "scalar": 16,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 3,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 10,
+            "signed_candidates": [
+              -3
+            ],
+            "verification_group_additions": 43,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 17,
+          "target": [
+            2,
+            6
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 2,
+            "generator_derivative": 9,
+            "labels": "half",
+            "factors": 9,
+            "dual_group_additions": 8,
+            "validation_group_additions": 14,
+            "seconds": 0.0001377320004394278,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 2,
+            "generator_derivative": 8,
+            "labels": "odd",
+            "factors": 9,
+            "dual_group_additions": 9,
+            "validation_group_additions": 14,
+            "seconds": 0.0001538520000394783,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 2,
+              "V": 1,
+              "scalar": 17,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 2,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 11,
+            "signed_candidates": [
+              -2
+            ],
+            "verification_group_additions": 44,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 18,
+          "target": [
+            1,
+            9
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 10,
+            "generator_derivative": 11,
+            "labels": "half",
+            "factors": 9,
+            "dual_group_additions": 8,
+            "validation_group_additions": 14,
+            "seconds": 0.0001433729994460009,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 10,
+            "generator_derivative": 11,
+            "labels": "odd",
+            "factors": 9,
+            "dual_group_additions": 9,
+            "validation_group_additions": 14,
+            "seconds": 0.0001804530002118554,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 1,
+              "V": 1,
+              "scalar": 18,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 1,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 12,
+            "signed_candidates": [
+              -1
+            ],
+            "verification_group_additions": 43,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        }
+      ],
+      "different_generator_derivatives": 8
+    },
+    {
+      "curve": {
+        "p": 31,
+        "a": 0,
+        "b": 3,
+        "order": 43,
+        "generator": [
+          1,
+          2
+        ]
+      },
+      "base_coefficients": [
+        4,
+        0,
+        0,
+        30,
+        0,
+        0,
+        10,
+        0,
+        0,
+        13,
+        0,
+        0,
+        21,
+        0,
+        0,
+        18,
+        0,
+        0,
+        27,
+        0,
+        0,
+        1
+      ],
+      "rows": [
+        {
+          "reference_scalar": 1,
+          "target": [
+            1,
+            2
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 25,
+            "generator_derivative": 24,
+            "labels": "half",
+            "factors": 21,
+            "dual_group_additions": 20,
+            "validation_group_additions": 18,
+            "seconds": 0.0003217310004401952,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 25,
+            "generator_derivative": 24,
+            "labels": "odd",
+            "factors": 21,
+            "dual_group_additions": 21,
+            "validation_group_additions": 18,
+            "seconds": 0.0003317400005471427,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 42,
+              "V": 1,
+              "scalar": 1,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 42,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 1,
+            "signed_candidates": [
+              1
+            ],
+            "verification_group_additions": 48,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 2,
+          "target": [
+            16,
+            10
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 26,
+            "generator_derivative": 14,
+            "labels": "half",
+            "factors": 21,
+            "dual_group_additions": 20,
+            "validation_group_additions": 18,
+            "seconds": 0.00042615899928932777,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 26,
+            "generator_derivative": 23,
+            "labels": "odd",
+            "factors": 21,
+            "dual_group_additions": 21,
+            "validation_group_additions": 18,
+            "seconds": 0.00036439199993765214,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 41,
+              "V": 1,
+              "scalar": 2,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 41,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 2,
+            "signed_candidates": [
+              2
+            ],
+            "verification_group_additions": 50,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 3,
+          "target": [
+            22,
+            24
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 21,
+            "generator_derivative": 14,
+            "labels": "half",
+            "factors": 21,
+            "dual_group_additions": 20,
+            "validation_group_additions": 18,
+            "seconds": 0.0003268709997428232,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 21,
+            "generator_derivative": 14,
+            "labels": "odd",
+            "factors": 21,
+            "dual_group_additions": 21,
+            "validation_group_additions": 18,
+            "seconds": 0.00033521700061101,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 40,
+              "V": 1,
+              "scalar": 3,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 40,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 3,
+            "signed_candidates": [
+              3
+            ],
+            "verification_group_additions": 51,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 4,
+          "target": [
+            24,
+            30
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 10,
+            "generator_derivative": 18,
+            "labels": "half",
+            "factors": 21,
+            "dual_group_additions": 20,
+            "validation_group_additions": 18,
+            "seconds": 0.00031732300067233155,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 10,
+            "generator_derivative": 26,
+            "labels": "odd",
+            "factors": 21,
+            "dual_group_additions": 21,
+            "validation_group_additions": 18,
+            "seconds": 0.0003561260000424227,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 39,
+              "V": 1,
+              "scalar": 4,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 39,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 4,
+            "signed_candidates": [
+              4
+            ],
+            "verification_group_additions": 53,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 5,
+          "target": [
+            26,
+            8
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 2,
+            "generator_derivative": 26,
+            "labels": "half",
+            "factors": 21,
+            "dual_group_additions": 20,
+            "validation_group_additions": 18,
+            "seconds": 0.0003768350006794208,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 2,
+            "generator_derivative": 26,
+            "labels": "odd",
+            "factors": 21,
+            "dual_group_additions": 21,
+            "validation_group_additions": 18,
+            "seconds": 0.0004277620000721072,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 38,
+              "V": 1,
+              "scalar": 5,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 38,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 5,
+            "signed_candidates": [
+              5
+            ],
+            "verification_group_additions": 54,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 6,
+          "target": [
+            5,
+            2
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 5,
+            "generator_derivative": 4,
+            "labels": "half",
+            "factors": 21,
+            "dual_group_additions": 20,
+            "validation_group_additions": 18,
+            "seconds": 0.00031823500012251316,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 5,
+            "generator_derivative": 27,
+            "labels": "odd",
+            "factors": 21,
+            "dual_group_additions": 21,
+            "validation_group_additions": 18,
+            "seconds": 0.0003351069999553147,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 37,
+              "V": 1,
+              "scalar": 6,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 37,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 6,
+            "signed_candidates": [
+              6
+            ],
+            "verification_group_additions": 54,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 7,
+          "target": [
+            25,
+            29
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 1,
+            "generator_derivative": 28,
+            "labels": "half",
+            "factors": 21,
+            "dual_group_additions": 20,
+            "validation_group_additions": 18,
+            "seconds": 0.0003213500003766967,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 1,
+            "generator_derivative": 28,
+            "labels": "odd",
+            "factors": 21,
+            "dual_group_additions": 21,
+            "validation_group_additions": 18,
+            "seconds": 0.0004964120007571182,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 36,
+              "V": 1,
+              "scalar": 7,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 36,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 7,
+            "signed_candidates": [
+              7
+            ],
+            "verification_group_additions": 55,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 8,
+          "target": [
+            30,
+            8
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 10,
+            "generator_derivative": 22,
+            "labels": "half",
+            "factors": 21,
+            "dual_group_additions": 20,
+            "validation_group_additions": 18,
+            "seconds": 0.0005651029996442958,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 10,
+            "generator_derivative": 20,
+            "labels": "odd",
+            "factors": 21,
+            "dual_group_additions": 21,
+            "validation_group_additions": 18,
+            "seconds": 0.0005291449997457676,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 35,
+              "V": 1,
+              "scalar": 8,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 35,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 8,
+            "signed_candidates": [
+              8
+            ],
+            "verification_group_additions": 54,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 9,
+          "target": [
+            9,
+            22
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 25,
+            "generator_derivative": 20,
+            "labels": "half",
+            "factors": 21,
+            "dual_group_additions": 20,
+            "validation_group_additions": 18,
+            "seconds": 0.0003200679993824451,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 25,
+            "generator_derivative": 20,
+            "labels": "odd",
+            "factors": 21,
+            "dual_group_additions": 21,
+            "validation_group_additions": 18,
+            "seconds": 0.0003330529998493148,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 34,
+              "V": 1,
+              "scalar": 9,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 34,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 9,
+            "signed_candidates": [
+              9
+            ],
+            "verification_group_additions": 55,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 10,
+          "target": [
+            4,
+            6
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 20,
+            "generator_derivative": 18,
+            "labels": "half",
+            "factors": 21,
+            "dual_group_additions": 20,
+            "validation_group_additions": 18,
+            "seconds": 0.0003337839998494019,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 20,
+            "generator_derivative": 15,
+            "labels": "odd",
+            "factors": 21,
+            "dual_group_additions": 21,
+            "validation_group_additions": 18,
+            "seconds": 0.00033367400010320125,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 33,
+              "V": 1,
+              "scalar": 10,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 33,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 10,
+            "signed_candidates": [
+              -21,
+              10
+            ],
+            "verification_group_additions": 62,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 11,
+          "target": [
+            14,
+            22
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 5,
+            "generator_derivative": 29,
+            "labels": "half",
+            "factors": 21,
+            "dual_group_additions": 20,
+            "validation_group_additions": 18,
+            "seconds": 0.0003195870003764867,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 5,
+            "generator_derivative": 29,
+            "labels": "odd",
+            "factors": 21,
+            "dual_group_additions": 21,
+            "validation_group_additions": 18,
+            "seconds": 0.00033902299946930725,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 32,
+              "V": 1,
+              "scalar": 11,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 32,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 11,
+            "signed_candidates": [
+              -20,
+              11
+            ],
+            "verification_group_additions": 64,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 12,
+          "target": [
+            18,
+            10
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 30,
+            "generator_derivative": 23,
+            "labels": "half",
+            "factors": 21,
+            "dual_group_additions": 20,
+            "validation_group_additions": 18,
+            "seconds": 0.0003172430006088689,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 30,
+            "generator_derivative": 0,
+            "labels": "odd",
+            "factors": 21,
+            "dual_group_additions": 21,
+            "validation_group_additions": 18,
+            "seconds": 0.00033260199961659964,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 31,
+              "V": 1,
+              "scalar": 12,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 31,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 12,
+            "signed_candidates": [
+              -19,
+              12
+            ],
+            "verification_group_additions": 63,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 13,
+          "target": [
+            6,
+            23
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 19,
+            "generator_derivative": 15,
+            "labels": "half",
+            "factors": 21,
+            "dual_group_additions": 20,
+            "validation_group_additions": 18,
+            "seconds": 0.00032692100012354786,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 19,
+            "generator_derivative": 15,
+            "labels": "odd",
+            "factors": 21,
+            "dual_group_additions": 21,
+            "validation_group_additions": 18,
+            "seconds": 0.0003328319999127416,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 30,
+              "V": 1,
+              "scalar": 13,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 30,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 13,
+            "signed_candidates": [
+              -18,
+              13
+            ],
+            "verification_group_additions": 65,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 14,
+          "target": [
+            28,
+            21
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 6,
+            "generator_derivative": 6,
+            "labels": "half",
+            "factors": 21,
+            "dual_group_additions": 20,
+            "validation_group_additions": 18,
+            "seconds": 0.00034360200061200885,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 6,
+            "generator_derivative": 23,
+            "labels": "odd",
+            "factors": 21,
+            "dual_group_additions": 21,
+            "validation_group_additions": 18,
+            "seconds": 0.0003555749999577529,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 29,
+              "V": 1,
+              "scalar": 14,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 29,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 14,
+            "signed_candidates": [
+              -17,
+              14
+            ],
+            "verification_group_additions": 65,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 15,
+          "target": [
+            11,
+            30
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 19,
+            "generator_derivative": 12,
+            "labels": "half",
+            "factors": 21,
+            "dual_group_additions": 20,
+            "validation_group_additions": 18,
+            "seconds": 0.00031150199993135175,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 19,
+            "generator_derivative": 12,
+            "labels": "odd",
+            "factors": 21,
+            "dual_group_additions": 21,
+            "validation_group_additions": 18,
+            "seconds": 0.0003331019997858675,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 28,
+              "V": 1,
+              "scalar": 15,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 28,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 15,
+            "signed_candidates": [
+              -16,
+              15
+            ],
+            "verification_group_additions": 67,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 16,
+          "target": [
+            7,
+            6
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 7,
+            "generator_derivative": 20,
+            "labels": "half",
+            "factors": 21,
+            "dual_group_additions": 20,
+            "validation_group_additions": 18,
+            "seconds": 0.0003868550002152915,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 7,
+            "generator_derivative": 5,
+            "labels": "odd",
+            "factors": 21,
+            "dual_group_additions": 21,
+            "validation_group_additions": 18,
+            "seconds": 0.00036859000010736054,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 27,
+              "V": 1,
+              "scalar": 16,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 27,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 16,
+            "signed_candidates": [
+              -15,
+              16
+            ],
+            "verification_group_additions": 63,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 17,
+          "target": [
+            20,
+            6
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 4,
+            "generator_derivative": 21,
+            "labels": "half",
+            "factors": 21,
+            "dual_group_additions": 20,
+            "validation_group_additions": 18,
+            "seconds": 0.0003171419994032476,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 4,
+            "generator_derivative": 21,
+            "labels": "odd",
+            "factors": 21,
+            "dual_group_additions": 21,
+            "validation_group_additions": 18,
+            "seconds": 0.0003397250002308283,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 26,
+              "V": 1,
+              "scalar": 17,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 26,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 17,
+            "signed_candidates": [
+              -14,
+              17
+            ],
+            "verification_group_additions": 65,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 18,
+          "target": [
+            17,
+            24
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 29,
+            "generator_derivative": 23,
+            "labels": "half",
+            "factors": 21,
+            "dual_group_additions": 20,
+            "validation_group_additions": 18,
+            "seconds": 0.00031058999957167543,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 29,
+            "generator_derivative": 18,
+            "labels": "odd",
+            "factors": 21,
+            "dual_group_additions": 21,
+            "validation_group_additions": 18,
+            "seconds": 0.00032323300001735333,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 25,
+              "V": 1,
+              "scalar": 18,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 25,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 18,
+            "signed_candidates": [
+              -13,
+              18
+            ],
+            "verification_group_additions": 65,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 19,
+          "target": [
+            27,
+            1
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 2,
+            "generator_derivative": 17,
+            "labels": "half",
+            "factors": 21,
+            "dual_group_additions": 20,
+            "validation_group_additions": 18,
+            "seconds": 0.0003231529999538907,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 2,
+            "generator_derivative": 17,
+            "labels": "odd",
+            "factors": 21,
+            "dual_group_additions": 21,
+            "validation_group_additions": 18,
+            "seconds": 0.0003250270001444733,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 24,
+              "V": 1,
+              "scalar": 19,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 24,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 19,
+            "signed_candidates": [
+              -12,
+              19
+            ],
+            "verification_group_additions": 67,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 20,
+          "target": [
+            8,
+            9
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 1,
+            "generator_derivative": 12,
+            "labels": "half",
+            "factors": 21,
+            "dual_group_additions": 20,
+            "validation_group_additions": 18,
+            "seconds": 0.00030728399997315137,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 1,
+            "generator_derivative": 11,
+            "labels": "odd",
+            "factors": 21,
+            "dual_group_additions": 21,
+            "validation_group_additions": 18,
+            "seconds": 0.0003268310001658392,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 23,
+              "V": 1,
+              "scalar": 20,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 23,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 20,
+            "signed_candidates": [
+              -11,
+              20
+            ],
+            "verification_group_additions": 64,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 21,
+          "target": [
+            23,
+            7
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 12,
+            "generator_derivative": 6,
+            "labels": "half",
+            "factors": 21,
+            "dual_group_additions": 20,
+            "validation_group_additions": 18,
+            "seconds": 0.0003154500000164262,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 12,
+            "generator_derivative": 6,
+            "labels": "odd",
+            "factors": 21,
+            "dual_group_additions": 21,
+            "validation_group_additions": 18,
+            "seconds": 0.0003192060003129882,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 22,
+              "V": 1,
+              "scalar": 21,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 22,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 21,
+            "signed_candidates": [
+              -10,
+              21
+            ],
+            "verification_group_additions": 66,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 22,
+          "target": [
+            23,
+            24
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 12,
+            "generator_derivative": 6,
+            "labels": "half",
+            "factors": 21,
+            "dual_group_additions": 20,
+            "validation_group_additions": 18,
+            "seconds": 0.00034917300035886,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 12,
+            "generator_derivative": 6,
+            "labels": "odd",
+            "factors": 21,
+            "dual_group_additions": 21,
+            "validation_group_additions": 18,
+            "seconds": 0.00037746700036223046,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 21,
+              "V": 1,
+              "scalar": 22,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 21,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 10,
+            "signed_candidates": [
+              -21,
+              10
+            ],
+            "verification_group_additions": 64,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 23,
+          "target": [
+            8,
+            22
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 1,
+            "generator_derivative": 12,
+            "labels": "half",
+            "factors": 21,
+            "dual_group_additions": 20,
+            "validation_group_additions": 18,
+            "seconds": 0.0005069219996585161,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 1,
+            "generator_derivative": 11,
+            "labels": "odd",
+            "factors": 21,
+            "dual_group_additions": 21,
+            "validation_group_additions": 18,
+            "seconds": 0.00033973599965975154,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 20,
+              "V": 1,
+              "scalar": 23,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 20,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 11,
+            "signed_candidates": [
+              -20,
+              11
+            ],
+            "verification_group_additions": 66,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 24,
+          "target": [
+            27,
+            30
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 2,
+            "generator_derivative": 17,
+            "labels": "half",
+            "factors": 21,
+            "dual_group_additions": 20,
+            "validation_group_additions": 18,
+            "seconds": 0.00035750899951381143,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 2,
+            "generator_derivative": 17,
+            "labels": "odd",
+            "factors": 21,
+            "dual_group_additions": 21,
+            "validation_group_additions": 18,
+            "seconds": 0.0003263399994466454,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 19,
+              "V": 1,
+              "scalar": 24,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 19,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 12,
+            "signed_candidates": [
+              -19,
+              12
+            ],
+            "verification_group_additions": 62,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 25,
+          "target": [
+            17,
+            7
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 29,
+            "generator_derivative": 23,
+            "labels": "half",
+            "factors": 21,
+            "dual_group_additions": 20,
+            "validation_group_additions": 18,
+            "seconds": 0.0003287640001872205,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 29,
+            "generator_derivative": 18,
+            "labels": "odd",
+            "factors": 21,
+            "dual_group_additions": 21,
+            "validation_group_additions": 18,
+            "seconds": 0.0011684989995046635,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 18,
+              "V": 1,
+              "scalar": 25,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 18,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 13,
+            "signed_candidates": [
+              -18,
+              13
+            ],
+            "verification_group_additions": 64,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 26,
+          "target": [
+            20,
+            25
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 4,
+            "generator_derivative": 21,
+            "labels": "half",
+            "factors": 21,
+            "dual_group_additions": 20,
+            "validation_group_additions": 18,
+            "seconds": 0.00030921699999453267,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 4,
+            "generator_derivative": 21,
+            "labels": "odd",
+            "factors": 21,
+            "dual_group_additions": 21,
+            "validation_group_additions": 18,
+            "seconds": 0.00032315399948856793,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 17,
+              "V": 1,
+              "scalar": 26,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 17,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 14,
+            "signed_candidates": [
+              -17,
+              14
+            ],
+            "verification_group_additions": 64,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 27,
+          "target": [
+            7,
+            25
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 7,
+            "generator_derivative": 20,
+            "labels": "half",
+            "factors": 21,
+            "dual_group_additions": 20,
+            "validation_group_additions": 18,
+            "seconds": 0.0003079349999097758,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 7,
+            "generator_derivative": 5,
+            "labels": "odd",
+            "factors": 21,
+            "dual_group_additions": 21,
+            "validation_group_additions": 18,
+            "seconds": 0.00031891599974187557,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 16,
+              "V": 1,
+              "scalar": 27,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 16,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 15,
+            "signed_candidates": [
+              -16,
+              15
+            ],
+            "verification_group_additions": 66,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 28,
+          "target": [
+            11,
+            1
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 19,
+            "generator_derivative": 12,
+            "labels": "half",
+            "factors": 21,
+            "dual_group_additions": 20,
+            "validation_group_additions": 18,
+            "seconds": 0.0003017029994225595,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 19,
+            "generator_derivative": 12,
+            "labels": "odd",
+            "factors": 21,
+            "dual_group_additions": 21,
+            "validation_group_additions": 18,
+            "seconds": 0.0003541129999575787,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 15,
+              "V": 1,
+              "scalar": 28,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 15,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 16,
+            "signed_candidates": [
+              -15,
+              16
+            ],
+            "verification_group_additions": 64,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 29,
+          "target": [
+            28,
+            10
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 6,
+            "generator_derivative": 6,
+            "labels": "half",
+            "factors": 21,
+            "dual_group_additions": 20,
+            "validation_group_additions": 18,
+            "seconds": 0.0003037269998458214,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 6,
+            "generator_derivative": 23,
+            "labels": "odd",
+            "factors": 21,
+            "dual_group_additions": 21,
+            "validation_group_additions": 18,
+            "seconds": 0.0003166520000377204,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 14,
+              "V": 1,
+              "scalar": 29,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 14,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 17,
+            "signed_candidates": [
+              -14,
+              17
+            ],
+            "verification_group_additions": 66,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 30,
+          "target": [
+            6,
+            8
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 19,
+            "generator_derivative": 15,
+            "labels": "half",
+            "factors": 21,
+            "dual_group_additions": 20,
+            "validation_group_additions": 18,
+            "seconds": 0.00031383599980472354,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 19,
+            "generator_derivative": 15,
+            "labels": "odd",
+            "factors": 21,
+            "dual_group_additions": 21,
+            "validation_group_additions": 18,
+            "seconds": 0.0003171919997839723,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 13,
+              "V": 1,
+              "scalar": 30,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 13,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 18,
+            "signed_candidates": [
+              -13,
+              18
+            ],
+            "verification_group_additions": 66,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 31,
+          "target": [
+            18,
+            21
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 30,
+            "generator_derivative": 23,
+            "labels": "half",
+            "factors": 21,
+            "dual_group_additions": 20,
+            "validation_group_additions": 18,
+            "seconds": 0.00033218099997611716,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 30,
+            "generator_derivative": 0,
+            "labels": "odd",
+            "factors": 21,
+            "dual_group_additions": 21,
+            "validation_group_additions": 18,
+            "seconds": 0.0003409179998925538,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 12,
+              "V": 1,
+              "scalar": 31,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 12,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 19,
+            "signed_candidates": [
+              -12,
+              19
+            ],
+            "verification_group_additions": 68,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 32,
+          "target": [
+            14,
+            9
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 5,
+            "generator_derivative": 29,
+            "labels": "half",
+            "factors": 21,
+            "dual_group_additions": 20,
+            "validation_group_additions": 18,
+            "seconds": 0.0003325320003568777,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 5,
+            "generator_derivative": 29,
+            "labels": "odd",
+            "factors": 21,
+            "dual_group_additions": 21,
+            "validation_group_additions": 18,
+            "seconds": 0.00040439799977320945,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 11,
+              "V": 1,
+              "scalar": 32,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 11,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 20,
+            "signed_candidates": [
+              -11,
+              20
+            ],
+            "verification_group_additions": 62,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 33,
+          "target": [
+            4,
+            25
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 20,
+            "generator_derivative": 18,
+            "labels": "half",
+            "factors": 21,
+            "dual_group_additions": 20,
+            "validation_group_additions": 18,
+            "seconds": 0.0003346960002090782,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 20,
+            "generator_derivative": 15,
+            "labels": "odd",
+            "factors": 21,
+            "dual_group_additions": 21,
+            "validation_group_additions": 18,
+            "seconds": 0.00034825200054910965,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 10,
+              "V": 1,
+              "scalar": 33,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 10,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 21,
+            "signed_candidates": [
+              -10,
+              21
+            ],
+            "verification_group_additions": 64,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 34,
+          "target": [
+            9,
+            9
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 25,
+            "generator_derivative": 20,
+            "labels": "half",
+            "factors": 21,
+            "dual_group_additions": 20,
+            "validation_group_additions": 18,
+            "seconds": 0.0003084560003117076,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 25,
+            "generator_derivative": 20,
+            "labels": "odd",
+            "factors": 21,
+            "dual_group_additions": 21,
+            "validation_group_additions": 18,
+            "seconds": 0.00032233199999609496,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 9,
+              "V": 1,
+              "scalar": 34,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 9,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 22,
+            "signed_candidates": [
+              -9
+            ],
+            "verification_group_additions": 57,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 35,
+          "target": [
+            30,
+            23
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 10,
+            "generator_derivative": 22,
+            "labels": "half",
+            "factors": 21,
+            "dual_group_additions": 20,
+            "validation_group_additions": 18,
+            "seconds": 0.0003148480000163545,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 10,
+            "generator_derivative": 20,
+            "labels": "odd",
+            "factors": 21,
+            "dual_group_additions": 21,
+            "validation_group_additions": 18,
+            "seconds": 0.00031973800014384324,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 8,
+              "V": 1,
+              "scalar": 35,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 8,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 23,
+            "signed_candidates": [
+              -8
+            ],
+            "verification_group_additions": 58,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 36,
+          "target": [
+            25,
+            2
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 1,
+            "generator_derivative": 28,
+            "labels": "half",
+            "factors": 21,
+            "dual_group_additions": 20,
+            "validation_group_additions": 18,
+            "seconds": 0.000306582000121125,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 1,
+            "generator_derivative": 28,
+            "labels": "odd",
+            "factors": 21,
+            "dual_group_additions": 21,
+            "validation_group_additions": 18,
+            "seconds": 0.00032451600054628216,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 7,
+              "V": 1,
+              "scalar": 36,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 7,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 24,
+            "signed_candidates": [
+              -7
+            ],
+            "verification_group_additions": 57,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 37,
+          "target": [
+            5,
+            29
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 5,
+            "generator_derivative": 4,
+            "labels": "half",
+            "factors": 21,
+            "dual_group_additions": 20,
+            "validation_group_additions": 18,
+            "seconds": 0.00030448800043814117,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 5,
+            "generator_derivative": 27,
+            "labels": "odd",
+            "factors": 21,
+            "dual_group_additions": 21,
+            "validation_group_additions": 18,
+            "seconds": 0.00031803399997443194,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 6,
+              "V": 1,
+              "scalar": 37,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 6,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 25,
+            "signed_candidates": [
+              -6
+            ],
+            "verification_group_additions": 58,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 38,
+          "target": [
+            26,
+            23
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 2,
+            "generator_derivative": 26,
+            "labels": "half",
+            "factors": 21,
+            "dual_group_additions": 20,
+            "validation_group_additions": 18,
+            "seconds": 0.00030363699988811277,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 2,
+            "generator_derivative": 26,
+            "labels": "odd",
+            "factors": 21,
+            "dual_group_additions": 21,
+            "validation_group_additions": 18,
+            "seconds": 0.0003181239999321406,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 5,
+              "V": 1,
+              "scalar": 38,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 5,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 26,
+            "signed_candidates": [
+              -5
+            ],
+            "verification_group_additions": 58,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 39,
+          "target": [
+            24,
+            1
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 10,
+            "generator_derivative": 18,
+            "labels": "half",
+            "factors": 21,
+            "dual_group_additions": 20,
+            "validation_group_additions": 18,
+            "seconds": 0.00030892700033291476,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 10,
+            "generator_derivative": 26,
+            "labels": "odd",
+            "factors": 21,
+            "dual_group_additions": 21,
+            "validation_group_additions": 18,
+            "seconds": 0.0003194659993823734,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 4,
+              "V": 1,
+              "scalar": 39,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 4,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 27,
+            "signed_candidates": [
+              -4
+            ],
+            "verification_group_additions": 59,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 40,
+          "target": [
+            22,
+            7
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 21,
+            "generator_derivative": 14,
+            "labels": "half",
+            "factors": 21,
+            "dual_group_additions": 20,
+            "validation_group_additions": 18,
+            "seconds": 0.0003051490002690116,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 21,
+            "generator_derivative": 14,
+            "labels": "odd",
+            "factors": 21,
+            "dual_group_additions": 21,
+            "validation_group_additions": 18,
+            "seconds": 0.00032222200024989434,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 3,
+              "V": 1,
+              "scalar": 40,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 3,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 28,
+            "signed_candidates": [
+              -3
+            ],
+            "verification_group_additions": 55,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 41,
+          "target": [
+            16,
+            21
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 26,
+            "generator_derivative": 14,
+            "labels": "half",
+            "factors": 21,
+            "dual_group_additions": 20,
+            "validation_group_additions": 18,
+            "seconds": 0.0003049890001420863,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 26,
+            "generator_derivative": 23,
+            "labels": "odd",
+            "factors": 21,
+            "dual_group_additions": 21,
+            "validation_group_additions": 18,
+            "seconds": 0.0003197369996996713,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 2,
+              "V": 1,
+              "scalar": 41,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 2,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 29,
+            "signed_candidates": [
+              -2
+            ],
+            "verification_group_additions": 56,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        },
+        {
+          "reference_scalar": 42,
+          "target": [
+            1,
+            29
+          ],
+          "half": {
+            "value": 0,
+            "x_derivative": 25,
+            "generator_derivative": 24,
+            "labels": "half",
+            "factors": 21,
+            "dual_group_additions": 20,
+            "validation_group_additions": 18,
+            "seconds": 0.0003095980000580312,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "odd": {
+            "value": 0,
+            "x_derivative": 25,
+            "generator_derivative": 24,
+            "labels": "odd",
+            "factors": 21,
+            "dual_group_additions": 21,
+            "validation_group_additions": 18,
+            "seconds": 0.00031945699993229937,
+            "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+          },
+          "recovered": {
+            "certificate": {
+              "columns": [],
+              "U": 1,
+              "V": 1,
+              "scalar": 42,
+              "terms": [
+                {
+                  "weight": 1,
+                  "u": 1,
+                  "v": 1,
+                  "row": []
+                }
+              ]
+            },
+            "residue_mod_p": 30,
+            "signed_candidates": [
+              -1
+            ],
+            "verification_group_additions": 55,
+            "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+          }
+        }
+      ],
+      "different_generator_derivatives": 20
+    }
+  ],
+  "public_trials": [
+    {
+      "instance": {
+        "curve": {
+          "p": 509,
+          "a": 3,
+          "b": 3,
+          "order": 541,
+          "generator": [
+            2,
+            148
+          ]
+        },
+        "target": [
+          437,
+          271
+        ],
+        "trial": 0
+      },
+      "jet": {
+        "value": 0,
+        "x_derivative": 421,
+        "generator_derivative": 55,
+        "labels": "half",
+        "factors": 270,
+        "dual_group_additions": 269,
+        "validation_group_additions": 28,
+        "seconds": 0.004044231999614567,
+        "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+      },
+      "recovered": {
+        "certificate": {
+          "columns": [],
+          "U": 187,
+          "V": 1,
+          "scalar": 354,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 187,
+              "v": 1,
+              "row": []
+            }
+          ]
+        },
+        "residue_mod_p": 322,
+        "signed_candidates": [
+          -187
+        ],
+        "verification_group_additions": 95,
+        "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+      }
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 509,
+          "a": 3,
+          "b": 3,
+          "order": 541,
+          "generator": [
+            2,
+            148
+          ]
+        },
+        "target": [
+          381,
+          458
+        ],
+        "trial": 1
+      },
+      "jet": {
+        "value": 0,
+        "x_derivative": 408,
+        "generator_derivative": 355,
+        "labels": "half",
+        "factors": 270,
+        "dual_group_additions": 269,
+        "validation_group_additions": 28,
+        "seconds": 0.004019904999950086,
+        "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+      },
+      "recovered": {
+        "certificate": {
+          "columns": [],
+          "U": 199,
+          "V": 1,
+          "scalar": 342,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 199,
+              "v": 1,
+              "row": []
+            }
+          ]
+        },
+        "residue_mod_p": 310,
+        "signed_candidates": [
+          -199
+        ],
+        "verification_group_additions": 96,
+        "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+      }
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 2039,
+          "a": 1,
+          "b": 8,
+          "order": 2113,
+          "generator": [
+            0,
+            637
+          ]
+        },
+        "target": [
+          1764,
+          713
+        ],
+        "trial": 0
+      },
+      "jet": {
+        "value": 0,
+        "x_derivative": 156,
+        "generator_derivative": 842,
+        "labels": "half",
+        "factors": 1056,
+        "dual_group_additions": 1055,
+        "validation_group_additions": 28,
+        "seconds": 0.015391363000162528,
+        "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+      },
+      "recovered": {
+        "certificate": {
+          "columns": [],
+          "U": 24,
+          "V": 1,
+          "scalar": 2089,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 24,
+              "v": 1,
+              "row": []
+            }
+          ]
+        },
+        "residue_mod_p": 2015,
+        "signed_candidates": [
+          -24
+        ],
+        "verification_group_additions": 94,
+        "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+      }
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 2039,
+          "a": 1,
+          "b": 8,
+          "order": 2113,
+          "generator": [
+            0,
+            637
+          ]
+        },
+        "target": [
+          1264,
+          1620
+        ],
+        "trial": 1
+      },
+      "jet": {
+        "value": 0,
+        "x_derivative": 1738,
+        "generator_derivative": 484,
+        "labels": "half",
+        "factors": 1056,
+        "dual_group_additions": 1055,
+        "validation_group_additions": 28,
+        "seconds": 0.015390700999887486,
+        "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+      },
+      "recovered": {
+        "certificate": {
+          "columns": [],
+          "U": 1553,
+          "V": 1,
+          "scalar": 560,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 1553,
+              "v": 1,
+              "row": []
+            }
+          ]
+        },
+        "residue_mod_p": 560,
+        "signed_candidates": [
+          560
+        ],
+        "verification_group_additions": 96,
+        "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+      }
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 8191,
+          "a": 0,
+          "b": 7,
+          "order": 8011,
+          "generator": [
+            1,
+            256
+          ]
+        },
+        "target": [
+          1879,
+          1171
+        ],
+        "trial": 0
+      },
+      "jet": {
+        "value": 0,
+        "x_derivative": 2747,
+        "generator_derivative": 7442,
+        "labels": "half",
+        "factors": 4005,
+        "dual_group_additions": 4004,
+        "validation_group_additions": 42,
+        "seconds": 0.058291504999942845,
+        "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+      },
+      "recovered": {
+        "certificate": {
+          "columns": [],
+          "U": 6879,
+          "V": 1,
+          "scalar": 1132,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 6879,
+              "v": 1,
+              "row": []
+            }
+          ]
+        },
+        "residue_mod_p": 1132,
+        "signed_candidates": [
+          1132
+        ],
+        "verification_group_additions": 138,
+        "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+      }
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 8191,
+          "a": 0,
+          "b": 7,
+          "order": 8011,
+          "generator": [
+            1,
+            256
+          ]
+        },
+        "target": [
+          2034,
+          6153
+        ],
+        "trial": 1
+      },
+      "jet": {
+        "value": 0,
+        "x_derivative": 1691,
+        "generator_derivative": 7364,
+        "labels": "half",
+        "factors": 4005,
+        "dual_group_additions": 4004,
+        "validation_group_additions": 42,
+        "seconds": 0.0568570000004911,
+        "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+      },
+      "recovered": {
+        "certificate": {
+          "columns": [],
+          "U": 249,
+          "V": 1,
+          "scalar": 7762,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 249,
+              "v": 1,
+              "row": []
+            }
+          ]
+        },
+        "residue_mod_p": 7942,
+        "signed_candidates": [
+          -249
+        ],
+        "verification_group_additions": 137,
+        "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+      }
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 32749,
+          "a": 2,
+          "b": 7,
+          "order": 32707,
+          "generator": [
+            6,
+            5492
+          ]
+        },
+        "target": [
+          19405,
+          15886
+        ],
+        "trial": 0
+      },
+      "jet": {
+        "value": 0,
+        "x_derivative": 2918,
+        "generator_derivative": 20047,
+        "labels": "half",
+        "factors": 16353,
+        "dual_group_additions": 16352,
+        "validation_group_additions": 50,
+        "seconds": 0.2346658070000558,
+        "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+      },
+      "recovered": {
+        "certificate": {
+          "columns": [],
+          "U": 28970,
+          "V": 1,
+          "scalar": 3737,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 28970,
+              "v": 1,
+              "row": []
+            }
+          ]
+        },
+        "residue_mod_p": 3737,
+        "signed_candidates": [
+          3737
+        ],
+        "verification_group_additions": 159,
+        "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+      }
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 32749,
+          "a": 2,
+          "b": 7,
+          "order": 32707,
+          "generator": [
+            6,
+            5492
+          ]
+        },
+        "target": [
+          24588,
+          6290
+        ],
+        "trial": 1
+      },
+      "jet": {
+        "value": 0,
+        "x_derivative": 30510,
+        "generator_derivative": 12070,
+        "labels": "half",
+        "factors": 16353,
+        "dual_group_additions": 16352,
+        "validation_group_additions": 50,
+        "seconds": 0.2438334290000057,
+        "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+      },
+      "recovered": {
+        "certificate": {
+          "columns": [],
+          "U": 17252,
+          "V": 1,
+          "scalar": 15455,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 17252,
+              "v": 1,
+              "row": []
+            }
+          ]
+        },
+        "residue_mod_p": 15455,
+        "signed_candidates": [
+          15455
+        ],
+        "verification_group_additions": 168,
+        "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+      }
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 131071,
+          "a": 3,
+          "b": 2,
+          "order": 131321,
+          "generator": [
+            0,
+            512
+          ]
+        },
+        "target": [
+          92408,
+          71960
+        ],
+        "trial": 0
+      },
+      "jet": {
+        "value": 0,
+        "x_derivative": 62689,
+        "generator_derivative": 5507,
+        "labels": "half",
+        "factors": 65660,
+        "dual_group_additions": 65659,
+        "validation_group_additions": 48,
+        "seconds": 0.9892102089997934,
+        "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+      },
+      "recovered": {
+        "certificate": {
+          "columns": [],
+          "U": 88188,
+          "V": 1,
+          "scalar": 43133,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 88188,
+              "v": 1,
+              "row": []
+            }
+          ]
+        },
+        "residue_mod_p": 43133,
+        "signed_candidates": [
+          43133
+        ],
+        "verification_group_additions": 171,
+        "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+      }
+    },
+    {
+      "instance": {
+        "curve": {
+          "p": 131071,
+          "a": 3,
+          "b": 2,
+          "order": 131321,
+          "generator": [
+            0,
+            512
+          ]
+        },
+        "target": [
+          7967,
+          29819
+        ],
+        "trial": 1
+      },
+      "jet": {
+        "value": 0,
+        "x_derivative": 13043,
+        "generator_derivative": 118016,
+        "labels": "half",
+        "factors": 65660,
+        "dual_group_additions": 65659,
+        "validation_group_additions": 48,
+        "seconds": 1.0257477610002752,
+        "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+      },
+      "recovered": {
+        "certificate": {
+          "columns": [],
+          "U": 86892,
+          "V": 1,
+          "scalar": 44429,
+          "terms": [
+            {
+              "weight": 1,
+              "u": 86892,
+              "v": 1,
+              "row": []
+            }
+          ]
+        },
+        "residue_mod_p": 44429,
+        "signed_candidates": [
+          44429
+        ],
+        "verification_group_additions": 171,
+        "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+      }
+    }
+  ],
+  "counterexample": {
+    "reference_scalar": 2,
+    "target": [
+      2,
+      7
+    ],
+    "half": {
+      "value": 0,
+      "x_derivative": 2,
+      "generator_derivative": 9,
+      "labels": "half",
+      "factors": 9,
+      "dual_group_additions": 8,
+      "validation_group_additions": 14,
+      "seconds": 0.0001576690001456882,
+      "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+    },
+    "odd": {
+      "value": 0,
+      "x_derivative": 2,
+      "generator_derivative": 8,
+      "labels": "odd",
+      "factors": 9,
+      "dual_group_additions": 9,
+      "validation_group_additions": 14,
+      "seconds": 0.00016743800006224774,
+      "cost_scope": "Explicit linear product over labelled multiples; no cheap derivative oracle."
+    },
+    "recovered": {
+      "certificate": {
+        "columns": [],
+        "U": 17,
+        "V": 1,
+        "scalar": 2,
+        "terms": [
+          {
+            "weight": 1,
+            "u": 17,
+            "v": 1,
+            "row": []
+          }
+        ]
+      },
+      "residue_mod_p": 2,
+      "signed_candidates": [
+        2
+      ],
+      "verification_group_additions": 40,
+      "conditional_on": "Exact half-label generator derivative, whose cost is not omitted."
+    }
+  },
+  "public_fixture_sha256": "93251a32a625830b76738a71822fef544fdad4bbd11cf5bffc830a41c58b9f5e",
+  "source": {
+    "url": "https://arxiv.org/pdf/math/0703906v1",
+    "sha256": "108940066ea240d4d6bc0c6b8a8425bc8b0cd54a47a7c22f1bce906ecf04ad73",
+    "local_copy_verified": true,
+    "scope": "Section 2.1 and Section 7; constant-lift tangent splitting and the distinct anomalous-curve attack."
+  },
+  "conclusion": "The missing generator derivative suffices for recovery, but the implemented evaluator uses (r-1)/2 explicit factors. Equal base-field kernel polynomials have different generator derivatives. Differentiating a substituted base-field identity is not an implementation of the required derivative oracle."
+}

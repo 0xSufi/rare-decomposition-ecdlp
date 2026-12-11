@@ -1,0 +1,146 @@
+{
+  "p256_models": [
+    {
+      "status": "conditional_target_only_work_model_no_p256_solver",
+      "curve": "NIST P-256 / secp256r1",
+      "group_order": 115792089210356248762697446949407573529996955224135760342422259061068512044369,
+      "summands": 6,
+      "oracle_model": "public_fitted_t6",
+      "base_size": {
+        "log2_x_orbits": 42.666666666666664,
+        "approximate_x_orbits": 6981463658331.548,
+        "raw_storage_bytes_if_x_and_log_are_materialized": 446813674133219.06,
+        "raw_storage_tib_if_x_and_log_are_materialized": 406.3746693038584,
+        "log2_raw_storage_bytes": 48.666666666666664
+      },
+      "target_coverage": {
+        "formula": "lambda ~= 2^m * binom(d,m) / n ~= 2^m*d^m/(m!*n)",
+        "log2_mean_decompositions": -3.4918530959937755,
+        "mean_decompositions": 0.08888888890958467,
+        "poisson_success_probability": 0.08505277128890455,
+        "expected_independent_target_queries": 11.757406429512235
+      },
+      "conditional_work": {
+        "assumed_log2_cost_per_target_solve_including_misses": 42.6,
+        "log2_expected_target_solver_work": 46.15549794554247,
+        "log2_naive_base_generation_group_addition_upper_bound": 51.666666666666664,
+        "log2_sum_of_solver_and_setup_work": 51.69795835965956,
+        "max_log2_per_query_cost_for_total_below_85": 81.44450205432423,
+        "margin_below_85_bits": 33.30204164034044
+      },
+      "critical_assumptions": [
+        "The stated fitted/proxy t_m cost applies at this base size and encoding.",
+        "A target solve costs about the same whether it finds a root or proves none exists.",
+        "The random-sum Poisson estimate applies to the selected x-orbits.",
+        "The solver returns a verifiable six-term witness, including signs.",
+        "The estimate omits solver workspace and treats abstract operations uniformly."
+      ],
+      "standard_groebner_warning": {
+        "conditional_bound": "m*d^(m-1) field operations under the cited semi-normality/S-polynomial assumptions",
+        "log2_at_this_m_and_base": 215.91829583405448,
+        "scope": "This is a warning for the analyzed naive Gr\u00f6bner framework, not a universal lower bound for every solver."
+      }
+    },
+    {
+      "status": "conditional_target_only_work_model_no_p256_solver",
+      "curve": "NIST P-256 / secp256r1",
+      "group_order": 115792089210356248762697446949407573529996955224135760342422259061068512044369,
+      "summands": 7,
+      "oracle_model": "public_fitted_t7",
+      "base_size": {
+        "log2_x_orbits": 36.57142857142857,
+        "approximate_x_orbits": 102116749982.17525,
+        "raw_storage_bytes_if_x_and_log_are_materialized": 6535471998859.216,
+        "raw_storage_tib_if_x_and_log_are_materialized": 5.943977156547786,
+        "log2_raw_storage_bytes": 42.57142857142857
+      },
+      "target_coverage": {
+        "formula": "lambda ~= 2^m * binom(d,m) / n ~= 2^m*d^m/(m!*n)",
+        "log2_mean_decompositions": -5.29920801805136,
+        "mean_decompositions": 0.02539682540273883,
+        "poisson_success_probability": 0.025077038939238596,
+        "expected_independent_target_queries": 39.87711637019784
+      },
+      "conditional_work": {
+        "assumed_log2_cost_per_target_solve_including_misses": 48.82283693721072,
+        "log2_expected_target_solver_work": 54.14032612014839,
+        "log2_naive_base_generation_group_addition_upper_bound": 45.57142857142857,
+        "log2_sum_of_solver_and_setup_work": 54.14412021473585,
+        "max_log2_per_query_cost_for_total_below_85": 79.68251081706038,
+        "margin_below_85_bits": 30.85587978526415
+      },
+      "critical_assumptions": [
+        "The stated fitted/proxy t_m cost applies at this base size and encoding.",
+        "A target solve costs about the same whether it finds a root or proves none exists.",
+        "The random-sum Poisson estimate applies to the selected x-orbits.",
+        "The solver returns a verifiable six-term witness, including signs.",
+        "The estimate omits solver workspace and treats abstract operations uniformly."
+      ],
+      "standard_groebner_warning": {
+        "conditional_bound": "m*d^(m-1) field operations under the cited semi-normality/S-polynomial assumptions",
+        "log2_at_this_m_and_base": 222.23592635062903,
+        "scope": "This is a warning for the analyzed naive Gr\u00f6bner framework, not a universal lower bound for every solver."
+      }
+    },
+    {
+      "status": "conditional_target_only_work_model_no_p256_solver",
+      "curve": "NIST P-256 / secp256r1",
+      "group_order": 115792089210356248762697446949407573529996955224135760342422259061068512044369,
+      "summands": 7,
+      "oracle_model": "full_degree_basis_t7_proxy",
+      "base_size": {
+        "log2_x_orbits": 36.57142857142857,
+        "approximate_x_orbits": 102116749982.17525,
+        "raw_storage_bytes_if_x_and_log_are_materialized": 6535471998859.216,
+        "raw_storage_tib_if_x_and_log_are_materialized": 5.943977156547786,
+        "log2_raw_storage_bytes": 42.57142857142857
+      },
+      "target_coverage": {
+        "formula": "lambda ~= 2^m * binom(d,m) / n ~= 2^m*d^m/(m!*n)",
+        "log2_mean_decompositions": -5.29920801805136,
+        "mean_decompositions": 0.02539682540273883,
+        "poisson_success_probability": 0.025077038939238596,
+        "expected_independent_target_queries": 39.87711637019784
+      },
+      "conditional_work": {
+        "assumed_log2_cost_per_target_solve_including_misses": 52.203945481834296,
+        "log2_expected_target_solver_work": 57.52143466477197,
+        "log2_naive_base_generation_group_addition_upper_bound": 45.57142857142857,
+        "log2_sum_of_solver_and_setup_work": 57.5217992586554,
+        "max_log2_per_query_cost_for_total_below_85": 79.68251081706038,
+        "margin_below_85_bits": 27.4782007413446
+      },
+      "critical_assumptions": [
+        "The stated fitted/proxy t_m cost applies at this base size and encoding.",
+        "A target solve costs about the same whether it finds a root or proves none exists.",
+        "The random-sum Poisson estimate applies to the selected x-orbits.",
+        "The solver returns a verifiable six-term witness, including signs.",
+        "The estimate omits solver workspace and treats abstract operations uniformly."
+      ],
+      "standard_groebner_warning": {
+        "conditional_bound": "m*d^(m-1) field operations under the cited semi-normality/S-polynomial assumptions",
+        "log2_at_this_m_and_base": 222.23592635062903,
+        "scope": "This is a warning for the analyzed naive Gr\u00f6bner framework, not a universal lower bound for every solver."
+      }
+    }
+  ],
+  "toy_exact_audit": {
+    "curve": {
+      "p": 509,
+      "a": 3,
+      "b": 3,
+      "group_order": 541
+    },
+    "factor_base_x_orbits": 7,
+    "summands": 6,
+    "enumerated_signed_supports": 448,
+    "covered_targets": 321,
+    "exact_target_coverage": 0.5933456561922366,
+    "poisson_mean_decompositions": 0.8280961182994455,
+    "poisson_target_coverage_estimate": 0.5631197366317087,
+    "one_relation_recovered_log": 293,
+    "recovery_verified": true,
+    "scope_limit": "Exact finite-curve identity and coverage check only; no P-256 solver or runtime is measured."
+  },
+  "reduction": "For known A_i=[a_i]P, a verified relation uP-Q=sum(epsilon_i A_i) yields log_P(Q)=u-sum(epsilon_i*a_i) mod n; no linear algebra is needed."
+}
