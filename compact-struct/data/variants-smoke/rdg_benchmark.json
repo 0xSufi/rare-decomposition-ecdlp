@@ -1,0 +1,6847 @@
+{
+  "status": "complete",
+  "seed": 20261209,
+  "timeout_ms": 1000,
+  "targets_per_trial": 3,
+  "trials": 1,
+  "max_lanes": 16,
+  "generation_queries": 64,
+  "cache_bytes_per_structure": 65536,
+  "pair_models_per_side": 16,
+  "timing": "Fresh charges every build. Shared and BRDG charge one build divided across each batch. All query attempts, lane retries, resets, lifting, and verification are included.",
+  "acceleration_gate": "Comparable verified/decisive/unknown coverage and both lower median charged per-target time and lower total batch time than shared.",
+  "summary": [
+    {
+      "order": 19,
+      "method": "fresh",
+      "queries": 3,
+      "verified": 2,
+      "decisive": 3,
+      "unknown": 0,
+      "median_charged_seconds": 0.05718599799729418,
+      "total_charged_seconds": 0.20968981199257541,
+      "batch_seconds": 0.21086486800049897,
+      "lane_attempts": 3
+    },
+    {
+      "order": 19,
+      "method": "shared",
+      "queries": 3,
+      "verified": 2,
+      "decisive": 3,
+      "unknown": 0,
+      "median_charged_seconds": 0.02497791799881573,
+      "total_charged_seconds": 0.07090237599186366,
+      "batch_seconds": 0.07224688299902482,
+      "lane_attempts": 3
+    },
+    {
+      "order": 19,
+      "method": "brdg-q0",
+      "queries": 3,
+      "verified": 2,
+      "decisive": 3,
+      "unknown": 0,
+      "median_charged_seconds": 0.035102934331613746,
+      "total_charged_seconds": 0.08357212999544572,
+      "batch_seconds": 0.08490585799881956,
+      "lane_attempts": 3
+    },
+    {
+      "order": 19,
+      "method": "brdg-q1",
+      "queries": 3,
+      "verified": 2,
+      "decisive": 3,
+      "unknown": 0,
+      "median_charged_seconds": 0.01646063033452568,
+      "total_charged_seconds": 0.05247576300462242,
+      "batch_seconds": 0.05378888199629728,
+      "lane_attempts": 6
+    },
+    {
+      "order": 19,
+      "method": "brdg-q2",
+      "queries": 3,
+      "verified": 2,
+      "decisive": 3,
+      "unknown": 0,
+      "median_charged_seconds": 0.01890291466891843,
+      "total_charged_seconds": 0.06840653700055555,
+      "batch_seconds": 0.06971634900401114,
+      "lane_attempts": 30
+    },
+    {
+      "order": 19,
+      "method": "brdg-q1-msb",
+      "queries": 3,
+      "verified": 2,
+      "decisive": 3,
+      "unknown": 0,
+      "median_charged_seconds": 0.01133750000008149,
+      "total_charged_seconds": 0.06098159999237396,
+      "batch_seconds": 0.06208654300280614,
+      "lane_attempts": 10
+    },
+    {
+      "order": 19,
+      "method": "brdg-q2-msb",
+      "queries": 3,
+      "verified": 2,
+      "decisive": 3,
+      "unknown": 0,
+      "median_charged_seconds": 0.013425763997171694,
+      "total_charged_seconds": 0.0882785990033881,
+      "batch_seconds": 0.08956075699825305,
+      "lane_attempts": 38
+    },
+    {
+      "order": 19,
+      "method": "brdg-assume-q0",
+      "queries": 3,
+      "verified": 2,
+      "decisive": 3,
+      "unknown": 0,
+      "median_charged_seconds": 0.01895775866432814,
+      "total_charged_seconds": 0.06665260400041007,
+      "batch_seconds": 0.06682350800110726,
+      "lane_attempts": 3
+    },
+    {
+      "order": 19,
+      "method": "brdg-assume-q1",
+      "queries": 3,
+      "verified": 2,
+      "decisive": 3,
+      "unknown": 0,
+      "median_charged_seconds": 0.03065878799679922,
+      "total_charged_seconds": 0.0670038710013614,
+      "batch_seconds": 0.06799551900621736,
+      "lane_attempts": 6
+    },
+    {
+      "order": 19,
+      "method": "brdg-pair",
+      "queries": 3,
+      "verified": 2,
+      "decisive": 3,
+      "unknown": 0,
+      "median_charged_seconds": 0.02037400533784724,
+      "total_charged_seconds": 0.061124220010242425,
+      "batch_seconds": 0.06268958600412589,
+      "lane_attempts": 3
+    },
+    {
+      "order": 43,
+      "method": "fresh",
+      "queries": 3,
+      "verified": 3,
+      "decisive": 3,
+      "unknown": 0,
+      "median_charged_seconds": 0.04476599600457121,
+      "total_charged_seconds": 0.1276747300144052,
+      "batch_seconds": 0.12904686099500395,
+      "lane_attempts": 3
+    },
+    {
+      "order": 43,
+      "method": "shared",
+      "queries": 3,
+      "verified": 3,
+      "decisive": 3,
+      "unknown": 0,
+      "median_charged_seconds": 0.047131512006065655,
+      "total_charged_seconds": 0.11506885601556859,
+      "batch_seconds": 0.11655914100265363,
+      "lane_attempts": 3
+    },
+    {
+      "order": 43,
+      "method": "brdg-q0",
+      "queries": 3,
+      "verified": 3,
+      "decisive": 3,
+      "unknown": 0,
+      "median_charged_seconds": 0.008659927669214085,
+      "total_charged_seconds": 0.04836027700366685,
+      "batch_seconds": 0.04967709199991077,
+      "lane_attempts": 3
+    },
+    {
+      "order": 43,
+      "method": "brdg-q1",
+      "queries": 3,
+      "verified": 3,
+      "decisive": 3,
+      "unknown": 0,
+      "median_charged_seconds": 0.006178626666951459,
+      "total_charged_seconds": 0.10173804999794811,
+      "batch_seconds": 0.10301064999657683,
+      "lane_attempts": 4
+    },
+    {
+      "order": 43,
+      "method": "brdg-q2",
+      "queries": 3,
+      "verified": 3,
+      "decisive": 3,
+      "unknown": 0,
+      "median_charged_seconds": 0.007675909667644495,
+      "total_charged_seconds": 0.057382370003324475,
+      "batch_seconds": 0.0586294429958798,
+      "lane_attempts": 17
+    },
+    {
+      "order": 43,
+      "method": "brdg-q1-msb",
+      "queries": 3,
+      "verified": 3,
+      "decisive": 3,
+      "unknown": 0,
+      "median_charged_seconds": 0.0034255930004292168,
+      "total_charged_seconds": 0.04555262599751586,
+      "batch_seconds": 0.04703065699868603,
+      "lane_attempts": 3
+    },
+    {
+      "order": 43,
+      "method": "brdg-q2-msb",
+      "queries": 3,
+      "verified": 3,
+      "decisive": 3,
+      "unknown": 0,
+      "median_charged_seconds": 0.005493408330949023,
+      "total_charged_seconds": 0.0667343799941591,
+      "batch_seconds": 0.06813784800033318,
+      "lane_attempts": 10
+    },
+    {
+      "order": 43,
+      "method": "brdg-assume-q0",
+      "queries": 3,
+      "verified": 3,
+      "decisive": 3,
+      "unknown": 0,
+      "median_charged_seconds": 0.020393315341304213,
+      "total_charged_seconds": 0.07521645000815624,
+      "batch_seconds": 0.07647591600107262,
+      "lane_attempts": 3
+    },
+    {
+      "order": 43,
+      "method": "brdg-assume-q1",
+      "queries": 3,
+      "verified": 3,
+      "decisive": 3,
+      "unknown": 0,
+      "median_charged_seconds": 0.006735257001613112,
+      "total_charged_seconds": 0.06495696000638418,
+      "batch_seconds": 0.0666288490028819,
+      "lane_attempts": 4
+    },
+    {
+      "order": 43,
+      "method": "brdg-pair",
+      "queries": 3,
+      "verified": 3,
+      "decisive": 3,
+      "unknown": 0,
+      "median_charged_seconds": 0.0286320443386406,
+      "total_charged_seconds": 0.08590635301516159,
+      "batch_seconds": 0.08711285999743268,
+      "lane_attempts": 3
+    }
+  ],
+  "gates": [
+    {
+      "order": 19,
+      "method": "brdg-q0",
+      "measurable": true,
+      "comparable_coverage": true,
+      "faster_median": false,
+      "faster_batch": false,
+      "genuine_acceleration": false
+    },
+    {
+      "order": 19,
+      "method": "brdg-q1",
+      "measurable": true,
+      "comparable_coverage": true,
+      "faster_median": true,
+      "faster_batch": true,
+      "genuine_acceleration": true
+    },
+    {
+      "order": 19,
+      "method": "brdg-q2",
+      "measurable": true,
+      "comparable_coverage": true,
+      "faster_median": true,
+      "faster_batch": true,
+      "genuine_acceleration": true
+    },
+    {
+      "order": 19,
+      "method": "brdg-q1-msb",
+      "measurable": true,
+      "comparable_coverage": true,
+      "faster_median": true,
+      "faster_batch": true,
+      "genuine_acceleration": true
+    },
+    {
+      "order": 19,
+      "method": "brdg-q2-msb",
+      "measurable": true,
+      "comparable_coverage": true,
+      "faster_median": true,
+      "faster_batch": false,
+      "genuine_acceleration": false
+    },
+    {
+      "order": 19,
+      "method": "brdg-assume-q0",
+      "measurable": true,
+      "comparable_coverage": true,
+      "faster_median": true,
+      "faster_batch": true,
+      "genuine_acceleration": true
+    },
+    {
+      "order": 19,
+      "method": "brdg-assume-q1",
+      "measurable": true,
+      "comparable_coverage": true,
+      "faster_median": false,
+      "faster_batch": true,
+      "genuine_acceleration": false
+    },
+    {
+      "order": 19,
+      "method": "brdg-pair",
+      "measurable": true,
+      "comparable_coverage": true,
+      "faster_median": true,
+      "faster_batch": true,
+      "genuine_acceleration": true
+    },
+    {
+      "order": 43,
+      "method": "brdg-q0",
+      "measurable": true,
+      "comparable_coverage": true,
+      "faster_median": true,
+      "faster_batch": true,
+      "genuine_acceleration": true
+    },
+    {
+      "order": 43,
+      "method": "brdg-q1",
+      "measurable": true,
+      "comparable_coverage": true,
+      "faster_median": true,
+      "faster_batch": true,
+      "genuine_acceleration": true
+    },
+    {
+      "order": 43,
+      "method": "brdg-q2",
+      "measurable": true,
+      "comparable_coverage": true,
+      "faster_median": true,
+      "faster_batch": true,
+      "genuine_acceleration": true
+    },
+    {
+      "order": 43,
+      "method": "brdg-q1-msb",
+      "measurable": true,
+      "comparable_coverage": true,
+      "faster_median": true,
+      "faster_batch": true,
+      "genuine_acceleration": true
+    },
+    {
+      "order": 43,
+      "method": "brdg-q2-msb",
+      "measurable": true,
+      "comparable_coverage": true,
+      "faster_median": true,
+      "faster_batch": true,
+      "genuine_acceleration": true
+    },
+    {
+      "order": 43,
+      "method": "brdg-assume-q0",
+      "measurable": true,
+      "comparable_coverage": true,
+      "faster_median": true,
+      "faster_batch": true,
+      "genuine_acceleration": true
+    },
+    {
+      "order": 43,
+      "method": "brdg-assume-q1",
+      "measurable": true,
+      "comparable_coverage": true,
+      "faster_median": true,
+      "faster_batch": true,
+      "genuine_acceleration": true
+    },
+    {
+      "order": 43,
+      "method": "brdg-pair",
+      "measurable": true,
+      "comparable_coverage": true,
+      "faster_median": true,
+      "faster_batch": true,
+      "genuine_acceleration": true
+    }
+  ],
+  "batches": [
+    {
+      "order": 19,
+      "trial": 0,
+      "method": "brdg-assume-q0",
+      "seconds": 0.06682350800110726,
+      "state": {
+        "generation": 0,
+        "generation_queries": 3,
+        "residual_cache": {
+          "capacity_bytes": 65536,
+          "bytes": 811,
+          "entries": 3,
+          "hits": 0,
+          "misses": 3,
+          "evictions": 0,
+          "invalidations": 0,
+          "put_skipped": 0
+        },
+        "middle_cache": {
+          "capacity_bytes": 65536,
+          "bytes": 982,
+          "entries": 5,
+          "hits": 5,
+          "misses": 9,
+          "evictions": 0,
+          "invalidations": 0,
+          "put_skipped": 0
+        },
+        "counts": {
+          "queries": 3,
+          "solver_checks": 3
+        }
+      }
+    },
+    {
+      "order": 19,
+      "trial": 0,
+      "method": "brdg-assume-q1",
+      "seconds": 0.06799551900621736,
+      "state": {
+        "generation": 0,
+        "generation_queries": 5,
+        "residual_cache": {
+          "capacity_bytes": 65536,
+          "bytes": 1230,
+          "entries": 6,
+          "hits": 0,
+          "misses": 6,
+          "evictions": 0,
+          "invalidations": 0,
+          "put_skipped": 0
+        },
+        "middle_cache": {
+          "capacity_bytes": 65536,
+          "bytes": 784,
+          "entries": 4,
+          "hits": 7,
+          "misses": 4,
+          "evictions": 0,
+          "invalidations": 0,
+          "put_skipped": 0
+        },
+        "counts": {
+          "queries": 6,
+          "solver_checks": 5
+        }
+      }
+    },
+    {
+      "order": 19,
+      "trial": 0,
+      "method": "brdg-q1-msb",
+      "seconds": 0.06208654300280614,
+      "state": {
+        "generation": 0,
+        "generation_queries": 9,
+        "residual_cache": {
+          "capacity_bytes": 65536,
+          "bytes": 1818,
+          "entries": 10,
+          "hits": 0,
+          "misses": 10,
+          "evictions": 0,
+          "invalidations": 0,
+          "put_skipped": 0
+        },
+        "middle_cache": {
+          "capacity_bytes": 65536,
+          "bytes": 784,
+          "entries": 4,
+          "hits": 7,
+          "misses": 5,
+          "evictions": 0,
+          "invalidations": 0,
+          "put_skipped": 0
+        },
+        "counts": {
+          "queries": 10,
+          "solver_checks": 9
+        }
+      }
+    },
+    {
+      "order": 19,
+      "trial": 0,
+      "method": "brdg-q2-msb",
+      "seconds": 0.08956075699825305,
+      "state": {
+        "generation": 0,
+        "generation_queries": 38,
+        "residual_cache": {
+          "capacity_bytes": 65536,
+          "bytes": 5991,
+          "entries": 38,
+          "hits": 0,
+          "misses": 38,
+          "evictions": 0,
+          "invalidations": 0,
+          "put_skipped": 0
+        },
+        "middle_cache": {
+          "capacity_bytes": 65536,
+          "bytes": 982,
+          "entries": 5,
+          "hits": 16,
+          "misses": 7,
+          "evictions": 0,
+          "invalidations": 0,
+          "put_skipped": 0
+        },
+        "counts": {
+          "queries": 38,
+          "solver_checks": 38
+        }
+      }
+    },
+    {
+      "order": 19,
+      "trial": 0,
+      "method": "brdg-pair",
+      "seconds": 0.06268958600412589,
+      "state": {
+        "generation": 0,
+        "generation_queries": 0,
+        "residual_cache": {
+          "capacity_bytes": 65536,
+          "bytes": 721,
+          "entries": 3,
+          "hits": 0,
+          "misses": 3,
+          "evictions": 0,
+          "invalidations": 0,
+          "put_skipped": 0
+        },
+        "middle_cache": {
+          "capacity_bytes": 65536,
+          "bytes": 976,
+          "entries": 5,
+          "hits": 10,
+          "misses": 12,
+          "evictions": 0,
+          "invalidations": 0,
+          "put_skipped": 0
+        },
+        "counts": {
+          "queries": 3
+        }
+      }
+    },
+    {
+      "order": 19,
+      "trial": 0,
+      "method": "fresh",
+      "seconds": 0.21086486800049897,
+      "state": null
+    },
+    {
+      "order": 19,
+      "trial": 0,
+      "method": "brdg-q1",
+      "seconds": 0.05378888199629728,
+      "state": {
+        "generation": 0,
+        "generation_queries": 5,
+        "residual_cache": {
+          "capacity_bytes": 65536,
+          "bytes": 1230,
+          "entries": 6,
+          "hits": 0,
+          "misses": 6,
+          "evictions": 0,
+          "invalidations": 0,
+          "put_skipped": 0
+        },
+        "middle_cache": {
+          "capacity_bytes": 65536,
+          "bytes": 784,
+          "entries": 4,
+          "hits": 7,
+          "misses": 4,
+          "evictions": 0,
+          "invalidations": 0,
+          "put_skipped": 0
+        },
+        "counts": {
+          "queries": 6,
+          "solver_checks": 5
+        }
+      }
+    },
+    {
+      "order": 19,
+      "trial": 0,
+      "method": "brdg-q0",
+      "seconds": 0.08490585799881956,
+      "state": {
+        "generation": 0,
+        "generation_queries": 3,
+        "residual_cache": {
+          "capacity_bytes": 65536,
+          "bytes": 811,
+          "entries": 3,
+          "hits": 0,
+          "misses": 3,
+          "evictions": 0,
+          "invalidations": 0,
+          "put_skipped": 0
+        },
+        "middle_cache": {
+          "capacity_bytes": 65536,
+          "bytes": 982,
+          "entries": 5,
+          "hits": 5,
+          "misses": 9,
+          "evictions": 0,
+          "invalidations": 0,
+          "put_skipped": 0
+        },
+        "counts": {
+          "queries": 3,
+          "solver_checks": 3
+        }
+      }
+    },
+    {
+      "order": 19,
+      "trial": 0,
+      "method": "shared",
+      "seconds": 0.07224688299902482,
+      "state": null
+    },
+    {
+      "order": 19,
+      "trial": 0,
+      "method": "brdg-q2",
+      "seconds": 0.06971634900401114,
+      "state": {
+        "generation": 0,
+        "generation_queries": 30,
+        "residual_cache": {
+          "capacity_bytes": 65536,
+          "bytes": 4815,
+          "entries": 30,
+          "hits": 0,
+          "misses": 30,
+          "evictions": 0,
+          "invalidations": 0,
+          "put_skipped": 0
+        },
+        "middle_cache": {
+          "capacity_bytes": 65536,
+          "bytes": 982,
+          "entries": 5,
+          "hits": 20,
+          "misses": 9,
+          "evictions": 0,
+          "invalidations": 0,
+          "put_skipped": 0
+        },
+        "counts": {
+          "queries": 30,
+          "solver_checks": 30
+        }
+      }
+    },
+    {
+      "order": 43,
+      "trial": 0,
+      "method": "brdg-q2-msb",
+      "seconds": 0.06813784800033318,
+      "state": {
+        "generation": 0,
+        "generation_queries": 9,
+        "residual_cache": {
+          "capacity_bytes": 65536,
+          "bytes": 2038,
+          "entries": 10,
+          "hits": 0,
+          "misses": 10,
+          "evictions": 0,
+          "invalidations": 0,
+          "put_skipped": 0
+        },
+        "middle_cache": {
+          "capacity_bytes": 65536,
+          "bytes": 1202,
+          "entries": 6,
+          "hits": 5,
+          "misses": 1,
+          "evictions": 0,
+          "invalidations": 0,
+          "put_skipped": 0
+        },
+        "counts": {
+          "queries": 10,
+          "solver_checks": 9
+        }
+      }
+    },
+    {
+      "order": 43,
+      "trial": 0,
+      "method": "brdg-q2",
+      "seconds": 0.0586294429958798,
+      "state": {
+        "generation": 0,
+        "generation_queries": 16,
+        "residual_cache": {
+          "capacity_bytes": 65536,
+          "bytes": 3066,
+          "entries": 17,
+          "hits": 0,
+          "misses": 17,
+          "evictions": 0,
+          "invalidations": 0,
+          "put_skipped": 0
+        },
+        "middle_cache": {
+          "capacity_bytes": 65536,
+          "bytes": 1197,
+          "entries": 6,
+          "hits": 3,
+          "misses": 1,
+          "evictions": 0,
+          "invalidations": 0,
+          "put_skipped": 0
+        },
+        "counts": {
+          "queries": 17,
+          "solver_checks": 16
+        }
+      }
+    },
+    {
+      "order": 43,
+      "trial": 0,
+      "method": "shared",
+      "seconds": 0.11655914100265363,
+      "state": null
+    },
+    {
+      "order": 43,
+      "trial": 0,
+      "method": "brdg-assume-q1",
+      "seconds": 0.0666288490028819,
+      "state": {
+        "generation": 0,
+        "generation_queries": 3,
+        "residual_cache": {
+          "capacity_bytes": 65536,
+          "bytes": 1146,
+          "entries": 4,
+          "hits": 0,
+          "misses": 4,
+          "evictions": 0,
+          "invalidations": 0,
+          "put_skipped": 0
+        },
+        "middle_cache": {
+          "capacity_bytes": 65536,
+          "bytes": 1603,
+          "entries": 8,
+          "hits": 3,
+          "misses": 3,
+          "evictions": 0,
+          "invalidations": 0,
+          "put_skipped": 0
+        },
+        "counts": {
+          "queries": 4,
+          "solver_checks": 3
+        }
+      }
+    },
+    {
+      "order": 43,
+      "trial": 0,
+      "method": "brdg-q1",
+      "seconds": 0.10301064999657683,
+      "state": {
+        "generation": 0,
+        "generation_queries": 3,
+        "residual_cache": {
+          "capacity_bytes": 65536,
+          "bytes": 1146,
+          "entries": 4,
+          "hits": 0,
+          "misses": 4,
+          "evictions": 0,
+          "invalidations": 0,
+          "put_skipped": 0
+        },
+        "middle_cache": {
+          "capacity_bytes": 65536,
+          "bytes": 1597,
+          "entries": 8,
+          "hits": 3,
+          "misses": 3,
+          "evictions": 0,
+          "invalidations": 0,
+          "put_skipped": 0
+        },
+        "counts": {
+          "queries": 4,
+          "solver_checks": 3
+        }
+      }
+    },
+    {
+      "order": 43,
+      "trial": 0,
+      "method": "brdg-q0",
+      "seconds": 0.04967709199991077,
+      "state": {
+        "generation": 0,
+        "generation_queries": 2,
+        "residual_cache": {
+          "capacity_bytes": 65536,
+          "bytes": 999,
+          "entries": 3,
+          "hits": 0,
+          "misses": 3,
+          "evictions": 0,
+          "invalidations": 0,
+          "put_skipped": 0
+        },
+        "middle_cache": {
+          "capacity_bytes": 65536,
+          "bytes": 1583,
+          "entries": 8,
+          "hits": 5,
+          "misses": 6,
+          "evictions": 0,
+          "invalidations": 0,
+          "put_skipped": 0
+        },
+        "counts": {
+          "queries": 3,
+          "solver_checks": 2
+        }
+      }
+    },
+    {
+      "order": 43,
+      "trial": 0,
+      "method": "fresh",
+      "seconds": 0.12904686099500395,
+      "state": null
+    },
+    {
+      "order": 43,
+      "trial": 0,
+      "method": "brdg-pair",
+      "seconds": 0.08711285999743268,
+      "state": {
+        "generation": 0,
+        "generation_queries": 0,
+        "residual_cache": {
+          "capacity_bytes": 65536,
+          "bytes": 906,
+          "entries": 3,
+          "hits": 0,
+          "misses": 3,
+          "evictions": 0,
+          "invalidations": 0,
+          "put_skipped": 0
+        },
+        "middle_cache": {
+          "capacity_bytes": 65536,
+          "bytes": 2178,
+          "entries": 11,
+          "hits": 8,
+          "misses": 4,
+          "evictions": 0,
+          "invalidations": 0,
+          "put_skipped": 0
+        },
+        "counts": {
+          "queries": 3
+        }
+      }
+    },
+    {
+      "order": 43,
+      "trial": 0,
+      "method": "brdg-q1-msb",
+      "seconds": 0.04703065699868603,
+      "state": {
+        "generation": 0,
+        "generation_queries": 1,
+        "residual_cache": {
+          "capacity_bytes": 65536,
+          "bytes": 943,
+          "entries": 3,
+          "hits": 0,
+          "misses": 3,
+          "evictions": 0,
+          "invalidations": 0,
+          "put_skipped": 0
+        },
+        "middle_cache": {
+          "capacity_bytes": 65536,
+          "bytes": 793,
+          "entries": 4,
+          "hits": 5,
+          "misses": 1,
+          "evictions": 0,
+          "invalidations": 0,
+          "put_skipped": 0
+        },
+        "counts": {
+          "queries": 3,
+          "solver_checks": 1
+        }
+      }
+    },
+    {
+      "order": 43,
+      "trial": 0,
+      "method": "brdg-assume-q0",
+      "seconds": 0.07647591600107262,
+      "state": {
+        "generation": 0,
+        "generation_queries": 2,
+        "residual_cache": {
+          "capacity_bytes": 65536,
+          "bytes": 987,
+          "entries": 3,
+          "hits": 0,
+          "misses": 3,
+          "evictions": 0,
+          "invalidations": 0,
+          "put_skipped": 0
+        },
+        "middle_cache": {
+          "capacity_bytes": 65536,
+          "bytes": 1201,
+          "entries": 6,
+          "hits": 4,
+          "misses": 4,
+          "evictions": 0,
+          "invalidations": 0,
+          "put_skipped": 0
+        },
+        "counts": {
+          "queries": 3,
+          "solver_checks": 2
+        }
+      }
+    }
+  ],
+  "records": [
+    {
+      "row": {
+        "order": 19,
+        "p": 13,
+        "trial": 0,
+        "target_index": 0,
+        "method": "brdg-assume-q0",
+        "status": "sat",
+        "verified": 1,
+        "decisive": 1,
+        "known_covered": 1,
+        "seconds": 0.03605328866979107,
+        "online_seconds": 0.030931184002838563,
+        "setup_share_seconds": 0.005122104666952509,
+        "lane_attempts": 1,
+        "total_lanes": 1,
+        "lane_end": "lsb",
+        "use_assumptions": 1,
+        "pair_setup": 0,
+        "resets": 0,
+        "middle_cache_hits": 0,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 13,
+        "a": 0,
+        "b": 2,
+        "order": 19,
+        "generator": [
+          1,
+          4
+        ]
+      },
+      "target": [
+        3,
+        4
+      ],
+      "bases": [
+        {
+          "p": 13,
+          "multiplier": 10,
+          "offset": 6,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 7,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 9,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 1,
+          "offset": 3,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "target": [
+          3,
+          4
+        ],
+        "quotient_bits": 0,
+        "lane_end": "lsb",
+        "lane": [
+          0,
+          0
+        ],
+        "query_index": 1,
+        "solver_generation": 0,
+        "source": "solver",
+        "reset_before_check": false,
+        "reset_after_unknown": false,
+        "reset_seconds": 0.0,
+        "abscissae": [
+          2,
+          9,
+          4,
+          10
+        ],
+        "middle": [
+          12,
+          2
+        ],
+        "signs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "seconds": 0.03091496400156757
+      }
+    },
+    {
+      "row": {
+        "order": 19,
+        "p": 13,
+        "trial": 0,
+        "target_index": 1,
+        "method": "brdg-assume-q0",
+        "status": "sat",
+        "verified": 1,
+        "decisive": 1,
+        "known_covered": 1,
+        "seconds": 0.01895775866432814,
+        "online_seconds": 0.01383565399737563,
+        "setup_share_seconds": 0.005122104666952509,
+        "lane_attempts": 1,
+        "total_lanes": 1,
+        "lane_end": "lsb",
+        "use_assumptions": 1,
+        "pair_setup": 0,
+        "resets": 0,
+        "middle_cache_hits": 0,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 13,
+        "a": 0,
+        "b": 2,
+        "order": 19,
+        "generator": [
+          1,
+          4
+        ]
+      },
+      "target": [
+        2,
+        6
+      ],
+      "bases": [
+        {
+          "p": 13,
+          "multiplier": 10,
+          "offset": 6,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 7,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 9,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 1,
+          "offset": 3,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "target": [
+          2,
+          6
+        ],
+        "quotient_bits": 0,
+        "lane_end": "lsb",
+        "lane": [
+          0,
+          0
+        ],
+        "query_index": 2,
+        "solver_generation": 0,
+        "source": "solver",
+        "reset_before_check": false,
+        "reset_after_unknown": false,
+        "reset_seconds": 0.0,
+        "abscissae": [
+          6,
+          9,
+          4,
+          10
+        ],
+        "middle": [
+          10,
+          2
+        ],
+        "signs": [
+          -1,
+          -1,
+          1,
+          -1
+        ],
+        "seconds": 0.013824872999975923
+      }
+    },
+    {
+      "row": {
+        "order": 19,
+        "p": 13,
+        "trial": 0,
+        "target_index": 2,
+        "method": "brdg-assume-q0",
+        "status": "unsat",
+        "verified": 0,
+        "decisive": 1,
+        "known_covered": 0,
+        "seconds": 0.011641556666290853,
+        "online_seconds": 0.006519451999338344,
+        "setup_share_seconds": 0.005122104666952509,
+        "lane_attempts": 1,
+        "total_lanes": 1,
+        "lane_end": "lsb",
+        "use_assumptions": 1,
+        "pair_setup": 0,
+        "resets": 0,
+        "middle_cache_hits": 0,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 13,
+        "a": 0,
+        "b": 2,
+        "order": 19,
+        "generator": [
+          1,
+          4
+        ]
+      },
+      "target": [
+        12,
+        1
+      ],
+      "bases": [
+        {
+          "p": 13,
+          "multiplier": 10,
+          "offset": 6,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 7,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 9,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 1,
+          "offset": 3,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "unsat",
+        "reason": "",
+        "target": [
+          12,
+          1
+        ],
+        "quotient_bits": 0,
+        "lane_end": "lsb",
+        "lane": [
+          0,
+          0
+        ],
+        "query_index": 3,
+        "solver_generation": 0,
+        "source": "solver",
+        "reset_before_check": false,
+        "reset_after_unknown": false,
+        "reset_seconds": 0.0,
+        "seconds": 0.006511907995445654
+      }
+    },
+    {
+      "row": {
+        "order": 19,
+        "p": 13,
+        "trial": 0,
+        "target_index": 0,
+        "method": "brdg-assume-q1",
+        "status": "sat",
+        "verified": 1,
+        "decisive": 1,
+        "known_covered": 1,
+        "seconds": 0.03240842400555266,
+        "online_seconds": 0.028527040005428717,
+        "setup_share_seconds": 0.003881384000123944,
+        "lane_attempts": 1,
+        "total_lanes": 4,
+        "lane_end": "lsb",
+        "use_assumptions": 1,
+        "pair_setup": 0,
+        "resets": 0,
+        "middle_cache_hits": 0,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 13,
+        "a": 0,
+        "b": 2,
+        "order": 19,
+        "generator": [
+          1,
+          4
+        ]
+      },
+      "target": [
+        3,
+        4
+      ],
+      "bases": [
+        {
+          "p": 13,
+          "multiplier": 10,
+          "offset": 6,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 7,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 9,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 1,
+          "offset": 3,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "target": [
+          3,
+          4
+        ],
+        "quotient_bits": 1,
+        "lane_end": "lsb",
+        "lane": [
+          0,
+          0
+        ],
+        "query_index": 1,
+        "solver_generation": 0,
+        "source": "solver",
+        "reset_before_check": false,
+        "reset_after_unknown": false,
+        "reset_seconds": 0.0,
+        "abscissae": [
+          6,
+          9,
+          4,
+          10
+        ],
+        "middle": [
+          12,
+          2
+        ],
+        "signs": [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "seconds": 0.028513484001450706
+      }
+    },
+    {
+      "row": {
+        "order": 19,
+        "p": 13,
+        "trial": 0,
+        "target_index": 1,
+        "method": "brdg-assume-q1",
+        "status": "sat",
+        "verified": 1,
+        "decisive": 1,
+        "known_covered": 1,
+        "seconds": 0.0039366589990095235,
+        "online_seconds": 5.527499888557941e-05,
+        "setup_share_seconds": 0.003881384000123944,
+        "lane_attempts": 1,
+        "total_lanes": 4,
+        "lane_end": "lsb",
+        "use_assumptions": 1,
+        "pair_setup": 0,
+        "resets": 0,
+        "middle_cache_hits": 1,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 13,
+        "a": 0,
+        "b": 2,
+        "order": 19,
+        "generator": [
+          1,
+          4
+        ]
+      },
+      "target": [
+        2,
+        6
+      ],
+      "bases": [
+        {
+          "p": 13,
+          "multiplier": 10,
+          "offset": 6,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 7,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 9,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 1,
+          "offset": 3,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "target": [
+          2,
+          6
+        ],
+        "quotient_bits": 1,
+        "lane_end": "lsb",
+        "lane": [
+          0,
+          0
+        ],
+        "query_index": 2,
+        "solver_generation": 0,
+        "source": "middle_cache",
+        "reset_before_check": false,
+        "reset_after_unknown": false,
+        "reset_seconds": 0.0,
+        "abscissae": [
+          6,
+          9,
+          4,
+          10
+        ],
+        "middle": [
+          10,
+          2
+        ],
+        "signs": [
+          -1,
+          -1,
+          1,
+          -1
+        ],
+        "seconds": 5.025499558541924e-05
+      }
+    },
+    {
+      "row": {
+        "order": 19,
+        "p": 13,
+        "trial": 0,
+        "target_index": 2,
+        "method": "brdg-assume-q1",
+        "status": "unsat",
+        "verified": 0,
+        "decisive": 1,
+        "known_covered": 0,
+        "seconds": 0.03065878799679922,
+        "online_seconds": 0.026777403996675275,
+        "setup_share_seconds": 0.003881384000123944,
+        "lane_attempts": 4,
+        "total_lanes": 4,
+        "lane_end": "lsb",
+        "use_assumptions": 1,
+        "pair_setup": 0,
+        "resets": 0,
+        "middle_cache_hits": 0,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 13,
+        "a": 0,
+        "b": 2,
+        "order": 19,
+        "generator": [
+          1,
+          4
+        ]
+      },
+      "target": [
+        12,
+        1
+      ],
+      "bases": [
+        {
+          "p": 13,
+          "multiplier": 10,
+          "offset": 6,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 7,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 9,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 1,
+          "offset": 3,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "unsat",
+        "reason": "lane_exclusion",
+        "target": [
+          12,
+          1
+        ],
+        "quotient_bits": 1,
+        "lane_end": "lsb",
+        "lane": [
+          1,
+          1
+        ],
+        "query_index": 6,
+        "solver_generation": 0,
+        "source": "solver",
+        "reset_before_check": false,
+        "reset_after_unknown": false,
+        "reset_seconds": 0.0,
+        "seconds": 0.0003643199961516075
+      }
+    },
+    {
+      "row": {
+        "order": 19,
+        "p": 13,
+        "trial": 0,
+        "target_index": 0,
+        "method": "brdg-q1-msb",
+        "status": "sat",
+        "verified": 1,
+        "decisive": 1,
+        "known_covered": 1,
+        "seconds": 0.04226475799805485,
+        "online_seconds": 0.03837971699977061,
+        "setup_share_seconds": 0.0038850409982842393,
+        "lane_attempts": 3,
+        "total_lanes": 4,
+        "lane_end": "msb",
+        "use_assumptions": 0,
+        "pair_setup": 0,
+        "resets": 0,
+        "middle_cache_hits": 0,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 13,
+        "a": 0,
+        "b": 2,
+        "order": 19,
+        "generator": [
+          1,
+          4
+        ]
+      },
+      "target": [
+        3,
+        4
+      ],
+      "bases": [
+        {
+          "p": 13,
+          "multiplier": 10,
+          "offset": 6,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 7,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 9,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 1,
+          "offset": 3,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "target": [
+          3,
+          4
+        ],
+        "quotient_bits": 1,
+        "lane_end": "msb",
+        "lane": [
+          1,
+          0
+        ],
+        "query_index": 3,
+        "solver_generation": 0,
+        "source": "solver",
+        "reset_before_check": false,
+        "reset_after_unknown": false,
+        "reset_seconds": 0.0,
+        "abscissae": [
+          6,
+          9,
+          4,
+          10
+        ],
+        "middle": [
+          12,
+          2
+        ],
+        "signs": [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "seconds": 0.0026697479988797568
+      }
+    },
+    {
+      "row": {
+        "order": 19,
+        "p": 13,
+        "trial": 0,
+        "target_index": 1,
+        "method": "brdg-q1-msb",
+        "status": "sat",
+        "verified": 1,
+        "decisive": 1,
+        "known_covered": 1,
+        "seconds": 0.00737934199423762,
+        "online_seconds": 0.003494300995953381,
+        "setup_share_seconds": 0.0038850409982842393,
+        "lane_attempts": 3,
+        "total_lanes": 4,
+        "lane_end": "msb",
+        "use_assumptions": 0,
+        "pair_setup": 0,
+        "resets": 0,
+        "middle_cache_hits": 1,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 13,
+        "a": 0,
+        "b": 2,
+        "order": 19,
+        "generator": [
+          1,
+          4
+        ]
+      },
+      "target": [
+        2,
+        6
+      ],
+      "bases": [
+        {
+          "p": 13,
+          "multiplier": 10,
+          "offset": 6,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 7,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 9,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 1,
+          "offset": 3,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "target": [
+          2,
+          6
+        ],
+        "quotient_bits": 1,
+        "lane_end": "msb",
+        "lane": [
+          1,
+          0
+        ],
+        "query_index": 6,
+        "solver_generation": 0,
+        "source": "middle_cache",
+        "reset_before_check": false,
+        "reset_after_unknown": false,
+        "reset_seconds": 0.0,
+        "abscissae": [
+          6,
+          9,
+          4,
+          10
+        ],
+        "middle": [
+          10,
+          2
+        ],
+        "signs": [
+          -1,
+          -1,
+          1,
+          -1
+        ],
+        "seconds": 5.447399598779157e-05
+      }
+    },
+    {
+      "row": {
+        "order": 19,
+        "p": 13,
+        "trial": 0,
+        "target_index": 2,
+        "method": "brdg-q1-msb",
+        "status": "unsat",
+        "verified": 0,
+        "decisive": 1,
+        "known_covered": 0,
+        "seconds": 0.01133750000008149,
+        "online_seconds": 0.007452459001797251,
+        "setup_share_seconds": 0.0038850409982842393,
+        "lane_attempts": 4,
+        "total_lanes": 4,
+        "lane_end": "msb",
+        "use_assumptions": 0,
+        "pair_setup": 0,
+        "resets": 0,
+        "middle_cache_hits": 0,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 13,
+        "a": 0,
+        "b": 2,
+        "order": 19,
+        "generator": [
+          1,
+          4
+        ]
+      },
+      "target": [
+        12,
+        1
+      ],
+      "bases": [
+        {
+          "p": 13,
+          "multiplier": 10,
+          "offset": 6,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 7,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 9,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 1,
+          "offset": 3,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "unsat",
+        "reason": "lane_exclusion",
+        "target": [
+          12,
+          1
+        ],
+        "quotient_bits": 1,
+        "lane_end": "msb",
+        "lane": [
+          1,
+          1
+        ],
+        "query_index": 10,
+        "solver_generation": 0,
+        "source": "solver",
+        "reset_before_check": false,
+        "reset_after_unknown": false,
+        "reset_seconds": 0.0,
+        "seconds": 0.0015623500003130175
+      }
+    },
+    {
+      "row": {
+        "order": 19,
+        "p": 13,
+        "trial": 0,
+        "target_index": 0,
+        "method": "brdg-q2-msb",
+        "status": "sat",
+        "verified": 1,
+        "decisive": 1,
+        "known_covered": 1,
+        "seconds": 0.06666899300277389,
+        "online_seconds": 0.0627847970026778,
+        "setup_share_seconds": 0.0038841960000960776,
+        "lane_attempts": 13,
+        "total_lanes": 16,
+        "lane_end": "msb",
+        "use_assumptions": 0,
+        "pair_setup": 0,
+        "resets": 0,
+        "middle_cache_hits": 0,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 13,
+        "a": 0,
+        "b": 2,
+        "order": 19,
+        "generator": [
+          1,
+          4
+        ]
+      },
+      "target": [
+        3,
+        4
+      ],
+      "bases": [
+        {
+          "p": 13,
+          "multiplier": 10,
+          "offset": 6,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 7,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 9,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 1,
+          "offset": 3,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "target": [
+          3,
+          4
+        ],
+        "quotient_bits": 2,
+        "lane_end": "msb",
+        "lane": [
+          3,
+          0
+        ],
+        "query_index": 13,
+        "solver_generation": 0,
+        "source": "solver",
+        "reset_before_check": false,
+        "reset_after_unknown": false,
+        "reset_seconds": 0.0,
+        "abscissae": [
+          2,
+          9,
+          4,
+          10
+        ],
+        "middle": [
+          12,
+          2
+        ],
+        "signs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "seconds": 0.0011060149990953505
+      }
+    },
+    {
+      "row": {
+        "order": 19,
+        "p": 13,
+        "trial": 0,
+        "target_index": 1,
+        "method": "brdg-q2-msb",
+        "status": "sat",
+        "verified": 1,
+        "decisive": 1,
+        "known_covered": 1,
+        "seconds": 0.008183842003442502,
+        "online_seconds": 0.0042996460033464245,
+        "setup_share_seconds": 0.0038841960000960776,
+        "lane_attempts": 9,
+        "total_lanes": 16,
+        "lane_end": "msb",
+        "use_assumptions": 0,
+        "pair_setup": 0,
+        "resets": 0,
+        "middle_cache_hits": 0,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 13,
+        "a": 0,
+        "b": 2,
+        "order": 19,
+        "generator": [
+          1,
+          4
+        ]
+      },
+      "target": [
+        2,
+        6
+      ],
+      "bases": [
+        {
+          "p": 13,
+          "multiplier": 10,
+          "offset": 6,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 7,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 9,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 1,
+          "offset": 3,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "target": [
+          2,
+          6
+        ],
+        "quotient_bits": 2,
+        "lane_end": "msb",
+        "lane": [
+          2,
+          0
+        ],
+        "query_index": 22,
+        "solver_generation": 0,
+        "source": "solver",
+        "reset_before_check": false,
+        "reset_after_unknown": false,
+        "reset_seconds": 0.0,
+        "abscissae": [
+          6,
+          9,
+          4,
+          10
+        ],
+        "middle": [
+          10,
+          2
+        ],
+        "signs": [
+          -1,
+          -1,
+          1,
+          -1
+        ],
+        "seconds": 0.0013209829994593747
+      }
+    },
+    {
+      "row": {
+        "order": 19,
+        "p": 13,
+        "trial": 0,
+        "target_index": 2,
+        "method": "brdg-q2-msb",
+        "status": "unsat",
+        "verified": 0,
+        "decisive": 1,
+        "known_covered": 0,
+        "seconds": 0.013425763997171694,
+        "online_seconds": 0.009541567997075617,
+        "setup_share_seconds": 0.0038841960000960776,
+        "lane_attempts": 16,
+        "total_lanes": 16,
+        "lane_end": "msb",
+        "use_assumptions": 0,
+        "pair_setup": 0,
+        "resets": 0,
+        "middle_cache_hits": 0,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 13,
+        "a": 0,
+        "b": 2,
+        "order": 19,
+        "generator": [
+          1,
+          4
+        ]
+      },
+      "target": [
+        12,
+        1
+      ],
+      "bases": [
+        {
+          "p": 13,
+          "multiplier": 10,
+          "offset": 6,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 7,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 9,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 1,
+          "offset": 3,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "unsat",
+        "reason": "lane_exclusion",
+        "target": [
+          12,
+          1
+        ],
+        "quotient_bits": 2,
+        "lane_end": "msb",
+        "lane": [
+          3,
+          3
+        ],
+        "query_index": 38,
+        "solver_generation": 0,
+        "source": "solver",
+        "reset_before_check": false,
+        "reset_after_unknown": false,
+        "reset_seconds": 0.0,
+        "seconds": 0.0003226910048397258
+      }
+    },
+    {
+      "row": {
+        "order": 19,
+        "p": 13,
+        "trial": 0,
+        "target_index": 0,
+        "method": "brdg-pair",
+        "status": "sat",
+        "verified": 1,
+        "decisive": 1,
+        "known_covered": 1,
+        "seconds": 0.02039175933653799,
+        "online_seconds": 5.9944002714473754e-05,
+        "setup_share_seconds": 0.020331815333823517,
+        "lane_attempts": 1,
+        "total_lanes": 1,
+        "lane_end": "lsb",
+        "use_assumptions": 0,
+        "pair_setup": 1,
+        "resets": 0,
+        "middle_cache_hits": 1,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 13,
+        "a": 0,
+        "b": 2,
+        "order": 19,
+        "generator": [
+          1,
+          4
+        ]
+      },
+      "target": [
+        3,
+        4
+      ],
+      "bases": [
+        {
+          "p": 13,
+          "multiplier": 10,
+          "offset": 6,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 7,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 9,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 1,
+          "offset": 3,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "target": [
+          3,
+          4
+        ],
+        "quotient_bits": 0,
+        "lane_end": "lsb",
+        "lane": [
+          0,
+          0
+        ],
+        "query_index": 1,
+        "solver_generation": 0,
+        "source": "middle_cache",
+        "reset_before_check": false,
+        "reset_after_unknown": false,
+        "reset_seconds": 0.0,
+        "abscissae": [
+          6,
+          9,
+          4,
+          10
+        ],
+        "middle": [
+          12,
+          2
+        ],
+        "signs": [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "seconds": 5.9944002714473754e-05
+      }
+    },
+    {
+      "row": {
+        "order": 19,
+        "p": 13,
+        "trial": 0,
+        "target_index": 1,
+        "method": "brdg-pair",
+        "status": "sat",
+        "verified": 1,
+        "decisive": 1,
+        "known_covered": 1,
+        "seconds": 0.02037400533784724,
+        "online_seconds": 4.2190004023723304e-05,
+        "setup_share_seconds": 0.020331815333823517,
+        "lane_attempts": 1,
+        "total_lanes": 1,
+        "lane_end": "lsb",
+        "use_assumptions": 0,
+        "pair_setup": 1,
+        "resets": 0,
+        "middle_cache_hits": 1,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 13,
+        "a": 0,
+        "b": 2,
+        "order": 19,
+        "generator": [
+          1,
+          4
+        ]
+      },
+      "target": [
+        2,
+        6
+      ],
+      "bases": [
+        {
+          "p": 13,
+          "multiplier": 10,
+          "offset": 6,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 7,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 9,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 1,
+          "offset": 3,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "target": [
+          2,
+          6
+        ],
+        "quotient_bits": 0,
+        "lane_end": "lsb",
+        "lane": [
+          0,
+          0
+        ],
+        "query_index": 2,
+        "solver_generation": 0,
+        "source": "middle_cache",
+        "reset_before_check": false,
+        "reset_after_unknown": false,
+        "reset_seconds": 0.0,
+        "abscissae": [
+          6,
+          9,
+          4,
+          10
+        ],
+        "middle": [
+          10,
+          2
+        ],
+        "signs": [
+          -1,
+          -1,
+          1,
+          -1
+        ],
+        "seconds": 4.2190004023723304e-05
+      }
+    },
+    {
+      "row": {
+        "order": 19,
+        "p": 13,
+        "trial": 0,
+        "target_index": 2,
+        "method": "brdg-pair",
+        "status": "unsat",
+        "verified": 0,
+        "decisive": 1,
+        "known_covered": 0,
+        "seconds": 0.02035845533585719,
+        "online_seconds": 2.6640002033673227e-05,
+        "setup_share_seconds": 0.020331815333823517,
+        "lane_attempts": 1,
+        "total_lanes": 1,
+        "lane_end": "lsb",
+        "use_assumptions": 0,
+        "pair_setup": 1,
+        "resets": 0,
+        "middle_cache_hits": 0,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 1,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 13,
+        "a": 0,
+        "b": 2,
+        "order": 19,
+        "generator": [
+          1,
+          4
+        ]
+      },
+      "target": [
+        12,
+        1
+      ],
+      "bases": [
+        {
+          "p": 13,
+          "multiplier": 10,
+          "offset": 6,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 7,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 9,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 1,
+          "offset": 3,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "unsat",
+        "reason": "",
+        "target": [
+          12,
+          1
+        ],
+        "quotient_bits": 0,
+        "lane_end": "lsb",
+        "lane": [
+          0,
+          0
+        ],
+        "query_index": 3,
+        "solver_generation": 0,
+        "source": "complete_pair_sets",
+        "reset_before_check": false,
+        "reset_after_unknown": false,
+        "reset_seconds": 0.0,
+        "seconds": 2.6640002033673227e-05
+      }
+    },
+    {
+      "row": {
+        "order": 19,
+        "p": 13,
+        "trial": 0,
+        "target_index": 0,
+        "method": "fresh",
+        "status": "sat",
+        "verified": 1,
+        "decisive": 1,
+        "known_covered": 1,
+        "seconds": 0.09611726000002818,
+        "online_seconds": 0.09611726000002818,
+        "setup_share_seconds": 0.0,
+        "lane_attempts": 1,
+        "total_lanes": 1,
+        "lane_end": null,
+        "use_assumptions": 0,
+        "pair_setup": 0,
+        "resets": 0,
+        "middle_cache_hits": 0,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 13,
+        "a": 0,
+        "b": 2,
+        "order": 19,
+        "generator": [
+          1,
+          4
+        ]
+      },
+      "target": [
+        3,
+        4
+      ],
+      "bases": [
+        {
+          "p": 13,
+          "multiplier": 10,
+          "offset": 6,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 7,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 9,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 1,
+          "offset": 3,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "solver_generation": 0,
+        "reset_after_unknown": false,
+        "signs": [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "lift_group_additions": 13,
+        "sqrt_calls": 4,
+        "abscissae": [
+          6,
+          9,
+          4,
+          10
+        ],
+        "middle": [
+          12,
+          2
+        ],
+        "seconds": 0.08449119199940469
+      }
+    },
+    {
+      "row": {
+        "order": 19,
+        "p": 13,
+        "trial": 0,
+        "target_index": 1,
+        "method": "fresh",
+        "status": "sat",
+        "verified": 1,
+        "decisive": 1,
+        "known_covered": 1,
+        "seconds": 0.05638655399525305,
+        "online_seconds": 0.05638655399525305,
+        "setup_share_seconds": 0.0,
+        "lane_attempts": 1,
+        "total_lanes": 1,
+        "lane_end": null,
+        "use_assumptions": 0,
+        "pair_setup": 0,
+        "resets": 0,
+        "middle_cache_hits": 0,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 13,
+        "a": 0,
+        "b": 2,
+        "order": 19,
+        "generator": [
+          1,
+          4
+        ]
+      },
+      "target": [
+        2,
+        6
+      ],
+      "bases": [
+        {
+          "p": 13,
+          "multiplier": 10,
+          "offset": 6,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 7,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 9,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 1,
+          "offset": 3,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "solver_generation": 0,
+        "reset_after_unknown": false,
+        "signs": [
+          -1,
+          -1,
+          1,
+          -1
+        ],
+        "lift_group_additions": 13,
+        "sqrt_calls": 4,
+        "abscissae": [
+          6,
+          9,
+          4,
+          10
+        ],
+        "middle": [
+          10,
+          2
+        ],
+        "seconds": 0.043918549999943934
+      }
+    },
+    {
+      "row": {
+        "order": 19,
+        "p": 13,
+        "trial": 0,
+        "target_index": 2,
+        "method": "fresh",
+        "status": "unsat",
+        "verified": 0,
+        "decisive": 1,
+        "known_covered": 0,
+        "seconds": 0.05718599799729418,
+        "online_seconds": 0.05718599799729418,
+        "setup_share_seconds": 0.0,
+        "lane_attempts": 1,
+        "total_lanes": 1,
+        "lane_end": null,
+        "use_assumptions": 0,
+        "pair_setup": 0,
+        "resets": 0,
+        "middle_cache_hits": 0,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 13,
+        "a": 0,
+        "b": 2,
+        "order": 19,
+        "generator": [
+          1,
+          4
+        ]
+      },
+      "target": [
+        12,
+        1
+      ],
+      "bases": [
+        {
+          "p": 13,
+          "multiplier": 10,
+          "offset": 6,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 7,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 9,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 1,
+          "offset": 3,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "unsat",
+        "reason": "",
+        "solver_generation": 0,
+        "reset_after_unknown": false,
+        "seconds": 0.04447558699757792
+      }
+    },
+    {
+      "row": {
+        "order": 19,
+        "p": 13,
+        "trial": 0,
+        "target_index": 0,
+        "method": "brdg-q1",
+        "status": "sat",
+        "verified": 1,
+        "decisive": 1,
+        "known_covered": 1,
+        "seconds": 0.03207640733065394,
+        "online_seconds": 0.028203315996506717,
+        "setup_share_seconds": 0.0038730913341472237,
+        "lane_attempts": 1,
+        "total_lanes": 4,
+        "lane_end": "lsb",
+        "use_assumptions": 0,
+        "pair_setup": 0,
+        "resets": 0,
+        "middle_cache_hits": 0,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 13,
+        "a": 0,
+        "b": 2,
+        "order": 19,
+        "generator": [
+          1,
+          4
+        ]
+      },
+      "target": [
+        3,
+        4
+      ],
+      "bases": [
+        {
+          "p": 13,
+          "multiplier": 10,
+          "offset": 6,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 7,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 9,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 1,
+          "offset": 3,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "target": [
+          3,
+          4
+        ],
+        "quotient_bits": 1,
+        "lane_end": "lsb",
+        "lane": [
+          0,
+          0
+        ],
+        "query_index": 1,
+        "solver_generation": 0,
+        "source": "solver",
+        "reset_before_check": false,
+        "reset_after_unknown": false,
+        "reset_seconds": 0.0,
+        "abscissae": [
+          6,
+          9,
+          4,
+          10
+        ],
+        "middle": [
+          12,
+          2
+        ],
+        "signs": [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "seconds": 0.028176023995911237
+      }
+    },
+    {
+      "row": {
+        "order": 19,
+        "p": 13,
+        "trial": 0,
+        "target_index": 1,
+        "method": "brdg-q1",
+        "status": "sat",
+        "verified": 1,
+        "decisive": 1,
+        "known_covered": 1,
+        "seconds": 0.0039387253394428026,
+        "online_seconds": 6.563400529557839e-05,
+        "setup_share_seconds": 0.0038730913341472237,
+        "lane_attempts": 1,
+        "total_lanes": 4,
+        "lane_end": "lsb",
+        "use_assumptions": 0,
+        "pair_setup": 0,
+        "resets": 0,
+        "middle_cache_hits": 1,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 13,
+        "a": 0,
+        "b": 2,
+        "order": 19,
+        "generator": [
+          1,
+          4
+        ]
+      },
+      "target": [
+        2,
+        6
+      ],
+      "bases": [
+        {
+          "p": 13,
+          "multiplier": 10,
+          "offset": 6,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 7,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 9,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 1,
+          "offset": 3,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "target": [
+          2,
+          6
+        ],
+        "quotient_bits": 1,
+        "lane_end": "lsb",
+        "lane": [
+          0,
+          0
+        ],
+        "query_index": 2,
+        "solver_generation": 0,
+        "source": "middle_cache",
+        "reset_before_check": false,
+        "reset_after_unknown": false,
+        "reset_seconds": 0.0,
+        "abscissae": [
+          6,
+          9,
+          4,
+          10
+        ],
+        "middle": [
+          10,
+          2
+        ],
+        "signs": [
+          -1,
+          -1,
+          1,
+          -1
+        ],
+        "seconds": 5.849100125487894e-05
+      }
+    },
+    {
+      "row": {
+        "order": 19,
+        "p": 13,
+        "trial": 0,
+        "target_index": 2,
+        "method": "brdg-q1",
+        "status": "unsat",
+        "verified": 0,
+        "decisive": 1,
+        "known_covered": 0,
+        "seconds": 0.01646063033452568,
+        "online_seconds": 0.012587539000378456,
+        "setup_share_seconds": 0.0038730913341472237,
+        "lane_attempts": 4,
+        "total_lanes": 4,
+        "lane_end": "lsb",
+        "use_assumptions": 0,
+        "pair_setup": 0,
+        "resets": 0,
+        "middle_cache_hits": 0,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 13,
+        "a": 0,
+        "b": 2,
+        "order": 19,
+        "generator": [
+          1,
+          4
+        ]
+      },
+      "target": [
+        12,
+        1
+      ],
+      "bases": [
+        {
+          "p": 13,
+          "multiplier": 10,
+          "offset": 6,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 7,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 9,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 1,
+          "offset": 3,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "unsat",
+        "reason": "lane_exclusion",
+        "target": [
+          12,
+          1
+        ],
+        "quotient_bits": 1,
+        "lane_end": "lsb",
+        "lane": [
+          1,
+          1
+        ],
+        "query_index": 6,
+        "solver_generation": 0,
+        "source": "solver",
+        "reset_before_check": false,
+        "reset_after_unknown": false,
+        "reset_seconds": 0.0,
+        "seconds": 0.0011999130001640879
+      }
+    },
+    {
+      "row": {
+        "order": 19,
+        "p": 13,
+        "trial": 0,
+        "target_index": 0,
+        "method": "brdg-q0",
+        "status": "sat",
+        "verified": 1,
+        "decisive": 1,
+        "known_covered": 1,
+        "seconds": 0.035102934331613746,
+        "online_seconds": 0.031191556998237502,
+        "setup_share_seconds": 0.0039113773333762465,
+        "lane_attempts": 1,
+        "total_lanes": 1,
+        "lane_end": "lsb",
+        "use_assumptions": 0,
+        "pair_setup": 0,
+        "resets": 0,
+        "middle_cache_hits": 0,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 13,
+        "a": 0,
+        "b": 2,
+        "order": 19,
+        "generator": [
+          1,
+          4
+        ]
+      },
+      "target": [
+        3,
+        4
+      ],
+      "bases": [
+        {
+          "p": 13,
+          "multiplier": 10,
+          "offset": 6,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 7,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 9,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 1,
+          "offset": 3,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "target": [
+          3,
+          4
+        ],
+        "quotient_bits": 0,
+        "lane_end": "lsb",
+        "lane": [
+          0,
+          0
+        ],
+        "query_index": 1,
+        "solver_generation": 0,
+        "source": "solver",
+        "reset_before_check": false,
+        "reset_after_unknown": false,
+        "reset_seconds": 0.0,
+        "abscissae": [
+          2,
+          9,
+          4,
+          10
+        ],
+        "middle": [
+          12,
+          2
+        ],
+        "signs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "seconds": 0.031175215997791383
+      }
+    },
+    {
+      "row": {
+        "order": 19,
+        "p": 13,
+        "trial": 0,
+        "target_index": 1,
+        "method": "brdg-q0",
+        "status": "sat",
+        "verified": 1,
+        "decisive": 1,
+        "known_covered": 1,
+        "seconds": 0.007091342328446141,
+        "online_seconds": 0.003179964995069895,
+        "setup_share_seconds": 0.0039113773333762465,
+        "lane_attempts": 1,
+        "total_lanes": 1,
+        "lane_end": "lsb",
+        "use_assumptions": 0,
+        "pair_setup": 0,
+        "resets": 0,
+        "middle_cache_hits": 0,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 13,
+        "a": 0,
+        "b": 2,
+        "order": 19,
+        "generator": [
+          1,
+          4
+        ]
+      },
+      "target": [
+        2,
+        6
+      ],
+      "bases": [
+        {
+          "p": 13,
+          "multiplier": 10,
+          "offset": 6,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 7,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 9,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 1,
+          "offset": 3,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "target": [
+          2,
+          6
+        ],
+        "quotient_bits": 0,
+        "lane_end": "lsb",
+        "lane": [
+          0,
+          0
+        ],
+        "query_index": 2,
+        "solver_generation": 0,
+        "source": "solver",
+        "reset_before_check": false,
+        "reset_after_unknown": false,
+        "reset_seconds": 0.0,
+        "abscissae": [
+          6,
+          9,
+          4,
+          10
+        ],
+        "middle": [
+          10,
+          2
+        ],
+        "signs": [
+          -1,
+          -1,
+          1,
+          -1
+        ],
+        "seconds": 0.003169324998452794
+      }
+    },
+    {
+      "row": {
+        "order": 19,
+        "p": 13,
+        "trial": 0,
+        "target_index": 2,
+        "method": "brdg-q0",
+        "status": "unsat",
+        "verified": 0,
+        "decisive": 1,
+        "known_covered": 0,
+        "seconds": 0.04137785333538583,
+        "online_seconds": 0.037466476002009585,
+        "setup_share_seconds": 0.0039113773333762465,
+        "lane_attempts": 1,
+        "total_lanes": 1,
+        "lane_end": "lsb",
+        "use_assumptions": 0,
+        "pair_setup": 0,
+        "resets": 0,
+        "middle_cache_hits": 0,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 13,
+        "a": 0,
+        "b": 2,
+        "order": 19,
+        "generator": [
+          1,
+          4
+        ]
+      },
+      "target": [
+        12,
+        1
+      ],
+      "bases": [
+        {
+          "p": 13,
+          "multiplier": 10,
+          "offset": 6,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 7,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 9,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 1,
+          "offset": 3,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "unsat",
+        "reason": "",
+        "target": [
+          12,
+          1
+        ],
+        "quotient_bits": 0,
+        "lane_end": "lsb",
+        "lane": [
+          0,
+          0
+        ],
+        "query_index": 3,
+        "solver_generation": 0,
+        "source": "solver",
+        "reset_before_check": false,
+        "reset_after_unknown": false,
+        "reset_seconds": 0.0,
+        "seconds": 0.03745391200209269
+      }
+    },
+    {
+      "row": {
+        "order": 19,
+        "p": 13,
+        "trial": 0,
+        "target_index": 0,
+        "method": "shared",
+        "status": "sat",
+        "verified": 1,
+        "decisive": 1,
+        "known_covered": 1,
+        "seconds": 0.036439222994279895,
+        "online_seconds": 0.03256075099488953,
+        "setup_share_seconds": 0.0038784719993903614,
+        "lane_attempts": 1,
+        "total_lanes": 1,
+        "lane_end": null,
+        "use_assumptions": 0,
+        "pair_setup": 0,
+        "resets": 0,
+        "middle_cache_hits": 0,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 13,
+        "a": 0,
+        "b": 2,
+        "order": 19,
+        "generator": [
+          1,
+          4
+        ]
+      },
+      "target": [
+        3,
+        4
+      ],
+      "bases": [
+        {
+          "p": 13,
+          "multiplier": 10,
+          "offset": 6,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 7,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 9,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 1,
+          "offset": 3,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "solver_generation": 0,
+        "reset_after_unknown": false,
+        "signs": [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "lift_group_additions": 13,
+        "sqrt_calls": 4,
+        "abscissae": [
+          6,
+          9,
+          4,
+          10
+        ],
+        "middle": [
+          12,
+          2
+        ],
+        "seconds": 0.03256075099488953
+      }
+    },
+    {
+      "row": {
+        "order": 19,
+        "p": 13,
+        "trial": 0,
+        "target_index": 1,
+        "method": "shared",
+        "status": "sat",
+        "verified": 1,
+        "decisive": 1,
+        "known_covered": 1,
+        "seconds": 0.02497791799881573,
+        "online_seconds": 0.02109944599942537,
+        "setup_share_seconds": 0.0038784719993903614,
+        "lane_attempts": 1,
+        "total_lanes": 1,
+        "lane_end": null,
+        "use_assumptions": 0,
+        "pair_setup": 0,
+        "resets": 0,
+        "middle_cache_hits": 0,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 13,
+        "a": 0,
+        "b": 2,
+        "order": 19,
+        "generator": [
+          1,
+          4
+        ]
+      },
+      "target": [
+        2,
+        6
+      ],
+      "bases": [
+        {
+          "p": 13,
+          "multiplier": 10,
+          "offset": 6,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 7,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 9,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 1,
+          "offset": 3,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "solver_generation": 0,
+        "reset_after_unknown": false,
+        "signs": [
+          -1,
+          -1,
+          1,
+          -1
+        ],
+        "lift_group_additions": 13,
+        "sqrt_calls": 4,
+        "abscissae": [
+          6,
+          9,
+          4,
+          10
+        ],
+        "middle": [
+          10,
+          2
+        ],
+        "seconds": 0.02109944599942537
+      }
+    },
+    {
+      "row": {
+        "order": 19,
+        "p": 13,
+        "trial": 0,
+        "target_index": 2,
+        "method": "shared",
+        "status": "unsat",
+        "verified": 0,
+        "decisive": 1,
+        "known_covered": 0,
+        "seconds": 0.009485234998768041,
+        "online_seconds": 0.005606762999377679,
+        "setup_share_seconds": 0.0038784719993903614,
+        "lane_attempts": 1,
+        "total_lanes": 1,
+        "lane_end": null,
+        "use_assumptions": 0,
+        "pair_setup": 0,
+        "resets": 0,
+        "middle_cache_hits": 0,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 13,
+        "a": 0,
+        "b": 2,
+        "order": 19,
+        "generator": [
+          1,
+          4
+        ]
+      },
+      "target": [
+        12,
+        1
+      ],
+      "bases": [
+        {
+          "p": 13,
+          "multiplier": 10,
+          "offset": 6,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 7,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 9,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 1,
+          "offset": 3,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "unsat",
+        "reason": "",
+        "solver_generation": 0,
+        "reset_after_unknown": false,
+        "seconds": 0.005606762999377679
+      }
+    },
+    {
+      "row": {
+        "order": 19,
+        "p": 13,
+        "trial": 0,
+        "target_index": 0,
+        "method": "brdg-q2",
+        "status": "sat",
+        "verified": 1,
+        "decisive": 1,
+        "known_covered": 1,
+        "seconds": 0.03198993966846805,
+        "online_seconds": 0.028182055000797845,
+        "setup_share_seconds": 0.003807884667670199,
+        "lane_attempts": 3,
+        "total_lanes": 16,
+        "lane_end": "lsb",
+        "use_assumptions": 0,
+        "pair_setup": 0,
+        "resets": 0,
+        "middle_cache_hits": 0,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 13,
+        "a": 0,
+        "b": 2,
+        "order": 19,
+        "generator": [
+          1,
+          4
+        ]
+      },
+      "target": [
+        3,
+        4
+      ],
+      "bases": [
+        {
+          "p": 13,
+          "multiplier": 10,
+          "offset": 6,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 7,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 9,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 1,
+          "offset": 3,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "target": [
+          3,
+          4
+        ],
+        "quotient_bits": 2,
+        "lane_end": "lsb",
+        "lane": [
+          0,
+          2
+        ],
+        "query_index": 3,
+        "solver_generation": 0,
+        "source": "solver",
+        "reset_before_check": false,
+        "reset_after_unknown": false,
+        "reset_seconds": 0.0,
+        "abscissae": [
+          2,
+          9,
+          4,
+          10
+        ],
+        "middle": [
+          12,
+          2
+        ],
+        "signs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "seconds": 0.0025555920001352206
+      }
+    },
+    {
+      "row": {
+        "order": 19,
+        "p": 13,
+        "trial": 0,
+        "target_index": 1,
+        "method": "brdg-q2",
+        "status": "sat",
+        "verified": 1,
+        "decisive": 1,
+        "known_covered": 1,
+        "seconds": 0.01890291466891843,
+        "online_seconds": 0.015095030001248233,
+        "setup_share_seconds": 0.003807884667670199,
+        "lane_attempts": 11,
+        "total_lanes": 16,
+        "lane_end": "lsb",
+        "use_assumptions": 0,
+        "pair_setup": 0,
+        "resets": 0,
+        "middle_cache_hits": 0,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 13,
+        "a": 0,
+        "b": 2,
+        "order": 19,
+        "generator": [
+          1,
+          4
+        ]
+      },
+      "target": [
+        2,
+        6
+      ],
+      "bases": [
+        {
+          "p": 13,
+          "multiplier": 10,
+          "offset": 6,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 7,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 9,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 1,
+          "offset": 3,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "target": [
+          2,
+          6
+        ],
+        "quotient_bits": 2,
+        "lane_end": "lsb",
+        "lane": [
+          2,
+          2
+        ],
+        "query_index": 14,
+        "solver_generation": 0,
+        "source": "solver",
+        "reset_before_check": false,
+        "reset_after_unknown": false,
+        "reset_seconds": 0.0,
+        "abscissae": [
+          6,
+          9,
+          4,
+          10
+        ],
+        "middle": [
+          10,
+          2
+        ],
+        "signs": [
+          -1,
+          -1,
+          1,
+          -1
+        ],
+        "seconds": 0.001418627995008137
+      }
+    },
+    {
+      "row": {
+        "order": 19,
+        "p": 13,
+        "trial": 0,
+        "target_index": 2,
+        "method": "brdg-q2",
+        "status": "unsat",
+        "verified": 0,
+        "decisive": 1,
+        "known_covered": 0,
+        "seconds": 0.017513682663169067,
+        "online_seconds": 0.01370579799549887,
+        "setup_share_seconds": 0.003807884667670199,
+        "lane_attempts": 16,
+        "total_lanes": 16,
+        "lane_end": "lsb",
+        "use_assumptions": 0,
+        "pair_setup": 0,
+        "resets": 0,
+        "middle_cache_hits": 0,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 13,
+        "a": 0,
+        "b": 2,
+        "order": 19,
+        "generator": [
+          1,
+          4
+        ]
+      },
+      "target": [
+        12,
+        1
+      ],
+      "bases": [
+        {
+          "p": 13,
+          "multiplier": 10,
+          "offset": 6,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 7,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 9,
+          "offset": 3,
+          "threshold": 2
+        },
+        {
+          "p": 13,
+          "multiplier": 1,
+          "offset": 3,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "unsat",
+        "reason": "lane_exclusion",
+        "target": [
+          12,
+          1
+        ],
+        "quotient_bits": 2,
+        "lane_end": "lsb",
+        "lane": [
+          3,
+          3
+        ],
+        "query_index": 30,
+        "solver_generation": 0,
+        "source": "solver",
+        "reset_before_check": false,
+        "reset_after_unknown": false,
+        "reset_seconds": 0.0,
+        "seconds": 0.0003477690042927861
+      }
+    },
+    {
+      "row": {
+        "order": 43,
+        "p": 31,
+        "trial": 0,
+        "target_index": 0,
+        "method": "brdg-q2-msb",
+        "status": "sat",
+        "verified": 1,
+        "decisive": 1,
+        "known_covered": 1,
+        "seconds": 0.05627227733202744,
+        "online_seconds": 0.05290907499875175,
+        "setup_share_seconds": 0.0033632023332756944,
+        "lane_attempts": 6,
+        "total_lanes": 16,
+        "lane_end": "msb",
+        "use_assumptions": 0,
+        "pair_setup": 0,
+        "resets": 0,
+        "middle_cache_hits": 0,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 31,
+        "a": 0,
+        "b": 3,
+        "order": 43,
+        "generator": [
+          1,
+          2
+        ]
+      },
+      "target": [
+        24,
+        30
+      ],
+      "bases": [
+        {
+          "p": 31,
+          "multiplier": 15,
+          "offset": 17,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 9,
+          "offset": 27,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 6,
+          "offset": 24,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 3,
+          "offset": 4,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "target": [
+          24,
+          30
+        ],
+        "quotient_bits": 2,
+        "lane_end": "msb",
+        "lane": [
+          1,
+          1
+        ],
+        "query_index": 6,
+        "solver_generation": 0,
+        "source": "solver",
+        "reset_before_check": false,
+        "reset_after_unknown": false,
+        "reset_seconds": 0.0,
+        "abscissae": [
+          1,
+          28,
+          27,
+          30
+        ],
+        "middle": [
+          11,
+          14
+        ],
+        "signs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "seconds": 0.0033258709954679944
+      }
+    },
+    {
+      "row": {
+        "order": 43,
+        "p": 31,
+        "trial": 0,
+        "target_index": 1,
+        "method": "brdg-q2-msb",
+        "status": "sat",
+        "verified": 1,
+        "decisive": 1,
+        "known_covered": 1,
+        "seconds": 0.004968694331182633,
+        "online_seconds": 0.0016054919979069382,
+        "setup_share_seconds": 0.0033632023332756944,
+        "lane_attempts": 1,
+        "total_lanes": 16,
+        "lane_end": "msb",
+        "use_assumptions": 0,
+        "pair_setup": 0,
+        "resets": 0,
+        "middle_cache_hits": 0,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 31,
+        "a": 0,
+        "b": 3,
+        "order": 43,
+        "generator": [
+          1,
+          2
+        ]
+      },
+      "target": [
+        27,
+        30
+      ],
+      "bases": [
+        {
+          "p": 31,
+          "multiplier": 15,
+          "offset": 17,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 9,
+          "offset": 27,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 6,
+          "offset": 24,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 3,
+          "offset": 4,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "target": [
+          27,
+          30
+        ],
+        "quotient_bits": 2,
+        "lane_end": "msb",
+        "lane": [
+          0,
+          0
+        ],
+        "query_index": 7,
+        "solver_generation": 0,
+        "source": "solver",
+        "reset_before_check": false,
+        "reset_after_unknown": false,
+        "reset_seconds": 0.0,
+        "abscissae": [
+          1,
+          28,
+          22,
+          9
+        ],
+        "middle": [
+          6,
+          5
+        ],
+        "signs": [
+          1,
+          1,
+          -1,
+          1
+        ],
+        "seconds": 0.001594370995007921
+      }
+    },
+    {
+      "row": {
+        "order": 43,
+        "p": 31,
+        "trial": 0,
+        "target_index": 2,
+        "method": "brdg-q2-msb",
+        "status": "sat",
+        "verified": 1,
+        "decisive": 1,
+        "known_covered": 1,
+        "seconds": 0.005493408330949023,
+        "online_seconds": 0.002130205997673329,
+        "setup_share_seconds": 0.0033632023332756944,
+        "lane_attempts": 3,
+        "total_lanes": 16,
+        "lane_end": "msb",
+        "use_assumptions": 0,
+        "pair_setup": 0,
+        "resets": 0,
+        "middle_cache_hits": 1,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 31,
+        "a": 0,
+        "b": 3,
+        "order": 43,
+        "generator": [
+          1,
+          2
+        ]
+      },
+      "target": [
+        1,
+        2
+      ],
+      "bases": [
+        {
+          "p": 31,
+          "multiplier": 15,
+          "offset": 17,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 9,
+          "offset": 27,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 6,
+          "offset": 24,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 3,
+          "offset": 4,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "target": [
+          1,
+          2
+        ],
+        "quotient_bits": 2,
+        "lane_end": "msb",
+        "lane": [
+          0,
+          2
+        ],
+        "query_index": 10,
+        "solver_generation": 0,
+        "source": "middle_cache",
+        "reset_before_check": false,
+        "reset_after_unknown": false,
+        "reset_seconds": 0.0,
+        "abscissae": [
+          1,
+          28,
+          22,
+          9
+        ],
+        "middle": [
+          6,
+          18
+        ],
+        "signs": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "seconds": 4.029599949717522e-05
+      }
+    },
+    {
+      "row": {
+        "order": 43,
+        "p": 31,
+        "trial": 0,
+        "target_index": 0,
+        "method": "brdg-q2",
+        "status": "sat",
+        "verified": 1,
+        "decisive": 1,
+        "known_covered": 1,
+        "seconds": 0.044967494669739004,
+        "online_seconds": 0.041611129003285896,
+        "setup_share_seconds": 0.003356365666453106,
+        "lane_attempts": 7,
+        "total_lanes": 16,
+        "lane_end": "lsb",
+        "use_assumptions": 0,
+        "pair_setup": 0,
+        "resets": 0,
+        "middle_cache_hits": 0,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 31,
+        "a": 0,
+        "b": 3,
+        "order": 43,
+        "generator": [
+          1,
+          2
+        ]
+      },
+      "target": [
+        24,
+        30
+      ],
+      "bases": [
+        {
+          "p": 31,
+          "multiplier": 15,
+          "offset": 17,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 9,
+          "offset": 27,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 6,
+          "offset": 24,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 3,
+          "offset": 4,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "target": [
+          24,
+          30
+        ],
+        "quotient_bits": 2,
+        "lane_end": "lsb",
+        "lane": [
+          1,
+          2
+        ],
+        "query_index": 7,
+        "solver_generation": 0,
+        "source": "solver",
+        "reset_before_check": false,
+        "reset_after_unknown": false,
+        "reset_seconds": 0.0,
+        "abscissae": [
+          1,
+          4,
+          22,
+          30
+        ],
+        "middle": [
+          9,
+          26
+        ],
+        "signs": [
+          -1,
+          1,
+          -1,
+          -1
+        ],
+        "seconds": 0.0049083990015788
+      }
+    },
+    {
+      "row": {
+        "order": 43,
+        "p": 31,
+        "trial": 0,
+        "target_index": 1,
+        "method": "brdg-q2",
+        "status": "sat",
+        "verified": 1,
+        "decisive": 1,
+        "known_covered": 1,
+        "seconds": 0.007675909667644495,
+        "online_seconds": 0.004319544001191389,
+        "setup_share_seconds": 0.003356365666453106,
+        "lane_attempts": 5,
+        "total_lanes": 16,
+        "lane_end": "lsb",
+        "use_assumptions": 0,
+        "pair_setup": 0,
+        "resets": 0,
+        "middle_cache_hits": 0,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 31,
+        "a": 0,
+        "b": 3,
+        "order": 43,
+        "generator": [
+          1,
+          2
+        ]
+      },
+      "target": [
+        27,
+        30
+      ],
+      "bases": [
+        {
+          "p": 31,
+          "multiplier": 15,
+          "offset": 17,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 9,
+          "offset": 27,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 6,
+          "offset": 24,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 3,
+          "offset": 4,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "target": [
+          27,
+          30
+        ],
+        "quotient_bits": 2,
+        "lane_end": "lsb",
+        "lane": [
+          1,
+          0
+        ],
+        "query_index": 12,
+        "solver_generation": 0,
+        "source": "solver",
+        "reset_before_check": false,
+        "reset_after_unknown": false,
+        "reset_seconds": 0.0,
+        "abscissae": [
+          1,
+          4,
+          27,
+          9
+        ],
+        "middle": [
+          9,
+          4
+        ],
+        "signs": [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "seconds": 0.002938427001936361
+      }
+    },
+    {
+      "row": {
+        "order": 43,
+        "p": 31,
+        "trial": 0,
+        "target_index": 2,
+        "method": "brdg-q2",
+        "status": "sat",
+        "verified": 1,
+        "decisive": 1,
+        "known_covered": 1,
+        "seconds": 0.004738965665940972,
+        "online_seconds": 0.0013825999994878657,
+        "setup_share_seconds": 0.003356365666453106,
+        "lane_attempts": 5,
+        "total_lanes": 16,
+        "lane_end": "lsb",
+        "use_assumptions": 0,
+        "pair_setup": 0,
+        "resets": 0,
+        "middle_cache_hits": 1,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 31,
+        "a": 0,
+        "b": 3,
+        "order": 43,
+        "generator": [
+          1,
+          2
+        ]
+      },
+      "target": [
+        1,
+        2
+      ],
+      "bases": [
+        {
+          "p": 31,
+          "multiplier": 15,
+          "offset": 17,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 9,
+          "offset": 27,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 6,
+          "offset": 24,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 3,
+          "offset": 4,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "target": [
+          1,
+          2
+        ],
+        "quotient_bits": 2,
+        "lane_end": "lsb",
+        "lane": [
+          1,
+          0
+        ],
+        "query_index": 17,
+        "solver_generation": 0,
+        "source": "middle_cache",
+        "reset_before_check": false,
+        "reset_after_unknown": false,
+        "reset_seconds": 0.0,
+        "abscissae": [
+          1,
+          4,
+          27,
+          9
+        ],
+        "middle": [
+          9,
+          4
+        ],
+        "signs": [
+          1,
+          -1,
+          1,
+          1
+        ],
+        "seconds": 3.752100019482896e-05
+      }
+    },
+    {
+      "row": {
+        "order": 43,
+        "p": 31,
+        "trial": 0,
+        "target_index": 0,
+        "method": "shared",
+        "status": "sat",
+        "verified": 1,
+        "decisive": 1,
+        "known_covered": 1,
+        "seconds": 0.06312000400551672,
+        "online_seconds": 0.05976808000559686,
+        "setup_share_seconds": 0.0033519239999198667,
+        "lane_attempts": 1,
+        "total_lanes": 1,
+        "lane_end": null,
+        "use_assumptions": 0,
+        "pair_setup": 0,
+        "resets": 0,
+        "middle_cache_hits": 0,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 31,
+        "a": 0,
+        "b": 3,
+        "order": 43,
+        "generator": [
+          1,
+          2
+        ]
+      },
+      "target": [
+        24,
+        30
+      ],
+      "bases": [
+        {
+          "p": 31,
+          "multiplier": 15,
+          "offset": 17,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 9,
+          "offset": 27,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 6,
+          "offset": 24,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 3,
+          "offset": 4,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "solver_generation": 0,
+        "reset_after_unknown": false,
+        "signs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "lift_group_additions": 14,
+        "sqrt_calls": 4,
+        "abscissae": [
+          1,
+          28,
+          27,
+          30
+        ],
+        "middle": [
+          11,
+          14
+        ],
+        "seconds": 0.05976808000559686
+      }
+    },
+    {
+      "row": {
+        "order": 43,
+        "p": 31,
+        "trial": 0,
+        "target_index": 1,
+        "method": "shared",
+        "status": "sat",
+        "verified": 1,
+        "decisive": 1,
+        "known_covered": 1,
+        "seconds": 0.047131512006065655,
+        "online_seconds": 0.043779588006145786,
+        "setup_share_seconds": 0.0033519239999198667,
+        "lane_attempts": 1,
+        "total_lanes": 1,
+        "lane_end": null,
+        "use_assumptions": 0,
+        "pair_setup": 0,
+        "resets": 0,
+        "middle_cache_hits": 0,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 31,
+        "a": 0,
+        "b": 3,
+        "order": 43,
+        "generator": [
+          1,
+          2
+        ]
+      },
+      "target": [
+        27,
+        30
+      ],
+      "bases": [
+        {
+          "p": 31,
+          "multiplier": 15,
+          "offset": 17,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 9,
+          "offset": 27,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 6,
+          "offset": 24,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 3,
+          "offset": 4,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "solver_generation": 0,
+        "reset_after_unknown": false,
+        "signs": [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "lift_group_additions": 14,
+        "sqrt_calls": 4,
+        "abscissae": [
+          1,
+          4,
+          27,
+          9
+        ],
+        "middle": [
+          9,
+          4
+        ],
+        "seconds": 0.043779588006145786
+      }
+    },
+    {
+      "row": {
+        "order": 43,
+        "p": 31,
+        "trial": 0,
+        "target_index": 2,
+        "method": "shared",
+        "status": "sat",
+        "verified": 1,
+        "decisive": 1,
+        "known_covered": 1,
+        "seconds": 0.004817340003986223,
+        "online_seconds": 0.0014654160040663555,
+        "setup_share_seconds": 0.0033519239999198667,
+        "lane_attempts": 1,
+        "total_lanes": 1,
+        "lane_end": null,
+        "use_assumptions": 0,
+        "pair_setup": 0,
+        "resets": 0,
+        "middle_cache_hits": 0,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 31,
+        "a": 0,
+        "b": 3,
+        "order": 43,
+        "generator": [
+          1,
+          2
+        ]
+      },
+      "target": [
+        1,
+        2
+      ],
+      "bases": [
+        {
+          "p": 31,
+          "multiplier": 15,
+          "offset": 17,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 9,
+          "offset": 27,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 6,
+          "offset": 24,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 3,
+          "offset": 4,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "solver_generation": 0,
+        "reset_after_unknown": false,
+        "signs": [
+          1,
+          -1,
+          1,
+          1
+        ],
+        "lift_group_additions": 13,
+        "sqrt_calls": 4,
+        "abscissae": [
+          1,
+          4,
+          27,
+          9
+        ],
+        "middle": [
+          9,
+          4
+        ],
+        "seconds": 0.0014654160040663555
+      }
+    },
+    {
+      "row": {
+        "order": 43,
+        "p": 31,
+        "trial": 0,
+        "target_index": 0,
+        "method": "brdg-assume-q1",
+        "status": "sat",
+        "verified": 1,
+        "decisive": 1,
+        "known_covered": 1,
+        "seconds": 0.05478791099934218,
+        "online_seconds": 0.05140650799876312,
+        "setup_share_seconds": 0.0033814030005790605,
+        "lane_attempts": 2,
+        "total_lanes": 4,
+        "lane_end": "lsb",
+        "use_assumptions": 1,
+        "pair_setup": 0,
+        "resets": 0,
+        "middle_cache_hits": 0,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 31,
+        "a": 0,
+        "b": 3,
+        "order": 43,
+        "generator": [
+          1,
+          2
+        ]
+      },
+      "target": [
+        24,
+        30
+      ],
+      "bases": [
+        {
+          "p": 31,
+          "multiplier": 15,
+          "offset": 17,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 9,
+          "offset": 27,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 6,
+          "offset": 24,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 3,
+          "offset": 4,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "target": [
+          24,
+          30
+        ],
+        "quotient_bits": 1,
+        "lane_end": "lsb",
+        "lane": [
+          0,
+          1
+        ],
+        "query_index": 2,
+        "solver_generation": 0,
+        "source": "solver",
+        "reset_before_check": false,
+        "reset_after_unknown": false,
+        "reset_seconds": 0.0,
+        "abscissae": [
+          1,
+          4,
+          27,
+          9
+        ],
+        "middle": [
+          14,
+          11
+        ],
+        "signs": [
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "seconds": 0.017489197001850698
+      }
+    },
+    {
+      "row": {
+        "order": 43,
+        "p": 31,
+        "trial": 0,
+        "target_index": 1,
+        "method": "brdg-assume-q1",
+        "status": "sat",
+        "verified": 1,
+        "decisive": 1,
+        "known_covered": 1,
+        "seconds": 0.006735257001613112,
+        "online_seconds": 0.003353854001034051,
+        "setup_share_seconds": 0.0033814030005790605,
+        "lane_attempts": 1,
+        "total_lanes": 4,
+        "lane_end": "lsb",
+        "use_assumptions": 1,
+        "pair_setup": 0,
+        "resets": 0,
+        "middle_cache_hits": 0,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 31,
+        "a": 0,
+        "b": 3,
+        "order": 43,
+        "generator": [
+          1,
+          2
+        ]
+      },
+      "target": [
+        27,
+        30
+      ],
+      "bases": [
+        {
+          "p": 31,
+          "multiplier": 15,
+          "offset": 17,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 9,
+          "offset": 27,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 6,
+          "offset": 24,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 3,
+          "offset": 4,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "target": [
+          27,
+          30
+        ],
+        "quotient_bits": 1,
+        "lane_end": "lsb",
+        "lane": [
+          0,
+          0
+        ],
+        "query_index": 3,
+        "solver_generation": 0,
+        "source": "solver",
+        "reset_before_check": false,
+        "reset_after_unknown": false,
+        "reset_seconds": 0.0,
+        "abscissae": [
+          1,
+          28,
+          22,
+          30
+        ],
+        "middle": [
+          6,
+          14
+        ],
+        "signs": [
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "seconds": 0.0033409899988328107
+      }
+    },
+    {
+      "row": {
+        "order": 43,
+        "p": 31,
+        "trial": 0,
+        "target_index": 2,
+        "method": "brdg-assume-q1",
+        "status": "sat",
+        "verified": 1,
+        "decisive": 1,
+        "known_covered": 1,
+        "seconds": 0.0034337920054288893,
+        "online_seconds": 5.238900484982878e-05,
+        "setup_share_seconds": 0.0033814030005790605,
+        "lane_attempts": 1,
+        "total_lanes": 4,
+        "lane_end": "lsb",
+        "use_assumptions": 1,
+        "pair_setup": 0,
+        "resets": 0,
+        "middle_cache_hits": 1,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 31,
+        "a": 0,
+        "b": 3,
+        "order": 43,
+        "generator": [
+          1,
+          2
+        ]
+      },
+      "target": [
+        1,
+        2
+      ],
+      "bases": [
+        {
+          "p": 31,
+          "multiplier": 15,
+          "offset": 17,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 9,
+          "offset": 27,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 6,
+          "offset": 24,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 3,
+          "offset": 4,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "target": [
+          1,
+          2
+        ],
+        "quotient_bits": 1,
+        "lane_end": "lsb",
+        "lane": [
+          0,
+          0
+        ],
+        "query_index": 4,
+        "solver_generation": 0,
+        "source": "middle_cache",
+        "reset_before_check": false,
+        "reset_after_unknown": false,
+        "reset_seconds": 0.0,
+        "abscissae": [
+          1,
+          4,
+          27,
+          9
+        ],
+        "middle": [
+          14,
+          4
+        ],
+        "signs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "seconds": 4.6027002099435776e-05
+      }
+    },
+    {
+      "row": {
+        "order": 43,
+        "p": 31,
+        "trial": 0,
+        "target_index": 0,
+        "method": "brdg-q1",
+        "status": "sat",
+        "verified": 1,
+        "decisive": 1,
+        "known_covered": 1,
+        "seconds": 0.09221021766279591,
+        "online_seconds": 0.08890852199692745,
+        "setup_share_seconds": 0.003301695665868465,
+        "lane_attempts": 2,
+        "total_lanes": 4,
+        "lane_end": "lsb",
+        "use_assumptions": 0,
+        "pair_setup": 0,
+        "resets": 0,
+        "middle_cache_hits": 0,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 31,
+        "a": 0,
+        "b": 3,
+        "order": 43,
+        "generator": [
+          1,
+          2
+        ]
+      },
+      "target": [
+        24,
+        30
+      ],
+      "bases": [
+        {
+          "p": 31,
+          "multiplier": 15,
+          "offset": 17,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 9,
+          "offset": 27,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 6,
+          "offset": 24,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 3,
+          "offset": 4,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "target": [
+          24,
+          30
+        ],
+        "quotient_bits": 1,
+        "lane_end": "lsb",
+        "lane": [
+          0,
+          1
+        ],
+        "query_index": 2,
+        "solver_generation": 0,
+        "source": "solver",
+        "reset_before_check": false,
+        "reset_after_unknown": false,
+        "reset_seconds": 0.0,
+        "abscissae": [
+          1,
+          4,
+          27,
+          9
+        ],
+        "middle": [
+          14,
+          11
+        ],
+        "signs": [
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "seconds": 0.02718015699792886
+      }
+    },
+    {
+      "row": {
+        "order": 43,
+        "p": 31,
+        "trial": 0,
+        "target_index": 1,
+        "method": "brdg-q1",
+        "status": "sat",
+        "verified": 1,
+        "decisive": 1,
+        "known_covered": 1,
+        "seconds": 0.006178626666951459,
+        "online_seconds": 0.002876931001082994,
+        "setup_share_seconds": 0.003301695665868465,
+        "lane_attempts": 1,
+        "total_lanes": 4,
+        "lane_end": "lsb",
+        "use_assumptions": 0,
+        "pair_setup": 0,
+        "resets": 0,
+        "middle_cache_hits": 0,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 31,
+        "a": 0,
+        "b": 3,
+        "order": 43,
+        "generator": [
+          1,
+          2
+        ]
+      },
+      "target": [
+        27,
+        30
+      ],
+      "bases": [
+        {
+          "p": 31,
+          "multiplier": 15,
+          "offset": 17,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 9,
+          "offset": 27,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 6,
+          "offset": 24,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 3,
+          "offset": 4,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "target": [
+          27,
+          30
+        ],
+        "quotient_bits": 1,
+        "lane_end": "lsb",
+        "lane": [
+          0,
+          0
+        ],
+        "query_index": 3,
+        "solver_generation": 0,
+        "source": "solver",
+        "reset_before_check": false,
+        "reset_after_unknown": false,
+        "reset_seconds": 0.0,
+        "abscissae": [
+          1,
+          28,
+          27,
+          30
+        ],
+        "middle": [
+          6,
+          14
+        ],
+        "signs": [
+          -1,
+          -1,
+          1,
+          -1
+        ],
+        "seconds": 0.002862022003682796
+      }
+    },
+    {
+      "row": {
+        "order": 43,
+        "p": 31,
+        "trial": 0,
+        "target_index": 2,
+        "method": "brdg-q1",
+        "status": "sat",
+        "verified": 1,
+        "decisive": 1,
+        "known_covered": 1,
+        "seconds": 0.0033492056682007387,
+        "online_seconds": 4.751000233227387e-05,
+        "setup_share_seconds": 0.003301695665868465,
+        "lane_attempts": 1,
+        "total_lanes": 4,
+        "lane_end": "lsb",
+        "use_assumptions": 0,
+        "pair_setup": 0,
+        "resets": 0,
+        "middle_cache_hits": 1,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 31,
+        "a": 0,
+        "b": 3,
+        "order": 43,
+        "generator": [
+          1,
+          2
+        ]
+      },
+      "target": [
+        1,
+        2
+      ],
+      "bases": [
+        {
+          "p": 31,
+          "multiplier": 15,
+          "offset": 17,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 9,
+          "offset": 27,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 6,
+          "offset": 24,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 3,
+          "offset": 4,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "target": [
+          1,
+          2
+        ],
+        "quotient_bits": 1,
+        "lane_end": "lsb",
+        "lane": [
+          0,
+          0
+        ],
+        "query_index": 4,
+        "solver_generation": 0,
+        "source": "middle_cache",
+        "reset_before_check": false,
+        "reset_after_unknown": false,
+        "reset_seconds": 0.0,
+        "abscissae": [
+          1,
+          4,
+          27,
+          9
+        ],
+        "middle": [
+          14,
+          4
+        ],
+        "signs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "seconds": 4.1958999645430595e-05
+      }
+    },
+    {
+      "row": {
+        "order": 43,
+        "p": 31,
+        "trial": 0,
+        "target_index": 0,
+        "method": "brdg-q0",
+        "status": "sat",
+        "verified": 1,
+        "decisive": 1,
+        "known_covered": 1,
+        "seconds": 0.03636013066716259,
+        "online_seconds": 0.03308261100028176,
+        "setup_share_seconds": 0.003277519666880835,
+        "lane_attempts": 1,
+        "total_lanes": 1,
+        "lane_end": "lsb",
+        "use_assumptions": 0,
+        "pair_setup": 0,
+        "resets": 0,
+        "middle_cache_hits": 0,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 31,
+        "a": 0,
+        "b": 3,
+        "order": 43,
+        "generator": [
+          1,
+          2
+        ]
+      },
+      "target": [
+        24,
+        30
+      ],
+      "bases": [
+        {
+          "p": 31,
+          "multiplier": 15,
+          "offset": 17,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 9,
+          "offset": 27,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 6,
+          "offset": 24,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 3,
+          "offset": 4,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "target": [
+          24,
+          30
+        ],
+        "quotient_bits": 0,
+        "lane_end": "lsb",
+        "lane": [
+          0,
+          0
+        ],
+        "query_index": 1,
+        "solver_generation": 0,
+        "source": "solver",
+        "reset_before_check": false,
+        "reset_after_unknown": false,
+        "reset_seconds": 0.0,
+        "abscissae": [
+          1,
+          28,
+          22,
+          30
+        ],
+        "middle": [
+          11,
+          14
+        ],
+        "signs": [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "seconds": 0.03306164099922171
+      }
+    },
+    {
+      "row": {
+        "order": 43,
+        "p": 31,
+        "trial": 0,
+        "target_index": 1,
+        "method": "brdg-q0",
+        "status": "sat",
+        "verified": 1,
+        "decisive": 1,
+        "known_covered": 1,
+        "seconds": 0.0033402186672901735,
+        "online_seconds": 6.269900040933862e-05,
+        "setup_share_seconds": 0.003277519666880835,
+        "lane_attempts": 1,
+        "total_lanes": 1,
+        "lane_end": "lsb",
+        "use_assumptions": 0,
+        "pair_setup": 0,
+        "resets": 0,
+        "middle_cache_hits": 1,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 31,
+        "a": 0,
+        "b": 3,
+        "order": 43,
+        "generator": [
+          1,
+          2
+        ]
+      },
+      "target": [
+        27,
+        30
+      ],
+      "bases": [
+        {
+          "p": 31,
+          "multiplier": 15,
+          "offset": 17,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 9,
+          "offset": 27,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 6,
+          "offset": 24,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 3,
+          "offset": 4,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "target": [
+          27,
+          30
+        ],
+        "quotient_bits": 0,
+        "lane_end": "lsb",
+        "lane": [
+          0,
+          0
+        ],
+        "query_index": 2,
+        "solver_generation": 0,
+        "source": "middle_cache",
+        "reset_before_check": false,
+        "reset_after_unknown": false,
+        "reset_seconds": 0.0,
+        "abscissae": [
+          1,
+          28,
+          22,
+          30
+        ],
+        "middle": [
+          6,
+          14
+        ],
+        "signs": [
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "seconds": 5.4112002544570714e-05
+      }
+    },
+    {
+      "row": {
+        "order": 43,
+        "p": 31,
+        "trial": 0,
+        "target_index": 2,
+        "method": "brdg-q0",
+        "status": "sat",
+        "verified": 1,
+        "decisive": 1,
+        "known_covered": 1,
+        "seconds": 0.008659927669214085,
+        "online_seconds": 0.00538240800233325,
+        "setup_share_seconds": 0.003277519666880835,
+        "lane_attempts": 1,
+        "total_lanes": 1,
+        "lane_end": "lsb",
+        "use_assumptions": 0,
+        "pair_setup": 0,
+        "resets": 0,
+        "middle_cache_hits": 0,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 31,
+        "a": 0,
+        "b": 3,
+        "order": 43,
+        "generator": [
+          1,
+          2
+        ]
+      },
+      "target": [
+        1,
+        2
+      ],
+      "bases": [
+        {
+          "p": 31,
+          "multiplier": 15,
+          "offset": 17,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 9,
+          "offset": 27,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 6,
+          "offset": 24,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 3,
+          "offset": 4,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "target": [
+          1,
+          2
+        ],
+        "quotient_bits": 0,
+        "lane_end": "lsb",
+        "lane": [
+          0,
+          0
+        ],
+        "query_index": 3,
+        "solver_generation": 0,
+        "source": "solver",
+        "reset_before_check": false,
+        "reset_after_unknown": false,
+        "reset_seconds": 0.0,
+        "abscissae": [
+          1,
+          4,
+          27,
+          9
+        ],
+        "middle": [
+          9,
+          4
+        ],
+        "signs": [
+          1,
+          -1,
+          1,
+          1
+        ],
+        "seconds": 0.005371897997974884
+      }
+    },
+    {
+      "row": {
+        "order": 43,
+        "p": 31,
+        "trial": 0,
+        "target_index": 0,
+        "method": "fresh",
+        "status": "sat",
+        "verified": 1,
+        "decisive": 1,
+        "known_covered": 1,
+        "seconds": 0.03415536300599342,
+        "online_seconds": 0.03415536300599342,
+        "setup_share_seconds": 0.0,
+        "lane_attempts": 1,
+        "total_lanes": 1,
+        "lane_end": null,
+        "use_assumptions": 0,
+        "pair_setup": 0,
+        "resets": 0,
+        "middle_cache_hits": 0,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 31,
+        "a": 0,
+        "b": 3,
+        "order": 43,
+        "generator": [
+          1,
+          2
+        ]
+      },
+      "target": [
+        24,
+        30
+      ],
+      "bases": [
+        {
+          "p": 31,
+          "multiplier": 15,
+          "offset": 17,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 9,
+          "offset": 27,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 6,
+          "offset": 24,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 3,
+          "offset": 4,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "solver_generation": 0,
+        "reset_after_unknown": false,
+        "signs": [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "lift_group_additions": 13,
+        "sqrt_calls": 4,
+        "abscissae": [
+          1,
+          28,
+          22,
+          30
+        ],
+        "middle": [
+          11,
+          14
+        ],
+        "seconds": 0.02413223299663514
+      }
+    },
+    {
+      "row": {
+        "order": 43,
+        "p": 31,
+        "trial": 0,
+        "target_index": 1,
+        "method": "fresh",
+        "status": "sat",
+        "verified": 1,
+        "decisive": 1,
+        "known_covered": 1,
+        "seconds": 0.048753371003840584,
+        "online_seconds": 0.048753371003840584,
+        "setup_share_seconds": 0.0,
+        "lane_attempts": 1,
+        "total_lanes": 1,
+        "lane_end": null,
+        "use_assumptions": 0,
+        "pair_setup": 0,
+        "resets": 0,
+        "middle_cache_hits": 0,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 31,
+        "a": 0,
+        "b": 3,
+        "order": 43,
+        "generator": [
+          1,
+          2
+        ]
+      },
+      "target": [
+        27,
+        30
+      ],
+      "bases": [
+        {
+          "p": 31,
+          "multiplier": 15,
+          "offset": 17,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 9,
+          "offset": 27,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 6,
+          "offset": 24,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 3,
+          "offset": 4,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "solver_generation": 0,
+        "reset_after_unknown": false,
+        "signs": [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "lift_group_additions": 14,
+        "sqrt_calls": 4,
+        "abscissae": [
+          1,
+          4,
+          27,
+          9
+        ],
+        "middle": [
+          9,
+          4
+        ],
+        "seconds": 0.03792326199618401
+      }
+    },
+    {
+      "row": {
+        "order": 43,
+        "p": 31,
+        "trial": 0,
+        "target_index": 2,
+        "method": "fresh",
+        "status": "sat",
+        "verified": 1,
+        "decisive": 1,
+        "known_covered": 1,
+        "seconds": 0.04476599600457121,
+        "online_seconds": 0.04476599600457121,
+        "setup_share_seconds": 0.0,
+        "lane_attempts": 1,
+        "total_lanes": 1,
+        "lane_end": null,
+        "use_assumptions": 0,
+        "pair_setup": 0,
+        "resets": 0,
+        "middle_cache_hits": 0,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 31,
+        "a": 0,
+        "b": 3,
+        "order": 43,
+        "generator": [
+          1,
+          2
+        ]
+      },
+      "target": [
+        1,
+        2
+      ],
+      "bases": [
+        {
+          "p": 31,
+          "multiplier": 15,
+          "offset": 17,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 9,
+          "offset": 27,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 6,
+          "offset": 24,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 3,
+          "offset": 4,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "solver_generation": 0,
+        "reset_after_unknown": false,
+        "signs": [
+          -1,
+          1,
+          -1,
+          -1
+        ],
+        "lift_group_additions": 14,
+        "sqrt_calls": 4,
+        "abscissae": [
+          1,
+          28,
+          27,
+          30
+        ],
+        "middle": [
+          11,
+          7
+        ],
+        "seconds": 0.034059962003084365
+      }
+    },
+    {
+      "row": {
+        "order": 43,
+        "p": 31,
+        "trial": 0,
+        "target_index": 0,
+        "method": "brdg-pair",
+        "status": "sat",
+        "verified": 1,
+        "decisive": 1,
+        "known_covered": 1,
+        "seconds": 0.028651621335787542,
+        "online_seconds": 6.459200085373595e-05,
+        "setup_share_seconds": 0.028587029334933806,
+        "lane_attempts": 1,
+        "total_lanes": 1,
+        "lane_end": "lsb",
+        "use_assumptions": 0,
+        "pair_setup": 1,
+        "resets": 0,
+        "middle_cache_hits": 1,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 31,
+        "a": 0,
+        "b": 3,
+        "order": 43,
+        "generator": [
+          1,
+          2
+        ]
+      },
+      "target": [
+        24,
+        30
+      ],
+      "bases": [
+        {
+          "p": 31,
+          "multiplier": 15,
+          "offset": 17,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 9,
+          "offset": 27,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 6,
+          "offset": 24,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 3,
+          "offset": 4,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "target": [
+          24,
+          30
+        ],
+        "quotient_bits": 0,
+        "lane_end": "lsb",
+        "lane": [
+          0,
+          0
+        ],
+        "query_index": 1,
+        "solver_generation": 0,
+        "source": "middle_cache",
+        "reset_before_check": false,
+        "reset_after_unknown": false,
+        "reset_seconds": 0.0,
+        "abscissae": [
+          1,
+          4,
+          22,
+          30
+        ],
+        "middle": [
+          9,
+          26
+        ],
+        "signs": [
+          -1,
+          1,
+          -1,
+          -1
+        ],
+        "seconds": 6.459200085373595e-05
+      }
+    },
+    {
+      "row": {
+        "order": 43,
+        "p": 31,
+        "trial": 0,
+        "target_index": 1,
+        "method": "brdg-pair",
+        "status": "sat",
+        "verified": 1,
+        "decisive": 1,
+        "known_covered": 1,
+        "seconds": 0.0286320443386406,
+        "online_seconds": 4.501500370679423e-05,
+        "setup_share_seconds": 0.028587029334933806,
+        "lane_attempts": 1,
+        "total_lanes": 1,
+        "lane_end": "lsb",
+        "use_assumptions": 0,
+        "pair_setup": 1,
+        "resets": 0,
+        "middle_cache_hits": 1,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 31,
+        "a": 0,
+        "b": 3,
+        "order": 43,
+        "generator": [
+          1,
+          2
+        ]
+      },
+      "target": [
+        27,
+        30
+      ],
+      "bases": [
+        {
+          "p": 31,
+          "multiplier": 15,
+          "offset": 17,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 9,
+          "offset": 27,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 6,
+          "offset": 24,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 3,
+          "offset": 4,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "target": [
+          27,
+          30
+        ],
+        "quotient_bits": 0,
+        "lane_end": "lsb",
+        "lane": [
+          0,
+          0
+        ],
+        "query_index": 2,
+        "solver_generation": 0,
+        "source": "middle_cache",
+        "reset_before_check": false,
+        "reset_after_unknown": false,
+        "reset_seconds": 0.0,
+        "abscissae": [
+          1,
+          28,
+          27,
+          30
+        ],
+        "middle": [
+          6,
+          14
+        ],
+        "signs": [
+          -1,
+          -1,
+          1,
+          -1
+        ],
+        "seconds": 4.501500370679423e-05
+      }
+    },
+    {
+      "row": {
+        "order": 43,
+        "p": 31,
+        "trial": 0,
+        "target_index": 2,
+        "method": "brdg-pair",
+        "status": "sat",
+        "verified": 1,
+        "decisive": 1,
+        "known_covered": 1,
+        "seconds": 0.02862268734073344,
+        "online_seconds": 3.565800579963252e-05,
+        "setup_share_seconds": 0.028587029334933806,
+        "lane_attempts": 1,
+        "total_lanes": 1,
+        "lane_end": "lsb",
+        "use_assumptions": 0,
+        "pair_setup": 1,
+        "resets": 0,
+        "middle_cache_hits": 1,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 31,
+        "a": 0,
+        "b": 3,
+        "order": 43,
+        "generator": [
+          1,
+          2
+        ]
+      },
+      "target": [
+        1,
+        2
+      ],
+      "bases": [
+        {
+          "p": 31,
+          "multiplier": 15,
+          "offset": 17,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 9,
+          "offset": 27,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 6,
+          "offset": 24,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 3,
+          "offset": 4,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "target": [
+          1,
+          2
+        ],
+        "quotient_bits": 0,
+        "lane_end": "lsb",
+        "lane": [
+          0,
+          0
+        ],
+        "query_index": 3,
+        "solver_generation": 0,
+        "source": "middle_cache",
+        "reset_before_check": false,
+        "reset_after_unknown": false,
+        "reset_seconds": 0.0,
+        "abscissae": [
+          1,
+          4,
+          27,
+          9
+        ],
+        "middle": [
+          9,
+          4
+        ],
+        "signs": [
+          1,
+          -1,
+          1,
+          1
+        ],
+        "seconds": 3.565800579963252e-05
+      }
+    },
+    {
+      "row": {
+        "order": 43,
+        "p": 31,
+        "trial": 0,
+        "target_index": 0,
+        "method": "brdg-q1-msb",
+        "status": "sat",
+        "verified": 1,
+        "decisive": 1,
+        "known_covered": 1,
+        "seconds": 0.03873049399408046,
+        "online_seconds": 0.03537017399503384,
+        "setup_share_seconds": 0.0033603199990466237,
+        "lane_attempts": 1,
+        "total_lanes": 4,
+        "lane_end": "msb",
+        "use_assumptions": 0,
+        "pair_setup": 0,
+        "resets": 0,
+        "middle_cache_hits": 0,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 31,
+        "a": 0,
+        "b": 3,
+        "order": 43,
+        "generator": [
+          1,
+          2
+        ]
+      },
+      "target": [
+        24,
+        30
+      ],
+      "bases": [
+        {
+          "p": 31,
+          "multiplier": 15,
+          "offset": 17,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 9,
+          "offset": 27,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 6,
+          "offset": 24,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 3,
+          "offset": 4,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "target": [
+          24,
+          30
+        ],
+        "quotient_bits": 1,
+        "lane_end": "msb",
+        "lane": [
+          0,
+          0
+        ],
+        "query_index": 1,
+        "solver_generation": 0,
+        "source": "solver",
+        "reset_before_check": false,
+        "reset_after_unknown": false,
+        "reset_seconds": 0.0,
+        "abscissae": [
+          1,
+          4,
+          27,
+          9
+        ],
+        "middle": [
+          14,
+          11
+        ],
+        "signs": [
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "seconds": 0.0353488050022861
+      }
+    },
+    {
+      "row": {
+        "order": 43,
+        "p": 31,
+        "trial": 0,
+        "target_index": 1,
+        "method": "brdg-q1-msb",
+        "status": "sat",
+        "verified": 1,
+        "decisive": 1,
+        "known_covered": 1,
+        "seconds": 0.0034255930004292168,
+        "online_seconds": 6.527300138259307e-05,
+        "setup_share_seconds": 0.0033603199990466237,
+        "lane_attempts": 1,
+        "total_lanes": 4,
+        "lane_end": "msb",
+        "use_assumptions": 0,
+        "pair_setup": 0,
+        "resets": 0,
+        "middle_cache_hits": 1,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 31,
+        "a": 0,
+        "b": 3,
+        "order": 43,
+        "generator": [
+          1,
+          2
+        ]
+      },
+      "target": [
+        27,
+        30
+      ],
+      "bases": [
+        {
+          "p": 31,
+          "multiplier": 15,
+          "offset": 17,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 9,
+          "offset": 27,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 6,
+          "offset": 24,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 3,
+          "offset": 4,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "target": [
+          27,
+          30
+        ],
+        "quotient_bits": 1,
+        "lane_end": "msb",
+        "lane": [
+          0,
+          0
+        ],
+        "query_index": 2,
+        "solver_generation": 0,
+        "source": "middle_cache",
+        "reset_before_check": false,
+        "reset_after_unknown": false,
+        "reset_seconds": 0.0,
+        "abscissae": [
+          1,
+          4,
+          27,
+          9
+        ],
+        "middle": [
+          9,
+          11
+        ],
+        "signs": [
+          -1,
+          1,
+          -1,
+          1
+        ],
+        "seconds": 5.6917997426353395e-05
+      }
+    },
+    {
+      "row": {
+        "order": 43,
+        "p": 31,
+        "trial": 0,
+        "target_index": 2,
+        "method": "brdg-q1-msb",
+        "status": "sat",
+        "verified": 1,
+        "decisive": 1,
+        "known_covered": 1,
+        "seconds": 0.0033965390030061826,
+        "online_seconds": 3.6219003959558904e-05,
+        "setup_share_seconds": 0.0033603199990466237,
+        "lane_attempts": 1,
+        "total_lanes": 4,
+        "lane_end": "msb",
+        "use_assumptions": 0,
+        "pair_setup": 0,
+        "resets": 0,
+        "middle_cache_hits": 1,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 31,
+        "a": 0,
+        "b": 3,
+        "order": 43,
+        "generator": [
+          1,
+          2
+        ]
+      },
+      "target": [
+        1,
+        2
+      ],
+      "bases": [
+        {
+          "p": 31,
+          "multiplier": 15,
+          "offset": 17,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 9,
+          "offset": 27,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 6,
+          "offset": 24,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 3,
+          "offset": 4,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "target": [
+          1,
+          2
+        ],
+        "quotient_bits": 1,
+        "lane_end": "msb",
+        "lane": [
+          0,
+          0
+        ],
+        "query_index": 3,
+        "solver_generation": 0,
+        "source": "middle_cache",
+        "reset_before_check": false,
+        "reset_after_unknown": false,
+        "reset_seconds": 0.0,
+        "abscissae": [
+          1,
+          4,
+          27,
+          9
+        ],
+        "middle": [
+          14,
+          4
+        ],
+        "signs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "seconds": 3.220100188627839e-05
+      }
+    },
+    {
+      "row": {
+        "order": 43,
+        "p": 31,
+        "trial": 0,
+        "target_index": 0,
+        "method": "brdg-assume-q0",
+        "status": "sat",
+        "verified": 1,
+        "decisive": 1,
+        "known_covered": 1,
+        "seconds": 0.05145426533514789,
+        "online_seconds": 0.0481345890002558,
+        "setup_share_seconds": 0.003319676334892089,
+        "lane_attempts": 1,
+        "total_lanes": 1,
+        "lane_end": "lsb",
+        "use_assumptions": 1,
+        "pair_setup": 0,
+        "resets": 0,
+        "middle_cache_hits": 0,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 31,
+        "a": 0,
+        "b": 3,
+        "order": 43,
+        "generator": [
+          1,
+          2
+        ]
+      },
+      "target": [
+        24,
+        30
+      ],
+      "bases": [
+        {
+          "p": 31,
+          "multiplier": 15,
+          "offset": 17,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 9,
+          "offset": 27,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 6,
+          "offset": 24,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 3,
+          "offset": 4,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "target": [
+          24,
+          30
+        ],
+        "quotient_bits": 0,
+        "lane_end": "lsb",
+        "lane": [
+          0,
+          0
+        ],
+        "query_index": 1,
+        "solver_generation": 0,
+        "source": "solver",
+        "reset_before_check": false,
+        "reset_after_unknown": false,
+        "reset_seconds": 0.0,
+        "abscissae": [
+          1,
+          4,
+          22,
+          30
+        ],
+        "middle": [
+          9,
+          26
+        ],
+        "signs": [
+          -1,
+          1,
+          -1,
+          -1
+        ],
+        "seconds": 0.04811604299902683
+      }
+    },
+    {
+      "row": {
+        "order": 43,
+        "p": 31,
+        "trial": 0,
+        "target_index": 1,
+        "method": "brdg-assume-q0",
+        "status": "sat",
+        "verified": 1,
+        "decisive": 1,
+        "known_covered": 1,
+        "seconds": 0.020393315341304213,
+        "online_seconds": 0.017073639006412122,
+        "setup_share_seconds": 0.003319676334892089,
+        "lane_attempts": 1,
+        "total_lanes": 1,
+        "lane_end": "lsb",
+        "use_assumptions": 1,
+        "pair_setup": 0,
+        "resets": 0,
+        "middle_cache_hits": 0,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 31,
+        "a": 0,
+        "b": 3,
+        "order": 43,
+        "generator": [
+          1,
+          2
+        ]
+      },
+      "target": [
+        27,
+        30
+      ],
+      "bases": [
+        {
+          "p": 31,
+          "multiplier": 15,
+          "offset": 17,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 9,
+          "offset": 27,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 6,
+          "offset": 24,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 3,
+          "offset": 4,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "target": [
+          27,
+          30
+        ],
+        "quotient_bits": 0,
+        "lane_end": "lsb",
+        "lane": [
+          0,
+          0
+        ],
+        "query_index": 2,
+        "solver_generation": 0,
+        "source": "solver",
+        "reset_before_check": false,
+        "reset_after_unknown": false,
+        "reset_seconds": 0.0,
+        "abscissae": [
+          1,
+          4,
+          27,
+          9
+        ],
+        "middle": [
+          9,
+          11
+        ],
+        "signs": [
+          -1,
+          1,
+          -1,
+          1
+        ],
+        "seconds": 0.01706116500281496
+      }
+    },
+    {
+      "row": {
+        "order": 43,
+        "p": 31,
+        "trial": 0,
+        "target_index": 2,
+        "method": "brdg-assume-q0",
+        "status": "sat",
+        "verified": 1,
+        "decisive": 1,
+        "known_covered": 1,
+        "seconds": 0.003368869331704142,
+        "online_seconds": 4.9192996812053025e-05,
+        "setup_share_seconds": 0.003319676334892089,
+        "lane_attempts": 1,
+        "total_lanes": 1,
+        "lane_end": "lsb",
+        "use_assumptions": 1,
+        "pair_setup": 0,
+        "resets": 0,
+        "middle_cache_hits": 1,
+        "residual_cache_hits": 0,
+        "complete_pair_hits": 0,
+        "maxrss_kib": 93340
+      },
+      "curve": {
+        "p": 31,
+        "a": 0,
+        "b": 3,
+        "order": 43,
+        "generator": [
+          1,
+          2
+        ]
+      },
+      "target": [
+        1,
+        2
+      ],
+      "bases": [
+        {
+          "p": 31,
+          "multiplier": 15,
+          "offset": 17,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 9,
+          "offset": 27,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 6,
+          "offset": 24,
+          "threshold": 2
+        },
+        {
+          "p": 31,
+          "multiplier": 3,
+          "offset": 4,
+          "threshold": 2
+        }
+      ],
+      "result": {
+        "status": "sat",
+        "reason": "",
+        "target": [
+          1,
+          2
+        ],
+        "quotient_bits": 0,
+        "lane_end": "lsb",
+        "lane": [
+          0,
+          0
+        ],
+        "query_index": 3,
+        "solver_generation": 0,
+        "source": "middle_cache",
+        "reset_before_check": false,
+        "reset_after_unknown": false,
+        "reset_seconds": 0.0,
+        "abscissae": [
+          1,
+          4,
+          27,
+          9
+        ],
+        "middle": [
+          9,
+          4
+        ],
+        "signs": [
+          1,
+          -1,
+          1,
+          1
+        ],
+        "seconds": 4.244100273353979e-05
+      }
+    }
+  ]
+}

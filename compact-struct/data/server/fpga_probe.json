@@ -1,0 +1,2 @@
+{"device":"fpga","status":"error","message":"No such kernel 'compact_sieve': Invalid argument"}
+EXIT=1

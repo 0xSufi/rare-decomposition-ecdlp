@@ -1,0 +1,27 @@
+{
+  "mode": "ecdlp",
+  "status": "complete",
+  "collection_seconds": 0.0023426760017173365,
+  "collection_stats": {
+    "attempts": 17,
+    "hits": 8,
+    "unsat": 9,
+    "unknown": 0,
+    "identity": 0,
+    "verification_failures": 0,
+    "seed_attempts": 2,
+    "reason": "complete"
+  },
+  "columns": 7,
+  "verified_relations": 8,
+  "false_relations": 0,
+  "result": {
+    "candidates": 1,
+    "verified": 1,
+    "scalar": 37,
+    "reason": ""
+  },
+  "scalar": 37,
+  "secret": 37,
+  "match": true
+}
