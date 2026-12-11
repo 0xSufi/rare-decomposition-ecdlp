@@ -1,12 +1,12 @@
 # CUDA/FPGA compact decomposition finder
 
-This directory contains an end-to-end prototype for compact decomposition search in finite-field DLP and rare-decomposition ECDLP. It includes bounded factor-base/cofactor state, CUDA relation collection, a shared binary relation format, CPU/CUDA scheduling, sparse relation verification, and Vitis HLS source for an Xilinx U50LV co-accelerator.
+This package (`compact-struct/` in the monorepo) contains an end-to-end prototype for compact decomposition search in finite-field DLP and rare-decomposition ECDLP. It includes bounded factor-base/cofactor state, CUDA relation collection, a shared binary relation format, CPU/CUDA scheduling, sparse relation verification, and Vitis HLS source for an Xilinx U50LV co-accelerator. It consumes the `decomposition/` package's scripts through `PYTHONPATH=../decomposition/scripts`.
 
 The result is mixed and intentionally reported without overclaiming:
 
-- CUDA relation collection is faster than the paired CPU batch path.
+- CUDA relation collection is faster than the paired Python CPU path; against the compiled-C baseline the gain is only 1.04-1.11x at toy sizes but 2.1-8.5x at 40-60-bit ladder sizes (see the C-baseline section).
 - The toy full finite-field DLP solve is much slower than Pollard rho and BSGS.
-- The ECDLP/BRDG path solves verified toy instances locally and on the server for small orders; order 541 remains incomplete on the server’s Z3 backend.
+- The ECDLP/BRDG path solves verified toy instances locally and on the server through order 2113 (with a 10-second query budget); order 8011 is a clean incomplete.
 - The U50LV FPGA kernel compiles as standalone Vitis HLS RTL, but no custom xclbin can be linked because the exact U50LV platform package is absent.
 
 ## Measured hardware environment
@@ -222,7 +222,7 @@ ssh binyu@server 'cd /home/binyu/compact_struct && PYTHONPATH=/home/binyu/rare-d
 ### Scheduler ECDLP locally
 
 ```bash
-export PYTHONPATH=/data4/ex-cc/rare-decomposition-ecdlp/scripts:$PWD
+export PYTHONPATH=../decomposition/scripts:$PWD
 python scheduler.py --mode ecdlp --p 509 --g 1 --h 1 --a 3 --b 3 --order 541 --gx 2 --gy 148 --secret 37 --candidates 5000 --expected-size 2 --max-unknowns 2 --query-ms 10000
 ```
 
@@ -231,7 +231,7 @@ The same command works on the server with `--p 2039 --a 1 --b 8 --order 2113 --g
 ### ECDLP generic baseline benchmark
 
 ```bash
-export PYTHONPATH=/data4/ex-cc/rare-decomposition-ecdlp/scripts:$PWD
+export PYTHONPATH=../decomposition/scripts:$PWD
 python benchmark_ecdlp.py --p 509 --a 3 --b 3 --order 541 --gx 2 --gy 148 --secret 37 --trials 5 --output benchmark_ecdlp_order541.json
 ```
 
