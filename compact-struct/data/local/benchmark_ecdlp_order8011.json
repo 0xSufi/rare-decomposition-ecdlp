@@ -1,0 +1,67 @@
+{
+  "status": "complete",
+  "summary": [
+    {
+      "device": "brdg",
+      "trials": 1,
+      "median_seconds": 40.22243430701201,
+      "median_verified_relations": 0,
+      "false_relations": 0,
+      "solved": 0
+    },
+    {
+      "device": "rho",
+      "trials": 1,
+      "median_seconds": 0.0011662220058497041,
+      "median_verified_relations": 1,
+      "false_relations": 0,
+      "solved": 1
+    },
+    {
+      "device": "bsgs",
+      "trials": 1,
+      "median_seconds": 0.0002533799997763708,
+      "median_verified_relations": 1,
+      "false_relations": 0,
+      "solved": 1
+    }
+  ],
+  "records": [
+    {
+      "device": "brdg",
+      "trial": 0,
+      "seed": 20261209,
+      "seconds": 40.22243430701201,
+      "collection_seconds": 40.222430730005726,
+      "solve_seconds": 3.577006282284856e-06,
+      "verified_relations": 0,
+      "false_relations": 0,
+      "scalar": null,
+      "status": "incomplete"
+    },
+    {
+      "device": "rho",
+      "trial": 0,
+      "seed": 20261209,
+      "seconds": 0.0011662220058497041,
+      "collection_seconds": 0.0011662220058497041,
+      "solve_seconds": 0.0,
+      "verified_relations": 1,
+      "false_relations": 0,
+      "scalar": 37,
+      "status": "recovered"
+    },
+    {
+      "device": "bsgs",
+      "trial": 0,
+      "seed": 20261209,
+      "seconds": 0.0002533799997763708,
+      "collection_seconds": 90,
+      "solve_seconds": 0.0,
+      "verified_relations": 1,
+      "false_relations": 0,
+      "scalar": 37,
+      "status": "complete"
+    }
+  ]
+}

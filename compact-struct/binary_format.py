@@ -1,0 +1,100 @@
+#!/usr/bin/env python3
+"""Shared packed relation format for CPU and CUDA benchmarking."""
+
+import numpy as np
+
+MAGIC = 0x444c5031
+VERSION = 1
+VERSION_WIDE = 2
+FB_MAX = 64
+
+HEADER_DTYPE = np.dtype([
+    ("magic", "<u4"),
+    ("version", "<u4"),
+    ("candidates", "<u4"),
+    ("emitted", "<u4"),
+    ("smooth", "<u4"),
+    ("cofactor", "<u4"),
+    ("overflow", "<u4"),
+    ("fb_count", "<u4"),
+    ("relation_count_size", "<u4"),
+    ("cols_size", "<u4"),
+    ("exps_size", "<u4"),
+    ("warmup_seconds", "<f8"),
+    ("kernel_seconds", "<f8"),
+    ("process_seconds", "<f8"),
+])
+
+RELATION_DTYPE = np.dtype([
+    ("value", "<u4"),
+    ("cofactor", "<u4"),
+    ("a", "<u4"),
+    ("b", "<u4"),
+    ("count", "<u4"),
+    ("cols", "<u2", (FB_MAX,)),
+    ("exps", "<i4", (FB_MAX,)),
+])
+
+RELATION_DTYPE_WIDE = np.dtype([
+    ("value", "<u8"),
+    ("cofactor", "<u8"),
+    ("a", "<u8"),
+    ("b", "<u8"),
+    ("count", "<u4"),
+    ("cols", "<u4", (FB_MAX,)),
+    ("exps", "<i4", (FB_MAX,)),
+])
+
+
+def relation_dtype(version=1):
+    return RELATION_DTYPE if int(version) == 1 else RELATION_DTYPE_WIDE
+
+
+def record_size(version=1):
+    return RELATION_DTYPE.itemsize if int(version) == 1 else RELATION_DTYPE_WIDE.itemsize
+
+
+def make_relation_array(candidates):
+    return np.zeros(candidates, dtype=RELATION_DTYPE)
+
+
+def write_relation_binary(path, header, factor_base, relations):
+    with open(path, "wb") as handle:
+        handle.write(np.asarray(header, dtype=HEADER_DTYPE).tobytes())
+        handle.write(np.asarray(factor_base, dtype="<u4").tobytes())
+        handle.write(np.ascontiguousarray(relations).tobytes())
+
+
+def read_relation_binary(path):
+    with open(path, "rb") as handle:
+        header = np.fromfile(handle, dtype=HEADER_DTYPE, count=1)
+        if len(header) != 1 or int(header["magic"][0]) != MAGIC:
+            raise ValueError("bad relation binary header")
+        record = header[0]
+        fb_count = int(record["fb_count"])
+        emitted = int(record["emitted"])
+        factor_base = np.fromfile(handle, dtype="<u4", count=fb_count).tolist()
+        relations = np.fromfile(handle,
+                                dtype=relation_dtype(int(record["version"])),
+                                count=emitted)
+        return record, factor_base, relations
+
+
+def parse_relation_bytes(data):
+    record = np.frombuffer(data[:HEADER_DTYPE.itemsize], dtype=HEADER_DTYPE, count=1)[0]
+    if int(record["magic"]) != MAGIC:
+        raise ValueError("bad relation binary header")
+    dtype = relation_dtype(int(record["version"]))
+    fb_count = int(record["fb_count"])
+    emitted = int(record["emitted"])
+    factor_start = HEADER_DTYPE.itemsize
+    relation_start = factor_start + 4 * fb_count
+    factor_base = np.frombuffer(data[factor_start:relation_start],
+                                dtype="<u4", count=fb_count).tolist()
+    relations = np.frombuffer(data[relation_start:relation_start + emitted * dtype.itemsize],
+                              dtype=dtype, count=emitted)
+    return record, factor_base, relations
+
+
+def relation_output_size(candidates, fb_count=6, version=1):
+    return HEADER_DTYPE.itemsize + 4 * fb_count + candidates * record_size(version)

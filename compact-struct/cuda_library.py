@@ -1,0 +1,103 @@
+#!/usr/bin/env python3
+"""Persistent pinned CUDA collector exposed through ctypes."""
+
+import ctypes
+import numpy as np
+
+from binary_format import (FB_MAX, HEADER_DTYPE, RELATION_DTYPE,
+                           RELATION_DTYPE_WIDE, parse_relation_bytes,
+                           relation_output_size)
+
+FB_INDEX_MAX = 65536
+MAX_RECORD_BYTES = max(RELATION_DTYPE.itemsize, RELATION_DTYPE_WIDE.itemsize)
+
+
+class CudaRelationCollector:
+    def __init__(self, library_path, max_candidates=262144):
+        self.library = ctypes.CDLL(library_path)
+        self.max_candidates = max_candidates
+        self.context = ctypes.c_void_p()
+        self._configure()
+
+    def _configure(self):
+        lib = self.library
+        lib.dlp_create.argtypes = [ctypes.c_uint32]
+        lib.dlp_create.restype = ctypes.c_void_p
+        lib.dlp_destroy.argtypes = [ctypes.c_void_p]
+        lib.dlp_destroy.restype = None
+        lib.dlp_collect.argtypes = [
+            ctypes.c_void_p,
+            ctypes.c_uint64, ctypes.c_uint64, ctypes.c_uint64, ctypes.c_uint64,
+            ctypes.c_uint32, ctypes.c_uint32,
+            ctypes.c_void_p, ctypes.c_size_t,
+            ctypes.POINTER(ctypes.c_uint32),
+            ctypes.POINTER(ctypes.c_double),
+            ctypes.POINTER(ctypes.c_double),
+        ]
+        lib.dlp_collect.restype = ctypes.c_int
+        self.context = lib.dlp_create(ctypes.c_uint32(self.max_candidates))
+        if not self.context:
+            raise RuntimeError("failed to create CUDA context")
+
+    def collect(self, p, g, h, bound, candidates, seed):
+        if candidates > self.max_candidates:
+            raise ValueError("candidates exceed persistent CUDA capacity")
+        needed = relation_output_size(candidates, FB_INDEX_MAX, 2 if p >= (1 << 32) else 1)
+        output = np.zeros(needed, dtype=np.uint8)
+        emitted = ctypes.c_uint32()
+        transfer_seconds = ctypes.c_double()
+        kernel_seconds = ctypes.c_double()
+        result = self.library.dlp_collect(
+            self.context, ctypes.c_uint64(p), ctypes.c_uint64(g),
+            ctypes.c_uint64(h), ctypes.c_uint64(seed),
+            ctypes.c_uint32(bound), ctypes.c_uint32(candidates),
+            output.ctypes.data_as(ctypes.c_void_p),
+            ctypes.c_size_t(output.nbytes),
+            ctypes.byref(emitted),
+            ctypes.byref(transfer_seconds),
+            ctypes.byref(kernel_seconds))
+        if result != 0:
+            raise RuntimeError(f"CUDA collector failed with code {result}")
+        record, factor_base, relations = parse_relation_bytes(output.tobytes())
+        return {
+            "device": "cuda-library",
+            "candidates": int(record["candidates"]),
+            "emitted": int(record["emitted"]),
+            "smooth": int(record["smooth"]),
+            "cofactor": int(record["cofactor"]),
+            "overflow": int(record["overflow"]),
+            "warmup_seconds": float(record["warmup_seconds"]),
+            "kernel_seconds": float(kernel_seconds.value),
+            "transfer_seconds": float(transfer_seconds.value),
+            "process_seconds": float(kernel_seconds.value + transfer_seconds.value),
+            "factor_base": [int(x) for x in factor_base],
+            "relations": relations,
+        }
+
+    def close(self):
+        if self.context:
+            self.library.dlp_destroy(self.context)
+            self.context = ctypes.c_void_p()
+
+    def __enter__(self):
+        return self
+
+    def __exit__(self, *_):
+        self.close()
+
+
+def self_check():
+    collector = CudaRelationCollector("build/libdlp_collect.so", max_candidates=4096)
+    with collector:
+        data = collector.collect(2311, 3, 1142, 13, 4096, 20261209)
+        return {
+            "status": "passed" if data["emitted"] == 4096 and data["overflow"] == 0 else "failed",
+            "emitted": data["emitted"],
+            "kernel_seconds": data["kernel_seconds"],
+            "transfer_seconds": data["transfer_seconds"],
+        }
+
+
+if __name__ == "__main__":
+    import json
+    print(json.dumps(self_check(), indent=2))

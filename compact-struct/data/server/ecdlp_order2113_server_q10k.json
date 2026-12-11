@@ -1,0 +1,29 @@
+{
+  "mode": "ecdlp",
+  "status": "complete",
+  "collection_seconds": 0.03248755600361619,
+  "solve_seconds": 0.00017419700452592224,
+  "total_seconds": 0.032661753008142114,
+  "collection_stats": {
+    "attempts": 357,
+    "hits": 7,
+    "unsat": 350,
+    "unknown": 0,
+    "identity": 0,
+    "verification_failures": 0,
+    "seed_attempts": 6,
+    "reason": "complete"
+  },
+  "columns": 6,
+  "verified_relations": 7,
+  "false_relations": 0,
+  "result": {
+    "candidates": 1,
+    "verified": 1,
+    "scalar": 37,
+    "reason": ""
+  },
+  "scalar": 37,
+  "secret": 37,
+  "match": true
+}

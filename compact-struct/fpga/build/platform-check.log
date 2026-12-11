@@ -1,0 +1,22 @@
+Option Map File Used: '/data2/Xilinx/Vitis/2020.1/data/vitis/vpp/optMap.xml'
+
+****** v++ v2020.1 (64-bit)
+  **** SW Build 2902540 on Wed May 27 19:54:35 MDT 2020
+    ** Copyright 1986-2020 Xilinx, Inc. All Rights Reserved.
+
+INFO: [v++ 60-1306] Additional information associated with this v++ compile can be found at:
+	Reports: /data4/ex-cc/compact_struct/fpga/_x/reports/compact_sieve
+	Log files: /data4/ex-cc/compact_struct/fpga/_x/logs/compact_sieve
+INFO: [v++ 60-1657] Initializing dispatch client.
+Running Dispatch Server on port:45223
+INFO: [v++ 60-1548] Creating build summary session with primary output /data4/ex-cc/compact_struct/fpga/build/compact_sieve.xo.compile_summary, at Wed Dec  9 10:00:52 2026
+INFO: [v++ 60-1316] Initiating connection to rulecheck server, at Wed Dec  9 10:00:52 2026
+Running Rule Check Server on port:36003
+INFO: [v++ 60-1315] Creating rulecheck session with output '/data4/ex-cc/compact_struct/fpga/_x/reports/compact_sieve/v++_compile_compact_sieve_guidance.html', at Wed Dec  9 10:00:52 2026
+ERROR: [v++ 60-1258] No valid platform was found that matches 'xilinx_u50lv_gen3x4_xdma_base_2'. Please make sure that the platform is specified correctly, and the platform has the right version number. The platform repo paths are:
+	/data2/Xilinx/Vitis/2020.1/platforms
+The valid platforms found from the above repo paths are:
+
+ERROR: [v++ 60-587] Failed to add a platform: specified platform xilinx_u50lv_gen3x4_xdma_base_2 is not found or is not valid
+ERROR: [v++ 60-592] Failed to finish compilation
+INFO: [v++ 60-1653] Closing dispatch client.

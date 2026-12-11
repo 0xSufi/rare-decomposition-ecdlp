@@ -1,0 +1,18 @@
+# build artifacts
+/build/
+__pycache__/
+.kharness/
+*.o
+*.so
+*.a
+# compiled binaries
+cuda/dlp_collect
+cuda/dlp_collect_pinned
+fpga/build/sieve_tb
+# FPGA tool scratch
+fpga/_x/
+fpga/sieve_prj/
+fpga/*.log
+# misc
+*.bin
+.venv*

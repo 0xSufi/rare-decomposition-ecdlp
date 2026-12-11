@@ -1,0 +1,83 @@
+<ENTRY>
+{
+ "thisFile": "/data4/ex-cc/compact_struct/fpga/build/compact_sieve.xo.compile_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "Wed Dec  9 10:00:42 2026",
+ "timestampMillis": "1796824842185",
+ "buildStep": {
+  "cmdId": "5091775c-cb91-4442-9689-45743073555e",
+  "name": "v++",
+  "logFile": "/data4/ex-cc/compact_struct/fpga/_x/compact_sieve/compact_sieve.steps.log",
+  "commandLine": "/data2/Xilinx/Vitis/2020.1/bin/unwrapped/lnx64.o/v++  --xp \"vivado_prop:run.__KERNEL__.{STEPS.SYNTH_DESIGN.ARGS.MORE OPTIONS}={-directive sdx_optimization_effort_high}\" --xp \"misc:report=type report_timing_summary name impl_report_timing_summary_route_design_summary steps {route_design} runs {impl_1} options {-max_paths 10}\" --xp \"misc:report=type report_timing_summary name impl_report_timing_summary_post_route_phys_opt_design_summary steps {post_route_phys_opt_design} runs {impl_1} options {-max_paths 10}\" -c -t hw --platform xilinx_u50lv_gen3x4_xdma_base_2 -k compact_sieve src/sieve.cpp -o build/compact_sieve.xo ",
+  "args": [
+   "-c",
+   "-t",
+   "hw",
+   "--platform",
+   "xilinx_u50lv_gen3x4_xdma_base_2",
+   "-k",
+   "compact_sieve",
+   "src/sieve.cpp",
+   "-o",
+   "build/compact_sieve.xo"
+  ],
+  "iniFiles": [],
+  "cwd": "/data4/ex-cc/compact_struct/fpga"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Wed Dec  9 10:00:42 2026",
+ "timestampMillis": "1796824842185",
+ "status": {
+  "cmdId": "5091775c-cb91-4442-9689-45743073555e",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Wed Dec  9 10:00:52 2026",
+ "timestampMillis": "1796824852711",
+ "report": {
+  "path": "/data4/ex-cc/compact_struct/fpga/_x/reports/compact_sieve/v++_compile_compact_sieve_guidance.html",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Wed Dec  9 10:00:52 2026",
+ "timestampMillis": "1796824852711",
+ "report": {
+  "path": "/data4/ex-cc/compact_struct/fpga/_x/v++_compile_compact_sieve_guidance.pb",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Wed Dec  9 10:00:52 2026",
+ "timestampMillis": "1796824852712",
+ "status": {
+  "cmdId": "5091775c-cb91-4442-9689-45743073555e",
+  "state": "CS_FAILED"
+ }
+}
+</ENTRY>
