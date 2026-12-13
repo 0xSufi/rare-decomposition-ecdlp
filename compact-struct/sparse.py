@@ -137,17 +137,59 @@ def sparse_reduce(rows, modulus, unknowns):
     return matrix, rhs, pivots
 
 
-def target_residues(rows, modulus, unknowns, target_column):
-    matrix, rhs, pivots = sparse_reduce(rows, modulus, unknowns)
+MAX_ENUMERATED_RESIDUES = 1 << 20
+
+
+class UnderdeterminedProjection(Exception):
+    pass
+
+
+def unconstrained_residues(modulus):
+    if modulus > MAX_ENUMERATED_RESIDUES:
+        raise UnderdeterminedProjection("target projection has insufficient rank")
+    return list(range(modulus))
+
+
+def analyze_projection(rows, modulus, unknowns, target_column):
+    reduction = sparse_reduce(rows, modulus, unknowns)
+    matrix, rhs, pivots = reduction
+    if matrix is None:
+        diagnostics = {
+            "rows": len(rows), "matrix_rank": None, "unknowns": unknowns,
+            "nonpivot_columns": None, "target_pivot": False,
+            "target_identifiable": False, "inconsistent": True,
+        }
+        return reduction, diagnostics
+    target_pivot = target_column in pivots
+    target_identifiable = False
+    if target_pivot:
+        pivot_row = matrix[pivots.index(target_column)]
+        target_identifiable = not any(
+            value % modulus for column, value in pivot_row.items()
+            if column not in pivots)
+    diagnostics = {
+        "rows": len(rows), "matrix_rank": len(pivots), "unknowns": unknowns,
+        "nonpivot_columns": unknowns - len(pivots),
+        "target_pivot": target_pivot,
+        "target_identifiable": target_identifiable,
+        "inconsistent": False,
+    }
+    return reduction, diagnostics
+
+
+def target_residues(rows, modulus, unknowns, target_column, reduction=None):
+    if reduction is None:
+        reduction = sparse_reduce(rows, modulus, unknowns)
+    matrix, rhs, pivots = reduction
     if matrix is None:
         return []
     if target_column not in pivots:
-        return list(range(modulus))
+        return unconstrained_residues(modulus)
     row_index = pivots.index(target_column)
     pivot_row = matrix[row_index]
     if any(value % modulus for column, value in pivot_row.items()
            if column not in pivots):
-        return list(range(modulus))
+        return unconstrained_residues(modulus)
     return [rhs[row_index] % modulus]
 
 
@@ -182,13 +224,26 @@ def square_free_factorization(value):
     return factors
 
 
-def solve_target_projection(rows, unknowns, modulus, target_column):
-    factors = square_free_factorization(modulus)
+def solve_target_projection(rows, unknowns, modulus, target_column, factors=None,
+                            reduction=None):
+    if factors is None:
+        factors = square_free_factorization(modulus)
+    else:
+        factors = tuple(int(factor) for factor in factors)
+        if (not factors or any(factor <= 1 for factor in factors) or
+                math.prod(factors) != modulus):
+            raise ValueError("order factors must exceed one and multiply to the group order")
+        for index, factor in enumerate(factors):
+            for other in factors[index + 1:]:
+                if math.gcd(factor, other) != 1:
+                    raise ValueError("order factors must be pairwise coprime")
     residue_lists = []
     for factor in factors:
         component_rows = [({int(k): int(v) % factor for k, v in coefficients.items()},
                            value % factor) for coefficients, value in rows]
-        residues = target_residues(component_rows, factor, unknowns, target_column)
+        residues = target_residues(
+            component_rows, factor, unknowns, target_column,
+            reduction=reduction if factor == modulus else None)
         if not residues:
             return []
         residue_lists.append(residues)

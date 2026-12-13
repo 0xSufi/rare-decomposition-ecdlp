@@ -13,11 +13,13 @@ import threading
 import time
 
 from cuda_harness import build_columns, parse_binary, write_binary
-from cuda_library import CudaRelationCollector
+from cuda_library import (CudaMp16RelationCollector, CudaMp8RelationCollector,
+                          CudaMpRelationCollector, CudaRelationCollector)
 from cpu_engine import collect_cpu
 from ecdlp_engine import collect_relations as collect_ecdlp, solve_collection as solve_ecdlp
 from relation_oracle import Arithmetic, Curve
-from sparse import CsrRelationArena, solve_target_projection
+from sparse import (CsrRelationArena, UnderdeterminedProjection,
+                    analyze_projection, solve_target_projection)
 
 
 CUDA_LOCK = threading.Lock()
@@ -32,16 +34,17 @@ def fpga_available(xclbin):
 
 
 class RelationIntake:
-    def __init__(self, p, max_columns):
+    def __init__(self, p, max_columns, close_cofactor_pairs=False):
         self.p = p
         self.max_columns = max_columns
+        self.close_cofactor_pairs = close_cofactor_pairs
         self.lock = threading.Lock()
         self.columns = []
         self.cofactor_map = {}
         self.rows = []
         self.stats = {
             "probes": 0, "hits": 0, "new": 0, "discarded": 0,
-            "false": 0, "retained": 0, "smooth": 0,
+            "false": 0, "retained": 0, "smooth": 0, "pair_closures": 0,
         }
 
     def retained_bytes(self):
@@ -67,7 +70,9 @@ class RelationIntake:
 
     def add_batch(self, data):
         self.initialize(data["factor_base"])
-        columns, _, rows, stats = build_columns(data, self.p, self.max_columns)
+        columns, _, rows, stats = build_columns(
+            data, self.p, self.max_columns, initial_columns=self.columns,
+            close_cofactor_pairs=self.close_cofactor_pairs)
         with self.lock:
             old_len = len(self.columns)
             if columns[:old_len] != self.columns:
@@ -81,22 +86,24 @@ class RelationIntake:
                 self.stats[key] += value
 
 
-def run_batch(device, args, seed, scratch, cuda_collector=None):
+def run_batch(device, args, seed, scratch, cuda_collector=None, candidates=None):
+    if candidates is None:
+        candidates = args.candidates
     started = time.perf_counter()
     if device == "cpu":
-        data = collect_cpu(args.p, args.g, args.h, args.bound, args.candidates, seed,
+        data = collect_cpu(args.p, args.g, args.h, args.bound, candidates, seed,
                            use_dag=args.use_dag)
         return data, time.perf_counter() - started
     if device == "cuda" and cuda_collector is not None:
         with CUDA_LOCK:
             data = cuda_collector.collect(args.p, args.g, args.h, args.bound,
-                                          args.candidates, seed)
+                                          candidates, seed)
         return data, time.perf_counter() - started
     if device == "cuda":
         path = os.path.join(scratch, f"cuda_{seed}.bin")
         command = [args.cuda_bin, "--p", str(args.p), "--g", str(args.g),
                    "--h", str(args.h), "--bound", str(args.bound),
-                   "--candidates", str(args.candidates), "--seed", str(seed),
+                   "--candidates", str(candidates), "--seed", str(seed),
                    "--output-format", "bin", "--output", path]
         subprocess.run(command, check=True, capture_output=True, text=True)
         data = parse_binary(path)
@@ -106,7 +113,7 @@ def run_batch(device, args, seed, scratch, cuda_collector=None):
         path = os.path.join(scratch, f"fpga_{seed}.bin")
         command = [args.fpga_runner, "--xclbin", args.xclbin, "--p", str(args.p),
                    "--g", str(args.g), "--h", str(args.h), "--bound", str(args.bound),
-                   "--candidates", str(args.candidates), "--seed", str(seed),
+                   "--candidates", str(candidates), "--seed", str(seed),
                    "--output", path]
         subprocess.run(command, check=True, capture_output=True, text=True)
         data = parse_binary(path)
@@ -121,8 +128,22 @@ def collect(args):
     if args.device in ("cpu", "all"):
         devices.append("cpu")
     if args.device in ("cuda", "all"):
-        if args.cuda_library:
-            cuda_collector = CudaRelationCollector(args.cuda_library, args.candidates)
+        batch_capacity = min(args.candidates, args.batch_size)
+        if args.cuda_mp16_library:
+            cuda_collector = CudaMp16RelationCollector(
+                args.cuda_mp16_library, batch_capacity)
+            devices.append("cuda")
+        elif args.cuda_mp8_library:
+            cuda_collector = CudaMp8RelationCollector(
+                args.cuda_mp8_library, batch_capacity)
+            devices.append("cuda")
+        elif args.cuda_mp_library:
+            cuda_collector = CudaMpRelationCollector(
+                args.cuda_mp_library, batch_capacity)
+            devices.append("cuda")
+        elif args.cuda_library:
+            cuda_collector = CudaRelationCollector(
+                args.cuda_library, batch_capacity)
             devices.append("cuda")
         elif cuda_available(args.cuda_bin):
             devices.append("cuda")
@@ -131,23 +152,52 @@ def collect(args):
     if not devices:
         raise RuntimeError("no available decomposition device")
 
-    intake = RelationIntake(args.p, args.max_columns)
+    intake = RelationIntake(
+        args.p, args.max_columns, close_cofactor_pairs=args.cofactor_pair_closure)
+    order = args.group_order or args.p - 1
+    order_factors = (tuple(int(value) for value in args.order_factors.split(","))
+                     if args.order_factors else None)
+
+    def analyze_current():
+        unknowns = len(intake.columns) + 1
+        target_column = len(intake.columns)
+        arena = CsrRelationArena(order, tuple(intake.columns), args.p, args.g, args.h)
+        for a, b, coefficients in intake.rows:
+            row = dict(coefficients)
+            target_coefficient = (-b) % order
+            if target_coefficient:
+                row[target_column] = row.get(target_column, 0) + target_coefficient
+            arena.append(row, a)
+        reduction = None
+        projection = None
+        if order_factors is not None and len(order_factors) == 1:
+            reduction, projection = analyze_projection(
+                arena.rows(), order, unknowns, target_column)
+        return reduction, projection, arena
+
     total = args.candidates
     batch = args.batch_size
+    batch_count = 0
+    target_identified = False
+    reduction = projection = arena = None
     pending = set()
     submitted = 0
     collection_seconds = 0.0
     scratch = tempfile.mkdtemp(prefix="compact-scheduler-")
     executor = __import__("concurrent.futures", fromlist=["ThreadPoolExecutor"]).ThreadPoolExecutor(
         max_workers=max(1, args.max_pending))
-    while (submitted < total and len(intake.rows) < args.max_relations) or pending:
-        while submitted < total and len(pending) < args.max_pending and len(intake.rows) < args.max_relations:
+    while ((submitted < total and len(intake.rows) < args.max_relations and
+            not target_identified) or pending):
+        while (submitted < total and len(pending) < args.max_pending and
+               len(intake.rows) < args.max_relations and not target_identified):
+            batch_candidates = min(batch, total - submitted)
             seed = args.seed + submitted
-            device = devices[submitted % len(devices)]
+            device = devices[batch_count % len(devices)]
             future = executor.submit(run_batch, device, args, seed, scratch,
-                                     cuda_collector)
+                                     cuda_collector, batch_candidates)
             pending.add(future)
-            submitted += batch
+            submitted += batch_candidates
+            batch_count += 1
         if not pending:
             break
         done, pending = __import__("concurrent.futures", fromlist=["wait"]).wait(
@@ -158,31 +208,61 @@ def collect(args):
             data, seconds = future.result()
             collection_seconds += seconds
             intake.add_batch(data)
-            if len(intake.rows) >= args.max_relations or len(intake.rows) >= args.max_relations:
+            if args.until_identifiable and order_factors is not None and len(order_factors) == 1:
+                reduction, projection, arena = analyze_current()
+                target_identified = projection["target_identifiable"]
+                if target_identified:
+                    break
+            if len(intake.rows) >= args.max_relations:
                 break
 
     executor.shutdown(wait=True)
     if cuda_collector is not None:
         cuda_collector.close()
+    if arena is None:
+        reduction, projection, arena = analyze_current()
     unknowns = len(intake.columns) + 1
-    solve_started = time.perf_counter()
-    order = args.p - 1
     target_column = len(intake.columns)
-    arena = CsrRelationArena(order, tuple(intake.columns), args.p, args.g, args.h)
-    for a, b, coefficients in intake.rows:
-        row = dict(coefficients)
-        target_coefficient = (-b) % order
-        if target_coefficient:
-            row[target_column] = row.get(target_column, 0) + target_coefficient
-        arena.append(row, a)
-    candidates = solve_target_projection(
-        arena.rows(), unknowns, order, target_column)
-    verified = [d for d in candidates if pow(args.g, d % order, args.p) == args.h]
+    if args.collect_only:
+        return {
+            "status": "collection-only",
+            "solver": "not-run",
+            "projection": projection,
+            "devices": devices,
+            "batches_submitted": batch_count,
+            "collection_seconds": collection_seconds,
+            "solve_seconds": 0.0,
+            "total_seconds": collection_seconds,
+            "verified_relations": len(arena.rows()),
+            "false_relations": intake.stats["false"] + arena.verification_failures,
+            "columns": len(intake.columns),
+            "cache_stats": intake.stats,
+            "retained_bytes": {
+                "intake": intake.retained_bytes(),
+                "relation_arena": arena.stats()["retained_bytes"],
+                "total": intake.retained_bytes() + arena.stats()["retained_bytes"],
+            },
+            "cache_hit_rate": intake.stats["hits"] / intake.stats["probes"] if intake.stats["probes"] else None,
+            "candidates": 0,
+            "verified": 0,
+            "scalar": None,
+        }
+    solve_started = time.perf_counter()
+    try:
+        candidates = solve_target_projection(
+            arena.rows(), unknowns, order, target_column,
+            factors=order_factors, reduction=reduction)
+    except UnderdeterminedProjection:
+        candidates = None
+    verified = [] if candidates is None else [
+        d for d in candidates if pow(args.g, d % order, args.p) == args.h]
     solve_seconds = time.perf_counter() - solve_started
     return {
-        "status": "complete",
+        "status": "underdetermined" if candidates is None else "complete",
+        "solver": "insufficient-rank" if candidates is None else "target-projection",
+        "projection": projection,
         "devices": devices,
-        "batches_submitted": submitted // batch,
+        "batches_submitted": batch_count,
         "collection_seconds": collection_seconds,
         "solve_seconds": solve_seconds,
         "total_seconds": collection_seconds + solve_seconds,
@@ -196,7 +276,7 @@ def collect(args):
             "total": intake.retained_bytes() + arena.stats()["retained_bytes"],
         },
         "cache_hit_rate": intake.stats["hits"] / intake.stats["probes"] if intake.stats["probes"] else None,
-        "candidates": len(candidates),
+        "candidates": len(candidates or []),
         "verified": len(verified),
         "scalar": verified[0] if verified else None,
     }
@@ -253,6 +333,10 @@ def main():
     parser.add_argument("--a", type=int, default=0)
     parser.add_argument("--b", type=int, default=0)
     parser.add_argument("--order", type=int, default=0)
+    parser.add_argument("--group-order", type=int, default=0,
+                        help="finite-field relation modulus; defaults to p-1")
+    parser.add_argument("--order-factors",
+                        help="comma-separated prime factors of the relation modulus")
     parser.add_argument("--gx", type=int, default=0)
     parser.add_argument("--gy", type=int, default=0)
     parser.add_argument("--expected-size", type=int, default=2)
@@ -274,7 +358,21 @@ def main():
     parser.add_argument("--batch-timeout", type=float, default=300.0)
     parser.add_argument("--seed", type=int, default=20261209)
     parser.add_argument("--cuda-bin", default="./dlp_collect")
-    parser.add_argument("--cuda-library", help="persistent pinned CUDA shared library")
+    library_group = parser.add_mutually_exclusive_group()
+    library_group.add_argument(
+        "--cuda-library", help="legacy persistent pinned CUDA shared library")
+    library_group.add_argument(
+        "--cuda-mp-library", help="persistent multi-precision CUDA shared library")
+    library_group.add_argument(
+        "--cuda-mp8-library", help="persistent eight-limb CUDA shared library")
+    library_group.add_argument(
+        "--cuda-mp16-library", help="persistent sixteen-limb CUDA shared library")
+    parser.add_argument("--collect-only", action="store_true",
+                        help="verify collected relations but do not run target projection")
+    parser.add_argument("--until-identifiable", action="store_true",
+                        help="continue batches until the target is identifiable or the cap is reached")
+    parser.add_argument("--cofactor-pair-closure", action="store_true",
+                        help="reuse pairs of known cofactors before adding new columns")
     parser.add_argument("--fpga-runner", default="./fpga_runner")
     parser.add_argument("--xclbin")
     parser.add_argument("--output", default="-")
