@@ -51,9 +51,15 @@ The result is mixed and intentionally reported without overclaiming:
 
 It solves the `F_2311^×` toy instance used throughout the benchmarks.
 
+### Arbitrary-precision reference and version-3 records
+
+`mp_engine.py` extends the correctness reference through 256-bit prime fields. It samples full-width exponents with a deterministic multiword splitmix64 stream and emits version-3 records containing four little-endian 64-bit limbs for each value, cofactor, and exponent. `check_mp_engine.py` checks the small-field legacy stream, packed round trips, candidate/factorization identities, cofactor mapping, and 512 relations on each of the 128-, 192-, and 256-bit probable-safe-prime test fields.
+
+This is a correctness milestone, not a higher-field speedup claim. `c/dlp_engine_mp.c` writes matching v3 records through 256 bits using four-limb values, explicit 512-bit products, and overflow-safe modular reduction; `check_mp_c_engine.py` proves exact C/Python record identity on the small control and all three high-field sizes. The legacy C and CUDA engines still use version 1/version 2 and remain limited to 64-bit values and exponents. Tuned multi-limb arithmetic and all v3 CUDA arithmetic remain open backend gates.
+
 ### Compiled-C engine
 
-`c/dlp_engine.c` is the CPU baseline that makes GPU claims meaningful: same deterministic splitmix64 stream as the CUDA kernel, packed relation output (version 1 for `p < 2^32`, version 2 wide uint64 records above), sieve-generated factor bases up to 65,536 primes, `__uint128_t` mul-mod for 40-60-bit primes. `check_c_engine.py` proves byte-identity with the Python reference and self-consistency on the ladder.
+`c/dlp_engine.c` is the CPU baseline that makes GPU claims meaningful: same deterministic splitmix64 stream as the CUDA kernel, packed relation output (version 1 for `p < 2^32`, version 2 wide uint64 records above), sieve-generated factor bases up to 65,536 primes, `__uint128_t` mul-mod for 40-60-bit primes. `check_c_engine.py` proves byte-identity with the Python reference and self-consistency on the ladder. The separate `c/dlp_engine_mp.c` path favors straightforward 256-bit correctness over speed.
 
 ### CUDA kernel
 
@@ -104,7 +110,7 @@ header: 11 uint32 fields + 3 doubles
 relation: value, cofactor, a, b, count, 64 cols, 64 exps
 ```
 
-This keeps CPU and CUDA baselines on the same serialization/parse path.
+Version 1 uses 32-bit scalar fields, version 2 uses 64-bit scalar fields, and version 3 uses four-limb scalar fields through 256 bits. The shared parser and cofactor mapper decode all three versions; accelerated v3 writers are not implemented yet.
 
 ### Scheduler
 
@@ -199,6 +205,9 @@ ssh binyu@server 'cd /home/binyu/compact_struct && /home/binyu/compact-venv/bin/
 ```bash
 make c-engine            # build/dlp_engine
 make c-check             # byte-identity vs Python + ladder row verification
+make mp-c-engine         # build/dlp_engine_mp, the 256-bit v3 C backend
+make mp-c-check          # exact C/Python identity on the control and all high fields
+make mp-check            # C and Python identity through 256 bits
 make remote-c-engine     # build and install on the server
 make bench-c-p2311       # gate (a), p=2311 bound13, 10 trials, C + CUDA subprocess + library
 make bench-c-large       # gate (a), p=1000003 bound100, 5 trials
@@ -206,6 +215,13 @@ make bench-ladder        # gate (b), 40/48/56-bit ladder, 3 trials, fixed vs bou
 ```
 
 Reports land in `data/c/` (`benchmark_c_p2311.json`, `benchmark_c_large.json`, `benchmark_ladder.json`); the identity check is `check_c_engine.py`.
+
+Generate version-3 relation streams locally with either backend through 256 bits:
+
+```bash
+python3 mp_engine.py --prime-bits 256 --bound 97 --candidates 4096 --output data/local/mp_256.bin
+build/dlp_engine_mp --p 57896044618658097711785492504343953926634992332820282019728792003956565016447 --g 5 --h 796 --bound 97 --candidates 4096 --output data/local/mp_c_256.bin
+```
 
 ### Full finite-field pipeline
 

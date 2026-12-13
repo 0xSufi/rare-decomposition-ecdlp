@@ -12,7 +12,7 @@ FF_H ?= 1142
 FF_SECRET ?= 796
 EC_ORDER ?= 541
 
-.PHONY: all cuda cuda-library c-engine remote-cuda remote-c-engine c-check dag-check ff-check ecdlp-check fpga-synth fpga-runner \
+.PHONY: all cuda cuda-library c-engine mp-c-engine remote-cuda remote-c-engine c-check mp-check mp-c-check dag-check ff-check ecdlp-check fpga-synth fpga-runner \
         fpga-platform bench-cuda bench-c-p2311 bench-c-large bench-ladder bench-full bench-ecdlp bench-dag server-sync check clean
 
 all: cuda cuda-library c-engine fpga-synth
@@ -20,6 +20,10 @@ all: cuda cuda-library c-engine fpga-synth
 c-engine:
 	mkdir -p build
 	$(CC) -O3 -march=native -Wall -o build/dlp_engine c/dlp_engine.c
+
+mp-c-engine:
+	mkdir -p build
+	$(CC) -O3 -march=native -Wall -Wextra -o build/dlp_engine_mp c/dlp_engine_mp.c
 
 remote-c-engine:
 	mkdir -p build
@@ -44,6 +48,12 @@ remote-cuda:
 
 c-check: c-engine
 	$(PYTHON) check_c_engine.py build/dlp_engine
+
+mp-check: mp-c-check
+	$(PYTHON) check_mp_engine.py
+
+mp-c-check: mp-c-engine
+	$(PYTHON) check_mp_c_engine.py build/dlp_engine_mp
 
 dag-check:
 	$(PYTHON) dag.py
@@ -87,13 +97,13 @@ bench-dag:
 server-sync:
 	mkdir -p build c
 	$(CC) -O3 -march=native -Wall -o build/dlp_engine c/dlp_engine.c
-	scp -o BatchMode=yes finder.py cuda_harness.py cuda_library.py cpu_engine.py binary_format.py sparse.py scheduler.py ecdlp_engine.py baselines.py benchmark_cuda.py benchmark_full.py benchmark_ecdlp.py benchmark_cache.py benchmark_dag.py benchmark_ladder.py dag.py check_c_engine.py $(SERVER):$(REMOTE_DIR)/
-	scp -o BatchMode=yes c/dlp_engine.c $(SERVER):$(REMOTE_DIR)/c/
+	scp -o BatchMode=yes finder.py cuda_harness.py cuda_library.py cpu_engine.py binary_format.py sparse.py scheduler.py ecdlp_engine.py baselines.py benchmark_cuda.py benchmark_full.py benchmark_ecdlp.py benchmark_cache.py benchmark_dag.py benchmark_ladder.py dag.py check_c_engine.py mp_engine.py check_mp_engine.py check_mp_c_engine.py $(SERVER):$(REMOTE_DIR)/
+	scp -o BatchMode=yes c/dlp_engine.c c/dlp_engine_mp.c $(SERVER):$(REMOTE_DIR)/c/
 	scp -o BatchMode=yes cuda/dlp_collect.cu cuda/dlp_library.cu $(SERVER):$(REMOTE_DIR)/cuda/
 	scp -o BatchMode=yes build/dlp_engine $(SERVER):$(REMOTE_DIR)/build/
 	scp -o BatchMode=yes fpga/host/xrt_runner.cpp $(SERVER):$(REMOTE_DIR)/fpga/host/
 
-check: c-check dag-check ff-check ecdlp-check
+check: c-check mp-check dag-check ff-check ecdlp-check
 	cd fpga && $(VITIS_HLS) -f hls.tcl
 
 clean:
