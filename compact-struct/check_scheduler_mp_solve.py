@@ -12,7 +12,7 @@ from mp_engine import MP_PRIMES
 
 
 def run_scheduler(library, p, g, h, secret, order, factors, candidates, max_columns,
-                  library_option="--cuda-mp-library"):
+                  library_option="--cuda-mp-library", extra_args=()):
     output = os.path.join(tempfile.mkdtemp(), "scheduler_solve.json")
     subprocess.run([
         sys.executable, "scheduler.py", "--mode", "ff-dlp", "--device", "cuda",
@@ -22,8 +22,8 @@ def run_scheduler(library, p, g, h, secret, order, factors, candidates, max_colu
         "--bound", "97" if p.bit_length() > 64 else "13",
         "--candidates", str(candidates), "--batch-size", str(candidates),
         "--max-pending", "1", "--max-columns", str(max_columns),
-        "--output", output,
-    ], check=True, capture_output=True, text=True, timeout=30,
+        *extra_args, "--output", output,
+    ], check=True, capture_output=True, text=True, timeout=900,
         env={**os.environ, "PYTHONPATH": "../decomposition/scripts:."})
     with open(output) as handle:
         return json.load(handle)

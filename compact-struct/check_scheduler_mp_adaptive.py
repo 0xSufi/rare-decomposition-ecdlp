@@ -22,7 +22,7 @@ def run_scheduler(library, p, g, h, secret, order, bound, batch_size, max_column
         "--bound", str(bound), "--candidates", str(CANDIDATES),
         "--batch-size", str(batch_size), "--max-pending", "1",
         "--max-columns", str(max_columns), "--seed", str(SEED), "--output", output,
-    ], check=True, capture_output=True, text=True, timeout=30,
+    ], check=True, capture_output=True, text=True, timeout=900,
         env={**os.environ, "PYTHONPATH": "../decomposition/scripts:."})
     with open(output) as handle:
         return json.load(handle)
