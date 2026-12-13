@@ -209,15 +209,85 @@ static u256 mul_mod(u256 a, u256 b, u256 modulus) {
     return reduce_bits(product.limb, 64 * MP_PRODUCT_LIMBS, modulus);
 }
 
-static u256 pow_mod(u256 base, u256 exponent, u256 modulus) {
-    u256 result = from_u64(1);
-    base = reduce_bits(base.limb, 256, modulus);
-    while (!is_zero(exponent)) {
-        if (exponent.limb[0] & 1) result = mul_mod(result, base, modulus);
-        base = mul_mod(base, base, modulus);
-        exponent = shift_right_one(exponent);
+static uint64_t montgomery_inverse(u256 modulus) {
+    uint64_t inverse = 1;
+    for (int iteration = 0; iteration < 6; ++iteration) {
+        inverse *= 2 - modulus.limb[0] * inverse;
+    }
+    return 0 - inverse;
+}
+
+static u256 montgomery_reduce(u512 product, u256 modulus, uint64_t inverse) {
+    uint64_t accumulator[MP_PRODUCT_LIMBS + 1];
+    for (int index = 0; index < MP_PRODUCT_LIMBS; ++index) {
+        accumulator[index] = product.limb[index];
+    }
+    accumulator[MP_PRODUCT_LIMBS] = 0;
+    for (int left = 0; left < MP_LIMBS; ++left) {
+        uint64_t factor = accumulator[left] * inverse;
+        u128 carry = 0;
+        for (int right = 0; right < MP_LIMBS; ++right) {
+            int position = left + right;
+            u128 current = (u128)factor * modulus.limb[right] +
+                           accumulator[position] + carry;
+            accumulator[position] = (uint64_t)current;
+            carry = current >> 64;
+        }
+        int position = left + MP_LIMBS;
+        while (carry && position <= MP_PRODUCT_LIMBS) {
+            u128 current = (u128)accumulator[position] + carry;
+            accumulator[position] = (uint64_t)current;
+            carry = current >> 64;
+            ++position;
+        }
+        if (carry) abort();
+    }
+    u256 result = {{accumulator[4], accumulator[5], accumulator[6], accumulator[7]}};
+    if (accumulator[8] || compare(result, modulus) >= 0) {
+        result = subtract(result, modulus);
     }
     return result;
+}
+
+static u256 montgomery_multiply(u256 a, u256 b, u256 modulus, uint64_t inverse) {
+    return montgomery_reduce(multiply(a, b), modulus, inverse);
+}
+
+static u256 to_montgomery(u256 value, u256 modulus) {
+    u512 shifted = {{0, 0, 0, 0, 0, 0, 0, 0}};
+    for (int index = 0; index < MP_LIMBS; ++index) {
+        shifted.limb[index + MP_LIMBS] = value.limb[index];
+    }
+    return reduce_bits(shifted.limb, 64 * MP_PRODUCT_LIMBS, modulus);
+}
+
+static u256 pow_mod(u256 base, u256 exponent, u256 modulus) {
+    base = reduce_bits(base.limb, 256, modulus);
+    if (!(modulus.limb[0] & 1)) {
+        u256 result = from_u64(1);
+        while (!is_zero(exponent)) {
+            if (exponent.limb[0] & 1) result = mul_mod(result, base, modulus);
+            base = mul_mod(base, base, modulus);
+            exponent = shift_right_one(exponent);
+        }
+        return result;
+    }
+
+    uint64_t inverse = montgomery_inverse(modulus);
+    u256 montgomery_base = to_montgomery(base, modulus);
+    u256 montgomery_result = to_montgomery(from_u64(1), modulus);
+    while (!is_zero(exponent)) {
+        if (exponent.limb[0] & 1) {
+            montgomery_result = montgomery_multiply(
+                montgomery_result, montgomery_base, modulus, inverse);
+        }
+        montgomery_base = montgomery_multiply(
+            montgomery_base, montgomery_base, modulus, inverse);
+        exponent = shift_right_one(exponent);
+    }
+    u512 final = {{0, 0, 0, 0, 0, 0, 0, 0}};
+    for (int index = 0; index < MP_LIMBS; ++index) final.limb[index] = montgomery_result.limb[index];
+    return montgomery_reduce(final, modulus, inverse);
 }
 
 static uint64_t mod_small(u256 value, uint64_t divisor) {

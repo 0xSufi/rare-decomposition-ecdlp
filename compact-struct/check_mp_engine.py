@@ -1,13 +1,12 @@
 #!/usr/bin/env python3
-"""Check version-3 identity, high-field relations, and packed round trips."""
+"""Check multi-limb identity, high-field relations, and packed round trips."""
 
 import os
 import tempfile
 
 import numpy as np
 
-from binary_format import (RELATION_DTYPE_MP, VERSION_MP, relation_int,
-                           read_relation_binary)
+from binary_format import relation_dtype, relation_int, read_relation_binary
 from cpu_engine import collect_cpu
 from cuda_harness import build_columns, write_binary
 from mp_engine import MP_PRIMES, collect_mp
@@ -76,10 +75,11 @@ def packed_round_trip(data):
     path = os.path.join(tempfile.mkdtemp(), "mp.bin")
     write_binary(path, data)
     record, factor_base, relations = read_relation_binary(path)
-    if int(record["version"]) != VERSION_MP:
-        raise AssertionError("collector did not emit version 3")
-    if relations.dtype != RELATION_DTYPE_MP:
-        raise AssertionError("collector did not emit multi-limb records")
+    version = int(data["version"])
+    if int(record["version"]) != version:
+        raise AssertionError("packed relation version changed")
+    if relations.dtype != relation_dtype(version):
+        raise AssertionError("collector emitted the wrong limb layout")
     if factor_base != data["factor_base"]:
         raise AssertionError("packed factor base changed")
     if not np.array_equal(relations, data["relations"]):
@@ -119,7 +119,7 @@ def main():
             raise SystemExit(f"p{bits} cofactor mapping rejected a valid relation")
         print(f"p{bits}: {CANDIDATES} full-width relations verified")
 
-    print("mp-engine identity and 128/192/256-bit checks passed")
+    print("mp-engine identity and 128/192/256/384/512/768/1024/1536/2048-bit checks passed")
 
 
 if __name__ == "__main__":

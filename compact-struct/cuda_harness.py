@@ -9,16 +9,24 @@ import time
 import numpy as np
 
 from binary_format import (HEADER_DTYPE, RELATION_DTYPE, RELATION_DTYPE_MP,
-                           RELATION_DTYPE_WIDE, VERSION, VERSION_MP, VERSION_WIDE,
-                           read_relation_binary, relation_dtype, relation_int,
-                           record_size, write_relation_binary)
+                           RELATION_DTYPE_MP8, RELATION_DTYPE_MP16,
+                           RELATION_DTYPE_MP32, RELATION_DTYPE_WIDE, VERSION,
+                           VERSION_MP, VERSION_MP8, VERSION_MP16, VERSION_MP32,
+                           VERSION_WIDE, read_relation_binary, relation_dtype,
+                           relation_int, record_size, write_relation_binary)
 from finder import Relation, RelationStore, solve_relations
 
 
 def write_binary(path, data):
     primes = np.asarray(data["factor_base"], dtype="<u4")
     relations = np.asarray(data["relations"])
-    if relations.dtype == RELATION_DTYPE_MP:
+    if relations.dtype == RELATION_DTYPE_MP32:
+        version = np.uint32(VERSION_MP32)
+    elif relations.dtype == RELATION_DTYPE_MP16:
+        version = np.uint32(VERSION_MP16)
+    elif relations.dtype == RELATION_DTYPE_MP8:
+        version = np.uint32(VERSION_MP8)
+    elif relations.dtype == RELATION_DTYPE_MP:
         version = np.uint32(VERSION_MP)
     elif relations.dtype == RELATION_DTYPE_WIDE:
         version = np.uint32(VERSION_WIDE)
@@ -57,10 +65,26 @@ def parse_binary(path):
     }
 
 
-def build_columns(data, p, max_columns):
-    columns = [int(x) for x in data.get("factor_base", [])]
+def find_cofactor_pair(cofactor, columns, cofactor_map, first_cofactor):
+    for index in range(first_cofactor, len(columns)):
+        value = columns[index]
+        if value > 1 and cofactor % value == 0:
+            other = cofactor // value
+            if other in cofactor_map:
+                return index, cofactor_map[other]
+    return None
+
+
+def build_columns(data, p, max_columns, initial_columns=None,
+                  close_cofactor_pairs=False):
+    if initial_columns is not None:
+        columns = [int(x) for x in initial_columns]
+    else:
+        columns = [int(x) for x in data.get("factor_base", [])]
+    factor_base_count = len(columns)
     if not columns:
         columns = sorted({2, 3, 5, 7, 11, 13})
+        factor_base_count = len(columns)
     cofactor_map = {}
     for value in columns:
         if value not in cofactor_map:
@@ -73,6 +97,7 @@ def build_columns(data, p, max_columns):
         "false": 0,
         "retained": 0,
         "smooth": 0,
+        "pair_closures": 0,
     }
     rows = []
     for relation in data["relations"]:
@@ -92,19 +117,32 @@ def build_columns(data, p, max_columns):
             stats["smooth"] += 1
         else:
             stats["probes"] += 1
-            if cofactor in cofactor_map:
-                index = cofactor_map[cofactor]
-                stats["hits"] += 1
-            elif len(columns) < max_columns:
-                index = len(columns)
-                columns.append(cofactor)
-                cofactor_map[cofactor] = index
-                stats["new"] += 1
+            pair = None
+            if close_cofactor_pairs and cofactor not in cofactor_map:
+                pair = find_cofactor_pair(
+                    cofactor, columns, cofactor_map, factor_base_count)
+            if pair is not None:
+                first, second = pair
+                stats["hits"] += 2
+                stats["pair_closures"] += 1
+                product = product * columns[first] % p
+                product = product * columns[second] % p
+                coefficients[first] = coefficients.get(first, 0) + 1
+                coefficients[second] = coefficients.get(second, 0) + 1
             else:
-                stats["discarded"] += 1
-                continue
-            product = product * cofactor % p
-            coefficients[index] = coefficients.get(index, 0) + 1
+                if cofactor in cofactor_map:
+                    index = cofactor_map[cofactor]
+                    stats["hits"] += 1
+                elif len(columns) < max_columns:
+                    index = len(columns)
+                    columns.append(cofactor)
+                    cofactor_map[cofactor] = index
+                    stats["new"] += 1
+                else:
+                    stats["discarded"] += 1
+                    continue
+                product = product * cofactor % p
+                coefficients[index] = coefficients.get(index, 0) + 1
         if product != x:
             stats["false"] += 1
             continue
