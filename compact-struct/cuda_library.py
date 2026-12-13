@@ -235,6 +235,70 @@ class CudaMp16RelationCollector(CudaMp8RelationCollector):
         return (ctypes.c_uint64 * 16)(*int_to_limbs(value, 16))
 
 
+class CudaMp32RelationCollector(CudaMp16RelationCollector):
+    version = 6
+    device = "cuda-library-mp32"
+    create_symbol = "dlp_mp32_create"
+    collect_symbol = "dlp_mp32_collect"
+    destroy_symbol = "dlp_mp32_destroy"
+
+    def _configure(self):
+        lib = self.library
+        lib.dlp_mp32_create.argtypes = [ctypes.c_uint32]
+        lib.dlp_mp32_create.restype = ctypes.c_void_p
+        lib.dlp_mp32_destroy.argtypes = [ctypes.c_void_p]
+        lib.dlp_mp32_destroy.restype = None
+        limb_pointer = ctypes.POINTER(ctypes.c_uint64)
+        lib.dlp_mp32_collect.argtypes = [
+            ctypes.c_void_p, limb_pointer, limb_pointer, limb_pointer,
+            ctypes.c_uint64, ctypes.c_uint32, ctypes.c_uint32,
+            ctypes.c_void_p, ctypes.c_size_t,
+            ctypes.POINTER(ctypes.c_uint32),
+            ctypes.POINTER(ctypes.c_double),
+            ctypes.POINTER(ctypes.c_double),
+        ]
+        lib.dlp_mp32_collect.restype = ctypes.c_int
+        self.context = lib.dlp_mp32_create(ctypes.c_uint32(self.max_candidates))
+        if not self.context:
+            raise RuntimeError("failed to create thirty-two-limb CUDA context")
+
+    @staticmethod
+    def _limbs(value):
+        return (ctypes.c_uint64 * 32)(*int_to_limbs(value, 32))
+
+
+class CudaMp64RelationCollector(CudaMp32RelationCollector):
+    version = 7
+    device = "cuda-library-mp64"
+    create_symbol = "dlp_mp64_create"
+    collect_symbol = "dlp_mp64_collect"
+    destroy_symbol = "dlp_mp64_destroy"
+
+    def _configure(self):
+        lib = self.library
+        lib.dlp_mp64_create.argtypes = [ctypes.c_uint32]
+        lib.dlp_mp64_create.restype = ctypes.c_void_p
+        lib.dlp_mp64_destroy.argtypes = [ctypes.c_void_p]
+        lib.dlp_mp64_destroy.restype = None
+        limb_pointer = ctypes.POINTER(ctypes.c_uint64)
+        lib.dlp_mp64_collect.argtypes = [
+            ctypes.c_void_p, limb_pointer, limb_pointer, limb_pointer,
+            ctypes.c_uint64, ctypes.c_uint32, ctypes.c_uint32,
+            ctypes.c_void_p, ctypes.c_size_t,
+            ctypes.POINTER(ctypes.c_uint32),
+            ctypes.POINTER(ctypes.c_double),
+            ctypes.POINTER(ctypes.c_double),
+        ]
+        lib.dlp_mp64_collect.restype = ctypes.c_int
+        self.context = lib.dlp_mp64_create(ctypes.c_uint32(self.max_candidates))
+        if not self.context:
+            raise RuntimeError("failed to create sixty-four-limb CUDA context")
+
+    @staticmethod
+    def _limbs(value):
+        return (ctypes.c_uint64 * 64)(*int_to_limbs(value, 64))
+
+
 def self_check():
     collector = CudaRelationCollector("build/libdlp_collect.so", max_candidates=4096)
     with collector:
