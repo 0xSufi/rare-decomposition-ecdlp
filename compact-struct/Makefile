@@ -2,6 +2,7 @@ PYTHON ?= python3
 CC ?= cc
 NVCC ?= nvcc
 CUDA_ARCH ?= sm_86
+CUDA_MP_ARCH ?= 86
 SERVER ?= binyu@server
 REMOTE_DIR ?= /home/binyu/compact_struct
 SIBLING_PYTHONPATH ?= ../decomposition/scripts
@@ -12,7 +13,7 @@ FF_H ?= 1142
 FF_SECRET ?= 796
 EC_ORDER ?= 541
 
-.PHONY: all cuda cuda-library c-engine mp-c-engine remote-cuda remote-c-engine c-check mp-check mp-c-check dag-check ff-check ecdlp-check fpga-synth fpga-runner \
+.PHONY: all cuda cuda-mp cuda-mp-check cuda-mp8 cuda-mp8-check cuda-mp16 cuda-mp16-check cuda-mp16-library cuda-mp16-library-check cuda-mp8-library cuda-mp8-library-check cuda-mp-library cuda-mp-library-check scheduler-mp16-check scheduler-mp16-solve-check scheduler-mp16-adaptive-check scheduler-mp8-check scheduler-mp-check scheduler-mp-solve-check scheduler-mp-adaptive-check cofactor-pair-check cuda-library c-engine mp-c-engine mp8-c-engine mp8-c-check mp16-c-engine mp16-c-check mp32-c-engine mp32-c-check remote-cuda remote-c-engine c-check mp-check mp-c-check dag-check ff-check ecdlp-check fpga-synth fpga-runner \
         fpga-platform bench-cuda bench-c-p2311 bench-c-large bench-ladder bench-full bench-ecdlp bench-dag server-sync check clean
 
 all: cuda cuda-library c-engine fpga-synth
@@ -25,6 +26,18 @@ mp-c-engine:
 	mkdir -p build
 	$(CC) -O3 -march=native -Wall -Wextra -o build/dlp_engine_mp c/dlp_engine_mp.c
 
+mp8-c-engine:
+	mkdir -p build
+	$(CC) -O3 -march=native -Wall -Wextra -o build/dlp_engine_mp8 c/dlp_engine_mp8.c
+
+mp16-c-engine:
+	mkdir -p build
+	$(CC) -O3 -march=native -Wall -Wextra -o build/dlp_engine_mp16 c/dlp_engine_mp16.c
+
+mp32-c-engine:
+	mkdir -p build
+	$(CC) -O3 -march=native -Wall -Wextra -o build/dlp_engine_mp32 c/dlp_engine_mp32.c
+
 remote-c-engine:
 	mkdir -p build
 	$(CC) -O3 -march=native -Wall -o build/dlp_engine c/dlp_engine.c
@@ -34,6 +47,87 @@ remote-c-engine:
 cuda:
 	mkdir -p build
 	$(NVCC) -O3 -arch=$(CUDA_ARCH) -o build/dlp_collect cuda/dlp_collect.cu
+
+cuda-mp:
+	mkdir -p build
+	$(NVCC) -O3 -gencode arch=compute_$(CUDA_MP_ARCH),code=sm_$(CUDA_MP_ARCH) \
+	  -gencode arch=compute_$(CUDA_MP_ARCH),code=compute_$(CUDA_MP_ARCH) \
+	  -Xcompiler -Wall,-Wextra -o build/dlp_collect_mp cuda/dlp_collect_mp.cu
+
+cuda-mp-check: cuda-mp
+	$(PYTHON) check_cuda_mp.py build/dlp_collect_mp
+
+cuda-mp8:
+	mkdir -p build
+	$(NVCC) -O3 -gencode arch=compute_$(CUDA_MP_ARCH),code=sm_$(CUDA_MP_ARCH) \
+	  -gencode arch=compute_$(CUDA_MP_ARCH),code=compute_$(CUDA_MP_ARCH) \
+	  -Xcompiler -Wall,-Wextra -o build/dlp_collect_mp8 cuda/dlp_collect_mp8.cu
+
+cuda-mp8-check: cuda-mp8
+	$(PYTHON) check_cuda_mp8.py build/dlp_collect_mp8
+
+cuda-mp16:
+	mkdir -p build
+	$(NVCC) -O3 -gencode arch=compute_$(CUDA_MP_ARCH),code=sm_$(CUDA_MP_ARCH) \
+	  -gencode arch=compute_$(CUDA_MP_ARCH),code=compute_$(CUDA_MP_ARCH) \
+	  -Xcompiler -Wall,-Wextra -o build/dlp_collect_mp16 cuda/dlp_collect_mp16.cu
+
+cuda-mp16-check: cuda-mp16
+	$(PYTHON) check_cuda_mp16.py build/dlp_collect_mp16
+
+cuda-mp16-library:
+	mkdir -p build
+	$(NVCC) -O3 -gencode arch=compute_$(CUDA_MP_ARCH),code=sm_$(CUDA_MP_ARCH) \
+	  -gencode arch=compute_$(CUDA_MP_ARCH),code=compute_$(CUDA_MP_ARCH) \
+	  -shared -Xcompiler -fPIC,-Wall,-Wextra \
+	  -o build/libdlp_collect_mp16.so cuda/dlp_library_mp16.cu
+
+cuda-mp16-library-check: cuda-mp16-library
+	$(PYTHON) check_cuda_mp16_library.py build/libdlp_collect_mp16.so
+
+scheduler-mp16-check: cuda-mp16-library
+	$(PYTHON) check_scheduler_mp16.py build/libdlp_collect_mp16.so
+
+scheduler-mp16-solve-check: cuda-mp16-library
+	$(PYTHON) check_scheduler_mp_solve.py build/libdlp_collect_mp16.so --cuda-mp16-library 768,1024
+
+scheduler-mp16-adaptive-check: cuda-mp16-library
+	$(PYTHON) check_scheduler_mp_adaptive.py build/libdlp_collect_mp16.so --cuda-mp16-library 768,1024
+
+cuda-mp8-library:
+	mkdir -p build
+	$(NVCC) -O3 -gencode arch=compute_$(CUDA_MP_ARCH),code=sm_$(CUDA_MP_ARCH) \
+	  -gencode arch=compute_$(CUDA_MP_ARCH),code=compute_$(CUDA_MP_ARCH) \
+	  -shared -Xcompiler -fPIC,-Wall,-Wextra \
+	  -o build/libdlp_collect_mp8.so cuda/dlp_library_mp8.cu
+
+cuda-mp8-library-check: cuda-mp8-library
+	$(PYTHON) check_cuda_mp8_library.py build/libdlp_collect_mp8.so
+
+scheduler-mp8-check: cuda-mp8-library
+	$(PYTHON) check_scheduler_mp8.py build/libdlp_collect_mp8.so
+
+cuda-mp-library:
+	mkdir -p build
+	$(NVCC) -O3 -gencode arch=compute_$(CUDA_MP_ARCH),code=sm_$(CUDA_MP_ARCH) \
+	  -gencode arch=compute_$(CUDA_MP_ARCH),code=compute_$(CUDA_MP_ARCH) \
+	  -shared -Xcompiler -fPIC,-Wall,-Wextra \
+	  -o build/libdlp_collect_mp.so cuda/dlp_library_mp.cu
+
+cuda-mp-library-check: cuda-mp-library
+	$(PYTHON) check_cuda_mp_library.py build/libdlp_collect_mp.so
+
+scheduler-mp-check: cuda-mp-library
+	$(PYTHON) check_scheduler_mp.py build/libdlp_collect_mp.so
+
+scheduler-mp-solve-check: cuda-mp-library
+	$(PYTHON) check_scheduler_mp_solve.py build/libdlp_collect_mp.so
+
+scheduler-mp-adaptive-check: cuda-mp-library
+	$(PYTHON) check_scheduler_mp_adaptive.py build/libdlp_collect_mp.so
+
+cofactor-pair-check: cuda-mp-library
+	$(PYTHON) check_cofactor_pair_closure.py build/libdlp_collect_mp.so
 
 cuda-library:
 	mkdir -p build
@@ -49,11 +143,20 @@ remote-cuda:
 c-check: c-engine
 	$(PYTHON) check_c_engine.py build/dlp_engine
 
-mp-check: mp-c-check
+mp-check: mp-c-check mp8-c-check mp16-c-check mp32-c-check
 	$(PYTHON) check_mp_engine.py
 
 mp-c-check: mp-c-engine
 	$(PYTHON) check_mp_c_engine.py build/dlp_engine_mp
+
+mp8-c-check: mp8-c-engine
+	$(PYTHON) check_mp8_c_engine.py build/dlp_engine_mp8
+
+mp16-c-check: mp16-c-engine
+	$(PYTHON) check_mp16_c_engine.py build/dlp_engine_mp16
+
+mp32-c-check: mp32-c-engine
+	$(PYTHON) check_mp32_c_engine.py build/dlp_engine_mp32
 
 dag-check:
 	$(PYTHON) dag.py
@@ -97,9 +200,9 @@ bench-dag:
 server-sync:
 	mkdir -p build c
 	$(CC) -O3 -march=native -Wall -o build/dlp_engine c/dlp_engine.c
-	scp -o BatchMode=yes finder.py cuda_harness.py cuda_library.py cpu_engine.py binary_format.py sparse.py scheduler.py ecdlp_engine.py baselines.py benchmark_cuda.py benchmark_full.py benchmark_ecdlp.py benchmark_cache.py benchmark_dag.py benchmark_ladder.py dag.py check_c_engine.py mp_engine.py check_mp_engine.py check_mp_c_engine.py $(SERVER):$(REMOTE_DIR)/
-	scp -o BatchMode=yes c/dlp_engine.c c/dlp_engine_mp.c $(SERVER):$(REMOTE_DIR)/c/
-	scp -o BatchMode=yes cuda/dlp_collect.cu cuda/dlp_library.cu $(SERVER):$(REMOTE_DIR)/cuda/
+	scp -o BatchMode=yes finder.py cuda_harness.py cuda_library.py cpu_engine.py binary_format.py sparse.py scheduler.py ecdlp_engine.py baselines.py benchmark_cuda.py benchmark_full.py benchmark_ecdlp.py benchmark_cache.py benchmark_dag.py benchmark_ladder.py dag.py check_c_engine.py mp_engine.py check_mp_engine.py check_mp_c_engine.py check_mp8_c_engine.py check_mp16_c_engine.py check_mp32_c_engine.py check_cuda_mp.py check_cuda_mp8.py check_cuda_mp16.py check_cuda_mp_library.py check_cuda_mp8_library.py check_cuda_mp16_library.py check_scheduler_mp.py check_scheduler_mp8.py check_scheduler_mp16.py check_scheduler_mp_solve.py check_scheduler_mp_adaptive.py check_cofactor_pair_closure.py $(SERVER):$(REMOTE_DIR)/
+	scp -o BatchMode=yes c/dlp_engine.c c/dlp_engine_mp.c c/dlp_engine_mp8.c c/dlp_engine_mp16.c c/dlp_engine_mp32.c $(SERVER):$(REMOTE_DIR)/c/
+	scp -o BatchMode=yes cuda/dlp_collect.cu cuda/dlp_collect_mp.cu cuda/dlp_collect_mp8.cu cuda/dlp_collect_mp16.cu cuda/dlp_library.cu cuda/dlp_library_mp.cu cuda/dlp_library_mp8.cu cuda/dlp_library_mp16.cu $(SERVER):$(REMOTE_DIR)/cuda/
 	scp -o BatchMode=yes build/dlp_engine $(SERVER):$(REMOTE_DIR)/build/
 	scp -o BatchMode=yes fpga/host/xrt_runner.cpp $(SERVER):$(REMOTE_DIR)/fpga/host/
 

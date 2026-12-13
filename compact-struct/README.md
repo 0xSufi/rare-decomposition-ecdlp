@@ -51,15 +51,23 @@ The result is mixed and intentionally reported without overclaiming:
 
 It solves the `F_2311^×` toy instance used throughout the benchmarks.
 
-### Arbitrary-precision reference and version-3 records
+### Arbitrary-precision reference and version-3 through version-6 records
 
-`mp_engine.py` extends the correctness reference through 256-bit prime fields. It samples full-width exponents with a deterministic multiword splitmix64 stream and emits version-3 records containing four little-endian 64-bit limbs for each value, cofactor, and exponent. `check_mp_engine.py` checks the small-field legacy stream, packed round trips, candidate/factorization identities, cofactor mapping, and 512 relations on each of the 128-, 192-, and 256-bit probable-safe-prime test fields.
+`mp_engine.py` extends the correctness reference through 2048-bit prime fields. It samples full-width exponents with a deterministic multiword splitmix64 stream and emits version-3 records with four limbs through 256 bits, version-4 records with eight limbs through 512 bits, version-5 records with sixteen limbs through 1024 bits, or version-6 records with thirty-two limbs above 1024 bits. `check_mp_engine.py` checks the small-field legacy stream, packed round trips, candidate/factorization identities, cofactor mapping, and 512 relations on each of the 128-, 192-, 256-, 384-, 512-, 768-, 1024-, 1536-, and 2048-bit probable-safe-prime test fields. The 1536/2048-bit fixtures are the RFC 3526 safe primes; their full-group test generators are 31 and 11, respectively. The v3 CUDA backends remain capped at 256 bits, v4 at 512 bits, and v5 at 1024 bits.
 
-This is a correctness milestone, not a higher-field speedup claim. `c/dlp_engine_mp.c` writes matching v3 records through 256 bits using four-limb values, explicit 512-bit products, and overflow-safe modular reduction; `check_mp_c_engine.py` proves exact C/Python record identity on the small control and all three high-field sizes. The legacy C and CUDA engines still use version 1/version 2 and remain limited to 64-bit values and exponents. Tuned multi-limb arithmetic and all v3 CUDA arithmetic remain open backend gates.
+`c/dlp_engine_mp.c` writes matching v3 records through 256 bits using four-limb values and explicit 512-bit products. Odd-modulus exponentiation uses Montgomery reduction, with the original bitwise path retained for ordinary products and even moduli. `check_mp_c_engine.py` proves exact C/Python record identity on the small control and all three high-field sizes. The legacy C and CUDA engines still use version 1/version 2 and remain limited to 64-bit values and exponents; the separate v3 backends below do not change those legacy paths.
+
+`c/dlp_engine_mp8.c` extends the compiled-C backend to 384/512 bits using eight-limb values, 1,024-bit products, and Montgomery reduction. `check_mp8_c_engine.py` proves exact C/Python v4 identity on both high-field sizes and semantic identity on the small control. A 4,096-candidate 512-bit run took 0.800 seconds with zero overflows and zero false mapped relations. This is a single-host correctness/performance measurement, not a higher-field DLP solve.
+
+`c/dlp_engine_mp16.c` extends it to 768/1024 bits with sixteen-limb values, 2,048-bit products, and Montgomery reduction. `check_mp16_c_engine.py` proves exact C/Python v5 identity on both high-field sizes and semantic identity on the small control. A 4,096-candidate 1024-bit run took 4.377 seconds with zero overflows and zero false mapped relations. This is a single-host correctness/performance measurement, not a higher-field DLP solve.
+
+`c/dlp_engine_mp32.c` extends it to 1536/2048 bits with thirty-two-limb values, 4,096-bit products, and Montgomery reduction. `check_mp32_c_engine.py` proves exact C/Python v6 identity on both sizes and semantic identity on the small control. A 4,096-candidate 2048-bit run took 44.196 seconds with zero overflows. This is a single-host correctness/performance measurement, not a higher-field DLP solve. No v6 CUDA or scheduler backend exists yet.
+
+A local 4,096-candidate 256-bit run dropped from 11.208 seconds with bitwise exponentiation to 0.160 seconds with Montgomery exponentiation (about 70x), with exact record identity and zero false mapped relations in both cases. This is a single-host arithmetic improvement, not a DLP complexity or cross-hardware claim.
 
 ### Compiled-C engine
 
-`c/dlp_engine.c` is the CPU baseline that makes GPU claims meaningful: same deterministic splitmix64 stream as the CUDA kernel, packed relation output (version 1 for `p < 2^32`, version 2 wide uint64 records above), sieve-generated factor bases up to 65,536 primes, `__uint128_t` mul-mod for 40-60-bit primes. `check_c_engine.py` proves byte-identity with the Python reference and self-consistency on the ladder. The separate `c/dlp_engine_mp.c` path favors straightforward 256-bit correctness over speed.
+`c/dlp_engine.c` is the CPU baseline that makes GPU claims meaningful: same deterministic splitmix64 stream as the CUDA kernel, packed relation output (version 1 for `p < 2^32`, version 2 wide uint64 records above), sieve-generated factor bases up to 65,536 primes, `__uint128_t` mul-mod for 40-60-bit primes. `check_c_engine.py` proves byte-identity with the Python reference and self-consistency on the ladder. The separate `c/dlp_engine_mp.c` path uses Montgomery reduction for odd-modulus exponentiation.
 
 ### CUDA kernel
 
@@ -76,6 +84,38 @@ This is a correctness milestone, not a higher-field speedup claim. `c/dlp_engine
 - pinned host allocation and asynchronous H2D/D2H DMA.
 
 The kernel does not materialize pair-product tables. Repeated cofactor reuse is handled by the bounded host cache.
+
+### Standalone 256-bit CUDA collector
+
+`cuda/dlp_collect_mp.cu` ports the C backend's four-limb Montgomery arithmetic to one CUDA thread per candidate and writes version-3 records by candidate index, preserving exact stream order. `check_cuda_mp.py` runs the shared identity gate on the small control and all three high-field sizes. The Makefile builds both `sm_86` machine code and PTX so the standalone executable can run through JIT on the local RTX 5070 Ti despite the older CUDA 12.0 toolkit.
+
+This is the standalone subprocess backend. Its exact-output checks cover 128/192/256 bits. A local 4,096-candidate 256-bit run took 0.001736 seconds in the kernel and 0.0788 seconds for the complete subprocess, compared with 0.160 seconds in the Montgomery C process, with exact record identity and zero false mapped relations. Kernel time excludes launch, transfer, and host work; these single-host measurements are not a DLP complexity or cross-hardware claim.
+
+### Standalone 512-bit CUDA collector
+
+`cuda/dlp_collect_mp8.cu` extends the standalone kernel to eight-limb values, 1,024-bit products, and version-4 records at 384/512 bits. `check_cuda_mp8.py` proves exact CUDA/Python identity on both sizes. A local 4,096-candidate 512-bit run took 0.006564 seconds in the kernel and 0.0998 seconds for the complete subprocess, compared with 0.800 seconds in the eight-limb C process, with exact record identity and zero false mapped relations. This is a standalone correctness/performance result, not a higher-field DLP solve.
+
+### Standalone 1024-bit CUDA collector
+
+`cuda/dlp_collect_mp16.cu` extends the standalone kernel to sixteen-limb values, 2,048-bit products, and version-5 records at 768/1024 bits. `check_cuda_mp16.py` proves exact CUDA/Python identity on both sizes. A local 4,096-candidate 1024-bit run took 0.068443 seconds in the kernel and 0.208 seconds for the complete subprocess, compared with 4.377 seconds in the sixteen-limb C process, with exact record identity and zero false mapped relations. This is a standalone correctness/performance result, not a higher-field DLP solve.
+
+### Persistent sixteen-limb CUDA library
+
+`cuda/dlp_library_mp16.cu` exposes the v5 kernel through `dlp_mp16_create`, `dlp_mp16_collect`, and `dlp_mp16_destroy`. `CudaMp16RelationCollector` in `cuda_library.py` passes sixteen-limb parameters through `ctypes`, reuses device and pinned-host buffers, and warms up once per context. `check_cuda_mp16_library.py` verifies two collections per case on one context against Python at 768 and 1024 bits.
+
+Three repeated 4,096-candidate 1024-bit calls took 0.0662–0.0702 seconds of Python wall time each; the last reported 0.065230 seconds of kernel time and 0.000233 seconds of transfer time. Output matched Python exactly with zero false mapped relations. The scheduler supports this library through `--cuda-mp16-library`; `check_scheduler_mp16.py` verifies 512 relations on each of the 768- and 1024-bit fields in collection-only mode. This is not a full high-field DLP solve.
+
+### Persistent eight-limb CUDA library
+
+`cuda/dlp_library_mp8.cu` exposes the v4 kernel through `dlp_mp8_create`, `dlp_mp8_collect`, and `dlp_mp8_destroy`. `CudaMp8RelationCollector` in `cuda_library.py` passes eight-limb parameters through `ctypes`, reuses device and pinned-host buffers, and warms up once per context. `check_cuda_mp8_library.py` verifies two collections per case on one context against Python at 384 and 512 bits.
+
+Three repeated 4,096-candidate 512-bit calls took 0.00644–0.00884 seconds of Python wall time each; the last reported 0.005592 seconds of kernel time and 0.000187 seconds of transfer time. Output matched Python exactly with zero false mapped relations. The scheduler supports this library through `--cuda-mp8-library`; collection-only mode does not constitute a full high-field DLP solve.
+
+### Persistent multi-precision CUDA library
+
+`cuda/dlp_library_mp.cu` exposes the same arithmetic through `dlp_mp_create`, `dlp_mp_collect`, and `dlp_mp_destroy`. `CudaMpRelationCollector` in `cuda_library.py` passes four-limb parameters through `ctypes`, reuses device and pinned-host buffers, and warms up once per context. `check_cuda_mp_library.py` verifies two collections per case on one context against Python, including relation and cofactor checks.
+
+Three repeated 4,096-candidate 256-bit calls took 0.00157–0.00254 seconds of Python wall time each; the last reported 0.001229 seconds of kernel time and 0.000113 seconds of transfer time. Output matched Python exactly with zero false mapped relations. The scheduler supports this library through `--cuda-mp-library`; collection-only mode does not constitute a full high-field DLP solve.
 
 ### Persistent CUDA library
 
@@ -110,7 +150,7 @@ header: 11 uint32 fields + 3 doubles
 relation: value, cofactor, a, b, count, 64 cols, 64 exps
 ```
 
-Version 1 uses 32-bit scalar fields, version 2 uses 64-bit scalar fields, and version 3 uses four-limb scalar fields through 256 bits. The shared parser and cofactor mapper decode all three versions; accelerated v3 writers are not implemented yet.
+Version 1 uses 32-bit scalar fields, version 2 uses 64-bit scalar fields, version 3 uses four-limb scalar fields through 256 bits, version 4 uses eight-limb scalar fields through 512 bits, version 5 uses sixteen-limb scalar fields through 1024 bits, and version 6 uses thirty-two-limb scalar fields through 2048 bits. The shared parser and cofactor mapper decode all six versions. Version-3 writers exist in the Python reference, compiled C, standalone CUDA, and persistent CUDA paths; version 4 writers exist in the Python reference, the eight-limb compiled-C backend, and the standalone and persistent CUDA collectors; version 5 writers exist in the Python reference, the sixteen-limb compiled-C backend, and the standalone and persistent CUDA collectors; version 6 writers exist in the Python reference and thirty-two-limb compiled-C backend.
 
 ### Scheduler
 
@@ -124,6 +164,16 @@ Version 1 uses 32-bit scalar fields, version 2 uses 64-bit scalar fields, and ve
 - append-only CSR relation arena;
 - independent finite-field verification during arena insertion;
 - sparse target projection.
+
+`--cuda-mp-library` selects the persistent v3 collector, independently of the legacy `--cuda-library` option. `--collect-only` still builds and verifies the CSR arena but returns with `solver: not-run` before target projection or group-order factorization. `check_scheduler_mp.py` verifies 512 relations this way on each of the 128- and 256-bit fields. This makes high-field relation collection executable without implying that the existing full solver scales to those fields. `--cuda-mp8-library` selects the persistent v4 collector; `check_scheduler_mp8.py` verifies 512 relations on each of the 384- and 512-bit fields with the same rank deficit. `--cuda-mp16-library` selects the persistent v5 collector; `check_scheduler_mp16.py` verifies 512 relations on each of the 768- and 1024-bit fields with the same rank deficit.
+
+`--group-order` changes the relation modulus, and `--order-factors` supplies pairwise-coprime prime factors without trial factorization of `p-1`. The explicit-factor small control recovers scalar 796. On order-\(q\) subgroup tests from 128 through 1024 bits, collection verifies but the matrix is underdetermined because high-field cofactors are essentially unique; the scheduler reports `status: underdetermined` and `solver: insufficient-rank` instead of trying to enumerate the entire residue class. `check_scheduler_mp_solve.py` accepts a library option and field-size list, and the v5 target exercises the full path at 768 and 1024 bits. No high-field scalar recovery is claimed.
+
+For an explicitly supplied single prime factor, the scheduler reuses one prime-field reduction to report `matrix_rank`, `unknowns`, `nonpivot_columns`, `target_pivot`, and `target_identifiable`. Every high-field check measures rank 512 of 538 with 26 non-pivot columns and no target pivot. Composite-order controls keep separate per-factor elimination rather than incorrectly reusing a composite-modulus inverse.
+
+`--until-identifiable` checks the verified matrix after each batch and stops early only when the target is identifiable. `--candidates` is now the total cap, while `--batch-size` is the per-batch count; prior cofactor columns are carried across batches instead of being mistaken for a changed factor base. The order-11 control stops after one batch and recovers scalar 7. All high-field adaptive checks, including 768 and 1024 bits, exhaust four batches and retain the same rank deficit, so adaptive stopping does not hide an underdetermined result.
+
+`--cofactor-pair-closure` checks whether a new residual factors exactly into two already-known cofactors before adding another column. The synthetic residual sequence 5, 7, 35 closes correctly without a third cofactor column. On the real 128- and 256-bit runs it finds zero pair closures and leaves the same 26 non-pivot columns, so large-prime pairing does not resolve the measured connectivity problem.
 
 A `--mode ecdlp` path integrates the BRDG oracle.
 
@@ -216,11 +266,21 @@ make bench-ladder        # gate (b), 40/48/56-bit ladder, 3 trials, fixed vs bou
 
 Reports land in `data/c/` (`benchmark_c_p2311.json`, `benchmark_c_large.json`, `benchmark_ladder.json`); the identity check is `check_c_engine.py`.
 
-Generate version-3 relation streams locally with either backend through 256 bits:
+Generate v3 streams locally with Python, C, or CUDA through 256 bits, v4 streams through 512 bits, v5 streams through 1024 bits, or v6 streams with Python/C through 2048 bits, and check the persistent CUDA context:
 
 ```bash
+python3 mp_engine.py --prime-bits 2048 --bound 97 --candidates 4096 --output data/local/mp_2048.bin
+build/dlp_engine_mp32 --p 32317006071311007300338913926423828248817941241140239112842009751400741706634354222619689417363569347117901737909704191754605873209195028853758986185622153212175412514901774520270235796078236248884246189477587641105928646099411723245426622522193230540919037680524235519125679715870117001058055877651038861847280257976054903569732561526167081339361799541336476559160368317896729073178384589680639671900977202194168647225871031411336429319536193471636533209717077448227988588565369208645296636077250268955505928362751121174096972998068410554359584866583291642136218231078990999448652468262416972035911852507045361090559 --g 11 --h 796 --bound 97 --candidates 4096 --output data/local/mp32_c_2048.bin
+python3 mp_engine.py --prime-bits 1024 --bound 97 --candidates 4096 --output data/local/mp_1024.bin
+build/dlp_engine_mp16 --p 89884656743115795386465259539451236680898848947115328636715040578866337902750481566354238661203768010560056939935696678829394884407208311246423715319737062188883946712432742638151109800623047059726541476042502884419075341171231440736956555270413618581675255342293149119973622969239858152417678164812113740223 --g 5 --h 796 --bound 97 --candidates 4096 --output data/local/mp16_c_1024.bin
+build/dlp_collect_mp16 --p 89884656743115795386465259539451236680898848947115328636715040578866337902750481566354238661203768010560056939935696678829394884407208311246423715319737062188883946712432742638151109800623047059726541476042502884419075341171231440736956555270413618581675255342293149119973622969239858152417678164812113740223 --g 5 --h 796 --bound 97 --candidates 4096 --output data/local/cuda_mp16_1024.bin
+python3 mp_engine.py --prime-bits 512 --bound 97 --candidates 4096 --output data/local/mp_512.bin
+build/dlp_engine_mp8 --p 6703903964971298549787012499102923063739682910296196688861780721860882015036773488400937149083451713845015929093243025426876941405973284973216824503043347 --g 2 --h 796 --bound 97 --candidates 4096 --output data/local/mp8_c_512.bin
+build/dlp_collect_mp8 --p 6703903964971298549787012499102923063739682910296196688861780721860882015036773488400937149083451713845015929093243025426876941405973284973216824503043347 --g 2 --h 796 --bound 97 --candidates 4096 --output data/local/cuda_mp8_512.bin
 python3 mp_engine.py --prime-bits 256 --bound 97 --candidates 4096 --output data/local/mp_256.bin
 build/dlp_engine_mp --p 57896044618658097711785492504343953926634992332820282019728792003956565016447 --g 5 --h 796 --bound 97 --candidates 4096 --output data/local/mp_c_256.bin
+make mp32-c-check mp16-c-check cuda-mp16-check cuda-mp16-library-check scheduler-mp16-check scheduler-mp16-solve-check scheduler-mp16-adaptive-check mp8-c-check cuda-mp8-check cuda-mp8-library-check cuda-mp-check cuda-mp-library-check scheduler-mp8-check scheduler-mp-check scheduler-mp-solve-check scheduler-mp-adaptive-check cofactor-pair-check
+build/dlp_collect_mp --p 57896044618658097711785492504343953926634992332820282019728792003956565016447 --g 5 --h 796 --bound 97 --candidates 4096 --output data/local/cuda_mp_256.bin
 ```
 
 ### Full finite-field pipeline
