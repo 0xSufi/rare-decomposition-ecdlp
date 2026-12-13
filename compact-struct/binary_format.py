@@ -10,11 +10,13 @@ VERSION_MP = 3
 VERSION_MP8 = 4
 VERSION_MP16 = 5
 VERSION_MP32 = 6
+VERSION_MP64 = 7
 FB_MAX = 64
 MP_LIMBS = 4
 MP8_LIMBS = 8
 MP16_LIMBS = 16
 MP32_LIMBS = 32
+MP64_LIMBS = 64
 UINT64_MASK = (1 << 64) - 1
 
 HEADER_DTYPE = np.dtype([
@@ -94,6 +96,16 @@ RELATION_DTYPE_MP32 = np.dtype([
     ("exps", "<i4", (FB_MAX,)),
 ])
 
+RELATION_DTYPE_MP64 = np.dtype([
+    ("value", "<u8", (MP64_LIMBS,)),
+    ("cofactor", "<u8", (MP64_LIMBS,)),
+    ("a", "<u8", (MP64_LIMBS,)),
+    ("b", "<u8", (MP64_LIMBS,)),
+    ("count", "<u4"),
+    ("cols", "<u4", (FB_MAX,)),
+    ("exps", "<i4", (FB_MAX,)),
+])
+
 
 def relation_dtype(version=1):
     version = int(version)
@@ -109,6 +121,8 @@ def relation_dtype(version=1):
         return RELATION_DTYPE_MP16
     if version == VERSION_MP32:
         return RELATION_DTYPE_MP32
+    if version == VERSION_MP64:
+        return RELATION_DTYPE_MP64
     raise ValueError(f"unsupported relation version: {version}")
 
 

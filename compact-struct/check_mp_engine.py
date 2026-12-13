@@ -119,7 +119,7 @@ def main():
             raise SystemExit(f"p{bits} cofactor mapping rejected a valid relation")
         print(f"p{bits}: {CANDIDATES} full-width relations verified")
 
-    print("mp-engine identity and 128/192/256/384/512/768/1024/1536/2048-bit checks passed")
+    print("mp-engine identity and 128/192/256/384/512/768/1024/1536/2048/3072/4096-bit checks passed")
 
 
 if __name__ == "__main__":

@@ -10,17 +10,20 @@ import numpy as np
 
 from binary_format import (HEADER_DTYPE, RELATION_DTYPE, RELATION_DTYPE_MP,
                            RELATION_DTYPE_MP8, RELATION_DTYPE_MP16,
-                           RELATION_DTYPE_MP32, RELATION_DTYPE_WIDE, VERSION,
-                           VERSION_MP, VERSION_MP8, VERSION_MP16, VERSION_MP32,
-                           VERSION_WIDE, read_relation_binary, relation_dtype,
-                           relation_int, record_size, write_relation_binary)
+                           RELATION_DTYPE_MP32, RELATION_DTYPE_MP64,
+                           RELATION_DTYPE_WIDE, VERSION, VERSION_MP, VERSION_MP8,
+                           VERSION_MP16, VERSION_MP32, VERSION_MP64, VERSION_WIDE,
+                           read_relation_binary, relation_dtype, relation_int,
+                           record_size, write_relation_binary)
 from finder import Relation, RelationStore, solve_relations
 
 
 def write_binary(path, data):
     primes = np.asarray(data["factor_base"], dtype="<u4")
     relations = np.asarray(data["relations"])
-    if relations.dtype == RELATION_DTYPE_MP32:
+    if relations.dtype == RELATION_DTYPE_MP64:
+        version = np.uint32(VERSION_MP64)
+    elif relations.dtype == RELATION_DTYPE_MP32:
         version = np.uint32(VERSION_MP32)
     elif relations.dtype == RELATION_DTYPE_MP16:
         version = np.uint32(VERSION_MP16)
@@ -149,6 +152,49 @@ def build_columns(data, p, max_columns, initial_columns=None,
         stats["retained"] += 1
         rows.append((a, b, coefficients))
     return columns, cofactor_map, rows, stats
+
+
+def filter_singleton_cofactors(columns, rows, factor_base_count):
+    current = list(rows)
+    passes = 0
+    while True:
+        counts = {}
+        for _, _, coefficients in current:
+            for column in coefficients:
+                if column >= factor_base_count:
+                    counts[column] = counts.get(column, 0) + 1
+        filtered = [
+            row for row in current
+            if all(column < factor_base_count or counts.get(column, 0) >= 2
+                   for column in row[2])
+        ]
+        passes += 1
+        if len(filtered) == len(current):
+            break
+        current = filtered
+    used = {
+        column for _, _, coefficients in current for column in coefficients
+        if column >= factor_base_count
+    }
+    dynamic = [column for column in range(factor_base_count, len(columns))
+               if column in used]
+    remapping = {old: factor_base_count + new for new, old in enumerate(dynamic)}
+    filtered_rows = []
+    for a, b, coefficients in current:
+        filtered_rows.append((a, b, {
+            column if column < factor_base_count else remapping[column]: value
+            for column, value in coefficients.items()
+        }))
+    filtered_columns = (list(columns[:factor_base_count]) +
+                        [columns[column] for column in dynamic])
+    stats = {
+        "input_rows": len(rows),
+        "output_rows": len(filtered_rows),
+        "removed_rows": len(rows) - len(filtered_rows),
+        "removed_columns": len(columns) - len(filtered_columns),
+        "passes": passes,
+    }
+    return filtered_columns, filtered_rows, stats
 
 
 def solve_rows(p, g, h, columns, rows, target_index):
