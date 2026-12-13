@@ -6,7 +6,10 @@ import numpy as np
 MAGIC = 0x444c5031
 VERSION = 1
 VERSION_WIDE = 2
+VERSION_MP = 3
 FB_MAX = 64
+MP_LIMBS = 4
+UINT64_MASK = (1 << 64) - 1
 
 HEADER_DTYPE = np.dtype([
     ("magic", "<u4"),
@@ -45,13 +48,46 @@ RELATION_DTYPE_WIDE = np.dtype([
     ("exps", "<i4", (FB_MAX,)),
 ])
 
+RELATION_DTYPE_MP = np.dtype([
+    ("value", "<u8", (MP_LIMBS,)),
+    ("cofactor", "<u8", (MP_LIMBS,)),
+    ("a", "<u8", (MP_LIMBS,)),
+    ("b", "<u8", (MP_LIMBS,)),
+    ("count", "<u4"),
+    ("cols", "<u4", (FB_MAX,)),
+    ("exps", "<i4", (FB_MAX,)),
+])
+
 
 def relation_dtype(version=1):
-    return RELATION_DTYPE if int(version) == 1 else RELATION_DTYPE_WIDE
+    version = int(version)
+    if version == VERSION:
+        return RELATION_DTYPE
+    if version == VERSION_WIDE:
+        return RELATION_DTYPE_WIDE
+    if version == VERSION_MP:
+        return RELATION_DTYPE_MP
+    raise ValueError(f"unsupported relation version: {version}")
 
 
 def record_size(version=1):
-    return RELATION_DTYPE.itemsize if int(version) == 1 else RELATION_DTYPE_WIDE.itemsize
+    return relation_dtype(version).itemsize
+
+
+def relation_int(value):
+    """Decode either a scalar record field or a little-endian limb array."""
+    if np.asarray(value).ndim == 0:
+        return int(value)
+    return sum(int(limb) << (64 * index)
+               for index, limb in enumerate(value))
+
+
+def int_to_limbs(value, limbs=MP_LIMBS):
+    value = int(value)
+    if value < 0 or value >= 1 << (64 * limbs):
+        raise ValueError(f"integer does not fit in {limbs} limbs")
+    return [(value >> (64 * index)) & UINT64_MASK
+            for index in range(limbs)]
 
 
 def make_relation_array(candidates):

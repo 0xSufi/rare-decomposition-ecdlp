@@ -8,16 +8,19 @@ import time
 
 import numpy as np
 
-from binary_format import (HEADER_DTYPE, RELATION_DTYPE, RELATION_DTYPE_WIDE,
-                           VERSION, VERSION_WIDE, read_relation_binary,
-                           relation_dtype, record_size, write_relation_binary)
+from binary_format import (HEADER_DTYPE, RELATION_DTYPE, RELATION_DTYPE_MP,
+                           RELATION_DTYPE_WIDE, VERSION, VERSION_MP, VERSION_WIDE,
+                           read_relation_binary, relation_dtype, relation_int,
+                           record_size, write_relation_binary)
 from finder import Relation, RelationStore, solve_relations
 
 
 def write_binary(path, data):
     primes = np.asarray(data["factor_base"], dtype="<u4")
     relations = np.asarray(data["relations"])
-    if relations.dtype == RELATION_DTYPE_WIDE:
+    if relations.dtype == RELATION_DTYPE_MP:
+        version = np.uint32(VERSION_MP)
+    elif relations.dtype == RELATION_DTYPE_WIDE:
         version = np.uint32(VERSION_WIDE)
     else:
         relations = relations.astype(RELATION_DTYPE)
@@ -73,10 +76,10 @@ def build_columns(data, p, max_columns):
     }
     rows = []
     for relation in data["relations"]:
-        a = int(relation["a"])
-        b = int(relation["b"])
-        x = int(relation["value"])
-        cofactor = int(relation["cofactor"])
+        a = relation_int(relation["a"])
+        b = relation_int(relation["b"])
+        x = relation_int(relation["value"])
+        cofactor = relation_int(relation["cofactor"])
         count = int(relation["count"])
         coefficients = {}
         product = 1
