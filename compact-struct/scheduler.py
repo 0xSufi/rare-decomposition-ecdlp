@@ -12,11 +12,13 @@ import tempfile
 import threading
 import time
 
-from cuda_harness import (build_columns, filter_singleton_cofactors, parse_binary,
-                          write_binary)
+from cuda_harness import (build_columns, close_cofactor_gcds,
+                          filter_singleton_cofactors, parse_binary, write_binary)
 from cuda_library import (CudaMp16RelationCollector, CudaMp32RelationCollector,
-                          CudaMp64RelationCollector, CudaMp8RelationCollector,
-                          CudaMpRelationCollector, CudaRelationCollector)
+                          CudaMp64RelationCollector, CudaMp128RelationCollector,
+                          CudaMp256RelationCollector, CudaMp8RelationCollector,
+                          CudaMpRelationCollector,
+                          CudaRelationCollector)
 from cpu_engine import collect_cpu
 from ecdlp_engine import collect_relations as collect_ecdlp, solve_collection as solve_ecdlp
 from relation_oracle import Arithmetic, Curve
@@ -36,11 +38,13 @@ def fpga_available(xclbin):
 
 
 class RelationIntake:
-    def __init__(self, p, max_columns, close_cofactor_pairs=False, filter_singletons=False):
+    def __init__(self, p, max_columns, close_cofactor_pairs=False,
+                 filter_singletons=False, close_gcds=False):
         self.p = p
         self.max_columns = max_columns
         self.close_cofactor_pairs = close_cofactor_pairs
         self.filter_singletons = filter_singletons
+        self.close_gcds = close_gcds
         self.filter_stats = None
         self.factor_base_count = 0
         self.lock = threading.Lock()
@@ -50,6 +54,7 @@ class RelationIntake:
         self.stats = {
             "probes": 0, "hits": 0, "new": 0, "discarded": 0,
             "false": 0, "retained": 0, "smooth": 0, "pair_closures": 0,
+            "gcd_relations": 0, "gcd_splits": 0, "gcd_terms": 0,
         }
 
     def retained_bytes(self):
@@ -75,11 +80,16 @@ class RelationIntake:
             self.cofactor_map = {value: index for index, value in enumerate(self.columns)}
 
     def solver_view(self):
+        columns, rows = self.columns, self.rows
+        if self.close_gcds:
+            columns, rows, gcd_stats = close_cofactor_gcds(
+                columns, rows, self.factor_base_count)
+            self.stats.update(gcd_stats)
         if not self.filter_singletons:
             self.filter_stats = None
-            return self.columns, self.rows
+            return columns, rows
         columns, rows, self.filter_stats = filter_singleton_cofactors(
-            self.columns, self.rows, self.factor_base_count)
+            columns, rows, self.factor_base_count)
         return columns, rows
 
     def add_batch(self, data):
@@ -143,7 +153,15 @@ def collect(args):
         devices.append("cpu")
     if args.device in ("cuda", "all"):
         batch_capacity = min(args.candidates, args.batch_size)
-        if args.cuda_mp64_library:
+        if args.cuda_mp256_library:
+            cuda_collector = CudaMp256RelationCollector(
+                args.cuda_mp256_library, batch_capacity)
+            devices.append("cuda")
+        elif args.cuda_mp128_library:
+            cuda_collector = CudaMp128RelationCollector(
+                args.cuda_mp128_library, batch_capacity)
+            devices.append("cuda")
+        elif args.cuda_mp64_library:
             cuda_collector = CudaMp64RelationCollector(
                 args.cuda_mp64_library, batch_capacity)
             devices.append("cuda")
@@ -176,7 +194,8 @@ def collect(args):
 
     intake = RelationIntake(
         args.p, args.max_columns, close_cofactor_pairs=args.cofactor_pair_closure,
-        filter_singletons=args.filter_singleton_cofactors)
+        filter_singletons=args.filter_singleton_cofactors,
+        close_gcds=args.cofactor_gcd_closure)
     order = args.group_order or args.p - 1
     order_factors = (tuple(int(value) for value in args.order_factors.split(","))
                      if args.order_factors else None)
@@ -185,10 +204,11 @@ def collect(args):
         columns, rows = intake.solver_view()
         unknowns = len(columns) + 1
         target_column = len(columns)
-        arena = CsrRelationArena(order, tuple(columns), args.p, args.g, args.h)
+        arena = CsrRelationArena(
+            order, tuple(columns), args.p, args.g, args.h, verification_modulus=args.p - 1)
         for a, b, coefficients in rows:
             row = dict(coefficients)
-            target_coefficient = (-b) % order
+            target_coefficient = -b
             if target_coefficient:
                 row[target_column] = row.get(target_column, 0) + target_coefficient
             arena.append(row, a)
@@ -397,12 +417,18 @@ def main():
         "--cuda-mp32-library", help="persistent thirty-two-limb CUDA shared library")
     library_group.add_argument(
         "--cuda-mp64-library", help="persistent sixty-four-limb CUDA shared library")
+    library_group.add_argument(
+        "--cuda-mp128-library", help="persistent 128-limb CUDA shared library")
+    library_group.add_argument(
+        "--cuda-mp256-library", help="persistent 256-limb CUDA shared library")
     parser.add_argument("--collect-only", action="store_true",
                         help="verify collected relations but do not run target projection")
     parser.add_argument("--until-identifiable", action="store_true",
                         help="continue batches until the target is identifiable or the cap is reached")
     parser.add_argument("--cofactor-pair-closure", action="store_true",
                         help="reuse pairs of known cofactors before adding new columns")
+    parser.add_argument("--cofactor-gcd-closure", action="store_true",
+                        help="split large cofactors into shared gcd factors across relations")
     parser.add_argument("--filter-singleton-cofactors", action="store_true",
                         help="discard relations that cannot form large-prime collisions")
     parser.add_argument("--fpga-runner", default="./fpga_runner")

@@ -3,6 +3,7 @@
 
 import argparse
 import json
+import math
 import sys
 import time
 
@@ -161,6 +162,55 @@ def build_columns(data, p, max_columns, initial_columns=None,
         stats["retained"] += 1
         rows.append((a, b, coefficients))
     return columns, cofactor_map, rows, stats
+
+
+def close_cofactor_gcds(columns, rows, factor_base_count):
+    closed = list(columns[:factor_base_count])
+    closed_rows = []
+    stats = {"gcd_relations": 0, "gcd_splits": 0, "gcd_terms": 0}
+    for a, b, coefficients in rows:
+        pending = [(columns[column], exponent)
+                   for column, exponent in coefficients.items()
+                   if column >= factor_base_count]
+        current = {column: exponent for column, exponent in coefficients.items()
+                   if column < factor_base_count}
+        relation_shared = False
+        for residual, pending_exponent in pending:
+            for column in range(factor_base_count, len(closed)):
+                if residual == 1:
+                    break
+                factor = closed[column]
+                common = math.gcd(residual, factor)
+                if common == 1:
+                    continue
+                relation_shared = True
+                if common < factor:
+                    quotient = factor // common
+                    closed[column] = common
+                    quotient_column = len(closed)
+                    closed.append(quotient)
+                    for _, _, previous in closed_rows:
+                        if column in previous:
+                            previous[quotient_column] = (
+                                previous.get(quotient_column, 0) + previous[column])
+                    if column in current:
+                        current[quotient_column] = (
+                            current.get(quotient_column, 0) + current[column])
+                    stats["gcd_splits"] += 1
+                exponent = 0
+                while residual % common == 0:
+                    residual //= common
+                    exponent += 1
+                current[column] = (
+                    current.get(column, 0) + exponent * pending_exponent)
+                stats["gcd_terms"] += 1
+            if residual > 1:
+                current[len(closed)] = pending_exponent
+                closed.append(residual)
+        if relation_shared:
+            stats["gcd_relations"] += 1
+        closed_rows.append((a, b, current))
+    return closed, closed_rows, stats
 
 
 def filter_singleton_cofactors(columns, rows, factor_base_count):

@@ -8,8 +8,10 @@ import sys
 class CsrRelationArena:
     """Append-only CSR relation storage with independent group verification."""
 
-    def __init__(self, modulus, factor_base, p=None, g=None, h=None):
+    def __init__(self, modulus, factor_base, p=None, g=None, h=None,
+                 verification_modulus=None):
         self.modulus = modulus
+        self.verification_modulus = verification_modulus or modulus
         self.factor_base = tuple(factor_base)
         self.p = p
         self.g = g
@@ -27,10 +29,11 @@ class CsrRelationArena:
         if self.p is not None:
             unknown = len(self.factor_base)
             left = 1
-            for column, coefficient in row.items():
+            for column, coefficient in coefficients.items():
                 base = self.factor_base[column] if column < unknown else self.h
-                left = left * pow(int(base), coefficient, self.p) % self.p
-            if left != pow(self.g, int(rhs) % self.modulus, self.p):
+                left = left * pow(int(base), int(coefficient) % self.verification_modulus,
+                                  self.p) % self.p
+            if left != pow(self.g, int(rhs) % self.verification_modulus, self.p):
                 self.verification_failures += 1
                 return False
         start = len(self.columns)

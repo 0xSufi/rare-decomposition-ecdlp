@@ -34,6 +34,7 @@ def main():
     library_option = sys.argv[2] if len(sys.argv) > 2 else "--cuda-mp-library"
     field_sizes = (tuple(int(bits) for bits in sys.argv[3].split(","))
                    if len(sys.argv) > 3 else (128, 256))
+    candidates = int(sys.argv[4]) if len(sys.argv) > 4 else CANDIDATES
     small = run_scheduler(library, 2311, 3, 1142, 796, 2310,
                           (2, 3, 5, 7, 11), 4096, 256, library_option)
     if (small["status"] != "complete" or small["scalar"] != 796 or
@@ -49,17 +50,17 @@ def main():
         generator = pow(full_generator, 2, p)
         target = pow(generator, 796, p)
         report = run_scheduler(library, p, generator, target, 796, q, (q,),
-                               CANDIDATES, 25 + CANDIDATES, library_option)
+                               candidates, 25 + candidates, library_option)
         if report["status"] != "underdetermined" or report["solver"] != "insufficient-rank":
             raise SystemExit(f"p{bits} did not report rank insufficiency: {report}")
-        if report["verified_relations"] != CANDIDATES or report["false_relations"] != 0:
+        if report["verified_relations"] != candidates or report["false_relations"] != 0:
             raise SystemExit(f"p{bits} relation verification failed: {report}")
         if report["candidates"] != 0 or report["verified"] != 0 or report["scalar"] is not None:
             raise SystemExit(f"p{bits} fabricated a scalar result: {report}")
         projection = report["projection"]
         expected = {
-            "rows": CANDIDATES, "matrix_rank": CANDIDATES,
-            "unknowns": 26 + CANDIDATES, "nonpivot_columns": 26,
+            "rows": candidates, "matrix_rank": candidates,
+            "unknowns": 26 + candidates, "nonpivot_columns": 26,
             "target_pivot": False, "target_identifiable": False,
             "inconsistent": False,
         }
