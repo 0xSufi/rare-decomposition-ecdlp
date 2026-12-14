@@ -11,8 +11,11 @@ import numpy as np
 from binary_format import (HEADER_DTYPE, RELATION_DTYPE, RELATION_DTYPE_MP,
                            RELATION_DTYPE_MP8, RELATION_DTYPE_MP16,
                            RELATION_DTYPE_MP32, RELATION_DTYPE_MP64,
-                           RELATION_DTYPE_WIDE, VERSION, VERSION_MP, VERSION_MP8,
-                           VERSION_MP16, VERSION_MP32, VERSION_MP64, VERSION_WIDE,
+                           RELATION_DTYPE_MP128, RELATION_DTYPE_MP256,
+                           RELATION_DTYPE_MP512, RELATION_DTYPE_WIDE, VERSION,
+                           VERSION_MP, VERSION_MP8, VERSION_MP16, VERSION_MP32,
+                           VERSION_MP64, VERSION_MP128, VERSION_MP256, VERSION_MP512,
+                           VERSION_WIDE,
                            read_relation_binary, relation_dtype, relation_int,
                            record_size, write_relation_binary)
 from finder import Relation, RelationStore, solve_relations
@@ -21,7 +24,13 @@ from finder import Relation, RelationStore, solve_relations
 def write_binary(path, data):
     primes = np.asarray(data["factor_base"], dtype="<u4")
     relations = np.asarray(data["relations"])
-    if relations.dtype == RELATION_DTYPE_MP64:
+    if relations.dtype == RELATION_DTYPE_MP512:
+        version = np.uint32(VERSION_MP512)
+    elif relations.dtype == RELATION_DTYPE_MP256:
+        version = np.uint32(VERSION_MP256)
+    elif relations.dtype == RELATION_DTYPE_MP128:
+        version = np.uint32(VERSION_MP128)
+    elif relations.dtype == RELATION_DTYPE_MP64:
         version = np.uint32(VERSION_MP64)
     elif relations.dtype == RELATION_DTYPE_MP32:
         version = np.uint32(VERSION_MP32)

@@ -11,12 +11,18 @@ VERSION_MP8 = 4
 VERSION_MP16 = 5
 VERSION_MP32 = 6
 VERSION_MP64 = 7
+VERSION_MP128 = 8
+VERSION_MP256 = 9
+VERSION_MP512 = 10
 FB_MAX = 64
 MP_LIMBS = 4
 MP8_LIMBS = 8
 MP16_LIMBS = 16
 MP32_LIMBS = 32
 MP64_LIMBS = 64
+MP128_LIMBS = 128
+MP256_LIMBS = 256
+MP512_LIMBS = 512
 UINT64_MASK = (1 << 64) - 1
 
 HEADER_DTYPE = np.dtype([
@@ -106,6 +112,36 @@ RELATION_DTYPE_MP64 = np.dtype([
     ("exps", "<i4", (FB_MAX,)),
 ])
 
+RELATION_DTYPE_MP128 = np.dtype([
+    ("value", "<u8", (MP128_LIMBS,)),
+    ("cofactor", "<u8", (MP128_LIMBS,)),
+    ("a", "<u8", (MP128_LIMBS,)),
+    ("b", "<u8", (MP128_LIMBS,)),
+    ("count", "<u4"),
+    ("cols", "<u4", (FB_MAX,)),
+    ("exps", "<i4", (FB_MAX,)),
+])
+
+RELATION_DTYPE_MP256 = np.dtype([
+    ("value", "<u8", (MP256_LIMBS,)),
+    ("cofactor", "<u8", (MP256_LIMBS,)),
+    ("a", "<u8", (MP256_LIMBS,)),
+    ("b", "<u8", (MP256_LIMBS,)),
+    ("count", "<u4"),
+    ("cols", "<u4", (FB_MAX,)),
+    ("exps", "<i4", (FB_MAX,)),
+])
+
+RELATION_DTYPE_MP512 = np.dtype([
+    ("value", "<u8", (MP512_LIMBS,)),
+    ("cofactor", "<u8", (MP512_LIMBS,)),
+    ("a", "<u8", (MP512_LIMBS,)),
+    ("b", "<u8", (MP512_LIMBS,)),
+    ("count", "<u4"),
+    ("cols", "<u4", (FB_MAX,)),
+    ("exps", "<i4", (FB_MAX,)),
+])
+
 
 def relation_dtype(version=1):
     version = int(version)
@@ -123,6 +159,12 @@ def relation_dtype(version=1):
         return RELATION_DTYPE_MP32
     if version == VERSION_MP64:
         return RELATION_DTYPE_MP64
+    if version == VERSION_MP128:
+        return RELATION_DTYPE_MP128
+    if version == VERSION_MP256:
+        return RELATION_DTYPE_MP256
+    if version == VERSION_MP512:
+        return RELATION_DTYPE_MP512
     raise ValueError(f"unsupported relation version: {version}")
 
 

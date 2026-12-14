@@ -12,6 +12,9 @@ from cuda_harness import build_columns, write_binary
 from mp_engine import MP_PRIMES, collect_mp
 
 CANDIDATES = 512
+V8_CANDIDATES = 64
+V9_CANDIDATES = 16
+V10_CANDIDATES = 4
 SEED = 20261209
 H_VALUE = 796
 SMALL_PRIMES = (2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37)
@@ -96,12 +99,21 @@ def main():
         raise SystemExit("version-3 records differ from the legacy Python stream")
 
     for bits, (p, g) in MP_PRIMES.items():
-        q = (p - 1) // 2
-        if p.bit_length() != bits or not is_probable_prime(p) or not is_probable_prime(q):
-            raise SystemExit(f"p{bits} failed the safe-prime-form check")
-        if pow(g, 2, p) == 1 or pow(g, q, p) != p - 1:
-            raise SystemExit(f"p{bits} generator check failed")
-        data = collect_mp(p, g, H_VALUE, 97, CANDIDATES, SEED)
+        if p.bit_length() != bits or not is_probable_prime(p):
+            raise SystemExit(f"p{bits} failed the prime-form check")
+        if bits in (11213, 13217, 19937, 23209):
+            if g != 3 or (bits != 13217 and p != (1 << bits) - 1):
+                raise SystemExit(f"p{bits} is not a registered non-safe-prime fixture")
+        else:
+            q = (p - 1) // 2
+            if not is_probable_prime(q):
+                raise SystemExit(f"p{bits} failed the safe-prime-form check")
+            if pow(g, 2, p) == 1 or pow(g, q, p) != p - 1:
+                raise SystemExit(f"p{bits} generator check failed")
+        candidates = (V10_CANDIDATES if bits > 16384 else
+                      V9_CANDIDATES if bits > 8192 else
+                      V8_CANDIDATES if bits >= 6144 else CANDIDATES)
+        data = collect_mp(p, g, H_VALUE, 97, candidates, SEED)
         factor_base, relations = packed_round_trip(data)
         if int(data["overflow"]) != 0:
             raise SystemExit(f"p{bits} reported relation overflow")
@@ -114,12 +126,13 @@ def main():
         if max(relation_int(row["value"]) for row in relations) < 1 << 64:
             raise SystemExit(f"p{bits} did not exercise values above 64 bits")
         _, _, rows, stats = build_columns(
-            data, p, len(factor_base) + CANDIDATES)
-        if stats["false"] or stats["retained"] != CANDIDATES or len(rows) != CANDIDATES:
+            data, p, len(factor_base) + candidates)
+        if stats["false"] or stats["retained"] != candidates or len(rows) != candidates:
             raise SystemExit(f"p{bits} cofactor mapping rejected a valid relation")
-        print(f"p{bits}: {CANDIDATES} full-width relations verified")
+        print(f"p{bits}: {candidates} full-width relations verified")
 
-    print("mp-engine identity and 128/192/256/384/512/768/1024/1536/2048/3072/4096-bit checks passed")
+    sizes = "/".join(str(bits) for bits in MP_PRIMES)
+    print(f"mp-engine identity and {sizes}-bit checks passed")
 
 
 if __name__ == "__main__":
