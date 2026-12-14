@@ -10,6 +10,12 @@ struct DlpMpContext {
     uint32_t *h_primes;
     RelationMP *h_relations;
     unsigned int *h_stats;
+    u1024 *d_g_powers;
+    u1024 *d_h_powers;
+    u1024 cached_p;
+    u1024 cached_g;
+    u1024 cached_h;
+    int bases_ready;
     std::vector<uint32_t> primes;
     int warmed;
 };
@@ -28,10 +34,19 @@ void *dlp_mp16_create(uint32_t max_candidates) {
     ctx->h_primes = nullptr;
     ctx->h_relations = nullptr;
     ctx->h_stats = nullptr;
+    ctx->d_g_powers = nullptr;
+    ctx->d_h_powers = nullptr;
+    ctx->cached_p = from_u64(0);
+    ctx->cached_g = from_u64(0);
+    ctx->cached_h = from_u64(0);
+    ctx->bases_ready = 0;
     ctx->warmed = 0;
+    size_t power_bytes = 64 * MP_LIMBS * sizeof(u1024);
     cudaMalloc(&ctx->d_primes, FB_INDEX_MAX * sizeof(uint32_t));
     cudaMalloc(&ctx->d_relations, (size_t)max_candidates * sizeof(RelationMP));
     cudaMalloc(&ctx->d_stats, 3 * sizeof(unsigned int));
+    cudaMalloc(&ctx->d_g_powers, power_bytes);
+    cudaMalloc(&ctx->d_h_powers, power_bytes);
     cudaMallocHost(&ctx->h_primes, FB_INDEX_MAX * sizeof(uint32_t));
     cudaMallocHost(&ctx->h_relations, (size_t)max_candidates * sizeof(RelationMP));
     cudaMallocHost(&ctx->h_stats, 3 * sizeof(unsigned int));
@@ -48,6 +63,8 @@ void dlp_mp16_destroy(void *opaque) {
     cudaFree(ctx->d_primes);
     cudaFree(ctx->d_relations);
     cudaFree(ctx->d_stats);
+    cudaFree(ctx->d_g_powers);
+    cudaFree(ctx->d_h_powers);
     cudaFreeHost(ctx->h_primes);
     cudaFreeHost(ctx->h_relations);
     cudaFreeHost(ctx->h_stats);
@@ -73,6 +90,8 @@ int dlp_mp16_collect(void *opaque,
     args.order = subtract(args.p, from_u64(1));
     args.seed = seed;
     args.candidates = candidates;
+    args.g_powers = ctx->d_g_powers;
+    args.h_powers = ctx->d_h_powers;
 
     ctx->primes = sieve_primes(bound, args.p);
     if (ctx->primes.empty()) return 3;
@@ -90,6 +109,17 @@ int dlp_mp16_collect(void *opaque,
     cudaStreamSynchronize(0);
     double transfer = std::chrono::duration<double>(
         std::chrono::steady_clock::now() - transfer_start).count();
+
+    if (!ctx->bases_ready || compare(ctx->cached_p, args.p) ||
+        compare(ctx->cached_g, args.g) || compare(ctx->cached_h, args.h)) {
+        prepare_bases<<<1, 1>>>(args);
+        cudaDeviceSynchronize();
+        if (cudaGetLastError() != cudaSuccess) return 7;
+        ctx->cached_p = args.p;
+        ctx->cached_g = args.g;
+        ctx->cached_h = args.h;
+        ctx->bases_ready = 1;
+    }
 
     uint32_t block = 128;
     if (!ctx->warmed) {

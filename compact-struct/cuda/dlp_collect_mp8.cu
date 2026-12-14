@@ -26,6 +26,8 @@ struct RelationArgs {
     u512 order;
     u512 g;
     u512 h;
+    u512 *g_powers;
+    u512 *h_powers;
     uint64_t seed;
     uint32_t fb_count;
     uint32_t candidates;
@@ -307,6 +309,40 @@ __host__ __device__ u512 pow_mod(u512 base, u512 exponent, u512 modulus) {
     return montgomery_reduce(final, modulus, inverse);
 }
 
+__host__ __device__ u512 pow_mod_fixed(u512 base, const u512 *powers,
+                                       u512 exponent, u512 modulus) {
+    if (!(modulus.limb[0] & 1)) return pow_mod(base, exponent, modulus);
+    uint64_t inverse = montgomery_inverse(modulus);
+    u512 montgomery_result = to_montgomery(from_u64(1), modulus);
+    for (int index = 0; index < 64 * MP_LIMBS; ++index) {
+        if ((exponent.limb[index / 64] >> (index % 64)) & 1) {
+            montgomery_result = montgomery_multiply(
+                montgomery_result, powers[index], modulus, inverse);
+        }
+    }
+    u1024 final = {{0, 0, 0, 0, 0, 0, 0, 0}};
+    for (int index = 0; index < MP_LIMBS; ++index) {
+        final.limb[index] = montgomery_result.limb[index];
+    }
+    return montgomery_reduce(final, modulus, inverse);
+}
+
+__global__ void prepare_bases(RelationArgs args) {
+    if (blockIdx.x || threadIdx.x || !(args.p.limb[0] & 1)) return;
+    int bits = bit_length(args.order);
+    uint64_t inverse = montgomery_inverse(args.p);
+    u512 g_power = to_montgomery(args.g, args.p);
+    u512 h_power = to_montgomery(args.h, args.p);
+    for (int index = 0; index < bits; ++index) {
+        args.g_powers[index] = g_power;
+        args.h_powers[index] = h_power;
+        if (index + 1 < bits) {
+            g_power = montgomery_multiply(g_power, g_power, args.p, inverse);
+            h_power = montgomery_multiply(h_power, h_power, args.p, inverse);
+        }
+    }
+}
+
 __host__ __device__ uint64_t mod_small(u512 value, uint64_t divisor) {
     u128 remainder = 0;
     for (int index = MP_LIMBS - 1; index >= 0; --index) {
@@ -355,7 +391,9 @@ __global__ void collect_relations_mp(RelationArgs args,
     if (index >= args.candidates) return;
     u512 a, b;
     candidate_exponents(args.order, args.seed, index, &a, &b);
-    u512 x = mul_mod(pow_mod(args.g, a, args.p), pow_mod(args.h, b, args.p), args.p);
+    u512 ga = pow_mod_fixed(args.g, args.g_powers, a, args.p);
+    u512 hb = pow_mod_fixed(args.h, args.h_powers, b, args.p);
+    u512 x = mul_mod(ga, hb, args.p);
     u512 residual = x;
     RelationMP relation = {};
     uint32_t count = 0;
@@ -469,9 +507,16 @@ int main(int argc, char **argv) {
     uint32_t *d_primes = nullptr;
     RelationMP *d_relations = nullptr;
     unsigned int *d_stats = nullptr;
+    u512 *d_g_powers = nullptr;
+    u512 *d_h_powers = nullptr;
+    size_t power_bytes = 64 * MP_LIMBS * sizeof(u512);
     cudaMalloc(&d_primes, primes.size() * sizeof(uint32_t));
     cudaMalloc(&d_relations, (size_t)candidates * sizeof(RelationMP));
     cudaMalloc(&d_stats, 3 * sizeof(unsigned int));
+    cudaMalloc(&d_g_powers, power_bytes);
+    cudaMalloc(&d_h_powers, power_bytes);
+    args.g_powers = d_g_powers;
+    args.h_powers = d_h_powers;
     check_cuda("alloc");
     cudaMemcpy(d_primes, primes.data(), primes.size() * sizeof(uint32_t),
                cudaMemcpyHostToDevice);
@@ -484,6 +529,7 @@ int main(int argc, char **argv) {
     int threads = 128;
     int blocks = (candidates + threads - 1) / threads;
     cudaEventRecord(kernel_start);
+    prepare_bases<<<1, 1>>>(args);
     collect_relations_mp<<<blocks, threads>>>(args, d_primes, d_relations,
                                                d_stats, d_stats + 1, d_stats + 2);
     cudaEventRecord(kernel_stop);
@@ -536,5 +582,7 @@ int main(int argc, char **argv) {
     cudaFree(d_primes);
     cudaFree(d_relations);
     cudaFree(d_stats);
+    cudaFree(d_g_powers);
+    cudaFree(d_h_powers);
     return 0;
 }

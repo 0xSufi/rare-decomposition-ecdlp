@@ -296,6 +296,32 @@ static u512 pow_mod(u512 base, u512 exponent, u512 modulus) {
     return montgomery_reduce(final, modulus, inverse);
 }
 
+static void prepare_powers(u512 base, u512 modulus, u512 *powers) {
+    int bits = bit_length(modulus);
+    uint64_t inverse = montgomery_inverse(modulus);
+    u512 power = to_montgomery(base, modulus);
+    for (int index = 0; index < bits; ++index) {
+        powers[index] = power;
+        if (index + 1 < bits) power = montgomery_multiply(power, power, modulus, inverse);
+    }
+}
+
+static u512 pow_mod_fixed(u512 base, const u512 *powers,
+                          u512 exponent, u512 modulus) {
+    if (!(modulus.limb[0] & 1)) return pow_mod(base, exponent, modulus);
+    uint64_t inverse = montgomery_inverse(modulus);
+    u512 montgomery_result = to_montgomery(from_u64(1), modulus);
+    for (int index = 0; index < 64 * MP_LIMBS; ++index) {
+        if ((exponent.limb[index / 64] >> (index % 64)) & 1) {
+            montgomery_result = montgomery_multiply(
+                montgomery_result, powers[index], modulus, inverse);
+        }
+    }
+    u1024 final = {{0, 0, 0, 0, 0, 0, 0, 0}};
+    for (int index = 0; index < MP_LIMBS; ++index) final.limb[index] = montgomery_result.limb[index];
+    return montgomery_reduce(final, modulus, inverse);
+}
+
 static uint64_t mod_small(u512 value, uint64_t divisor) {
     u128 remainder = 0;
     for (int index = MP_LIMBS - 1; index >= 0; --index) {
@@ -423,13 +449,29 @@ int main(int argc, char **argv) {
         fprintf(stderr, "out of memory for %u records\n", candidates);
         return 1;
     }
+    u512 *g_powers = NULL, *h_powers = NULL;
+    if (p.limb[0] & 1) {
+        size_t power_bytes = (size_t)bit_length(order) * sizeof(u512);
+        g_powers = malloc(power_bytes);
+        h_powers = malloc(power_bytes);
+        if (!g_powers || !h_powers) {
+            fprintf(stderr, "out of memory for fixed-base tables\n");
+            free(g_powers);
+            free(h_powers);
+            free(records);
+            free(primes);
+            return 1;
+        }
+        prepare_powers(g, p, g_powers);
+        prepare_powers(h, p, h_powers);
+    }
 
     uint32_t smooth = 0, cofactor_count = 0, overflow = 0;
     for (uint32_t index = 0; index < candidates; ++index) {
         u512 a, b;
         candidate_exponents(order, seed, index, &a, &b);
-        u512 ga = pow_mod(g, a, p);
-        u512 hb = pow_mod(h, b, p);
+        u512 ga = pow_mod_fixed(g, g_powers, a, p);
+        u512 hb = pow_mod_fixed(h, h_powers, b, p);
         u512 x = mul_mod(ga, hb, p);
         u512 residual = x;
         uint32_t terms[FB_MAX_TERMS][2];
@@ -496,6 +538,8 @@ int main(int argc, char **argv) {
            "\"process_seconds\":%.9f}\n",
            candidates, candidates, smooth, cofactor_count, overflow, process_seconds);
 
+    free(g_powers);
+    free(h_powers);
     free(primes);
     free(records);
     return 0;
