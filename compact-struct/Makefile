@@ -13,7 +13,7 @@ FF_H ?= 1142
 FF_SECRET ?= 796
 EC_ORDER ?= 541
 
-.PHONY: all cuda cuda-mp cuda-mp-check cuda-mp8 cuda-mp8-check cuda-mp16 cuda-mp16-check cuda-mp32 cuda-mp32-check cuda-mp64 cuda-mp64-check cuda-mp64-library cuda-mp64-library-check cuda-mp32-library cuda-mp32-library-check cuda-mp16-library cuda-mp16-library-check cuda-mp8-library cuda-mp8-library-check cuda-mp-library cuda-mp-library-check scheduler-mp64-check scheduler-mp64-solve-check scheduler-mp64-adaptive-check scheduler-mp32-check scheduler-mp32-solve-check scheduler-mp32-adaptive-check scheduler-mp16-check scheduler-mp16-solve-check scheduler-mp16-adaptive-check scheduler-mp8-check scheduler-mp-check scheduler-mp-solve-check scheduler-mp-adaptive-check cofactor-pair-check singleton-filter-check singleton-filter-mp64-check cuda-library c-engine mp-c-engine mp8-c-engine mp8-c-check mp16-c-engine mp16-c-check mp32-c-engine mp32-c-check mp64-c-engine mp64-c-check remote-cuda remote-c-engine c-check mp-check mp-c-check dag-check ff-check ecdlp-check fpga-synth fpga-runner \
+.PHONY: all cuda cuda-mp cuda-mp-check cuda-mp8 cuda-mp8-check cuda-mp16 cuda-mp16-check cuda-mp32 cuda-mp32-check cuda-mp64 cuda-mp64-check cuda-mp128 cuda-mp128-check cuda-mp256 cuda-mp256-check cuda-mp256-library cuda-mp256-library-check cuda-mp128-library cuda-mp128-library-check cuda-mp64-library cuda-mp64-library-check cuda-mp32-library cuda-mp32-library-check cuda-mp16-library cuda-mp16-library-check cuda-mp8-library cuda-mp8-library-check cuda-mp-library cuda-mp-library-check scheduler-mp256-check scheduler-mp128-check scheduler-mp128-solve-check scheduler-mp128-adaptive-check scheduler-mp64-check scheduler-mp64-solve-check scheduler-mp64-adaptive-check scheduler-mp32-check scheduler-mp32-solve-check scheduler-mp32-adaptive-check scheduler-mp16-check scheduler-mp16-solve-check scheduler-mp16-adaptive-check scheduler-mp8-check scheduler-mp-check scheduler-mp-solve-check scheduler-mp-adaptive-check cofactor-pair-check cofactor-gcd-check singleton-filter-check singleton-filter-mp64-check singleton-filter-mp128-check cuda-library c-engine mp-c-engine mp8-c-engine mp8-c-check mp16-c-engine mp16-c-check mp32-c-engine mp32-c-check mp64-c-engine mp64-c-check mp128-c-engine mp128-c-check mp256-c-engine mp256-c-check mp512-c-engine mp512-c-check remote-cuda remote-c-engine c-check mp-check mp-c-check dag-check ff-check ecdlp-check fpga-synth fpga-runner \
         fpga-platform bench-cuda bench-c-p2311 bench-c-large bench-ladder bench-full bench-ecdlp bench-dag server-sync check clean
 
 all: cuda cuda-library c-engine fpga-synth
@@ -41,6 +41,18 @@ mp32-c-engine:
 mp64-c-engine:
 	mkdir -p build
 	$(CC) -O3 -march=native -Wall -Wextra -o build/dlp_engine_mp64 c/dlp_engine_mp64.c
+
+mp128-c-engine:
+	mkdir -p build
+	$(CC) -O3 -march=native -Wall -Wextra -o build/dlp_engine_mp128 c/dlp_engine_mp128.c
+
+mp256-c-engine:
+	mkdir -p build
+	$(CC) -O3 -march=native -Wall -Wextra -o build/dlp_engine_mp256 c/dlp_engine_mp256.c
+
+mp512-c-engine:
+	mkdir -p build
+	$(CC) -O3 -march=native -Wall -Wextra -o build/dlp_engine_mp512 c/dlp_engine_mp512.c
 
 remote-c-engine:
 	mkdir -p build
@@ -96,6 +108,59 @@ cuda-mp64:
 
 cuda-mp64-check: cuda-mp64
 	$(PYTHON) check_cuda_mp64.py build/dlp_collect_mp64
+
+cuda-mp128:
+	mkdir -p build
+	$(NVCC) -O3 -gencode arch=compute_$(CUDA_MP_ARCH),code=sm_$(CUDA_MP_ARCH) \
+	  -gencode arch=compute_$(CUDA_MP_ARCH),code=compute_$(CUDA_MP_ARCH) \
+	  -Xcompiler -Wall,-Wextra -o build/dlp_collect_mp128 cuda/dlp_collect_mp128.cu
+
+cuda-mp128-check: cuda-mp128
+	$(PYTHON) check_cuda_mp128.py build/dlp_collect_mp128
+
+cuda-mp256:
+	mkdir -p build
+	$(NVCC) -O3 -gencode arch=compute_$(CUDA_MP_ARCH),code=sm_$(CUDA_MP_ARCH) \
+	  -gencode arch=compute_$(CUDA_MP_ARCH),code=compute_$(CUDA_MP_ARCH) \
+	  -Xcompiler -Wall,-Wextra -o build/dlp_collect_mp256 cuda/dlp_collect_mp256.cu
+
+cuda-mp256-check: cuda-mp256
+	$(PYTHON) check_cuda_mp256.py build/dlp_collect_mp256
+
+cuda-mp256-library:
+	mkdir -p build
+	$(NVCC) -O3 -gencode arch=compute_$(CUDA_MP_ARCH),code=sm_$(CUDA_MP_ARCH) \
+	  -gencode arch=compute_$(CUDA_MP_ARCH),code=compute_$(CUDA_MP_ARCH) \
+	  -shared -Xcompiler -fPIC,-Wall,-Wextra \
+	  -o build/libdlp_collect_mp256.so cuda/dlp_library_mp256.cu
+
+cuda-mp256-library-check: cuda-mp256-library
+	$(PYTHON) check_cuda_mp256_library.py build/libdlp_collect_mp256.so
+
+scheduler-mp256-check: cuda-mp256-library
+	$(PYTHON) check_scheduler_mp256.py build/libdlp_collect_mp256.so
+
+cuda-mp128-library:
+	mkdir -p build
+	$(NVCC) -O3 -gencode arch=compute_$(CUDA_MP_ARCH),code=sm_$(CUDA_MP_ARCH) \
+	  -gencode arch=compute_$(CUDA_MP_ARCH),code=compute_$(CUDA_MP_ARCH) \
+	  -shared -Xcompiler -fPIC,-Wall,-Wextra \
+	  -o build/libdlp_collect_mp128.so cuda/dlp_library_mp128.cu
+
+cuda-mp128-library-check: cuda-mp128-library
+	$(PYTHON) check_cuda_mp128_library.py build/libdlp_collect_mp128.so
+
+scheduler-mp128-check: cuda-mp128-library
+	$(PYTHON) check_scheduler_mp128.py build/libdlp_collect_mp128.so
+
+scheduler-mp128-solve-check: cuda-mp128-library
+	$(PYTHON) check_scheduler_mp_solve.py build/libdlp_collect_mp128.so --cuda-mp128-library 6144,8192 64
+
+scheduler-mp128-adaptive-check: cuda-mp128-library
+	$(PYTHON) check_scheduler_mp_adaptive.py build/libdlp_collect_mp128.so --cuda-mp128-library 6144,8192 64
+
+singleton-filter-mp128-check: cuda-mp128-library
+	$(PYTHON) check_singleton_filter.py build/libdlp_collect_mp128.so --cuda-mp128-library 6144,8192 4096
 
 cuda-mp64-library:
 	mkdir -p build
@@ -195,6 +260,9 @@ scheduler-mp-adaptive-check: cuda-mp-library
 cofactor-pair-check: cuda-mp-library
 	$(PYTHON) check_cofactor_pair_closure.py build/libdlp_collect_mp.so
 
+cofactor-gcd-check: cuda-mp-library
+	$(PYTHON) check_cofactor_gcd_closure.py build/libdlp_collect_mp.so
+
 cuda-library:
 	mkdir -p build
 	$(NVCC) -O3 -arch=$(CUDA_ARCH) -shared -Xcompiler -fPIC \
@@ -209,7 +277,7 @@ remote-cuda:
 c-check: c-engine
 	$(PYTHON) check_c_engine.py build/dlp_engine
 
-mp-check: mp-c-check mp8-c-check mp16-c-check mp32-c-check mp64-c-check
+mp-check: mp-c-check mp8-c-check mp16-c-check mp32-c-check mp64-c-check mp128-c-check mp256-c-check mp512-c-check
 	$(PYTHON) check_mp_engine.py
 
 mp-c-check: mp-c-engine
@@ -226,6 +294,15 @@ mp32-c-check: mp32-c-engine
 
 mp64-c-check: mp64-c-engine
 	$(PYTHON) check_mp64_c_engine.py build/dlp_engine_mp64
+
+mp128-c-check: mp128-c-engine
+	$(PYTHON) check_mp128_c_engine.py build/dlp_engine_mp128
+
+mp256-c-check: mp256-c-engine
+	$(PYTHON) check_mp256_c_engine.py build/dlp_engine_mp256
+
+mp512-c-check: mp512-c-engine
+	$(PYTHON) check_mp512_c_engine.py build/dlp_engine_mp512
 
 dag-check:
 	$(PYTHON) dag.py
@@ -269,9 +346,9 @@ bench-dag:
 server-sync:
 	mkdir -p build c
 	$(CC) -O3 -march=native -Wall -o build/dlp_engine c/dlp_engine.c
-	scp -o BatchMode=yes finder.py cuda_harness.py cuda_library.py cpu_engine.py binary_format.py sparse.py scheduler.py ecdlp_engine.py baselines.py benchmark_cuda.py benchmark_full.py benchmark_ecdlp.py benchmark_cache.py benchmark_dag.py benchmark_ladder.py dag.py check_c_engine.py mp_engine.py check_mp_engine.py check_mp_c_engine.py check_mp8_c_engine.py check_mp16_c_engine.py check_mp32_c_engine.py check_mp64_c_engine.py check_cuda_mp.py check_cuda_mp8.py check_cuda_mp16.py check_cuda_mp32.py check_cuda_mp64.py check_cuda_mp_library.py check_cuda_mp8_library.py check_cuda_mp16_library.py check_cuda_mp32_library.py check_cuda_mp64_library.py check_scheduler_mp.py check_scheduler_mp8.py check_scheduler_mp16.py check_scheduler_mp32.py check_scheduler_mp64.py check_scheduler_mp_solve.py check_scheduler_mp_adaptive.py check_cofactor_pair_closure.py check_singleton_filter.py $(SERVER):$(REMOTE_DIR)/
-	scp -o BatchMode=yes c/dlp_engine.c c/dlp_engine_mp.c c/dlp_engine_mp8.c c/dlp_engine_mp16.c c/dlp_engine_mp32.c c/dlp_engine_mp64.c $(SERVER):$(REMOTE_DIR)/c/
-	scp -o BatchMode=yes cuda/dlp_collect.cu cuda/dlp_collect_mp.cu cuda/dlp_collect_mp8.cu cuda/dlp_collect_mp16.cu cuda/dlp_collect_mp32.cu cuda/dlp_collect_mp64.cu cuda/dlp_library.cu cuda/dlp_library_mp.cu cuda/dlp_library_mp8.cu cuda/dlp_library_mp16.cu cuda/dlp_library_mp32.cu cuda/dlp_library_mp64.cu $(SERVER):$(REMOTE_DIR)/cuda/
+	scp -o BatchMode=yes finder.py cuda_harness.py cuda_library.py cpu_engine.py binary_format.py sparse.py scheduler.py ecdlp_engine.py baselines.py benchmark_cuda.py benchmark_full.py benchmark_ecdlp.py benchmark_cache.py benchmark_dag.py benchmark_ladder.py dag.py check_c_engine.py mp_engine.py check_mp_engine.py check_mp_c_engine.py check_mp8_c_engine.py check_mp16_c_engine.py check_mp32_c_engine.py check_mp64_c_engine.py check_mp128_c_engine.py check_mp256_c_engine.py check_mp512_c_engine.py check_cuda_mp.py check_cuda_mp8.py check_cuda_mp16.py check_cuda_mp32.py check_cuda_mp64.py check_cuda_mp128.py check_cuda_mp256.py check_cuda_mp_library.py check_cuda_mp8_library.py check_cuda_mp16_library.py check_cuda_mp32_library.py check_cuda_mp64_library.py check_cuda_mp128_library.py check_cuda_mp256_library.py check_scheduler_mp.py check_scheduler_mp8.py check_scheduler_mp16.py check_scheduler_mp32.py check_scheduler_mp64.py check_scheduler_mp128.py check_scheduler_mp256.py check_scheduler_mp_solve.py check_scheduler_mp_adaptive.py check_cofactor_pair_closure.py check_cofactor_gcd_closure.py check_singleton_filter.py $(SERVER):$(REMOTE_DIR)/
+	scp -o BatchMode=yes c/dlp_engine.c c/dlp_engine_mp.c c/dlp_engine_mp8.c c/dlp_engine_mp16.c c/dlp_engine_mp32.c c/dlp_engine_mp64.c c/dlp_engine_mp128.c c/dlp_engine_mp256.c c/dlp_engine_mp512.c $(SERVER):$(REMOTE_DIR)/c/
+	scp -o BatchMode=yes cuda/dlp_collect.cu cuda/dlp_collect_mp.cu cuda/dlp_collect_mp8.cu cuda/dlp_collect_mp16.cu cuda/dlp_collect_mp32.cu cuda/dlp_collect_mp64.cu cuda/dlp_collect_mp128.cu cuda/dlp_collect_mp256.cu cuda/dlp_library.cu cuda/dlp_library_mp.cu cuda/dlp_library_mp8.cu cuda/dlp_library_mp16.cu cuda/dlp_library_mp32.cu cuda/dlp_library_mp64.cu cuda/dlp_library_mp128.cu cuda/dlp_library_mp256.cu $(SERVER):$(REMOTE_DIR)/cuda/
 	scp -o BatchMode=yes build/dlp_engine $(SERVER):$(REMOTE_DIR)/build/
 	scp -o BatchMode=yes fpga/host/xrt_runner.cpp $(SERVER):$(REMOTE_DIR)/fpga/host/
 
