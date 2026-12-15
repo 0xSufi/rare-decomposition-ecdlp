@@ -4,6 +4,7 @@
 
 struct DlpMpContext {
     uint32_t max_candidates;
+    size_t prime_capacity;
     uint32_t *d_primes;
     RelationMP *d_relations;
     unsigned int *d_stats;
@@ -22,6 +23,21 @@ struct DlpMpContext {
     u16384 cached_h;
     int bases_ready;
     std::vector<uint32_t> primes;
+};
+
+struct DlpMpView {
+    const uint32_t *primes;
+    const RelationMP *relations;
+    uint32_t fb_count;
+    uint32_t candidates;
+    uint32_t emitted;
+    uint32_t smooth;
+    uint32_t cofactor;
+    uint32_t overflow;
+    double warmup_seconds;
+    double kernel_seconds;
+    double transfer_seconds;
+    double process_seconds;
 };
 
 extern "C" {
@@ -51,7 +67,7 @@ void *dlp_mp256_create(uint32_t max_candidates) {
     ctx->bases_ready = 0;
     size_t power_bytes = 64 * MP_LIMBS * sizeof(u16384);
     size_t window_bytes = 4 * power_bytes;
-    cudaMalloc(&ctx->d_primes, FB_INDEX_MAX * sizeof(uint32_t));
+    ctx->prime_capacity = 0;
     cudaMalloc(&ctx->d_relations, (size_t)max_candidates * sizeof(RelationMP));
     cudaMalloc(&ctx->d_stats, 3 * sizeof(unsigned int));
     cudaMalloc(&ctx->d_p, sizeof(u16384));
@@ -61,7 +77,6 @@ void *dlp_mp256_create(uint32_t max_candidates) {
     cudaMalloc(&ctx->d_h_powers, power_bytes);
     cudaMalloc(&ctx->d_g_windows, window_bytes);
     cudaMalloc(&ctx->d_h_windows, window_bytes);
-    cudaMallocHost(&ctx->h_primes, FB_INDEX_MAX * sizeof(uint32_t));
     cudaMallocHost(&ctx->h_relations, (size_t)max_candidates * sizeof(RelationMP));
     cudaMallocHost(&ctx->h_stats, 3 * sizeof(unsigned int));
     if (cudaGetLastError() != cudaSuccess) {
@@ -90,14 +105,14 @@ void dlp_mp256_destroy(void *opaque) {
     delete ctx;
 }
 
-int dlp_mp256_collect(void *opaque,
+static int dlp_mp256_collect_impl(void *opaque,
                    const uint64_t *p, const uint64_t *g, const uint64_t *h,
                    uint64_t seed, uint32_t bound, uint32_t candidates,
-                   uint8_t *output, size_t output_capacity,
+                   uint8_t *output, size_t output_capacity, DlpMpView *view,
                    uint32_t *emitted, double *transfer_seconds, double *kernel_seconds) {
     DlpMpContext *ctx = (DlpMpContext *)opaque;
     if (!ctx || !p || !g || !h || candidates == 0 ||
-        candidates > ctx->max_candidates || !output || !emitted) return 2;
+        candidates > ctx->max_candidates || (!output && !view) || !emitted) return 2;
     u16384 vp = {{0, 0, 0, 0}}, vg = {{0, 0, 0, 0}}, vh = {{0, 0, 0, 0}};
     for (int index = 0; index < MP_LIMBS; ++index) {
         vp.limb[index] = p[index];
@@ -123,7 +138,21 @@ int dlp_mp256_collect(void *opaque,
     size_t factor_bytes = ctx->primes.size() * sizeof(uint32_t);
     size_t relation_bytes = (size_t)candidates * sizeof(RelationMP);
     size_t needed = sizeof(BinaryHeader) + factor_bytes + relation_bytes;
-    if (output_capacity < needed) return 4;
+    if (output && output_capacity < needed) return 4;
+    if (ctx->prime_capacity < ctx->primes.size()) {
+        size_t new_capacity = ctx->primes.size();
+        uint32_t *new_d_primes = nullptr, *new_h_primes = nullptr;
+        if (cudaMalloc(&new_d_primes, new_capacity * sizeof(uint32_t)) != cudaSuccess) return 8;
+        if (cudaMallocHost(&new_h_primes, new_capacity * sizeof(uint32_t)) != cudaSuccess) {
+            cudaFree(new_d_primes);
+            return 8;
+        }
+        cudaFree(ctx->d_primes);
+        cudaFreeHost(ctx->h_primes);
+        ctx->d_primes = new_d_primes;
+        ctx->h_primes = new_h_primes;
+        ctx->prime_capacity = new_capacity;
+    }
 
     memcpy(ctx->h_primes, ctx->primes.data(), factor_bytes);
     ctx->h_stats[0] = ctx->h_stats[1] = ctx->h_stats[2] = 0;
@@ -180,6 +209,25 @@ int dlp_mp256_collect(void *opaque,
     transfer += std::chrono::duration<double>(
         std::chrono::steady_clock::now() - transfer_start).count();
 
+    if (view) {
+        view->primes = ctx->h_primes;
+        view->relations = ctx->h_relations;
+        view->fb_count = args.fb_count;
+        view->candidates = candidates;
+        view->emitted = candidates;
+        view->smooth = ctx->h_stats[0];
+        view->cofactor = ctx->h_stats[1];
+        view->overflow = ctx->h_stats[2];
+        view->warmup_seconds = warmup;
+        view->kernel_seconds = kernel;
+        view->transfer_seconds = transfer;
+        view->process_seconds = warmup + kernel + transfer;
+        *emitted = candidates;
+        if (transfer_seconds) *transfer_seconds = transfer;
+        if (kernel_seconds) *kernel_seconds = kernel;
+        return 0;
+    }
+
     BinaryHeader header{};
     header.magic = MAGIC;
     header.version = 9;
@@ -203,6 +251,26 @@ int dlp_mp256_collect(void *opaque,
     if (transfer_seconds) *transfer_seconds = transfer;
     if (kernel_seconds) *kernel_seconds = kernel;
     return 0;
+}
+
+int dlp_mp256_collect(void *opaque,
+                   const uint64_t *p, const uint64_t *g, const uint64_t *h,
+                   uint64_t seed, uint32_t bound, uint32_t candidates,
+                   uint8_t *output, size_t output_capacity,
+                   uint32_t *emitted, double *transfer_seconds, double *kernel_seconds) {
+    return dlp_mp256_collect_impl(opaque, p, g, h, seed, bound, candidates,
+                                  output, output_capacity, nullptr, emitted,
+                                  transfer_seconds, kernel_seconds);
+}
+
+int dlp_mp256_collect_view(void *opaque,
+                           const uint64_t *p, const uint64_t *g, const uint64_t *h,
+                           uint64_t seed, uint32_t bound, uint32_t candidates,
+                           DlpMpView *view, uint32_t *emitted,
+                           double *transfer_seconds, double *kernel_seconds) {
+    if (!view) return 2;
+    return dlp_mp256_collect_impl(opaque, p, g, h, seed, bound, candidates,
+                                  nullptr, 0, view, emitted, transfer_seconds, kernel_seconds);
 }
 
 }

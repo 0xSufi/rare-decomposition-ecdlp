@@ -6,10 +6,11 @@
 #include <vector>
 
 #define FB_MAX_TERMS 64
-#define FB_INDEX_MAX 65536u
 #define MAGIC 0x444c5031u
 #define MP_LIMBS 4
 #define MP_PRODUCT_LIMBS 8
+#define SMALL_PRIME_FILTER_COUNT 15
+#define SMALL_PRIME_FILTER_PRODUCT 614889782588491410ULL
 
 typedef unsigned __int128 u128;
 
@@ -391,11 +392,16 @@ __global__ void collect_relations_mp(RelationArgs args,
     u256 residual = x;
     RelationMP relation = {};
     uint32_t count = 0;
+    uint64_t filter_residue = mod_small(residual, SMALL_PRIME_FILTER_PRODUCT);
     for (uint32_t factor = 0; factor < args.fb_count && compare_u64(residual, 1) > 0;
          ++factor) {
         uint64_t prime = factor_base[factor];
-        while (mod_small(residual, prime) == 0) {
+        while ((factor < SMALL_PRIME_FILTER_COUNT ? filter_residue % prime
+                : mod_small(residual, prime)) == 0) {
             residual = div_small(residual, prime);
+            if (factor < SMALL_PRIME_FILTER_COUNT) {
+                filter_residue = mod_small(residual, SMALL_PRIME_FILTER_PRODUCT);
+            }
             if (count == 0 || relation.cols[count - 1] != factor) {
                 if (count == FB_MAX_TERMS) {
                     atomicAdd(overflow, 1);
@@ -435,7 +441,7 @@ static std::vector<uint32_t> sieve_primes(uint32_t bound, u256 p) {
     std::vector<uint32_t> primes;
     for (uint32_t value = 2; value <= bound; ++value) {
         if (!mark[value]) {
-            if (compare_u64(p, value) > 0 && primes.size() < FB_INDEX_MAX) {
+            if (compare_u64(p, value) > 0) {
                 primes.push_back(value);
             }
             if ((uint64_t)value * value <= bound) {

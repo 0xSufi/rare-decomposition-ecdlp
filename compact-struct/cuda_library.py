@@ -6,10 +6,27 @@ import numpy as np
 
 from binary_format import (FB_MAX, HEADER_DTYPE, RELATION_DTYPE,
                            RELATION_DTYPE_WIDE, int_to_limbs,
-                           parse_relation_bytes, relation_output_size)
+                           parse_relation_bytes, relation_dtype, relation_output_size)
 
 FB_INDEX_MAX = 65536
 MAX_RECORD_BYTES = max(RELATION_DTYPE.itemsize, RELATION_DTYPE_WIDE.itemsize)
+
+
+class DlpMpView(ctypes.Structure):
+    _fields_ = [
+        ("primes", ctypes.c_void_p),
+        ("relations", ctypes.c_void_p),
+        ("fb_count", ctypes.c_uint32),
+        ("candidates", ctypes.c_uint32),
+        ("emitted", ctypes.c_uint32),
+        ("smooth", ctypes.c_uint32),
+        ("cofactor", ctypes.c_uint32),
+        ("overflow", ctypes.c_uint32),
+        ("warmup_seconds", ctypes.c_double),
+        ("kernel_seconds", ctypes.c_double),
+        ("transfer_seconds", ctypes.c_double),
+        ("process_seconds", ctypes.c_double),
+    ]
 
 
 class CudaRelationCollector:
@@ -86,18 +103,36 @@ class CudaRelationCollector:
         self.close()
 
 
+def _configure_view_api(library, symbol):
+    limb_pointer = ctypes.POINTER(ctypes.c_uint64)
+    function = getattr(library, symbol)
+    function.argtypes = [
+        ctypes.c_void_p, limb_pointer, limb_pointer, limb_pointer,
+        ctypes.c_uint64, ctypes.c_uint32, ctypes.c_uint32,
+        ctypes.POINTER(DlpMpView), ctypes.POINTER(ctypes.c_uint32),
+        ctypes.POINTER(ctypes.c_double), ctypes.POINTER(ctypes.c_double),
+    ]
+    function.restype = ctypes.c_int
+
+
 class CudaMpRelationCollector:
     version = 3
     device = "cuda-library-mp"
     create_symbol = "dlp_mp_create"
     collect_symbol = "dlp_mp_collect"
     destroy_symbol = "dlp_mp_destroy"
+    view_symbol = "dlp_mp_collect_view"
+
+    def __init_subclass__(cls, **kwargs):
+        super().__init_subclass__(**kwargs)
+        cls.view_symbol = cls.collect_symbol + "_view"
 
     def __init__(self, library_path, max_candidates=262144):
         self.library = ctypes.CDLL(library_path)
         self.max_candidates = max_candidates
         self.context = ctypes.c_void_p()
         self._configure()
+        _configure_view_api(self.library, self.view_symbol)
 
     def _configure(self):
         lib = self.library
@@ -115,6 +150,13 @@ class CudaMpRelationCollector:
             ctypes.POINTER(ctypes.c_double),
         ]
         lib.dlp_mp_collect.restype = ctypes.c_int
+        lib.dlp_mp_collect_view.argtypes = [
+            ctypes.c_void_p, limb_pointer, limb_pointer, limb_pointer,
+            ctypes.c_uint64, ctypes.c_uint32, ctypes.c_uint32,
+            ctypes.POINTER(DlpMpView), ctypes.POINTER(ctypes.c_uint32),
+            ctypes.POINTER(ctypes.c_double), ctypes.POINTER(ctypes.c_double),
+        ]
+        lib.dlp_mp_collect_view.restype = ctypes.c_int
         self.context = lib.dlp_mp_create(ctypes.c_uint32(self.max_candidates))
         if not self.context:
             raise RuntimeError("failed to create multi-precision CUDA context")
@@ -126,7 +168,8 @@ class CudaMpRelationCollector:
     def collect(self, p, g, h, bound, candidates, seed):
         if candidates > self.max_candidates:
             raise ValueError("candidates exceed persistent CUDA capacity")
-        needed = relation_output_size(candidates, FB_INDEX_MAX, self.version)
+        factor_capacity = max(1, min(int(bound), int(p) - 1) // 2 + 1)
+        needed = relation_output_size(candidates, factor_capacity, self.version)
         output = np.zeros(needed, dtype=np.uint8)
         emitted = ctypes.c_uint32()
         transfer_seconds = ctypes.c_double()
@@ -156,6 +199,42 @@ class CudaMpRelationCollector:
             "transfer_seconds": float(transfer_seconds.value),
             "process_seconds": float(kernel_seconds.value + transfer_seconds.value),
             "factor_base": [int(x) for x in factor_base],
+            "relations": relations,
+        }
+
+    def collect_view(self, p, g, h, bound, candidates, seed):
+        """Return borrowed pinned buffers; consume them before closing this collector."""
+        if candidates > self.max_candidates:
+            raise ValueError("candidates exceed persistent CUDA capacity")
+        view = DlpMpView()
+        emitted = ctypes.c_uint32()
+        transfer_seconds = ctypes.c_double()
+        kernel_seconds = ctypes.c_double()
+        result = getattr(self.library, self.view_symbol)(
+            self.context, self._limbs(p), self._limbs(g), self._limbs(h),
+            ctypes.c_uint64(seed), ctypes.c_uint32(bound),
+            ctypes.c_uint32(candidates), ctypes.byref(view), ctypes.byref(emitted),
+            ctypes.byref(transfer_seconds), ctypes.byref(kernel_seconds))
+        if result != 0:
+            raise RuntimeError(f"pinned CUDA view failed with code {result}")
+        relation_bytes = ctypes.cast(view.relations, ctypes.POINTER(ctypes.c_uint8))
+        byte_count = candidates * relation_dtype(self.version).itemsize
+        relations = np.ctypeslib.as_array(relation_bytes, (byte_count,)).view(
+            relation_dtype(self.version))
+        factor_base = np.ctypeslib.as_array(
+            ctypes.cast(view.primes, ctypes.POINTER(ctypes.c_uint32)), (view.fb_count,))
+        return {
+            "device": self.device,
+            "candidates": view.candidates,
+            "emitted": view.emitted,
+            "smooth": view.smooth,
+            "cofactor": view.cofactor,
+            "overflow": view.overflow,
+            "warmup_seconds": view.warmup_seconds,
+            "kernel_seconds": kernel_seconds.value,
+            "transfer_seconds": transfer_seconds.value,
+            "process_seconds": view.process_seconds,
+            "factor_base": factor_base,
             "relations": relations,
         }
 

@@ -6,7 +6,6 @@
 #include <vector>
 
 #define FB_MAX_TERMS 64
-#define FB_INDEX_MAX 65536u
 #define MAGIC 0x444c5031u
 #define MP_LIMBS 32
 #define MP_PRODUCT_LIMBS 64
@@ -443,7 +442,7 @@ static std::vector<uint32_t> sieve_primes(uint32_t bound, u2048 p) {
     std::vector<uint32_t> primes;
     for (uint32_t value = 2; value <= bound; ++value) {
         if (!mark[value]) {
-            if (compare_u64(p, value) > 0 && primes.size() < FB_INDEX_MAX) {
+            if (compare_u64(p, value) > 0) {
                 primes.push_back(value);
             }
             if ((uint64_t)value * value <= bound) {
