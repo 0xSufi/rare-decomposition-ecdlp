@@ -4,6 +4,8 @@
 import math
 import sys
 
+from binary_format import relation_int
+
 
 class CsrRelationArena:
     """Append-only CSR relation storage with independent group verification."""
@@ -180,7 +182,658 @@ def analyze_projection(rows, modulus, unknowns, target_column):
     return reduction, diagnostics
 
 
-def target_residues(rows, modulus, unknowns, target_column, reduction=None):
+def independent_square_rows(rows, unknowns, modulus):
+    basis = {}
+    selected = []
+    for original in rows:
+        coefficients, value = original
+        row = {int(column): int(coefficient) % modulus
+               for column, coefficient in coefficients.items()
+               if int(column) < unknowns and int(coefficient) % modulus}
+        value = value % modulus
+        while row:
+            column = min(row)
+            if column not in basis:
+                inverse = pow(row[column], -1, modulus)
+                basis[column] = (
+                    {key: coefficient * inverse % modulus
+                     for key, coefficient in row.items()},
+                    value * inverse % modulus)
+                selected.append(original)
+                break
+            factor = row[column]
+            pivot, pivot_value = basis[column]
+            for key, coefficient in pivot.items():
+                row[key] = (row.get(key, 0) - factor * coefficient) % modulus
+            value = (value - factor * pivot_value) % modulus
+            row = {key: coefficient for key, coefficient in row.items()
+                   if coefficient % modulus}
+        if len(selected) == unknowns:
+            return selected
+    raise UnderdeterminedProjection("no independent square relation subset")
+
+
+def sparse_matvec(matrix, vector, modulus):
+    return [sum(coefficient * vector[column]
+                for column, coefficient in row.items()) % modulus
+            for row in matrix]
+
+
+def berlekamp_massey(sequence, modulus):
+    connection = [1]
+    previous = [1]
+    degree = 0
+    shift = 1
+    discrepancy_base = 1
+    for index, value in enumerate(sequence):
+        discrepancy = value % modulus
+        for position in range(1, degree + 1):
+            discrepancy = (discrepancy + connection[position] *
+                           sequence[index - position]) % modulus
+        if discrepancy == 0:
+            shift += 1
+            continue
+        scale = discrepancy * pow(discrepancy_base, -1, modulus) % modulus
+        if 2 * degree <= index:
+            saved = connection.copy()
+            required = max(len(connection), len(previous) + shift)
+            connection += [0] * (required - len(connection))
+            for position, coefficient in enumerate(previous):
+                connection[position + shift] = (
+                    connection[position + shift] - scale * coefficient
+                ) % modulus
+            degree = index + 1 - degree
+            previous = saved
+            discrepancy_base = discrepancy
+            shift = 1
+        else:
+            required = max(len(connection), len(previous) + shift)
+            connection += [0] * (required - len(connection))
+            for position, coefficient in enumerate(previous):
+                connection[position + shift] = (
+                    connection[position + shift] - scale * coefficient
+                ) % modulus
+            shift += 1
+    return connection
+
+
+def wiedemann_solve(rows, unknowns, modulus):
+    reduction = sparse_reduce(rows, modulus, unknowns)
+    if reduction[0] is None or len(reduction[2]) != unknowns:
+        raise UnderdeterminedProjection("Wiedemann requires a unique full-rank solution")
+    square_rows = independent_square_rows(rows, unknowns, modulus)
+    matrix = [coefficients for coefficients, _ in square_rows]
+    rhs = [value % modulus for _, value in square_rows]
+    for attempt in range(8):
+        projection = [((37 + 19 * attempt) * index + 11 + 7 * attempt) % modulus
+                      for index in range(unknowns)]
+        sequence = []
+        current = rhs
+        for _ in range(2 * unknowns + 2):
+            sequence.append(sum(projection[index] * current[index]
+                                for index in range(unknowns)) % modulus)
+            current = sparse_matvec(matrix, current, modulus)
+        connection = berlekamp_massey(sequence, modulus)
+        degree = len(connection) - 1
+        constant = connection[degree]
+        if constant == 0:
+            continue
+        inverse = pow(constant, -1, modulus)
+        powers = [rhs]
+        for _ in range(degree - 1):
+            powers.append(sparse_matvec(matrix, powers[-1], modulus))
+        solution = [0] * unknowns
+        for position in range(1, degree + 1):
+            coefficient = connection[degree - position]
+            for index in range(unknowns):
+                solution[index] = (solution[index] - inverse * coefficient *
+                                   powers[position - 1][index]) % modulus
+        if sparse_matvec(matrix, solution, modulus) != rhs:
+            continue
+        if all(sum(int(coefficient) * solution[int(column)]
+                   for column, coefficient in coefficients.items()) % modulus == value % modulus
+               for coefficients, value in rows):
+            return solution
+    raise UnderdeterminedProjection("Wiedemann reconstruction failed")
+
+
+def polynomial_trim(poly):
+    result = list(poly)
+    while len(result) > 1 and result[-1] == 0:
+        result.pop()
+    return result
+
+
+def polynomial_multiply(first, second, modulus):
+    result = [0] * (len(first) + len(second) - 1)
+    for i, left in enumerate(first):
+        for j, right in enumerate(second):
+            result[i + j] = (result[i + j] + left * right) % modulus
+    return polynomial_trim(result)
+
+
+def polynomial_remainder(first, second, modulus):
+    remainder = polynomial_trim(first)
+    divisor = polynomial_trim(second)
+    if divisor == [0]:
+        raise ValueError("polynomial division by zero")
+    inverse = pow(divisor[-1], -1, modulus)
+    while len(remainder) >= len(divisor) and remainder != [0]:
+        scale = remainder[-1] * inverse % modulus
+        shift = len(remainder) - len(divisor)
+        for index, coefficient in enumerate(divisor):
+            remainder[shift + index] = (
+                remainder[shift + index] - scale * coefficient
+            ) % modulus
+        remainder = polynomial_trim(remainder)
+    return remainder
+
+
+def polynomial_gcd(first, second, modulus):
+    left, right = first, second
+    while right != [0]:
+        left, right = right, polynomial_remainder(left, right, modulus)
+    if left == [0]:
+        return [1]
+    inverse = pow(left[-1], -1, modulus)
+    return [coefficient * inverse % modulus for coefficient in left]
+
+
+def polynomial_lcm(first, second, modulus):
+    gcd = polynomial_gcd(first, second, modulus)
+    product = polynomial_multiply(first, second, modulus)
+    quotient = []
+    remainder = product
+    while len(remainder) >= len(gcd) and remainder != [0]:
+        coefficient = remainder[-1] * pow(gcd[-1], -1, modulus) % modulus
+        shift = len(remainder) - len(gcd)
+        quotient.append((shift, coefficient))
+        for index, value in enumerate(gcd):
+            remainder[shift + index] = (
+                remainder[shift + index] - coefficient * value
+            ) % modulus
+        remainder = polynomial_trim(remainder)
+    if remainder != [0]:
+        raise ValueError("polynomial LCM division was not exact")
+    result = [0] * (len(product) - len(gcd) + 1)
+    for shift, coefficient in quotient:
+        result[shift] = coefficient
+    return polynomial_trim(result)
+
+
+def block_wiedemann_solve(rows, unknowns, modulus, width=4, rhs_blocks=None):
+    if width < 1:
+        raise ValueError("block width must be positive")
+    reduction = sparse_reduce(rows, modulus, unknowns)
+    if reduction[0] is None or len(reduction[2]) != unknowns:
+        raise UnderdeterminedProjection("block Wiedemann requires full rank")
+    square_rows = independent_square_rows(rows, unknowns, modulus)
+    matrix = [coefficients for coefficients, _ in square_rows]
+    actual_rhs = [value % modulus for _, value in square_rows]
+    if rhs_blocks is None:
+        right_sides = [actual_rhs] + [
+            [(29 * channel * index + 17 * channel + 3) % modulus
+             for index in range(unknowns)]
+            for channel in range(1, width)
+        ]
+    else:
+        if len(rhs_blocks) != width or any(len(rhs) != unknowns for rhs in rhs_blocks):
+            raise ValueError("right-hand-side block shape mismatch")
+        right_sides = [[value % modulus for value in rhs] for rhs in rhs_blocks]
+    for attempt in range(8):
+        projections = [[((37 + 19 * attempt + 11 * channel) * index +
+                         11 + 7 * attempt + 13 * channel) % modulus
+                        for index in range(unknowns)]
+                       for channel in range(width)]
+        sequences = [[] for _ in range(width)]
+        current = [list(rhs) for rhs in right_sides]
+        for _ in range(2 * unknowns + 2):
+            for channel in range(width):
+                sequences[channel].append(
+                    sum(projections[channel][index] * current[channel][index]
+                        for index in range(unknowns)) % modulus)
+            current = [sparse_matvec(matrix, rhs, modulus) for rhs in current]
+        connection = [1]
+        for sequence in sequences:
+            connection = polynomial_lcm(
+                connection, berlekamp_massey(sequence, modulus), modulus)
+        degree = len(connection) - 1
+        constant = connection[degree]
+        if constant == 0:
+            continue
+        inverse = pow(constant, -1, modulus)
+        powers = [list(rhs) for rhs in right_sides]
+        solutions = [[0] * unknowns for _ in range(width)]
+        for position in range(1, degree + 1):
+            coefficient = connection[degree - position]
+            for channel in range(width):
+                for index in range(unknowns):
+                    solutions[channel][index] = (
+                        solutions[channel][index] - inverse * coefficient *
+                        powers[channel][index]) % modulus
+            if position < degree:
+                powers = [sparse_matvec(matrix, rhs, modulus) for rhs in powers]
+        if any(sparse_matvec(matrix, solutions[channel], modulus) != right_sides[channel]
+               for channel in range(width)):
+            continue
+        if all(sum(int(coefficient) * solutions[0][int(column)]
+                   for column, coefficient in coefficients.items()) % modulus == value % modulus
+               for coefficients, value in rows):
+            return solutions
+    raise UnderdeterminedProjection("block Wiedemann reconstruction failed")
+
+
+def csr_matvec(row_ptr, col_idx, values, rhs_b, vector, modulus):
+    target = len(vector) - 1
+    result = []
+    for row in range(len(row_ptr) - 1):
+        total = sum(int(values[position]) * vector[int(col_idx[position])]
+                    for position in range(int(row_ptr[row]), int(row_ptr[row + 1])))
+        total -= relation_int(rhs_b[row]) * vector[target]
+        result.append(total % modulus)
+    return result
+
+
+def csr_sparse_value(row, column):
+    for other, coefficient in row:
+        if other == column:
+            return coefficient
+        if other > column:
+            break
+    return 0
+
+
+def csr_sparse_subtract(row, pivot, factor, modulus):
+    merged = []
+    left = right = 0
+    while left < len(row) or right < len(pivot):
+        if right >= len(pivot) or (left < len(row) and row[left][0] < pivot[right][0]):
+            column, coefficient = row[left]
+            left += 1
+        elif left >= len(row) or pivot[right][0] < row[left][0]:
+            column, pivot_coefficient = pivot[right]
+            coefficient = -factor * pivot_coefficient
+            right += 1
+        else:
+            column, row_coefficient = row[left]
+            coefficient = row_coefficient - factor * pivot[right][1]
+            left += 1
+            right += 1
+        coefficient %= modulus
+        if coefficient:
+            merged.append((column, coefficient))
+    return merged
+
+
+def csr_independent_square_indices(row_ptr, col_idx, values, rhs_b, unknowns, modulus):
+    basis = {}
+    selected = []
+    target_column = unknowns - 1
+    for index in range(len(row_ptr) - 1):
+        row = [(int(col_idx[position]), int(values[position]) % modulus)
+               for position in range(int(row_ptr[index]), int(row_ptr[index + 1]))
+               if int(values[position]) % modulus]
+        target_value = -relation_int(rhs_b[index]) % modulus
+        if target_value:
+            if row and row[-1][0] == target_column:
+                row[-1] = (target_column, (row[-1][1] + target_value) % modulus)
+                if not row[-1][1]:
+                    row.pop()
+            else:
+                row.append((target_column, target_value))
+        while row:
+            column, factor = row[0]
+            if column not in basis:
+                inverse = pow(factor, -1, modulus)
+                basis[column] = [(other, coefficient * inverse % modulus)
+                                 for other, coefficient in row]
+                selected.append(index)
+                break
+            row = csr_sparse_subtract(row, basis[column], factor, modulus)
+        if len(selected) == unknowns:
+            return selected
+    return selected
+
+
+def csr_analyze_projection(row_ptr, col_idx, values, rhs_a, rhs_b,
+                           unknowns, target_column, modulus):
+    def row_value(row, column):
+        for other, coefficient in row:
+            if other == column:
+                return coefficient
+            if other > column:
+                break
+        return 0
+
+    def subtract(row, pivot, factor):
+        merged = []
+        left = right = 0
+        while left < len(row) or right < len(pivot):
+            left_column = row[left][0] if left < len(row) else unknowns
+            right_column = pivot[right][0] if right < len(pivot) else unknowns
+            column = min(left_column, right_column)
+            coefficient = 0
+            if left_column == column:
+                coefficient = row[left][1]
+                left += 1
+            if right_column == column:
+                coefficient -= factor * pivot[right][1]
+                right += 1
+            coefficient %= modulus
+            if coefficient:
+                merged.append((column, coefficient))
+        return merged
+
+    matrix = []
+    right_side = []
+    for index in range(len(row_ptr) - 1):
+        row = [(int(col_idx[position]), int(values[position]) % modulus)
+               for position in range(int(row_ptr[index]), int(row_ptr[index + 1]))
+               if int(values[position]) % modulus]
+        target_value = -relation_int(rhs_b[index]) % modulus
+        if target_value:
+            if row and row[-1][0] == target_column:
+                row[-1] = (target_column, (row[-1][1] + target_value) % modulus)
+                if not row[-1][1]:
+                    row.pop()
+            else:
+                row.append((target_column, target_value))
+        matrix.append(row)
+        right_side.append(relation_int(rhs_a[index]) % modulus)
+    pivots = []
+    for column in range(unknowns):
+        pivot = next((index for index in range(len(pivots), len(matrix))
+                      if row_value(matrix[index], column)), None)
+        if pivot is None:
+            continue
+        matrix[len(pivots)], matrix[pivot] = matrix[pivot], matrix[len(pivots)]
+        right_side[len(pivots)], right_side[pivot] = (
+            right_side[pivot], right_side[len(pivots)])
+        inverse = pow(row_value(matrix[len(pivots)], column), -1, modulus)
+        matrix[len(pivots)] = [(other, coefficient * inverse % modulus)
+                               for other, coefficient in matrix[len(pivots)]]
+        right_side[len(pivots)] = right_side[len(pivots)] * inverse % modulus
+        for index, row in enumerate(matrix):
+            if index == len(pivots):
+                continue
+            factor = row_value(row, column)
+            if not factor:
+                continue
+            matrix[index] = subtract(row, matrix[len(pivots)], factor)
+            right_side[index] = (right_side[index] -
+                                 factor * right_side[len(pivots)]) % modulus
+        pivots.append(column)
+    inconsistent = any(not row and value % modulus
+                       for row, value in zip(matrix, right_side))
+    if inconsistent:
+        return {
+            "rows": len(matrix), "matrix_rank": None, "unknowns": unknowns,
+            "nonpivot_columns": None, "target_pivot": False,
+            "target_identifiable": False, "inconsistent": True,
+        }
+    target_pivot = target_column in pivots
+    target_identifiable = False
+    if target_pivot:
+        pivot_row = matrix[pivots.index(target_column)]
+        pivot_columns = set(pivots)
+        target_identifiable = not any(coefficient % modulus
+                                      for column, coefficient in pivot_row
+                                      if column not in pivot_columns)
+    return {
+        "rows": len(matrix), "matrix_rank": len(pivots), "unknowns": unknowns,
+        "nonpivot_columns": unknowns - len(pivots), "target_pivot": target_pivot,
+        "target_identifiable": target_identifiable, "inconsistent": False,
+    }
+
+
+def csr_take(row_ptr, col_idx, values, rhs_a, rhs_b, indices):
+    new_ptr = [0]
+    new_cols = []
+    new_values = []
+    new_a = []
+    new_b = []
+    for index in indices:
+        start, end = int(row_ptr[index]), int(row_ptr[index + 1])
+        new_cols.extend(int(value) for value in col_idx[start:end])
+        new_values.extend(int(value) for value in values[start:end])
+        new_a.append(rhs_a[index])
+        new_b.append(rhs_b[index])
+        new_ptr.append(len(new_cols))
+    return new_ptr, new_cols, new_values, new_a, new_b
+
+
+def csr_gaussian_solve(row_ptr, col_idx, values, rhs_a, rhs_b, unknowns, modulus,
+                       rhs_override=None):
+    basis = {}
+    for index in range(len(row_ptr) - 1):
+        row = [0] * unknowns
+        for position in range(int(row_ptr[index]), int(row_ptr[index + 1])):
+            row[int(col_idx[position])] = int(values[position]) % modulus
+        row[-1] = (row[-1] - relation_int(rhs_b[index])) % modulus
+        value = (relation_int(rhs_override[index]) if rhs_override is not None
+                 else relation_int(rhs_a[index])) % modulus
+        while any(row):
+            column = next(index for index, coefficient in enumerate(row) if coefficient)
+            if column not in basis:
+                inverse = pow(row[column], -1, modulus)
+                basis[column] = (
+                    [coefficient * inverse % modulus for coefficient in row],
+                    value * inverse % modulus)
+                break
+            factor = row[column]
+            pivot, pivot_value = basis[column]
+            row = [(coefficient - factor * pivot_coefficient) % modulus
+                   for coefficient, pivot_coefficient in zip(row, pivot)]
+            value = (value - factor * pivot_value) % modulus
+    if len(basis) != unknowns:
+        raise UnderdeterminedProjection("CSR Gaussian solve requires full rank")
+    solution = [0] * unknowns
+    for column in range(unknowns - 1, -1, -1):
+        pivot, value = basis[column]
+        solution[column] = (value - sum(
+            pivot[other] * solution[other]
+            for other in range(column + 1, unknowns))) % modulus
+    products = csr_matvec(row_ptr, col_idx, values, rhs_b, solution, modulus)
+    expected = rhs_a if rhs_override is None else rhs_override
+    if any(product != relation_int(expected[row]) % modulus
+           for row, product in enumerate(products)):
+        raise UnderdeterminedProjection("CSR Gaussian relation verification failed")
+    return solution
+
+
+def wiedemann_solve_csr(row_ptr, col_idx, values, rhs_a, rhs_b, unknowns, modulus):
+    original = (row_ptr, col_idx, values, rhs_a, rhs_b)
+    original_rhs = [relation_int(value) % modulus for value in rhs_a]
+    indices = csr_independent_square_indices(row_ptr, col_idx, values, rhs_b, unknowns, modulus)
+    if len(indices) != unknowns:
+        raise UnderdeterminedProjection("CSR Wiedemann requires full rank")
+    row_ptr, col_idx, values, rhs_a, rhs_b = csr_take(
+        row_ptr, col_idx, values, rhs_a, rhs_b, indices)
+    square_rhs = [relation_int(value) % modulus for value in rhs_a]
+    for attempt in range(8):
+        projection = [((37 + 19 * attempt) * index + 11 + 7 * attempt) % modulus
+                      for index in range(unknowns)]
+        sequence = []
+        current = list(square_rhs)
+        for _ in range(2 * unknowns + 2):
+            sequence.append(sum(projection[index] * current[index]
+                                for index in range(unknowns)) % modulus)
+            current = csr_matvec(row_ptr, col_idx, values, rhs_b, current, modulus)
+        connection = berlekamp_massey(sequence, modulus)
+        degree = len(connection) - 1
+        constant = connection[degree]
+        if constant == 0:
+            continue
+        inverse = pow(constant, -1, modulus)
+        powers = [list(square_rhs)]
+        for _ in range(degree - 1):
+            powers.append(csr_matvec(row_ptr, col_idx, values, rhs_b, powers[-1], modulus))
+        solution = [0] * unknowns
+        for position in range(1, degree + 1):
+            coefficient = connection[degree - position]
+            for index in range(unknowns):
+                solution[index] = (solution[index] - inverse * coefficient *
+                                   powers[position - 1][index]) % modulus
+        if csr_matvec(row_ptr, col_idx, values, rhs_b, solution, modulus) != square_rhs:
+            continue
+        if csr_matvec(original[0], original[1], original[2], original[4],
+                      solution, modulus) == original_rhs:
+            return solution
+    raise UnderdeterminedProjection("CSR Wiedemann reconstruction failed")
+
+
+def block_wiedemann_solve_csr(row_ptr, col_idx, values, rhs_a, rhs_b,
+                              unknowns, modulus, width=4, rhs_blocks=None):
+    if width < 1:
+        raise ValueError("block width must be positive")
+    original = (row_ptr, col_idx, values, rhs_a, rhs_b)
+    original_rhs = [relation_int(value) % modulus for value in rhs_a]
+    indices = csr_independent_square_indices(row_ptr, col_idx, values, rhs_b, unknowns, modulus)
+    if len(indices) != unknowns:
+        raise UnderdeterminedProjection("CSR block Wiedemann requires full rank")
+    row_ptr, col_idx, values, rhs_a, rhs_b = csr_take(
+        row_ptr, col_idx, values, rhs_a, rhs_b, indices)
+    actual_rhs = [relation_int(value) % modulus for value in rhs_a]
+    if rhs_blocks is None:
+        right_sides = [actual_rhs] + [
+            [(29 * channel * index + 17 * channel + 3) % modulus
+             for index in range(unknowns)]
+            for channel in range(1, width)
+        ]
+    else:
+        if len(rhs_blocks) != width or any(len(rhs) != unknowns for rhs in rhs_blocks):
+            raise ValueError("right-hand-side block shape mismatch")
+        right_sides = [[relation_int(value) % modulus for value in rhs]
+                       for rhs in rhs_blocks]
+    for attempt in range(8):
+        projections = [[((37 + 19 * attempt + 11 * channel) * index +
+                         11 + 7 * attempt + 13 * channel) % modulus
+                        for index in range(unknowns)]
+                       for channel in range(width)]
+        sequences = [[] for _ in range(width)]
+        current = [list(rhs) for rhs in right_sides]
+        for _ in range(2 * unknowns + 2):
+            for channel in range(width):
+                sequences[channel].append(
+                    sum(projections[channel][index] * current[channel][index]
+                        for index in range(unknowns)) % modulus)
+            current = [csr_matvec(row_ptr, col_idx, values, rhs_b, rhs, modulus)
+                       for rhs in current]
+        connection = [1]
+        for sequence in sequences:
+            connection = polynomial_lcm(
+                connection, berlekamp_massey(sequence, modulus), modulus)
+        degree = len(connection) - 1
+        constant = connection[degree]
+        if constant == 0:
+            continue
+        inverse = pow(constant, -1, modulus)
+        powers = [list(rhs) for rhs in right_sides]
+        solutions = [[0] * unknowns for _ in range(width)]
+        for position in range(1, degree + 1):
+            coefficient = connection[degree - position]
+            for channel in range(width):
+                for index in range(unknowns):
+                    solutions[channel][index] = (
+                        solutions[channel][index] - inverse * coefficient *
+                        powers[channel][index]) % modulus
+            if position < degree:
+                powers = [csr_matvec(row_ptr, col_idx, values, rhs_b, rhs, modulus)
+                          for rhs in powers]
+        if any(csr_matvec(row_ptr, col_idx, values, rhs_b, solutions[channel], modulus) !=
+               right_sides[channel] for channel in range(width)):
+            continue
+        if csr_matvec(original[0], original[1], original[2], original[4],
+                      solutions[0], modulus) == original_rhs:
+            return solutions
+    raise UnderdeterminedProjection("CSR block Wiedemann reconstruction failed")
+
+
+def csr_prime_solve(row_ptr, col_idx, values, rhs_a, rhs_b, unknowns, modulus, solver,
+                    rhs_override=None, block_width=4):
+    if solver in ("wiedemann", "block-wiedemann"):
+        try:
+            if rhs_override is not None:
+                rhs_a = rhs_override
+            if solver == "block-wiedemann":
+                return block_wiedemann_solve_csr(
+                    row_ptr, col_idx, values, rhs_a, rhs_b, unknowns, modulus,
+                    width=block_width)[0]
+            return wiedemann_solve_csr(row_ptr, col_idx, values, rhs_a, rhs_b,
+                                       unknowns, modulus)
+        except UnderdeterminedProjection:
+            pass
+    if solver in ("gaussian", "wiedemann", "block-wiedemann"):
+        return csr_gaussian_solve(row_ptr, col_idx, values, rhs_a, rhs_b, unknowns, modulus,
+                                  rhs_override)
+    raise ValueError(f"unknown linear solver: {solver}")
+
+
+def csr_prime_power_target_residues(row_ptr, col_idx, values, rhs_a, rhs_b,
+                                    unknowns, target_column, modulus, solver, block_width=4):
+    prime, _ = prime_power_parts(modulus)
+    indices = csr_independent_square_indices(row_ptr, col_idx, values, rhs_b, unknowns, prime)
+    if len(indices) != unknowns:
+        return unconstrained_residues(modulus)
+    solution = csr_prime_solve(row_ptr, col_idx, values, rhs_a, rhs_b,
+                               unknowns, prime, solver, block_width=block_width)
+    current = prime
+    while current < modulus:
+        residual_values = []
+        products = csr_matvec(row_ptr, col_idx, values, rhs_b, solution, current * prime)
+        for index, product in enumerate(products):
+            residual = product - relation_int(rhs_a[index])
+            if residual % current:
+                raise UnderdeterminedProjection("CSR prime-power lift has an invalid residue")
+            residual_values.append((-residual // current) % prime)
+        correction = csr_prime_solve(row_ptr, col_idx, values, residual_values, rhs_b,
+                                     unknowns, prime, solver, rhs_override=residual_values,
+                                     block_width=block_width)
+        for index in range(unknowns):
+            solution[index] += current * correction[index]
+        current *= prime
+    products = csr_matvec(row_ptr, col_idx, values, rhs_b, solution, modulus)
+    if any(product != relation_int(rhs_a[row]) % modulus
+           for row, product in enumerate(products)):
+        raise UnderdeterminedProjection("CSR prime-power relation verification failed")
+    return [solution[target_column] % modulus]
+
+
+def csr_solve_target_projection(row_ptr, col_idx, values, rhs_a, rhs_b,
+                                unknowns, target_column, modulus, factors=None,
+                                solver="gaussian", block_width=4):
+    if factors is None:
+        factors = prime_power_factorization(modulus)
+    else:
+        factors = tuple(int(factor) for factor in factors)
+        if (not factors or any(factor <= 1 for factor in factors) or
+                math.prod(factors) != modulus):
+            raise ValueError("order factors must exceed one and multiply to the group order")
+        for index, factor in enumerate(factors):
+            for other in factors[index + 1:]:
+                if math.gcd(factor, other) != 1:
+                    raise ValueError("order factors must be pairwise coprime")
+    residue_lists = []
+    for factor in factors:
+        residues = csr_prime_power_target_residues(
+            row_ptr, col_idx, values, rhs_a, rhs_b,
+            unknowns, target_column, factor, solver, block_width)
+        if not residues:
+            return []
+        residue_lists.append(residues)
+    return combine_scalar_residues(residue_lists, factors)
+
+
+def target_residues(rows, modulus, unknowns, target_column, reduction=None,
+                    solver="gaussian"):
+    if solver == "wiedemann":
+        try:
+            solution = wiedemann_solve(rows, unknowns, modulus)
+        except UnderdeterminedProjection:
+            return unconstrained_residues(modulus)
+        return [solution[target_column] % modulus]
+    if solver != "gaussian":
+        raise ValueError(f"unknown linear solver: {solver}")
     if reduction is None:
         reduction = sparse_reduce(rows, modulus, unknowns)
     matrix, rhs, pivots = reduction
@@ -194,6 +847,96 @@ def target_residues(rows, modulus, unknowns, target_column, reduction=None):
            if column not in pivots):
         return unconstrained_residues(modulus)
     return [rhs[row_index] % modulus]
+
+
+def gaussian_solve(rows, unknowns, modulus):
+    matrix, rhs, pivots = sparse_reduce(rows, modulus, unknowns)
+    if matrix is None or len(pivots) != unknowns:
+        raise UnderdeterminedProjection("Gaussian solve requires full rank")
+    solution = [0] * unknowns
+    for index, column in enumerate(pivots):
+        if any(value % modulus for other, value in matrix[index].items()
+               if other not in pivots):
+            raise UnderdeterminedProjection("Gaussian solve has free variables")
+        solution[column] = rhs[index] % modulus
+    return solution
+
+
+def prime_solve(rows, unknowns, modulus, solver, block_width=4):
+    if solver in ("wiedemann", "block-wiedemann"):
+        try:
+            if solver == "block-wiedemann":
+                return block_wiedemann_solve(rows, unknowns, modulus, width=block_width)[0]
+            return wiedemann_solve(rows, unknowns, modulus)
+        except UnderdeterminedProjection:
+            return gaussian_solve(rows, unknowns, modulus)
+    if solver == "gaussian":
+        return gaussian_solve(rows, unknowns, modulus)
+    raise ValueError(f"unknown linear solver: {solver}")
+
+
+def integer_nth_root(value, degree):
+    low = 0
+    high = 1 << ((value.bit_length() + degree - 1) // degree)
+    while high - low > 1:
+        middle = (low + high) // 2
+        if middle ** degree <= value:
+            low = middle
+        else:
+            high = middle
+    return low
+
+
+def prime_power_parts(modulus):
+    if modulus < 2:
+        raise ValueError("prime-power modulus must exceed one")
+    for exponent in range(modulus.bit_length(), 1, -1):
+        base = integer_nth_root(modulus, exponent)
+        if base ** exponent == modulus:
+            for divisor in range(2, min(base, 1000) + 1):
+                if base % divisor == 0:
+                    if divisor != base:
+                        raise ValueError(f"modulus is not a prime power: {modulus}")
+            return base, exponent
+    for base in range(2, min(modulus, 1000) + 1):
+        if modulus % base == 0:
+            if base == modulus:
+                return modulus, 1
+            raise ValueError(f"modulus is not a prime power: {modulus}")
+    return modulus, 1
+
+
+def prime_power_target_residues(rows, modulus, unknowns, target_column, solver, block_width=4):
+    prime, _ = prime_power_parts(modulus)
+    base_reduction = sparse_reduce(rows, prime, unknowns)
+    if base_reduction[0] is None:
+        return []
+    if len(base_reduction[2]) != unknowns:
+        return unconstrained_residues(modulus)
+    solution = prime_solve(rows, unknowns, prime, solver, block_width)
+    current = prime
+    while current < modulus:
+        residual_rows = []
+        for coefficients, value in rows:
+            residual = sum(int(coefficient) * solution[int(column)]
+                           for column, coefficient in coefficients.items()) - value
+            if residual % current:
+                raise UnderdeterminedProjection("prime-power lift has an invalid residue")
+            residual_rows.append((coefficients, (-residual // current) % prime))
+        correction = prime_solve(residual_rows, unknowns, prime, solver, block_width)
+        for index in range(unknowns):
+            solution[index] += current * correction[index]
+        current *= prime
+    for coefficients, value in rows:
+        if sum(int(coefficient) * solution[int(column)]
+               for column, coefficient in coefficients.items()) % modulus != value % modulus:
+            raise UnderdeterminedProjection("prime-power relation verification failed")
+    return [solution[target_column] % modulus]
+
+
+def prime_power_factorization(value):
+    from factorint import prime_power_factors
+    return prime_power_factors(value)
 
 
 def combine_scalar_residues(residue_lists, moduli):
@@ -228,9 +971,9 @@ def square_free_factorization(value):
 
 
 def solve_target_projection(rows, unknowns, modulus, target_column, factors=None,
-                            reduction=None):
+                            reduction=None, solver="gaussian", block_width=4):
     if factors is None:
-        factors = square_free_factorization(modulus)
+        factors = prime_power_factorization(modulus)
     else:
         factors = tuple(int(factor) for factor in factors)
         if (not factors or any(factor <= 1 for factor in factors) or
@@ -244,9 +987,8 @@ def solve_target_projection(rows, unknowns, modulus, target_column, factors=None
     for factor in factors:
         component_rows = [({int(k): int(v) % factor for k, v in coefficients.items()},
                            value % factor) for coefficients, value in rows]
-        residues = target_residues(
-            component_rows, factor, unknowns, target_column,
-            reduction=reduction if factor == modulus else None)
+        residues = prime_power_target_residues(
+            component_rows, factor, unknowns, target_column, solver, block_width)
         if not residues:
             return []
         residue_lists.append(residues)
