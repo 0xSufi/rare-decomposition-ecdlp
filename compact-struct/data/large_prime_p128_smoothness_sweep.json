@@ -1,0 +1,491 @@
+{
+  "results": [
+    {
+      "bits": 128,
+      "bound": 100003,
+      "large_prime_bound": 16777216,
+      "candidates": 65536,
+      "report": {
+        "status": "underdetermined",
+        "solver": "insufficient-rank",
+        "projection": {
+          "rows": 0,
+          "matrix_rank": 0,
+          "unknowns": 9594,
+          "nonpivot_columns": 9594,
+          "target_pivot": false,
+          "target_identifiable": false,
+          "inconsistent": false
+        },
+        "devices": [
+          "cuda"
+        ],
+        "batches_submitted": 4,
+        "collection_seconds": 0.0876954109990038,
+        "solve_seconds": 0.0027579270099522546,
+        "total_seconds": 0.09045333800895605,
+        "wall_seconds": 0.8503950900048949,
+        "effective_full_rank_relations_per_second": 0.0,
+        "verified_relations": 0,
+        "materialized_relation_rows": 0,
+        "false_relations": 0,
+        "columns": 9593,
+        "cache_stats": {
+          "probes": 65536,
+          "hits": 0,
+          "new": 0,
+          "discarded": 0,
+          "false": 0,
+          "retained": 0,
+          "smooth": 0,
+          "pair_closures": 0,
+          "gcd_relations": 0,
+          "gcd_splits": 0,
+          "gcd_terms": 0,
+          "duplicates": 0
+        },
+        "large_prime": {
+          "records": 65536,
+          "smooth": 0,
+          "single_large_prime": 0,
+          "double_large_prime": 1,
+          "closed_relations": 0,
+          "cycle_relations": 0,
+          "tree_edges": 1,
+          "partial_edges": 1,
+          "vertices": 3,
+          "invalid_records": 0,
+          "duplicates": 0,
+          "duplicate_partials": 0,
+          "duplicate_full_relations": 0,
+          "zero_relations": 0,
+          "odd_cycles": 0,
+          "long_cycles": 0,
+          "discarded_edges": 0,
+          "discarded_vertices": 0,
+          "discarded_relations": 0,
+          "factor_work_exhausted": 0,
+          "repeated_large_primes": 0,
+          "rejected_residuals": 65535,
+          "factor_steps": 4935,
+          "max_factor_steps_observed": 2000,
+          "max_cycle_observed": 0
+        },
+        "singleton_filter": {
+          "input_rows": 0,
+          "output_rows": 0,
+          "removed_rows": 0,
+          "removed_columns": 0,
+          "passes": 1
+        },
+        "retained_bytes": {
+          "intake": 1188040,
+          "relation_arena": 256,
+          "total": 1188296
+        },
+        "cache_hit_rate": 0.0,
+        "candidates": 0,
+        "verified": 0,
+        "scalar": null,
+        "secret": 796,
+        "match": false
+      },
+      "gates": {
+        "nonzero_after_singleton_filter": false,
+        "rank_deficit": 9594,
+        "target_identifiable": false,
+        "scalar_match": false
+      }
+    },
+    {
+      "bits": 128,
+      "bound": 100003,
+      "large_prime_bound": 4294967295,
+      "candidates": 65536,
+      "report": {
+        "status": "underdetermined",
+        "solver": "insufficient-rank",
+        "projection": {
+          "rows": 0,
+          "matrix_rank": 0,
+          "unknowns": 9594,
+          "nonpivot_columns": 9594,
+          "target_pivot": false,
+          "target_identifiable": false,
+          "inconsistent": false
+        },
+        "devices": [
+          "cuda"
+        ],
+        "batches_submitted": 4,
+        "collection_seconds": 0.08786171498650219,
+        "solve_seconds": 0.0025897079904098064,
+        "total_seconds": 0.090451422976912,
+        "wall_seconds": 0.9975641530036228,
+        "effective_full_rank_relations_per_second": 0.0,
+        "verified_relations": 0,
+        "materialized_relation_rows": 0,
+        "false_relations": 0,
+        "columns": 9593,
+        "cache_stats": {
+          "probes": 65536,
+          "hits": 0,
+          "new": 0,
+          "discarded": 0,
+          "false": 0,
+          "retained": 0,
+          "smooth": 0,
+          "pair_closures": 0,
+          "gcd_relations": 0,
+          "gcd_splits": 0,
+          "gcd_terms": 0,
+          "duplicates": 0
+        },
+        "large_prime": {
+          "records": 65536,
+          "smooth": 0,
+          "single_large_prime": 0,
+          "double_large_prime": 16,
+          "closed_relations": 0,
+          "cycle_relations": 0,
+          "tree_edges": 16,
+          "partial_edges": 16,
+          "vertices": 33,
+          "invalid_records": 0,
+          "duplicates": 0,
+          "duplicate_partials": 0,
+          "duplicate_full_relations": 0,
+          "zero_relations": 0,
+          "odd_cycles": 0,
+          "long_cycles": 0,
+          "discarded_edges": 0,
+          "discarded_vertices": 0,
+          "discarded_relations": 0,
+          "factor_work_exhausted": 0,
+          "repeated_large_primes": 0,
+          "rejected_residuals": 65520,
+          "factor_steps": 323215,
+          "max_factor_steps_observed": 75094,
+          "max_cycle_observed": 0
+        },
+        "singleton_filter": {
+          "input_rows": 0,
+          "output_rows": 0,
+          "removed_rows": 0,
+          "removed_columns": 0,
+          "passes": 1
+        },
+        "retained_bytes": {
+          "intake": 1205512,
+          "relation_arena": 256,
+          "total": 1205768
+        },
+        "cache_hit_rate": 0.0,
+        "candidates": 0,
+        "verified": 0,
+        "scalar": null,
+        "secret": 796,
+        "match": false
+      },
+      "gates": {
+        "nonzero_after_singleton_filter": false,
+        "rank_deficit": 9594,
+        "target_identifiable": false,
+        "scalar_match": false
+      }
+    },
+    {
+      "bits": 128,
+      "bound": 1000003,
+      "large_prime_bound": 16777216,
+      "candidates": 65536,
+      "report": {
+        "status": "underdetermined",
+        "solver": "insufficient-rank",
+        "projection": {
+          "rows": 0,
+          "matrix_rank": 0,
+          "unknowns": 78500,
+          "nonpivot_columns": 78500,
+          "target_pivot": false,
+          "target_identifiable": false,
+          "inconsistent": false
+        },
+        "devices": [
+          "cuda"
+        ],
+        "batches_submitted": 4,
+        "collection_seconds": 0.5277168339816853,
+        "solve_seconds": 0.018216336000477895,
+        "total_seconds": 0.5459331699821632,
+        "wall_seconds": 1.3241456719988491,
+        "effective_full_rank_relations_per_second": 0.0,
+        "verified_relations": 0,
+        "materialized_relation_rows": 0,
+        "false_relations": 0,
+        "columns": 78499,
+        "cache_stats": {
+          "probes": 65536,
+          "hits": 0,
+          "new": 0,
+          "discarded": 0,
+          "false": 0,
+          "retained": 0,
+          "smooth": 0,
+          "pair_closures": 0,
+          "gcd_relations": 0,
+          "gcd_splits": 0,
+          "gcd_terms": 0,
+          "duplicates": 0
+        },
+        "large_prime": {
+          "records": 65536,
+          "smooth": 0,
+          "single_large_prime": 2,
+          "double_large_prime": 3,
+          "closed_relations": 0,
+          "cycle_relations": 0,
+          "tree_edges": 5,
+          "partial_edges": 5,
+          "vertices": 9,
+          "invalid_records": 0,
+          "duplicates": 0,
+          "duplicate_partials": 0,
+          "duplicate_full_relations": 0,
+          "zero_relations": 0,
+          "odd_cycles": 0,
+          "long_cycles": 0,
+          "discarded_edges": 0,
+          "discarded_vertices": 0,
+          "discarded_relations": 0,
+          "factor_work_exhausted": 0,
+          "repeated_large_primes": 0,
+          "rejected_residuals": 65531,
+          "factor_steps": 21892,
+          "max_factor_steps_observed": 3753,
+          "max_cycle_observed": 0
+        },
+        "singleton_filter": {
+          "input_rows": 0,
+          "output_rows": 0,
+          "removed_rows": 0,
+          "removed_columns": 0,
+          "passes": 1
+        },
+        "retained_bytes": {
+          "intake": 9855308,
+          "relation_arena": 256,
+          "total": 9855564
+        },
+        "cache_hit_rate": 0.0,
+        "candidates": 0,
+        "verified": 0,
+        "scalar": null,
+        "secret": 796,
+        "match": false
+      },
+      "gates": {
+        "nonzero_after_singleton_filter": false,
+        "rank_deficit": 78500,
+        "target_identifiable": false,
+        "scalar_match": false
+      }
+    },
+    {
+      "bits": 128,
+      "bound": 1000003,
+      "large_prime_bound": 4294967295,
+      "candidates": 65536,
+      "report": {
+        "status": "underdetermined",
+        "solver": "insufficient-rank",
+        "projection": {
+          "rows": 0,
+          "matrix_rank": 0,
+          "unknowns": 78500,
+          "nonpivot_columns": 78500,
+          "target_pivot": false,
+          "target_identifiable": false,
+          "inconsistent": false
+        },
+        "devices": [
+          "cuda"
+        ],
+        "batches_submitted": 4,
+        "collection_seconds": 0.5203788479848299,
+        "solve_seconds": 0.020123449998209253,
+        "total_seconds": 0.5405022979830392,
+        "wall_seconds": 2.0448504550004145,
+        "effective_full_rank_relations_per_second": 0.0,
+        "verified_relations": 0,
+        "materialized_relation_rows": 0,
+        "false_relations": 0,
+        "columns": 78499,
+        "cache_stats": {
+          "probes": 65536,
+          "hits": 0,
+          "new": 0,
+          "discarded": 0,
+          "false": 0,
+          "retained": 0,
+          "smooth": 0,
+          "pair_closures": 0,
+          "gcd_relations": 0,
+          "gcd_splits": 0,
+          "gcd_terms": 0,
+          "duplicates": 0
+        },
+        "large_prime": {
+          "records": 65536,
+          "smooth": 0,
+          "single_large_prime": 11,
+          "double_large_prime": 75,
+          "closed_relations": 0,
+          "cycle_relations": 0,
+          "tree_edges": 86,
+          "partial_edges": 86,
+          "vertices": 162,
+          "invalid_records": 0,
+          "duplicates": 0,
+          "duplicate_partials": 0,
+          "duplicate_full_relations": 0,
+          "zero_relations": 0,
+          "odd_cycles": 0,
+          "long_cycles": 0,
+          "discarded_edges": 0,
+          "discarded_vertices": 0,
+          "discarded_relations": 0,
+          "factor_work_exhausted": 0,
+          "repeated_large_primes": 0,
+          "rejected_residuals": 65450,
+          "factor_steps": 1449740,
+          "max_factor_steps_observed": 75094,
+          "max_cycle_observed": 0
+        },
+        "singleton_filter": {
+          "input_rows": 0,
+          "output_rows": 0,
+          "removed_rows": 0,
+          "removed_columns": 0,
+          "passes": 1
+        },
+        "retained_bytes": {
+          "intake": 9949840,
+          "relation_arena": 256,
+          "total": 9950096
+        },
+        "cache_hit_rate": 0.0,
+        "candidates": 0,
+        "verified": 0,
+        "scalar": null,
+        "secret": 796,
+        "match": false
+      },
+      "gates": {
+        "nonzero_after_singleton_filter": false,
+        "rank_deficit": 78500,
+        "target_identifiable": false,
+        "scalar_match": false
+      }
+    }
+  ],
+  "best_effective_rank_throughput": {
+    "128": {
+      "bits": 128,
+      "bound": 100003,
+      "large_prime_bound": 16777216,
+      "candidates": 65536,
+      "report": {
+        "status": "underdetermined",
+        "solver": "insufficient-rank",
+        "projection": {
+          "rows": 0,
+          "matrix_rank": 0,
+          "unknowns": 9594,
+          "nonpivot_columns": 9594,
+          "target_pivot": false,
+          "target_identifiable": false,
+          "inconsistent": false
+        },
+        "devices": [
+          "cuda"
+        ],
+        "batches_submitted": 4,
+        "collection_seconds": 0.0876954109990038,
+        "solve_seconds": 0.0027579270099522546,
+        "total_seconds": 0.09045333800895605,
+        "wall_seconds": 0.8503950900048949,
+        "effective_full_rank_relations_per_second": 0.0,
+        "verified_relations": 0,
+        "materialized_relation_rows": 0,
+        "false_relations": 0,
+        "columns": 9593,
+        "cache_stats": {
+          "probes": 65536,
+          "hits": 0,
+          "new": 0,
+          "discarded": 0,
+          "false": 0,
+          "retained": 0,
+          "smooth": 0,
+          "pair_closures": 0,
+          "gcd_relations": 0,
+          "gcd_splits": 0,
+          "gcd_terms": 0,
+          "duplicates": 0
+        },
+        "large_prime": {
+          "records": 65536,
+          "smooth": 0,
+          "single_large_prime": 0,
+          "double_large_prime": 1,
+          "closed_relations": 0,
+          "cycle_relations": 0,
+          "tree_edges": 1,
+          "partial_edges": 1,
+          "vertices": 3,
+          "invalid_records": 0,
+          "duplicates": 0,
+          "duplicate_partials": 0,
+          "duplicate_full_relations": 0,
+          "zero_relations": 0,
+          "odd_cycles": 0,
+          "long_cycles": 0,
+          "discarded_edges": 0,
+          "discarded_vertices": 0,
+          "discarded_relations": 0,
+          "factor_work_exhausted": 0,
+          "repeated_large_primes": 0,
+          "rejected_residuals": 65535,
+          "factor_steps": 4935,
+          "max_factor_steps_observed": 2000,
+          "max_cycle_observed": 0
+        },
+        "singleton_filter": {
+          "input_rows": 0,
+          "output_rows": 0,
+          "removed_rows": 0,
+          "removed_columns": 0,
+          "passes": 1
+        },
+        "retained_bytes": {
+          "intake": 1188040,
+          "relation_arena": 256,
+          "total": 1188296
+        },
+        "cache_hit_rate": 0.0,
+        "candidates": 0,
+        "verified": 0,
+        "scalar": null,
+        "secret": 796,
+        "match": false
+      },
+      "gates": {
+        "nonzero_after_singleton_filter": false,
+        "rank_deficit": 9594,
+        "target_identifiable": false,
+        "scalar_match": false
+      }
+    }
+  }
+}

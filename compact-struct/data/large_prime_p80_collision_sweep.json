@@ -1,0 +1,297 @@
+{
+  "results": [
+    {
+      "bits": 80,
+      "bound": 1009,
+      "large_prime_bound": 1048576,
+      "candidates": 262144,
+      "report": {
+        "status": "underdetermined",
+        "solver": "insufficient-rank",
+        "projection": {
+          "rows": 0,
+          "matrix_rank": 0,
+          "unknowns": 170,
+          "nonpivot_columns": 170,
+          "target_pivot": false,
+          "target_identifiable": false,
+          "inconsistent": false
+        },
+        "devices": [
+          "cuda"
+        ],
+        "batches_submitted": 16,
+        "collection_seconds": 0.08116027197684161,
+        "solve_seconds": 0.00022377500135917217,
+        "total_seconds": 0.08138404697820079,
+        "wall_seconds": 2.5800562939984957,
+        "effective_full_rank_relations_per_second": 0.0,
+        "verified_relations": 0,
+        "materialized_relation_rows": 0,
+        "false_relations": 0,
+        "columns": 169,
+        "cache_stats": {
+          "probes": 262144,
+          "hits": 0,
+          "new": 0,
+          "discarded": 0,
+          "false": 0,
+          "retained": 0,
+          "smooth": 0,
+          "pair_closures": 0,
+          "gcd_relations": 0,
+          "gcd_splits": 0,
+          "gcd_terms": 0,
+          "duplicates": 0
+        },
+        "large_prime": {
+          "records": 262144,
+          "smooth": 0,
+          "single_large_prime": 3,
+          "double_large_prime": 34,
+          "closed_relations": 0,
+          "cycle_relations": 0,
+          "tree_edges": 37,
+          "partial_edges": 37,
+          "vertices": 72,
+          "invalid_records": 0,
+          "duplicates": 0,
+          "duplicate_partials": 0,
+          "duplicate_full_relations": 0,
+          "zero_relations": 0,
+          "odd_cycles": 0,
+          "long_cycles": 0,
+          "discarded_edges": 0,
+          "discarded_vertices": 0,
+          "discarded_relations": 0,
+          "factor_work_exhausted": 0,
+          "repeated_large_primes": 0,
+          "rejected_residuals": 262107,
+          "factor_steps": 40216,
+          "max_factor_steps_observed": 1270,
+          "max_cycle_observed": 0
+        },
+        "singleton_filter": {
+          "input_rows": 0,
+          "output_rows": 0,
+          "removed_rows": 0,
+          "removed_columns": 0,
+          "passes": 1
+        },
+        "retained_bytes": {
+          "intake": 64468,
+          "relation_arena": 256,
+          "total": 64724
+        },
+        "cache_hit_rate": 0.0,
+        "candidates": 0,
+        "verified": 0,
+        "scalar": null,
+        "secret": 796,
+        "match": false
+      },
+      "gates": {
+        "nonzero_after_singleton_filter": false,
+        "rank_deficit": 170,
+        "target_identifiable": false,
+        "scalar_match": false
+      }
+    },
+    {
+      "bits": 80,
+      "bound": 1009,
+      "large_prime_bound": 16777216,
+      "candidates": 262144,
+      "report": {
+        "status": "underdetermined",
+        "solver": "insufficient-rank",
+        "projection": {
+          "rows": 0,
+          "matrix_rank": 0,
+          "unknowns": 170,
+          "nonpivot_columns": 170,
+          "target_pivot": false,
+          "target_identifiable": false,
+          "inconsistent": false
+        },
+        "devices": [
+          "cuda"
+        ],
+        "batches_submitted": 16,
+        "collection_seconds": 0.08389254999929108,
+        "solve_seconds": 0.00024608601233921945,
+        "total_seconds": 0.0841386360116303,
+        "wall_seconds": 2.768887433994678,
+        "effective_full_rank_relations_per_second": 0.0,
+        "verified_relations": 0,
+        "materialized_relation_rows": 0,
+        "false_relations": 0,
+        "columns": 169,
+        "cache_stats": {
+          "probes": 262144,
+          "hits": 0,
+          "new": 0,
+          "discarded": 0,
+          "false": 0,
+          "retained": 0,
+          "smooth": 0,
+          "pair_closures": 0,
+          "gcd_relations": 0,
+          "gcd_splits": 0,
+          "gcd_terms": 0,
+          "duplicates": 0
+        },
+        "large_prime": {
+          "records": 262144,
+          "smooth": 0,
+          "single_large_prime": 7,
+          "double_large_prime": 222,
+          "closed_relations": 0,
+          "cycle_relations": 0,
+          "tree_edges": 229,
+          "partial_edges": 229,
+          "vertices": 451,
+          "invalid_records": 0,
+          "duplicates": 0,
+          "duplicate_partials": 0,
+          "duplicate_full_relations": 0,
+          "zero_relations": 0,
+          "odd_cycles": 0,
+          "long_cycles": 0,
+          "discarded_edges": 0,
+          "discarded_vertices": 0,
+          "discarded_relations": 0,
+          "factor_work_exhausted": 0,
+          "repeated_large_primes": 0,
+          "rejected_residuals": 261915,
+          "factor_steps": 673671,
+          "max_factor_steps_observed": 5074,
+          "max_cycle_observed": 0
+        },
+        "singleton_filter": {
+          "input_rows": 0,
+          "output_rows": 0,
+          "removed_rows": 0,
+          "removed_columns": 0,
+          "passes": 1
+        },
+        "retained_bytes": {
+          "intake": 268652,
+          "relation_arena": 256,
+          "total": 268908
+        },
+        "cache_hit_rate": 0.0,
+        "candidates": 0,
+        "verified": 0,
+        "scalar": null,
+        "secret": 796,
+        "match": false
+      },
+      "gates": {
+        "nonzero_after_singleton_filter": false,
+        "rank_deficit": 170,
+        "target_identifiable": false,
+        "scalar_match": false
+      }
+    }
+  ],
+  "best_effective_rank_throughput": {
+    "80": {
+      "bits": 80,
+      "bound": 1009,
+      "large_prime_bound": 1048576,
+      "candidates": 262144,
+      "report": {
+        "status": "underdetermined",
+        "solver": "insufficient-rank",
+        "projection": {
+          "rows": 0,
+          "matrix_rank": 0,
+          "unknowns": 170,
+          "nonpivot_columns": 170,
+          "target_pivot": false,
+          "target_identifiable": false,
+          "inconsistent": false
+        },
+        "devices": [
+          "cuda"
+        ],
+        "batches_submitted": 16,
+        "collection_seconds": 0.08116027197684161,
+        "solve_seconds": 0.00022377500135917217,
+        "total_seconds": 0.08138404697820079,
+        "wall_seconds": 2.5800562939984957,
+        "effective_full_rank_relations_per_second": 0.0,
+        "verified_relations": 0,
+        "materialized_relation_rows": 0,
+        "false_relations": 0,
+        "columns": 169,
+        "cache_stats": {
+          "probes": 262144,
+          "hits": 0,
+          "new": 0,
+          "discarded": 0,
+          "false": 0,
+          "retained": 0,
+          "smooth": 0,
+          "pair_closures": 0,
+          "gcd_relations": 0,
+          "gcd_splits": 0,
+          "gcd_terms": 0,
+          "duplicates": 0
+        },
+        "large_prime": {
+          "records": 262144,
+          "smooth": 0,
+          "single_large_prime": 3,
+          "double_large_prime": 34,
+          "closed_relations": 0,
+          "cycle_relations": 0,
+          "tree_edges": 37,
+          "partial_edges": 37,
+          "vertices": 72,
+          "invalid_records": 0,
+          "duplicates": 0,
+          "duplicate_partials": 0,
+          "duplicate_full_relations": 0,
+          "zero_relations": 0,
+          "odd_cycles": 0,
+          "long_cycles": 0,
+          "discarded_edges": 0,
+          "discarded_vertices": 0,
+          "discarded_relations": 0,
+          "factor_work_exhausted": 0,
+          "repeated_large_primes": 0,
+          "rejected_residuals": 262107,
+          "factor_steps": 40216,
+          "max_factor_steps_observed": 1270,
+          "max_cycle_observed": 0
+        },
+        "singleton_filter": {
+          "input_rows": 0,
+          "output_rows": 0,
+          "removed_rows": 0,
+          "removed_columns": 0,
+          "passes": 1
+        },
+        "retained_bytes": {
+          "intake": 64468,
+          "relation_arena": 256,
+          "total": 64724
+        },
+        "cache_hit_rate": 0.0,
+        "candidates": 0,
+        "verified": 0,
+        "scalar": null,
+        "secret": 796,
+        "match": false
+      },
+      "gates": {
+        "nonzero_after_singleton_filter": false,
+        "rank_deficit": 170,
+        "target_identifiable": false,
+        "scalar_match": false
+      }
+    }
+  }
+}

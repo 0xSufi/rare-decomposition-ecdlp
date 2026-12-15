@@ -12,6 +12,7 @@ import tempfile
 import threading
 import time
 
+from binary_format import relation_int
 from cuda_harness import (build_columns, close_cofactor_gcds,
                           filter_singleton_cofactors, parse_binary, write_binary)
 from cuda_library import (CudaMp16RelationCollector, CudaMp32RelationCollector,
@@ -21,12 +22,32 @@ from cuda_library import (CudaMp16RelationCollector, CudaMp32RelationCollector,
                           CudaRelationCollector)
 from cpu_engine import collect_cpu
 from ecdlp_engine import collect_relations as collect_ecdlp, solve_collection as solve_ecdlp
+from large_prime import LargePrimeClosure
+from native_arena import NativeCofactorArena
 from relation_oracle import Arithmetic, Curve
 from sparse import (CsrRelationArena, UnderdeterminedProjection,
-                    analyze_projection, solve_target_projection)
+                    analyze_projection, csr_analyze_projection,
+                    csr_solve_target_projection, csr_take, solve_target_projection)
 
 
 CUDA_LOCK = threading.Lock()
+
+
+class NativeSolverState:
+    def __init__(self, arrays, factor_base, verification_failures):
+        self.arrays = arrays
+        self.factor_base = tuple(factor_base)
+        self.verification_failures = verification_failures
+        self.row_count = len(arrays["row_ptr"]) - 1
+
+    def stats(self):
+        retained = 0
+        for array in self.arrays.values():
+            if hasattr(array, "nbytes"):
+                retained += int(array.nbytes)
+            else:
+                retained += sys.getsizeof(array) + sum(sys.getsizeof(value) for value in array)
+        return {"retained_bytes": retained}
 
 
 def cuda_available(binary):
@@ -39,12 +60,19 @@ def fpga_available(xclbin):
 
 class RelationIntake:
     def __init__(self, p, max_columns, close_cofactor_pairs=False,
-                 filter_singletons=False, close_gcds=False):
+                 filter_singletons=False, close_gcds=False, native_version=None,
+                 materialize_rows=True, large_prime_bound=0, large_prime_budgets=None):
         self.p = p
         self.max_columns = max_columns
         self.close_cofactor_pairs = close_cofactor_pairs
         self.filter_singletons = filter_singletons
         self.close_gcds = close_gcds
+        self.large_prime_bound = int(large_prime_bound)
+        self.large_prime_budgets = large_prime_budgets or {}
+        self.large_prime = None
+        self.native_arena = (NativeCofactorArena(native_version, max_columns)
+                             if native_version is not None else None)
+        self.materialize_rows = materialize_rows
         self.filter_stats = None
         self.factor_base_count = 0
         self.lock = threading.Lock()
@@ -54,22 +82,31 @@ class RelationIntake:
         self.stats = {
             "probes": 0, "hits": 0, "new": 0, "discarded": 0,
             "false": 0, "retained": 0, "smooth": 0, "pair_closures": 0,
-            "gcd_relations": 0, "gcd_splits": 0, "gcd_terms": 0,
+            "gcd_relations": 0, "gcd_splits": 0, "gcd_terms": 0, "duplicates": 0,
         }
 
     def retained_bytes(self):
+        columns_bytes = sys.getsizeof(self.columns) + sum(
+            sys.getsizeof(value) for value in self.columns)
+        map_bytes = sys.getsizeof(self.cofactor_map) + sum(
+            sys.getsizeof(key) + sys.getsizeof(value)
+            for key, value in self.cofactor_map.items())
+        if self.large_prime is not None:
+            return self.large_prime.retained_bytes() + columns_bytes + map_bytes
         rows_bytes = sys.getsizeof(self.rows) + sum(
             sys.getsizeof(row) + sys.getsizeof(row[0]) + sys.getsizeof(row[1]) +
             sys.getsizeof(row[2]) +
             sum(sys.getsizeof(key) + sys.getsizeof(value)
                 for key, value in row[2].items())
             for row in self.rows)
-        columns_bytes = sys.getsizeof(self.columns) + sum(
-            sys.getsizeof(value) for value in self.columns)
-        map_bytes = sys.getsizeof(self.cofactor_map) + sum(
-            sys.getsizeof(key) + sys.getsizeof(value)
-            for key, value in self.cofactor_map.items())
         return rows_bytes + columns_bytes + map_bytes
+
+    def relation_count(self):
+        if not self.columns:
+            return 0
+        if self.native_arena is not None:
+            return self.native_arena.view()[0].row_count
+        return len(self.rows)
 
     def initialize(self, factor_base):
         with self.lock:
@@ -78,6 +115,12 @@ class RelationIntake:
             self.columns = [int(x) for x in factor_base]
             self.factor_base_count = len(self.columns)
             self.cofactor_map = {value: index for index, value in enumerate(self.columns)}
+            if self.large_prime_bound:
+                self.large_prime = LargePrimeClosure(
+                    self.columns, self.large_prime_bound, **self.large_prime_budgets)
+
+    def large_prime_stats(self):
+        return dict(self.large_prime.stats) if self.large_prime is not None else None
 
     def solver_view(self):
         columns, rows = self.columns, self.rows
@@ -94,9 +137,34 @@ class RelationIntake:
 
     def add_batch(self, data):
         self.initialize(data["factor_base"])
-        columns, _, rows, stats = build_columns(
-            data, self.p, self.max_columns, initial_columns=self.columns,
-            close_cofactor_pairs=self.close_cofactor_pairs)
+        if self.large_prime is not None:
+            invalid_before = self.large_prime.stats["invalid_records"]
+            rows, stats = self.large_prime.add_batch(data)
+            with self.lock:
+                self.rows = rows
+                self.stats["probes"] += len(data["relations"])
+                self.stats["hits"] = stats["cycle_relations"]
+                self.stats["retained"] = len(rows)
+                self.stats["smooth"] = stats["smooth"]
+                self.stats["duplicates"] = stats["duplicates"]
+                self.stats["false"] += stats["invalid_records"] - invalid_before
+                self.stats["discarded"] = (stats["discarded_edges"] +
+                                           stats["discarded_vertices"] +
+                                           stats["discarded_relations"])
+            return
+        if self.native_arena is not None:
+            self.native_arena.add_batch(data)
+            if self.materialize_rows:
+                columns = self.native_arena.columns()
+                rows = self.native_arena.rows()
+            else:
+                columns = self.columns
+                rows = ()
+            stats = self.native_arena.stats()
+        else:
+            columns, _, rows, stats = build_columns(
+                data, self.p, self.max_columns, initial_columns=self.columns,
+                close_cofactor_pairs=self.close_cofactor_pairs)
         with self.lock:
             old_len = len(self.columns)
             if columns[:old_len] != self.columns:
@@ -106,8 +174,15 @@ class RelationIntake:
                                       zip(columns[old_len:],
                                           range(old_len, len(columns)))})
             self.rows.extend(rows)
-            for key, value in stats.items():
-                self.stats[key] += value
+            if self.native_arena is not None:
+                self.stats.update(stats)
+            else:
+                for key, value in stats.items():
+                    self.stats[key] += value
+
+    def close(self):
+        if self.native_arena is not None:
+            self.native_arena.close()
 
 
 def run_batch(device, args, seed, scratch, cuda_collector=None, candidates=None):
@@ -120,8 +195,12 @@ def run_batch(device, args, seed, scratch, cuda_collector=None, candidates=None)
         return data, time.perf_counter() - started
     if device == "cuda" and cuda_collector is not None:
         with CUDA_LOCK:
-            data = cuda_collector.collect(args.p, args.g, args.h, args.bound,
-                                          candidates, seed)
+            if args.native_csr:
+                data = cuda_collector.collect_view(args.p, args.g, args.h, args.bound,
+                                                   candidates, seed)
+            else:
+                data = cuda_collector.collect(args.p, args.g, args.h, args.bound,
+                                              candidates, seed)
         return data, time.perf_counter() - started
     if device == "cuda":
         path = os.path.join(scratch, f"cuda_{seed}.bin")
@@ -147,6 +226,7 @@ def run_batch(device, args, seed, scratch, cuda_collector=None, candidates=None)
 
 
 def collect(args):
+    collect_started = time.perf_counter()
     devices = []
     cuda_collector = None
     if args.device in ("cpu", "all"):
@@ -192,15 +272,65 @@ def collect(args):
     if not devices:
         raise RuntimeError("no available decomposition device")
 
+    native_version = (getattr(cuda_collector, "version", 2)
+                      if args.native_csr and not args.large_prime_bound else None)
+    direct_native = (args.native_csr and not args.large_prime_bound and
+                     args.linear_solver in ("wiedemann", "block-wiedemann") and
+                     not (args.cofactor_pair_closure or args.filter_singleton_cofactors or
+                          args.cofactor_gcd_closure))
+    large_prime_budgets = {
+        "max_edges": args.large_prime_max_edges,
+        "max_vertices": args.large_prime_max_vertices,
+        "max_relations": args.max_relations,
+        "max_cycle_length": args.large_prime_max_cycle_length,
+        "max_factor_steps": args.large_prime_max_factor_steps,
+    }
     intake = RelationIntake(
         args.p, args.max_columns, close_cofactor_pairs=args.cofactor_pair_closure,
         filter_singletons=args.filter_singleton_cofactors,
-        close_gcds=args.cofactor_gcd_closure)
+        close_gcds=args.cofactor_gcd_closure, native_version=native_version,
+        materialize_rows=not direct_native, large_prime_bound=args.large_prime_bound,
+        large_prime_budgets=large_prime_budgets)
     order = args.group_order or args.p - 1
     order_factors = (tuple(int(value) for value in args.order_factors.split(","))
                      if args.order_factors else None)
 
     def analyze_current():
+        if direct_native:
+            columns = intake.native_arena.columns()
+            _, arrays = intake.native_arena.view()
+            valid_indices = []
+            verification_failures = 0
+            verification_order = args.p - 1
+            for index in range(len(arrays["row_ptr"]) - 1):
+                left = 1
+                start, end = arrays["row_ptr"][index:index + 2]
+                for position in range(int(start), int(end)):
+                    base = columns[int(arrays["col_idx"][position])]
+                    exponent = int(arrays["values"][position]) % verification_order
+                    left = left * pow(base, exponent, args.p) % args.p
+                b = relation_int(arrays["rhs_b"][index])
+                if b:
+                    left = left * pow(args.h, (-b) % verification_order, args.p) % args.p
+                a = relation_int(arrays["rhs_a"][index])
+                if left != pow(args.g, a % verification_order, args.p):
+                    verification_failures += 1
+                else:
+                    valid_indices.append(index)
+            if verification_failures:
+                flat = csr_take(arrays["row_ptr"], arrays["col_idx"], arrays["values"],
+                                arrays["rhs_a"], arrays["rhs_b"], valid_indices)
+                arrays = dict(zip(
+                    ("row_ptr", "col_idx", "values", "rhs_a", "rhs_b"), flat))
+            unknowns = len(columns) + 1
+            projection = None
+            if order_factors is not None and len(order_factors) == 1:
+                projection = csr_analyze_projection(
+                    arrays["row_ptr"], arrays["col_idx"], arrays["values"],
+                    arrays["rhs_a"], arrays["rhs_b"], unknowns,
+                    len(columns), order)
+            arena = NativeSolverState(arrays, columns, verification_failures)
+            return None, projection, arena
         columns, rows = intake.solver_view()
         unknowns = len(columns) + 1
         target_column = len(columns)
@@ -230,10 +360,10 @@ def collect(args):
     scratch = tempfile.mkdtemp(prefix="compact-scheduler-")
     executor = __import__("concurrent.futures", fromlist=["ThreadPoolExecutor"]).ThreadPoolExecutor(
         max_workers=max(1, args.max_pending))
-    while ((submitted < total and len(intake.rows) < args.max_relations and
+    while ((submitted < total and intake.relation_count() < args.max_relations and
             not target_identified) or pending):
         while (submitted < total and len(pending) < args.max_pending and
-               len(intake.rows) < args.max_relations and not target_identified):
+               intake.relation_count() < args.max_relations and not target_identified):
             batch_candidates = min(batch, total - submitted)
             seed = args.seed + submitted
             device = devices[batch_count % len(devices)]
@@ -257,7 +387,7 @@ def collect(args):
                 target_identified = projection["target_identifiable"]
                 if target_identified:
                     break
-            if len(intake.rows) >= args.max_relations:
+            if intake.relation_count() >= args.max_relations:
                 break
 
     executor.shutdown(wait=True)
@@ -267,7 +397,10 @@ def collect(args):
         reduction, projection, arena = analyze_current()
     unknowns = len(arena.factor_base) + 1
     target_column = len(arena.factor_base)
+    verified_relation_count = (arena.row_count if direct_native else len(arena.rows()))
     if args.collect_only:
+        intake.close()
+        wall_seconds = time.perf_counter() - collect_started
         return {
             "status": "collection-only",
             "solver": "not-run",
@@ -277,10 +410,16 @@ def collect(args):
             "collection_seconds": collection_seconds,
             "solve_seconds": 0.0,
             "total_seconds": collection_seconds,
-            "verified_relations": len(arena.rows()),
+            "wall_seconds": wall_seconds,
+            "effective_full_rank_relations_per_second": (
+                projection["matrix_rank"] / wall_seconds
+                if projection is not None and wall_seconds > 0 else None),
+            "verified_relations": verified_relation_count,
+            "materialized_relation_rows": len(intake.rows),
             "false_relations": intake.stats["false"] + arena.verification_failures,
             "columns": len(arena.factor_base),
             "cache_stats": intake.stats,
+            "large_prime": intake.large_prime_stats(),
             "singleton_filter": intake.filter_stats,
             "retained_bytes": {
                 "intake": intake.retained_bytes(),
@@ -294,14 +433,25 @@ def collect(args):
         }
     solve_started = time.perf_counter()
     try:
-        candidates = solve_target_projection(
-            arena.rows(), unknowns, order, target_column,
-            factors=order_factors, reduction=reduction)
+        if direct_native:
+            arrays = arena.arrays
+            candidates = csr_solve_target_projection(
+                arrays["row_ptr"], arrays["col_idx"], arrays["values"],
+                arrays["rhs_a"], arrays["rhs_b"], unknowns, target_column, order,
+                factors=order_factors, solver=args.linear_solver,
+                block_width=args.block_width)
+        else:
+            candidates = solve_target_projection(
+                arena.rows(), unknowns, order, target_column,
+                factors=order_factors, reduction=reduction, solver=args.linear_solver,
+                block_width=args.block_width)
     except UnderdeterminedProjection:
         candidates = None
     verified = [] if candidates is None else [
         d for d in candidates if pow(args.g, d % order, args.p) == args.h]
+    intake.close()
     solve_seconds = time.perf_counter() - solve_started
+    wall_seconds = time.perf_counter() - collect_started
     return {
         "status": "underdetermined" if candidates is None else "complete",
         "solver": "insufficient-rank" if candidates is None else "target-projection",
@@ -311,10 +461,16 @@ def collect(args):
         "collection_seconds": collection_seconds,
         "solve_seconds": solve_seconds,
         "total_seconds": collection_seconds + solve_seconds,
-        "verified_relations": len(arena.rows()),
+        "wall_seconds": wall_seconds,
+        "effective_full_rank_relations_per_second": (
+            projection["matrix_rank"] / wall_seconds
+            if projection is not None and wall_seconds > 0 else None),
+        "verified_relations": verified_relation_count,
+        "materialized_relation_rows": len(intake.rows),
         "false_relations": intake.stats["false"] + arena.verification_failures,
         "columns": len(arena.factor_base),
         "cache_stats": intake.stats,
+        "large_prime": intake.large_prime_stats(),
         "singleton_filter": intake.filter_stats,
         "retained_bytes": {
             "intake": intake.retained_bytes(),
@@ -382,7 +538,12 @@ def main():
     parser.add_argument("--group-order", type=int, default=0,
                         help="finite-field relation modulus; defaults to p-1")
     parser.add_argument("--order-factors",
-                        help="comma-separated prime factors of the relation modulus")
+                        help="comma-separated pairwise-coprime prime-power factors")
+    parser.add_argument("--linear-solver",
+                        choices=("gaussian", "wiedemann", "block-wiedemann"),
+                        default="gaussian", help="prime-field relation solver")
+    parser.add_argument("--block-width", type=int, default=4,
+                        help="right-hand-side/projection channels for block Wiedemann")
     parser.add_argument("--gx", type=int, default=0)
     parser.add_argument("--gy", type=int, default=0)
     parser.add_argument("--expected-size", type=int, default=2)
@@ -423,6 +584,8 @@ def main():
         "--cuda-mp256-library", help="persistent 256-limb CUDA shared library")
     parser.add_argument("--collect-only", action="store_true",
                         help="verify collected relations but do not run target projection")
+    parser.add_argument("--native-csr", action="store_true",
+                        help="use pinned CUDA views and native cofactor/CSR assembly")
     parser.add_argument("--until-identifiable", action="store_true",
                         help="continue batches until the target is identifiable or the cap is reached")
     parser.add_argument("--cofactor-pair-closure", action="store_true",
@@ -431,13 +594,27 @@ def main():
                         help="split large cofactors into shared gcd factors across relations")
     parser.add_argument("--filter-singleton-cofactors", action="store_true",
                         help="discard relations that cannot form large-prime collisions")
+    parser.add_argument("--large-prime-bound", type=int, default=0,
+                        help="enable bounded one/two-large-prime Python graph closure")
+    parser.add_argument("--large-prime-max-edges", type=int, default=65536,
+                        help="maximum stored partial-relation graph edges")
+    parser.add_argument("--large-prime-max-vertices", type=int, default=65537,
+                        help="maximum graph vertices, including the root")
+    parser.add_argument("--large-prime-max-cycle-length", type=int, default=4096,
+                        help="longest fundamental cycle assembled into a relation")
+    parser.add_argument("--large-prime-max-factor-steps", type=int, default=100000,
+                        help="per-record residual prefilter/Pollard-rho work cap")
     parser.add_argument("--fpga-runner", default="./fpga_runner")
     parser.add_argument("--xclbin")
     parser.add_argument("--output", default="-")
     args = parser.parse_args()
     if min(args.candidates, args.batch_size, args.max_pending, args.max_columns,
-          args.max_relations, args.query_ms) < 1:
+          args.max_relations, args.query_ms, args.block_width,
+          args.large_prime_max_edges, args.large_prime_max_vertices,
+          args.large_prime_max_cycle_length, args.large_prime_max_factor_steps) < 1:
         parser.error("all budgets must be positive")
+    if args.large_prime_bound and (args.cofactor_pair_closure or args.cofactor_gcd_closure):
+        parser.error("large-prime graph closure replaces legacy pair/GCD closure")
     report = collect(args) if args.mode == "ff-dlp" else collect_ecdlp_mode(args)
     if args.secret is not None:
         report["secret"] = args.secret
