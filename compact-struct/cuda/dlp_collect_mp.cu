@@ -382,6 +382,11 @@ __global__ void collect_relations_mp(RelationArgs args,
                                      unsigned int * __restrict__ smooth,
                                      unsigned int * __restrict__ cofactor,
                                      unsigned int * __restrict__ overflow) {
+    __shared__ uint32_t hot_primes[SMALL_PRIME_FILTER_COUNT];
+    if (threadIdx.x < SMALL_PRIME_FILTER_COUNT && threadIdx.x < args.fb_count) {
+        hot_primes[threadIdx.x] = factor_base[threadIdx.x];
+    }
+    __syncthreads();
     uint32_t index = blockIdx.x * blockDim.x + threadIdx.x;
     if (index >= args.candidates) return;
     u256 a, b;
@@ -395,7 +400,8 @@ __global__ void collect_relations_mp(RelationArgs args,
     uint64_t filter_residue = mod_small(residual, SMALL_PRIME_FILTER_PRODUCT);
     for (uint32_t factor = 0; factor < args.fb_count && compare_u64(residual, 1) > 0;
          ++factor) {
-        uint64_t prime = factor_base[factor];
+        uint64_t prime = factor < SMALL_PRIME_FILTER_COUNT
+            ? hot_primes[factor] : factor_base[factor];
         while ((factor < SMALL_PRIME_FILTER_COUNT ? filter_residue % prime
                 : mod_small(residual, prime)) == 0) {
             residual = div_small(residual, prime);
