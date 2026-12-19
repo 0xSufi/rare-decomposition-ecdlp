@@ -14,7 +14,7 @@ FF_H ?= 1142
 FF_SECRET ?= 796
 EC_ORDER ?= 541
 
-.PHONY: all cuda cuda-mp cuda-mp-check cuda-mp8 cuda-mp8-check cuda-mp16 cuda-mp16-check cuda-mp32 cuda-mp32-check cuda-mp64 cuda-mp64-check cuda-mp128 cuda-mp128-check cuda-mp256 cuda-mp256-check cuda-mp256-library cuda-mp256-library-check cuda-mp128-library cuda-mp128-library-check cuda-mp64-library cuda-mp64-library-check cuda-mp32-library cuda-mp32-library-check cuda-mp16-library cuda-mp16-library-check cuda-mp8-library cuda-mp8-library-check cuda-mp-library cuda-mp-library-check scheduler-mp256-check scheduler-mp128-check scheduler-mp128-solve-check scheduler-mp128-adaptive-check scheduler-mp64-check scheduler-mp64-solve-check scheduler-mp64-adaptive-check scheduler-mp32-check scheduler-mp32-solve-check scheduler-mp32-adaptive-check scheduler-mp16-check scheduler-mp16-solve-check scheduler-mp16-adaptive-check scheduler-mp8-check scheduler-mp-check scheduler-mp-solve-check scheduler-mp-adaptive-check cofactor-pair-check cofactor-gcd-check large-prime-check singleton-filter-check singleton-filter-mp64-check singleton-filter-mp128-check native-arena native-arena-check pinned-view-check pinned-views-check native-scheduler-check wiedemann-check csr-krylov-check block-wiedemann-check prime-power-check factorization-check ecm-check cuda-library c-engine mp-c-engine mp8-c-engine mp8-c-check mp16-c-engine mp16-c-check mp32-c-engine mp32-c-check mp64-c-engine mp64-c-check mp128-c-engine mp128-c-check mp256-c-engine mp256-c-check mp512-c-engine mp512-c-check factor-base-wide-check remote-cuda remote-c-engine c-check mp-check mp-c-check dag-check ff-check ecdlp-check fpga-synth fpga-runner \
+.PHONY: all cuda cuda-mp cuda-mp-check cuda-mp8 cuda-mp8-check cuda-mp16 cuda-mp16-check cuda-mp32 cuda-mp32-check cuda-mp64 cuda-mp64-check cuda-mp128 cuda-mp128-check cuda-mp256 cuda-mp256-check cuda-mp256-library cuda-mp256-library-check cuda-mp128-library cuda-mp128-library-check cuda-mp64-library cuda-mp64-library-check cuda-mp32-library cuda-mp32-library-check cuda-mp16-library cuda-mp16-library-check cuda-mp8-library cuda-mp8-library-check cuda-mp-library cuda-mp-library-check scheduler-mp256-check scheduler-mp128-check scheduler-mp128-solve-check scheduler-mp128-adaptive-check scheduler-mp64-check scheduler-mp64-solve-check scheduler-mp64-adaptive-check scheduler-mp32-check scheduler-mp32-solve-check scheduler-mp32-adaptive-check scheduler-mp16-check scheduler-mp16-solve-check scheduler-mp16-adaptive-check scheduler-mp8-check scheduler-mp-check scheduler-mp-solve-check scheduler-mp-adaptive-check cofactor-pair-check cofactor-gcd-check large-prime-check viz viz-check singleton-filter-check singleton-filter-mp64-check singleton-filter-mp128-check native-arena native-arena-check native-krylov native-krylov-check pinned-view-check pinned-views-check native-scheduler-check wiedemann-check csr-krylov-check block-wiedemann-check matrix-wiedemann-check prime-power-check factorization-check ecm-check cuda-library c-engine mp-c-engine mp8-c-engine mp8-c-check mp16-c-engine mp16-c-check mp32-c-engine mp32-c-check mp64-c-engine mp64-c-check mp128-c-engine mp128-c-check mp256-c-engine mp256-c-check mp512-c-engine mp512-c-check factor-base-wide-check remote-cuda remote-c-engine c-check mp-check mp-c-check dag-check ff-check ecdlp-check fpga-synth fpga-runner \
         fpga-platform bench-cuda bench-c-p2311 bench-c-large bench-ladder bench-full bench-ecdlp bench-dag server-sync check clean
 
 all: cuda cuda-library c-engine fpga-synth
@@ -267,6 +267,12 @@ cofactor-gcd-check: cuda-mp-library
 large-prime-check:
 	PYTHONPATH=$(SIBLING_PYTHONPATH):. $(PYTHON) check_large_prime_closure.py
 
+viz:
+	$(PYTHON) viz_server.py
+
+viz-check: cuda-mp-library native-arena
+	$(PYTHON) check_viz.py
+
 native-arena:
 	mkdir -p build
 	$(CXX) -O3 -std=c++17 -Wall -Wextra -shared -fPIC \
@@ -274,6 +280,14 @@ native-arena:
 
 native-arena-check: native-arena
 	$(PYTHON) check_native_arena.py
+
+native-krylov:
+	mkdir -p build
+	$(CXX) -O3 -std=c++17 -Wall -Wextra -shared -fPIC \
+	  -o build/libcsr_krylov.so c/csr_krylov.cpp
+
+native-krylov-check: native-krylov
+	DLP_NATIVE_CSR_MATVEC=1 $(PYTHON) check_native_krylov.py
 
 pinned-view-check: cuda-mp-library native-arena
 	$(PYTHON) check_pinned_view.py build/libdlp_collect_mp.so
@@ -287,11 +301,14 @@ native-scheduler-check: cuda-mp-library native-arena
 wiedemann-check: cuda-mp-library
 	$(PYTHON) check_wiedemann.py build/libdlp_collect_mp.so
 
-csr-krylov-check: cuda-mp-library native-arena
-	$(PYTHON) check_csr_krylov.py build/libdlp_collect_mp.so
+csr-krylov-check: cuda-mp-library native-arena native-krylov
+	DLP_NATIVE_CSR_MATVEC=1 $(PYTHON) check_csr_krylov.py build/libdlp_collect_mp.so
 
 block-wiedemann-check: cuda-mp-library
 	$(PYTHON) check_block_wiedemann.py build/libdlp_collect_mp.so
+
+matrix-wiedemann-check: cuda-mp-library
+	$(PYTHON) check_matrix_wiedemann.py build/libdlp_collect_mp.so
 
 prime-power-check: cuda-mp-library
 	$(PYTHON) check_prime_power.py build/libdlp_collect_mp.so
@@ -400,11 +417,12 @@ bench-dag:
 server-sync:
 	mkdir -p build c
 	$(CC) -O3 -march=native -Wall -o build/dlp_engine c/dlp_engine.c
-	scp -o BatchMode=yes finder.py cuda_harness.py cuda_library.py cpu_engine.py binary_format.py sparse.py scheduler.py ecdlp_engine.py baselines.py benchmark_cuda.py benchmark_full.py benchmark_ecdlp.py benchmark_cache.py benchmark_dag.py benchmark_ladder.py dag.py check_c_engine.py mp_engine.py check_mp_engine.py check_mp_c_engine.py check_mp8_c_engine.py check_mp16_c_engine.py check_mp32_c_engine.py check_mp64_c_engine.py check_mp128_c_engine.py check_mp256_c_engine.py check_mp512_c_engine.py check_cuda_mp.py check_cuda_mp8.py check_cuda_mp16.py check_cuda_mp32.py check_cuda_mp64.py check_cuda_mp128.py check_cuda_mp256.py check_cuda_mp_library.py check_cuda_mp8_library.py check_cuda_mp16_library.py check_cuda_mp32_library.py check_cuda_mp64_library.py check_cuda_mp128_library.py check_cuda_mp256_library.py check_scheduler_mp.py check_scheduler_mp8.py check_scheduler_mp16.py check_scheduler_mp32.py check_scheduler_mp64.py check_scheduler_mp128.py check_scheduler_mp256.py check_scheduler_mp_solve.py check_scheduler_mp_adaptive.py check_cofactor_pair_closure.py check_cofactor_gcd_closure.py large_prime.py check_large_prime_closure.py benchmark_large_prime.py check_singleton_filter.py check_factor_base_boundary.py native_arena.py check_native_arena.py check_pinned_view.py check_pinned_views.py check_native_scheduler.py check_wiedemann.py check_csr_krylov.py check_block_wiedemann.py check_prime_power.py factorint.py check_factorization.py check_ecm.py $(SERVER):$(REMOTE_DIR)/
-	scp -o BatchMode=yes c/dlp_engine.c c/dlp_engine_mp.c c/dlp_engine_mp8.c c/dlp_engine_mp16.c c/dlp_engine_mp32.c c/dlp_engine_mp64.c c/dlp_engine_mp128.c c/dlp_engine_mp256.c c/dlp_engine_mp512.c c/cofactor_arena.cpp $(SERVER):$(REMOTE_DIR)/c/
+	scp -o BatchMode=yes finder.py cuda_harness.py cuda_library.py cpu_engine.py binary_format.py sparse.py scheduler.py ecdlp_engine.py baselines.py benchmark_cuda.py benchmark_full.py benchmark_ecdlp.py benchmark_cache.py benchmark_dag.py benchmark_ladder.py dag.py check_c_engine.py mp_engine.py check_mp_engine.py check_mp_c_engine.py check_mp8_c_engine.py check_mp16_c_engine.py check_mp32_c_engine.py check_mp64_c_engine.py check_mp128_c_engine.py check_mp256_c_engine.py check_mp512_c_engine.py check_cuda_mp.py check_cuda_mp8.py check_cuda_mp16.py check_cuda_mp32.py check_cuda_mp64.py check_cuda_mp128.py check_cuda_mp256.py check_cuda_mp_library.py check_cuda_mp8_library.py check_cuda_mp16_library.py check_cuda_mp32_library.py check_cuda_mp64_library.py check_cuda_mp128_library.py check_cuda_mp256_library.py check_scheduler_mp.py check_scheduler_mp8.py check_scheduler_mp16.py check_scheduler_mp32.py check_scheduler_mp64.py check_scheduler_mp128.py check_scheduler_mp256.py check_scheduler_mp_solve.py check_scheduler_mp_adaptive.py check_cofactor_pair_closure.py check_cofactor_gcd_closure.py large_prime.py check_large_prime_closure.py benchmark_large_prime.py check_singleton_filter.py check_factor_base_boundary.py native_arena.py check_native_arena.py check_pinned_view.py check_pinned_views.py check_native_scheduler.py check_wiedemann.py check_csr_krylov.py check_block_wiedemann.py check_prime_power.py factorint.py check_factorization.py check_ecm.py viz_events.py viz_server.py check_viz.py native_krylov.py check_native_krylov.py check_matrix_wiedemann.py $(SERVER):$(REMOTE_DIR)/
+	scp -o BatchMode=yes c/dlp_engine.c c/dlp_engine_mp.c c/dlp_engine_mp8.c c/dlp_engine_mp16.c c/dlp_engine_mp32.c c/dlp_engine_mp64.c c/dlp_engine_mp128.c c/dlp_engine_mp256.c c/dlp_engine_mp512.c c/cofactor_arena.cpp c/csr_krylov.cpp $(SERVER):$(REMOTE_DIR)/c/
 	scp -o BatchMode=yes cuda/dlp_collect.cu cuda/dlp_collect_mp.cu cuda/dlp_collect_mp8.cu cuda/dlp_collect_mp16.cu cuda/dlp_collect_mp32.cu cuda/dlp_collect_mp64.cu cuda/dlp_collect_mp128.cu cuda/dlp_collect_mp256.cu cuda/dlp_library.cu cuda/dlp_library_mp.cu cuda/dlp_library_mp8.cu cuda/dlp_library_mp16.cu cuda/dlp_library_mp32.cu cuda/dlp_library_mp64.cu cuda/dlp_library_mp128.cu cuda/dlp_library_mp256.cu $(SERVER):$(REMOTE_DIR)/cuda/
 	scp -o BatchMode=yes build/dlp_engine $(SERVER):$(REMOTE_DIR)/build/
 	scp -o BatchMode=yes fpga/host/xrt_runner.cpp $(SERVER):$(REMOTE_DIR)/fpga/host/
+	scp -o BatchMode=yes ../viz.html $(SERVER):$(REMOTE_DIR)/../viz.html
 
 check: c-check mp-check dag-check ff-check ecdlp-check
 	cd fpga && $(VITIS_HLS) -f hls.tcl

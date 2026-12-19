@@ -2,9 +2,16 @@
 """Sparse relation storage and bounded prime-power target projection."""
 
 import math
+import os
 import sys
 
+import numpy as np
+
 from binary_format import relation_int
+from native_krylov import (berlekamp_massey_native, block_dot_native,
+                           block_reconstruct_native, csr_block_step_native,
+                           csr_matvec_block_native, csr_matvec_native,
+                           dense_rref_native, polynomial_lcm_native, prepare_csr_native)
 
 
 class CsrRelationArena:
@@ -220,6 +227,10 @@ def sparse_matvec(matrix, vector, modulus):
 
 
 def berlekamp_massey(sequence, modulus):
+    if os.environ.get("DLP_NATIVE_CSR_MATVEC") == "1":
+        native = berlekamp_massey_native(sequence, modulus)
+        if native is not None:
+            return native
     connection = [1]
     previous = [1]
     degree = 0
@@ -340,6 +351,10 @@ def polynomial_gcd(first, second, modulus):
 
 
 def polynomial_lcm(first, second, modulus):
+    if os.environ.get("DLP_NATIVE_CSR_MATVEC") == "1":
+        native = polynomial_lcm_native(first, second, modulus)
+        if native is not None:
+            return native
     gcd = polynomial_gcd(first, second, modulus)
     product = polynomial_multiply(first, second, modulus)
     quotient = []
@@ -359,6 +374,147 @@ def polynomial_lcm(first, second, modulus):
     for shift, coefficient in quotient:
         result[shift] = coefficient
     return polynomial_trim(result)
+
+
+def matrix_multiply(left, right, modulus):
+    rows, inner, columns = len(left), len(left[0]), len(right[0])
+    return [[sum(left[row][index] * right[index][column]
+                 for index in range(inner)) % modulus
+             for column in range(columns)] for row in range(rows)]
+
+
+def matrix_multiply_columns(left, right, modulus):
+    return [[sum(left[inner][row] * right[inner][column]
+                 for inner in range(len(left))) % modulus
+             for row in range(len(left[0]))] for column in range(len(right[0]))]
+
+
+def matrix_apply_rows(vectors, matrix, modulus):
+    return [[sum(vector[index] * matrix[index][column]
+                 for index in range(len(vector))) % modulus
+             for column in range(len(vector))] for vector in vectors]
+
+
+def matrix_inverse(matrix, modulus):
+    size = len(matrix)
+    augmented = [list(row) + [int(index == column) for column in range(size)]
+                 for index, row in enumerate(matrix)]
+    for column in range(size):
+        pivot = next((index for index in range(column, size)
+                      if augmented[index][column] % modulus), None)
+        if pivot is None:
+            return None
+        augmented[column], augmented[pivot] = augmented[pivot], augmented[column]
+        inverse = pow(augmented[column][column], -1, modulus)
+        augmented[column] = [value * inverse % modulus for value in augmented[column]]
+        for index in range(size):
+            if index == column:
+                continue
+            factor = augmented[index][column] % modulus
+            if factor:
+                augmented[index] = [(value - factor * pivot_value) % modulus
+                                    for value, pivot_value
+                                    in zip(augmented[index], augmented[column])]
+    return [row[size:] for row in augmented]
+
+
+def matrix_block_recurrence(sequences, unknowns, modulus, max_degree=4):
+    width = len(sequences[0])
+    for degree in range(2, min(unknowns, max_degree) + 1):
+        scalar_unknowns = degree * width * width
+        equations = []
+        dense_values = []
+        input_right_side = []
+        for index in range(len(sequences) - degree):
+            for row in range(width):
+                for column in range(width):
+                    equation = [0] * scalar_unknowns
+                    for term in range(degree):
+                        for inner in range(width):
+                            variable = (term * width + inner) * width + column
+                            equation[variable] = sequences[index + term][row][inner]
+                    dense_values.append(equation)
+                    input_right_side.append(sequences[index + degree][row][column])
+                    equations.append(({variable: value for variable, value in enumerate(equation)
+                                      if value}, sequences[index + degree][row][column]))
+        reduction = None
+        if os.environ.get("DLP_NATIVE_CSR_MATVEC") == "1":
+            reduction = dense_rref_native(dense_values, input_right_side, modulus)
+        if reduction is None:
+            reduction = sparse_reduce(equations, modulus, scalar_unknowns)
+        matrix, right_side, pivots = reduction
+        if matrix is None:
+            continue
+        free = [column for column in range(scalar_unknowns) if column not in pivots]
+        particular = [0] * scalar_unknowns
+        for index, column in enumerate(pivots):
+            particular[column] = right_side[index] % modulus
+        nullspace = []
+        for free_column in free:
+            vector = [0] * scalar_unknowns
+            vector[free_column] = 1
+            for index, column in enumerate(pivots):
+                vector[column] = -matrix[index].get(free_column, 0) % modulus
+            nullspace.append(vector)
+        for attempt in range(17):
+            solution = list(particular)
+            factor_state = attempt
+            if attempt:
+                for index, vector in enumerate(nullspace):
+                    factor_state = (factor_state + 0x9E3779B97F4A7C15) & ((1 << 64) - 1)
+                    factor = factor_state
+                    factor = ((factor ^ (factor >> 30)) * 0xBF58476D1CE4E5B9) & ((1 << 64) - 1)
+                    factor = ((factor ^ (factor >> 27)) * 0x94D049BB133111EB) & ((1 << 64) - 1)
+                    factor = (factor ^ (factor >> 31)) % modulus
+                    solution = [(value + factor * coefficient) % modulus
+                                for value, coefficient in zip(solution, vector)]
+            coefficients = []
+            for term in range(degree):
+                coefficients.append([
+                    [solution[(term * width + inner) * width + column]
+                     for column in range(width)] for inner in range(width)])
+            if matrix_inverse(coefficients[0], modulus) is not None:
+                return coefficients
+    return None
+
+
+def matrix_block_reconstruct(matrix, right_sides, projections, modulus, matvec=sparse_matvec,
+                             unknowns=None, matvec_block=None, dot_block=None, step_block=None,
+                             max_degree=4):
+    if unknowns is None:
+        unknowns = len(matrix)
+    if matvec_block is None:
+        matvec_block = lambda current, q: [matvec(matrix, rhs, q) for rhs in current]
+    if dot_block is None:
+        dot_block = lambda left, right, q: [[sum(left_value * right_value
+            for left_value, right_value in zip(left_row, right_row)) % q
+            for right_row in right] for left_row in left]
+    sequences = []
+    current = [list(rhs) for rhs in right_sides]
+    for _ in range(2 * unknowns + 2):
+        if step_block is None:
+            projected = dot_block(projections, current, modulus)
+            advanced = matvec_block(current, modulus)
+        else:
+            projected, advanced = step_block(projections, current, modulus)
+        sequences.append(projected)
+        current = advanced
+    coefficients = matrix_block_recurrence(sequences, unknowns, modulus, max_degree=max_degree)
+    if coefficients is None:
+        raise UnderdeterminedProjection("matrix block recurrence failed")
+    degree = len(coefficients)
+    powers = [[list(rhs) for rhs in right_sides]]
+    for _ in range(1, degree):
+        powers.append(matvec_block(powers[-1], modulus))
+    inverse = matrix_inverse(coefficients[0], modulus)
+    if inverse is None:
+        raise UnderdeterminedProjection("matrix recurrence constant is singular")
+    left = powers[degree - 1]
+    for term in range(degree - 1):
+        contribution = matrix_multiply_columns(powers[term], coefficients[term + 1], modulus)
+        left = [[(value[index] - contribution[row][index]) % modulus
+                 for index in range(len(value))] for row, value in enumerate(left)]
+    return matrix_multiply_columns(left, inverse, modulus)
 
 
 def block_wiedemann_solve(rows, unknowns, modulus, width=4, rhs_blocks=None):
@@ -423,7 +579,97 @@ def block_wiedemann_solve(rows, unknowns, modulus, width=4, rhs_blocks=None):
     raise UnderdeterminedProjection("block Wiedemann reconstruction failed")
 
 
+def matrix_wiedemann_solve(rows, unknowns, modulus, width=4, rhs_blocks=None, max_degree=4):
+    if width < 1:
+        raise ValueError("block width must be positive")
+    reduction = sparse_reduce(rows, modulus, unknowns)
+    if reduction[0] is None or len(reduction[2]) != unknowns:
+        raise UnderdeterminedProjection("matrix Wiedemann requires full rank")
+    square_rows = independent_square_rows(rows, unknowns, modulus)
+    matrix = [coefficients for coefficients, _ in square_rows]
+    actual_rhs = [value % modulus for _, value in square_rows]
+    if rhs_blocks is None:
+        right_sides = [actual_rhs] + [
+            [(29 * channel * index + 17 * channel + 3) % modulus
+             for index in range(unknowns)] for channel in range(1, width)]
+    else:
+        if len(rhs_blocks) != width or any(len(rhs) != unknowns for rhs in rhs_blocks):
+            raise ValueError("right-hand-side block shape mismatch")
+        right_sides = [[value % modulus for value in rhs] for rhs in rhs_blocks]
+    for attempt in range(8):
+        projections = [[((37 + 19 * attempt + 11 * channel) * index +
+                         11 + 7 * attempt + 13 * channel) % modulus
+                        for index in range(unknowns)] for channel in range(width)]
+        try:
+            solutions = matrix_block_reconstruct(
+                matrix, right_sides, projections, modulus, max_degree=max_degree)
+        except UnderdeterminedProjection:
+            continue
+        if any(sparse_matvec(matrix, solutions[channel], modulus) != right_sides[channel]
+               for channel in range(width)):
+            continue
+        if all(sum(int(coefficient) * solutions[0][int(column)]
+                   for column, coefficient in coefficients.items()) % modulus == value % modulus
+               for coefficients, value in rows):
+            return solutions
+    raise UnderdeterminedProjection("matrix Wiedemann reconstruction failed")
+
+
+def matrix_wiedemann_solve_csr(row_ptr, col_idx, values, rhs_a, rhs_b,
+                               unknowns, modulus, width=4, rhs_blocks=None, max_degree=4):
+    if width < 1:
+        raise ValueError("block width must be positive")
+    original = (row_ptr, col_idx, values, rhs_a, rhs_b)
+    original_rhs = [relation_int(value) % modulus for value in rhs_a]
+    indices = csr_independent_square_indices(row_ptr, col_idx, values, rhs_b, unknowns, modulus)
+    if len(indices) != unknowns:
+        raise UnderdeterminedProjection("matrix CSR Wiedemann requires full rank")
+    row_ptr, col_idx, values, rhs_a, rhs_b = csr_take(
+        row_ptr, col_idx, values, rhs_a, rhs_b, indices)
+    if os.environ.get("DLP_NATIVE_CSR_MATVEC") == "1":
+        row_ptr, col_idx, values, rhs_b = prepare_csr_native(
+            row_ptr, col_idx, values, rhs_b, modulus)
+    actual_rhs = [relation_int(value) % modulus for value in rhs_a]
+    if rhs_blocks is None:
+        right_sides = [actual_rhs] + [
+            [(29 * channel * index + 17 * channel + 3) % modulus
+             for index in range(unknowns)] for channel in range(1, width)]
+    else:
+        if len(rhs_blocks) != width or any(len(rhs) != unknowns for rhs in rhs_blocks):
+            raise ValueError("right-hand-side block shape mismatch")
+        right_sides = [[relation_int(value) % modulus for value in rhs]
+                       for rhs in rhs_blocks]
+    for attempt in range(8):
+        projections = [[((37 + 19 * attempt + 11 * channel) * index +
+                         11 + 7 * attempt + 13 * channel) % modulus
+                        for index in range(unknowns)] for channel in range(width)]
+        matvec = lambda _, rhs, q: csr_matvec(row_ptr, col_idx, values, rhs_b, rhs, q)
+        matvec_block = lambda current, q: csr_matvec_block(
+            row_ptr, col_idx, values, rhs_b, current, q)
+        dot_block = lambda left, right, q: block_dot(left, right, q)
+        step_block = lambda left, current, q: csr_block_step(
+            row_ptr, col_idx, values, rhs_b, left, current, q)
+        try:
+            solutions = matrix_block_reconstruct(
+                row_ptr, right_sides, projections, modulus, matvec=matvec,
+                unknowns=unknowns, matvec_block=matvec_block, dot_block=dot_block,
+                step_block=step_block, max_degree=max_degree)
+        except UnderdeterminedProjection:
+            continue
+        if any(matvec(None, solutions[channel], modulus) != right_sides[channel]
+               for channel in range(width)):
+            continue
+        if csr_matvec(original[0], original[1], original[2], original[4],
+                      solutions[0], modulus) == original_rhs:
+            return solutions
+    raise UnderdeterminedProjection("matrix CSR Wiedemann reconstruction failed")
+
+
 def csr_matvec(row_ptr, col_idx, values, rhs_b, vector, modulus):
+    if os.environ.get("DLP_NATIVE_CSR_MATVEC") == "1":
+        native = csr_matvec_native(row_ptr, col_idx, values, rhs_b, vector, modulus)
+        if native is not None:
+            return native
     target = len(vector) - 1
     result = []
     for row in range(len(row_ptr) - 1):
@@ -432,6 +678,50 @@ def csr_matvec(row_ptr, col_idx, values, rhs_b, vector, modulus):
         total -= relation_int(rhs_b[row]) * vector[target]
         result.append(total % modulus)
     return result
+
+
+def csr_matvec_block(row_ptr, col_idx, values, rhs_b, vectors, modulus):
+    if os.environ.get("DLP_NATIVE_CSR_MATVEC") == "1":
+        native = csr_matvec_block_native(row_ptr, col_idx, values, rhs_b, vectors, modulus)
+        if native is not None:
+            return native
+    return [csr_matvec(row_ptr, col_idx, values, rhs_b, vector, modulus)
+            for vector in vectors]
+
+
+def block_dot(left, right, modulus, diagonal=False):
+    if (os.environ.get("DLP_NATIVE_CSR_MATVEC") == "1" and
+            int(modulus).bit_length() <= 64):
+        native = block_dot_native(left, right, modulus, diagonal=diagonal)
+        if native is not None:
+            return native
+    if int(modulus).bit_length() > 64:
+        left_array = np.asarray(left, dtype=object)
+        right_array = np.asarray(right, dtype=object)
+        if diagonal:
+            return (np.sum(left_array * right_array, axis=1) % modulus).tolist()
+        return ((left_array @ right_array.T) % modulus).tolist()
+    if diagonal:
+        return [sum(left_value * right_value
+                    for left_value, right_value in zip(left_row, right_row)) % modulus
+                for left_row, right_row in zip(left, right)]
+    return [[sum(left_value * right_value
+                 for left_value, right_value in zip(left_row, right_row)) % modulus
+             for right_row in right] for left_row in left]
+
+
+def csr_block_step(row_ptr, col_idx, values, rhs_b, projections, vectors,
+                   modulus, diagonal=False):
+    if (os.environ.get("DLP_NATIVE_CSR_MATVEC") == "1" and
+            int(modulus).bit_length() <= 64):
+        native = csr_block_step_native(
+            row_ptr, col_idx, values, rhs_b, projections, vectors, modulus,
+            diagonal=diagonal)
+        if native is not None:
+            return native
+    projected = block_dot(projections, vectors, modulus, diagonal=diagonal)
+    advanced = csr_matvec_block(row_ptr, col_idx, values, rhs_b, vectors, modulus)
+    return projected, advanced
 
 
 def csr_sparse_value(row, column):
@@ -497,6 +787,42 @@ def csr_independent_square_indices(row_ptr, col_idx, values, rhs_b, unknowns, mo
 
 def csr_analyze_projection(row_ptr, col_idx, values, rhs_a, rhs_b,
                            unknowns, target_column, modulus):
+    dense_terms = sum(int(row_ptr[index + 1] - row_ptr[index]) +
+                      (relation_int(rhs_b[index]) != 0)
+                      for index in range(len(row_ptr) - 1))
+    if (os.environ.get("DLP_NATIVE_CSR_MATVEC") == "1" and
+            dense_terms * 8 >= (len(row_ptr) - 1) * unknowns):
+        dense_rows = []
+        right_values = []
+        for index in range(len(row_ptr) - 1):
+            row = [0] * unknowns
+            for position in range(int(row_ptr[index]), int(row_ptr[index + 1])):
+                row[int(col_idx[position])] = int(values[position]) % modulus
+            row[target_column] = (row[target_column] -
+                                  relation_int(rhs_b[index])) % modulus
+            dense_rows.append(row)
+            right_values.append(relation_int(rhs_a[index]) % modulus)
+        matrix, right_side, pivots = dense_rref_native(dense_rows, right_values, modulus)
+        if matrix is None:
+            return {
+                "rows": len(dense_rows), "matrix_rank": None, "unknowns": unknowns,
+                "nonpivot_columns": None, "target_pivot": False,
+                "target_identifiable": False, "inconsistent": True,
+            }
+        target_pivot = target_column in pivots
+        target_identifiable = False
+        if target_pivot:
+            pivot_row = matrix[pivots.index(target_column)]
+            pivot_columns = set(pivots)
+            target_identifiable = not any(coefficient % modulus
+                                          for column, coefficient in pivot_row.items()
+                                          if column not in pivot_columns)
+        return {
+            "rows": len(dense_rows), "matrix_rank": len(pivots), "unknowns": unknowns,
+            "nonpivot_columns": unknowns - len(pivots), "target_pivot": target_pivot,
+            "target_identifiable": target_identifiable, "inconsistent": False,
+        }
+
     def row_value(row, column):
         for other, coefficient in row:
             if other == column:
@@ -604,6 +930,37 @@ def csr_take(row_ptr, col_idx, values, rhs_a, rhs_b, indices):
 
 def csr_gaussian_solve(row_ptr, col_idx, values, rhs_a, rhs_b, unknowns, modulus,
                        rhs_override=None):
+    if os.environ.get("DLP_NATIVE_CSR_MATVEC") == "1":
+        dense_rows = []
+        right_values = []
+        for index in range(len(row_ptr) - 1):
+            row = [0] * unknowns
+            for position in range(int(row_ptr[index]), int(row_ptr[index + 1])):
+                row[int(col_idx[position])] = int(values[position]) % modulus
+            row[-1] = (row[-1] - relation_int(rhs_b[index])) % modulus
+            dense_rows.append(row)
+            right_values.append((relation_int(rhs_override[index])
+                                 if rhs_override is not None
+                                 else relation_int(rhs_a[index])) % modulus)
+        reduction = dense_rref_native(dense_rows, right_values, modulus)
+        if reduction is not None:
+            matrix, right_side, pivots = reduction
+            if matrix is None or len(pivots) != unknowns:
+                raise UnderdeterminedProjection("CSR Gaussian solve requires full rank")
+            solution = [0] * unknowns
+            for column in range(unknowns - 1, -1, -1):
+                pivot_index = pivots.index(column)
+                pivot_row = matrix[pivot_index]
+                solution[column] = (right_side[pivot_index] - sum(
+                    pivot_row[other] * solution[other]
+                    for other in range(column + 1, unknowns)
+                    if other in pivot_row)) % modulus
+            products = csr_matvec(row_ptr, col_idx, values, rhs_b, solution, modulus)
+            expected = rhs_a if rhs_override is None else rhs_override
+            if any(product != relation_int(expected[row]) % modulus
+                   for row, product in enumerate(products)):
+                raise UnderdeterminedProjection("CSR Gaussian relation verification failed")
+            return solution
     basis = {}
     for index in range(len(row_ptr) - 1):
         row = [0] * unknowns
@@ -649,6 +1006,9 @@ def wiedemann_solve_csr(row_ptr, col_idx, values, rhs_a, rhs_b, unknowns, modulu
         raise UnderdeterminedProjection("CSR Wiedemann requires full rank")
     row_ptr, col_idx, values, rhs_a, rhs_b = csr_take(
         row_ptr, col_idx, values, rhs_a, rhs_b, indices)
+    if os.environ.get("DLP_NATIVE_CSR_MATVEC") == "1":
+        row_ptr, col_idx, values, rhs_b = prepare_csr_native(
+            row_ptr, col_idx, values, rhs_b, modulus)
     square_rhs = [relation_int(value) % modulus for value in rhs_a]
     for attempt in range(8):
         projection = [((37 + 19 * attempt) * index + 11 + 7 * attempt) % modulus
@@ -693,6 +1053,9 @@ def block_wiedemann_solve_csr(row_ptr, col_idx, values, rhs_a, rhs_b,
         raise UnderdeterminedProjection("CSR block Wiedemann requires full rank")
     row_ptr, col_idx, values, rhs_a, rhs_b = csr_take(
         row_ptr, col_idx, values, rhs_a, rhs_b, indices)
+    if os.environ.get("DLP_NATIVE_CSR_MATVEC") == "1":
+        row_ptr, col_idx, values, rhs_b = prepare_csr_native(
+            row_ptr, col_idx, values, rhs_b, modulus)
     actual_rhs = [relation_int(value) % modulus for value in rhs_a]
     if rhs_blocks is None:
         right_sides = [actual_rhs] + [
@@ -713,12 +1076,11 @@ def block_wiedemann_solve_csr(row_ptr, col_idx, values, rhs_a, rhs_b,
         sequences = [[] for _ in range(width)]
         current = [list(rhs) for rhs in right_sides]
         for _ in range(2 * unknowns + 2):
+            diagonal, current = csr_block_step(
+                row_ptr, col_idx, values, rhs_b, projections, current, modulus,
+                diagonal=True)
             for channel in range(width):
-                sequences[channel].append(
-                    sum(projections[channel][index] * current[channel][index]
-                        for index in range(unknowns)) % modulus)
-            current = [csr_matvec(row_ptr, col_idx, values, rhs_b, rhs, modulus)
-                       for rhs in current]
+                sequences[channel].append(diagonal[channel])
         connection = [1]
         for sequence in sequences:
             connection = polynomial_lcm(
@@ -727,19 +1089,24 @@ def block_wiedemann_solve_csr(row_ptr, col_idx, values, rhs_a, rhs_b,
         constant = connection[degree]
         if constant == 0:
             continue
-        inverse = pow(constant, -1, modulus)
-        powers = [list(rhs) for rhs in right_sides]
-        solutions = [[0] * unknowns for _ in range(width)]
-        for position in range(1, degree + 1):
-            coefficient = connection[degree - position]
-            for channel in range(width):
-                for index in range(unknowns):
-                    solutions[channel][index] = (
-                        solutions[channel][index] - inverse * coefficient *
-                        powers[channel][index]) % modulus
-            if position < degree:
-                powers = [csr_matvec(row_ptr, col_idx, values, rhs_b, rhs, modulus)
-                          for rhs in powers]
+        solutions = None
+        if os.environ.get("DLP_NATIVE_CSR_MATVEC") == "1":
+            solutions = block_reconstruct_native(
+                row_ptr, col_idx, values, rhs_b, right_sides, connection, modulus)
+        if solutions is None:
+            inverse = pow(constant, -1, modulus)
+            powers = [list(rhs) for rhs in right_sides]
+            solutions = [[0] * unknowns for _ in range(width)]
+            for position in range(1, degree + 1):
+                coefficient = connection[degree - position]
+                for channel in range(width):
+                    for index in range(unknowns):
+                        solutions[channel][index] = (
+                            solutions[channel][index] - inverse * coefficient *
+                            powers[channel][index]) % modulus
+                if position < degree:
+                    powers = csr_matvec_block(
+                        row_ptr, col_idx, values, rhs_b, powers, modulus)
         if any(csr_matvec(row_ptr, col_idx, values, rhs_b, solutions[channel], modulus) !=
                right_sides[channel] for channel in range(width)):
             continue
@@ -750,8 +1117,8 @@ def block_wiedemann_solve_csr(row_ptr, col_idx, values, rhs_a, rhs_b,
 
 
 def csr_prime_solve(row_ptr, col_idx, values, rhs_a, rhs_b, unknowns, modulus, solver,
-                    rhs_override=None, block_width=4):
-    if solver in ("wiedemann", "block-wiedemann"):
+                    rhs_override=None, block_width=4, matrix_max_degree=4):
+    if solver in ("wiedemann", "block-wiedemann", "matrix-wiedemann"):
         try:
             if rhs_override is not None:
                 rhs_a = rhs_override
@@ -759,24 +1126,30 @@ def csr_prime_solve(row_ptr, col_idx, values, rhs_a, rhs_b, unknowns, modulus, s
                 return block_wiedemann_solve_csr(
                     row_ptr, col_idx, values, rhs_a, rhs_b, unknowns, modulus,
                     width=block_width)[0]
+            if solver == "matrix-wiedemann":
+                return matrix_wiedemann_solve_csr(
+                    row_ptr, col_idx, values, rhs_a, rhs_b, unknowns, modulus,
+                    width=block_width, max_degree=matrix_max_degree)[0]
             return wiedemann_solve_csr(row_ptr, col_idx, values, rhs_a, rhs_b,
                                        unknowns, modulus)
         except UnderdeterminedProjection:
             pass
-    if solver in ("gaussian", "wiedemann", "block-wiedemann"):
+    if solver in ("gaussian", "wiedemann", "block-wiedemann", "matrix-wiedemann"):
         return csr_gaussian_solve(row_ptr, col_idx, values, rhs_a, rhs_b, unknowns, modulus,
                                   rhs_override)
     raise ValueError(f"unknown linear solver: {solver}")
 
 
 def csr_prime_power_target_residues(row_ptr, col_idx, values, rhs_a, rhs_b,
-                                    unknowns, target_column, modulus, solver, block_width=4):
+                                    unknowns, target_column, modulus, solver, block_width=4,
+                                    matrix_max_degree=4):
     prime, _ = prime_power_parts(modulus)
     indices = csr_independent_square_indices(row_ptr, col_idx, values, rhs_b, unknowns, prime)
     if len(indices) != unknowns:
         return unconstrained_residues(modulus)
     solution = csr_prime_solve(row_ptr, col_idx, values, rhs_a, rhs_b,
-                               unknowns, prime, solver, block_width=block_width)
+                               unknowns, prime, solver, block_width=block_width,
+                               matrix_max_degree=matrix_max_degree)
     current = prime
     while current < modulus:
         residual_values = []
@@ -788,7 +1161,8 @@ def csr_prime_power_target_residues(row_ptr, col_idx, values, rhs_a, rhs_b,
             residual_values.append((-residual // current) % prime)
         correction = csr_prime_solve(row_ptr, col_idx, values, residual_values, rhs_b,
                                      unknowns, prime, solver, rhs_override=residual_values,
-                                     block_width=block_width)
+                                     block_width=block_width,
+                                     matrix_max_degree=matrix_max_degree)
         for index in range(unknowns):
             solution[index] += current * correction[index]
         current *= prime
@@ -801,7 +1175,7 @@ def csr_prime_power_target_residues(row_ptr, col_idx, values, rhs_a, rhs_b,
 
 def csr_solve_target_projection(row_ptr, col_idx, values, rhs_a, rhs_b,
                                 unknowns, target_column, modulus, factors=None,
-                                solver="gaussian", block_width=4):
+                                solver="gaussian", block_width=4, matrix_max_degree=4):
     if factors is None:
         factors = prime_power_factorization(modulus)
     else:
@@ -817,7 +1191,8 @@ def csr_solve_target_projection(row_ptr, col_idx, values, rhs_a, rhs_b,
     for factor in factors:
         residues = csr_prime_power_target_residues(
             row_ptr, col_idx, values, rhs_a, rhs_b,
-            unknowns, target_column, factor, solver, block_width)
+            unknowns, target_column, factor, solver, block_width,
+            matrix_max_degree=matrix_max_degree)
         if not residues:
             return []
         residue_lists.append(residues)
@@ -863,10 +1238,12 @@ def gaussian_solve(rows, unknowns, modulus):
 
 
 def prime_solve(rows, unknowns, modulus, solver, block_width=4):
-    if solver in ("wiedemann", "block-wiedemann"):
+    if solver in ("wiedemann", "block-wiedemann", "matrix-wiedemann"):
         try:
             if solver == "block-wiedemann":
                 return block_wiedemann_solve(rows, unknowns, modulus, width=block_width)[0]
+            if solver == "matrix-wiedemann":
+                return matrix_wiedemann_solve(rows, unknowns, modulus, width=block_width)[0]
             return wiedemann_solve(rows, unknowns, modulus)
         except UnderdeterminedProjection:
             return gaussian_solve(rows, unknowns, modulus)

@@ -3,8 +3,8 @@
 
 from check_scheduler_mp_solve import run_scheduler
 from mp_engine import MP_PRIMES
-from sparse import (block_wiedemann_solve_csr, csr_solve_target_projection,
-                    prime_power_parts, wiedemann_solve_csr)
+from sparse import (block_wiedemann_solve_csr, csr_gaussian_solve,
+                    csr_solve_target_projection, prime_power_parts, wiedemann_solve_csr)
 
 
 def csr_data(matrix, right_side, rhs_b):
@@ -51,12 +51,26 @@ def synthetic_checks():
     print("direct CSR Wiedemann and prime-power CRT checks passed")
 
 
+def gaussian_synthetic_checks():
+    matrix = [{0: 4, 1: 1}, {1: 3, 2: 2}, {0: 1, 2: 5}]
+    expected = [7, 11, 13]
+    for modulus in (101, (1 << 64) - 59, (MP_PRIMES[256][0] - 1) // 2):
+        right_side = [sum(coefficient * expected[column]
+                          for column, coefficient in row.items()) % modulus
+                      for row in matrix]
+        data = csr_data(matrix, right_side, [0, 0, 0])
+        actual = csr_gaussian_solve(*data, 3, modulus)
+        if actual != expected:
+            raise SystemExit(f"CSR Gaussian solution differs at {modulus}: {actual}")
+        print(f"CSR Gaussian solution verified at {modulus.bit_length()} bits")
+
+
 def block_synthetic_checks():
     q = (MP_PRIMES[256][0] - 1) // 2
     matrix = [{0: 4, 1: 1}, {1: 3, 2: 2}, {0: 1, 2: 5}]
     expected = [[7, 11, 13], [1, 2, 3], [5, 0, 17], [9, 4, 2],
                 [3, 8, 1], [6, 5, 4], [2, 12, 7], [8, 1, 6]]
-    for modulus in (101, q):
+    for modulus in (101, (1 << 64) - 59, q):
         right_sides = [[sum(coefficient * solution[column]
                             for column, coefficient in row.items()) % modulus
                         for row in matrix] for solution in expected]
@@ -66,7 +80,7 @@ def block_synthetic_checks():
         if actual != expected:
             raise SystemExit(f"CSR block solution differs at modulus {modulus}: {actual}")
         print(f"direct CSR eight-channel block solution verified at modulus {modulus}")
-    for modulus in (101, q):
+    for modulus in (101, (1 << 64) - 59, q):
         wide_expected = [[(29 * channel + 11 * column + 7) % modulus
                           for column in range(3)] for channel in range(64)]
         right_sides = [[sum(coefficient * solution[column]
@@ -146,10 +160,35 @@ def field_checks(library):
     print("four-batch native CSR stats and rank diagnostics passed with zero Python rows")
 
 
+def wide_full_rank_checks():
+    n = 32
+    width = 8
+    matrix = [{index: 7} for index in range(n)]
+    for index in range(n):
+        if index:
+            matrix[index][index - 1] = 2
+        if index + 1 < n:
+            matrix[index][index + 1] = -3
+    for modulus in ((1 << 128) - 159, (MP_PRIMES[256][0] - 1) // 2):
+        expected = [[(29 * channel + 11 * column + 7) % modulus
+                     for column in range(n)] for channel in range(width)]
+        right_sides = [[sum(coefficient * solution[column]
+                            for column, coefficient in row.items()) % modulus
+                        for row in matrix] for solution in expected]
+        data = csr_data(matrix, right_sides[0], [0] * n)
+        actual = block_wiedemann_solve_csr(
+            *data, n, modulus, width=width, rhs_blocks=right_sides)
+        if actual != expected:
+            raise SystemExit(f"full-rank wide block solution differs at {modulus}")
+        print(f"full-rank 32-column eight-channel solution verified at {modulus.bit_length()} bits")
+
+
 def main():
     import sys
     synthetic_checks()
+    gaussian_synthetic_checks()
     block_synthetic_checks()
+    wide_full_rank_checks()
     field_checks(sys.argv[1] if len(sys.argv) > 1 else "build/libdlp_collect_mp.so")
     print("CSR Krylov checks passed")
 

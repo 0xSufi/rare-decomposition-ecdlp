@@ -22,12 +22,13 @@ from cuda_library import (CudaMp16RelationCollector, CudaMp32RelationCollector,
                           CudaRelationCollector)
 from cpu_engine import collect_cpu
 from ecdlp_engine import collect_relations as collect_ecdlp, solve_collection as solve_ecdlp
-from large_prime import LargePrimeClosure
+from large_prime import LargePrimeClosure, PromotingLargePrimeClosure
 from native_arena import NativeCofactorArena
 from relation_oracle import Arithmetic, Curve
 from sparse import (CsrRelationArena, UnderdeterminedProjection,
                     analyze_projection, csr_analyze_projection,
                     csr_solve_target_projection, csr_take, solve_target_projection)
+from viz_events import EventWriter
 
 
 CUDA_LOCK = threading.Lock()
@@ -61,7 +62,8 @@ def fpga_available(xclbin):
 class RelationIntake:
     def __init__(self, p, max_columns, close_cofactor_pairs=False,
                  filter_singletons=False, close_gcds=False, native_version=None,
-                 materialize_rows=True, large_prime_bound=0, large_prime_budgets=None):
+                 materialize_rows=True, large_prime_bound=0, large_prime_budgets=None,
+                 large_prime_promote=False):
         self.p = p
         self.max_columns = max_columns
         self.close_cofactor_pairs = close_cofactor_pairs
@@ -69,6 +71,7 @@ class RelationIntake:
         self.close_gcds = close_gcds
         self.large_prime_bound = int(large_prime_bound)
         self.large_prime_budgets = large_prime_budgets or {}
+        self.large_prime_promote = large_prime_promote
         self.large_prime = None
         self.native_arena = (NativeCofactorArena(native_version, max_columns)
                              if native_version is not None else None)
@@ -116,13 +119,20 @@ class RelationIntake:
             self.factor_base_count = len(self.columns)
             self.cofactor_map = {value: index for index, value in enumerate(self.columns)}
             if self.large_prime_bound:
-                self.large_prime = LargePrimeClosure(
+                closure_type = PromotingLargePrimeClosure if self.large_prime_promote else LargePrimeClosure
+                self.large_prime = closure_type(
                     self.columns, self.large_prime_bound, **self.large_prime_budgets)
 
     def large_prime_stats(self):
         return dict(self.large_prime.stats) if self.large_prime is not None else None
 
+    def large_prime_graph(self):
+        return self.large_prime.graph_snapshot() if self.large_prime is not None else None
+
     def solver_view(self):
+        if self.large_prime_promote and self.large_prime is not None:
+            self.large_prime.promote()
+            self.columns = list(self.large_prime.factor_base)
         columns, rows = self.columns, self.rows
         if self.close_gcds:
             columns, rows, gcd_stats = close_cofactor_gcds(
@@ -225,8 +235,10 @@ def run_batch(device, args, seed, scratch, cuda_collector=None, candidates=None)
     raise ValueError(f"unknown device {device}")
 
 
-def collect(args):
+def collect(args, event_writer=None):
     collect_started = time.perf_counter()
+    if event_writer is None:
+        event_writer = EventWriter(None, args)
     devices = []
     cuda_collector = None
     if args.device in ("cpu", "all"):
@@ -275,7 +287,7 @@ def collect(args):
     native_version = (getattr(cuda_collector, "version", 2)
                       if args.native_csr and not args.large_prime_bound else None)
     direct_native = (args.native_csr and not args.large_prime_bound and
-                     args.linear_solver in ("wiedemann", "block-wiedemann") and
+                     args.linear_solver in ("wiedemann", "block-wiedemann", "matrix-wiedemann") and
                      not (args.cofactor_pair_closure or args.filter_singleton_cofactors or
                           args.cofactor_gcd_closure))
     large_prime_budgets = {
@@ -290,7 +302,8 @@ def collect(args):
         filter_singletons=args.filter_singleton_cofactors,
         close_gcds=args.cofactor_gcd_closure, native_version=native_version,
         materialize_rows=not direct_native, large_prime_bound=args.large_prime_bound,
-        large_prime_budgets=large_prime_budgets)
+        large_prime_budgets=large_prime_budgets,
+        large_prime_promote=args.large_prime_promote)
     order = args.group_order or args.p - 1
     order_factors = (tuple(int(value) for value in args.order_factors.split(","))
                      if args.order_factors else None)
@@ -358,6 +371,17 @@ def collect(args):
     submitted = 0
     collection_seconds = 0.0
     scratch = tempfile.mkdtemp(prefix="compact-scheduler-")
+
+    def emit(stage, **payload):
+        event_writer.emit(
+            stage, wall_seconds=time.perf_counter() - collect_started,
+            candidates_total=total, candidates_submitted=submitted,
+            batches_submitted=batch_count, relation_count=intake.relation_count(),
+            **payload)
+
+    emit("initializing", devices=devices, solver=args.linear_solver,
+         block_width=args.block_width, native_csr=args.native_csr,
+         large_prime_bound=args.large_prime_bound)
     executor = __import__("concurrent.futures", fromlist=["ThreadPoolExecutor"]).ThreadPoolExecutor(
         max_workers=max(1, args.max_pending))
     while ((submitted < total and intake.relation_count() < args.max_relations and
@@ -372,6 +396,8 @@ def collect(args):
             pending.add(future)
             submitted += batch_candidates
             batch_count += 1
+            emit("batch-submitted", device=device, seed=seed,
+                 batch_candidates=batch_candidates, pending_batches=len(pending))
         if not pending:
             break
         done, pending = __import__("concurrent.futures", fromlist=["wait"]).wait(
@@ -382,8 +408,15 @@ def collect(args):
             data, seconds = future.result()
             collection_seconds += seconds
             intake.add_batch(data)
+            emit("batch-intake", batch_seconds=seconds,
+                 collection_seconds=collection_seconds,
+                 cache_stats=dict(intake.stats), large_prime=intake.large_prime_stats(),
+                 graph=intake.large_prime_graph(),
+                 materialized_relation_rows=len(intake.rows))
             if args.until_identifiable and order_factors is not None and len(order_factors) == 1:
                 reduction, projection, arena = analyze_current()
+                emit("projection", projection=projection,
+                     graph=intake.large_prime_graph())
                 target_identified = projection["target_identifiable"]
                 if target_identified:
                     break
@@ -394,10 +427,15 @@ def collect(args):
     if cuda_collector is not None:
         cuda_collector.close()
     if arena is None:
+        emit("analyzing")
         reduction, projection, arena = analyze_current()
     unknowns = len(arena.factor_base) + 1
     target_column = len(arena.factor_base)
     verified_relation_count = (arena.row_count if direct_native else len(arena.rows()))
+    emit("projection", projection=projection, unknowns=unknowns,
+         verified_relations=verified_relation_count,
+         false_relations=intake.stats["false"] + arena.verification_failures,
+         large_prime=intake.large_prime_stats(), graph=intake.large_prime_graph())
     if args.collect_only:
         intake.close()
         wall_seconds = time.perf_counter() - collect_started
@@ -431,6 +469,8 @@ def collect(args):
             "verified": 0,
             "scalar": None,
         }
+    emit("solving", solver=args.linear_solver, block_width=args.block_width,
+         unknowns=unknowns, projection=projection)
     solve_started = time.perf_counter()
     try:
         if direct_native:
@@ -439,7 +479,7 @@ def collect(args):
                 arrays["row_ptr"], arrays["col_idx"], arrays["values"],
                 arrays["rhs_a"], arrays["rhs_b"], unknowns, target_column, order,
                 factors=order_factors, solver=args.linear_solver,
-                block_width=args.block_width)
+                block_width=args.block_width, matrix_max_degree=args.matrix_max_degree)
         else:
             candidates = solve_target_projection(
                 arena.rows(), unknowns, order, target_column,
@@ -540,10 +580,12 @@ def main():
     parser.add_argument("--order-factors",
                         help="comma-separated pairwise-coprime prime-power factors")
     parser.add_argument("--linear-solver",
-                        choices=("gaussian", "wiedemann", "block-wiedemann"),
+                        choices=("gaussian", "wiedemann", "block-wiedemann", "matrix-wiedemann"),
                         default="gaussian", help="prime-field relation solver")
     parser.add_argument("--block-width", type=int, default=4,
                         help="right-hand-side/projection channels for block Wiedemann")
+    parser.add_argument("--matrix-max-degree", type=int, default=4,
+                        help="maximum matrix-valued block recurrence degree")
     parser.add_argument("--gx", type=int, default=0)
     parser.add_argument("--gy", type=int, default=0)
     parser.add_argument("--expected-size", type=int, default=2)
@@ -596,6 +638,8 @@ def main():
                         help="discard relations that cannot form large-prime collisions")
     parser.add_argument("--large-prime-bound", type=int, default=0,
                         help="enable bounded one/two-large-prime Python graph closure")
+    parser.add_argument("--large-prime-promote", action="store_true",
+                        help="retry deferred residuals with bounded factor-base promotion")
     parser.add_argument("--large-prime-max-edges", type=int, default=65536,
                         help="maximum stored partial-relation graph edges")
     parser.add_argument("--large-prime-max-vertices", type=int, default=65537,
@@ -607,6 +651,7 @@ def main():
     parser.add_argument("--fpga-runner", default="./fpga_runner")
     parser.add_argument("--xclbin")
     parser.add_argument("--output", default="-")
+    parser.add_argument("--event-output", help="write atomic live visualization events to this JSON file")
     args = parser.parse_args()
     if min(args.candidates, args.batch_size, args.max_pending, args.max_columns,
           args.max_relations, args.query_ms, args.block_width,
@@ -615,10 +660,18 @@ def main():
         parser.error("all budgets must be positive")
     if args.large_prime_bound and (args.cofactor_pair_closure or args.cofactor_gcd_closure):
         parser.error("large-prime graph closure replaces legacy pair/GCD closure")
-    report = collect(args) if args.mode == "ff-dlp" else collect_ecdlp_mode(args)
+    if args.large_prime_promote and not args.large_prime_bound:
+        parser.error("--large-prime-promote requires --large-prime-bound")
+    event_writer = EventWriter(args.event_output, args)
+    try:
+        report = collect(args, event_writer) if args.mode == "ff-dlp" else collect_ecdlp_mode(args)
+    except Exception as error:
+        event_writer.emit("failed", error=str(error))
+        raise
     if args.secret is not None:
         report["secret"] = args.secret
         report["match"] = report["scalar"] == args.secret
+    event_writer.emit("finished", report=report)
     payload = json.dumps(report, indent=2)
     if args.output == "-":
         print(payload)
