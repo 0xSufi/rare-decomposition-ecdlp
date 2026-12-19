@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Live Sparse Solver Dashboard</title>
+  <style>
+    :root { --bg:#0b0f17; --panel:#131a26; --border:#233044; --text:#e2e8f0; --muted:#94a3b8; --accent:#38bdf8; --smooth:#818cf8; --cycle:#34d399; --warn:#f87171; }
+    * { box-sizing:border-box; font-family:system-ui,-apple-system,sans-serif; }
+    body { margin:0; padding:20px; background:var(--bg); color:var(--text); display:flex; justify-content:center; }
+    .container { width:100%; max-width:1240px; display:grid; gap:16px; }
+    .header,.card { background:var(--panel); border:1px solid var(--border); border-radius:12px; padding:16px; }
+    .header { display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; }
+    h1 { margin:0 0 4px; font-size:1.2rem; } h2 { margin:0; font-size:.9rem; color:var(--muted); text-transform:uppercase; letter-spacing:.04em; }
+    p { margin:4px 0; color:var(--muted); } .status { padding:6px 10px; border-radius:999px; background:#1e293b; font-size:.85rem; }
+    .status.good { color:var(--cycle); } .status.bad { color:var(--warn); }
+    .controls { display:flex; gap:10px; flex-wrap:wrap; }
+    button { background:var(--accent); color:#082f49; border:0; border-radius:8px; padding:8px 15px; font-weight:650; cursor:pointer; }
+    button.secondary { background:#1e293b; color:var(--text); border:1px solid var(--border); }
+    button.danger { background:#7f1d1d; color:var(--text); }
+    button:disabled { opacity:.45; cursor:not-allowed; }
+    details summary { cursor:pointer; color:var(--accent); margin-bottom:12px; }
+    .form-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px 14px; }
+    .field { display:flex; flex-direction:column; gap:4px; } .field.wide { grid-column:span 2; }
+    label { font-size:.75rem; color:var(--muted); }
+    input,select { width:100%; background:#0b1220; color:var(--text); border:1px solid var(--border); border-radius:6px; padding:7px 8px; }
+    input[type=checkbox] { width:auto; accent-color:var(--accent); }
+    .checks { display:flex; gap:16px; flex-wrap:wrap; margin:12px 0; } .checks label { display:flex; align-items:center; gap:6px; color:var(--text); }
+    .grid { display:grid; grid-template-columns:1.45fr 1fr; gap:16px; }
+    .kpis { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; }
+    .kpi { background:#0f1520; border:1px solid #1e293b; border-radius:8px; padding:11px; min-width:0; }
+    .kpi .label { font-size:.72rem; color:var(--muted); } .kpi .val { font-size:1.08rem; font-weight:700; margin-top:3px; overflow-wrap:anywhere; } .kpi .sub { font-size:.72rem; color:var(--muted); margin-top:3px; }
+    .kpi .val.counting { color:var(--accent); text-shadow:0 0 12px rgba(56,189,248,.35); }
+    canvas { width:100%; height:360px; background:#090d14; border:1px solid #1b2536; border-radius:8px; margin-top:12px; }
+    .stages { display:grid; grid-template-columns:repeat(5,1fr); gap:8px; margin-top:12px; }
+    .stage { border:1px solid var(--border); border-radius:7px; padding:8px; color:var(--muted); font-size:.76rem; text-align:center; }
+    .stage.active { border-color:var(--accent); color:var(--accent); } .stage.done { border-color:var(--cycle); color:var(--cycle); }
+    .stacked-bar { height:25px; display:flex; background:#1e293b; border-radius:6px; overflow:hidden; margin:10px 0; }
+    .seg-smooth { background:var(--smooth); } .seg-cycle { background:var(--cycle); }
+    .legend { display:flex; flex-wrap:wrap; gap:12px; font-size:.77rem; color:var(--muted); }
+    .dot { display:inline-block; width:9px; height:9px; border-radius:50%; margin-right:5px; }
+    pre { white-space:pre-wrap; overflow-wrap:anywhere; background:#0b1220; border:1px solid var(--border); border-radius:8px; padding:10px; font-size:.74rem; max-height:240px; overflow:auto; }
+    #eventLog { font-size:.76rem; color:var(--muted); line-height:1.55; max-height:170px; overflow:auto; }
+    #stderr { color:var(--warn); }
+    #relation3D { height:520px; cursor:grab; touch-action:none; }
+    #relation3D:active { cursor:grabbing; }
+    .graph-controls { display:flex; align-items:center; gap:10px; flex-wrap:wrap; margin-top:10px; }
+    #graphStats { font-size:.78rem; color:var(--muted); }
+    #graphSelection { font-size:.8rem; color:var(--muted); margin-top:8px; min-height:22px; }
+    @media(max-width:900px) { .form-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } .grid { grid-template-columns:1fr; } .kpis { grid-template-columns:repeat(2,1fr); } }
+    @media(max-width:520px) { body { padding:10px; } .form-grid { grid-template-columns:1fr; } .field.wide { grid-column:span 1; } .stages { grid-template-columns:1fr; } }
+  </style>
+</head>
+<body>
+<div class="container">
+  <div class="header">
+    <div><h1>Live Sparse Relation &amp; Linear Algebra Dashboard</h1><p>Actual scheduler events only — no simulated rank, cycles, or throughput.</p></div>
+    <div id="status" class="status">Not started</div>
+  </div>
+
+  <form id="configForm" class="card">
+    <div class="controls" style="margin-bottom:12px">
+      <span>Difficulty presets</span>
+      <button type="button" class="secondary" data-preset="toy">1 · Toy field</button>
+      <button type="button" class="secondary" data-preset="medium">2 · 80-bit cycles</button>
+      <button type="button" class="secondary" data-preset="hard">3 · 128-bit large prime</button>
+    </div>
+    <details open><summary>Real solver parameters</summary>
+      <div class="form-grid">
+        <div class="field wide"><label for="p">Field prime p</label><input id="p" value="170141183460469231731687303715884114527" required /></div>
+        <div class="field"><label for="g">Generator g</label><input id="g" value="25" required /></div>
+        <div class="field"><label for="h">Target h</label><input id="h" value="28477743919961987485859537494207825327" required /></div>
+        <div class="field"><label for="group_order">Group order</label><input id="group_order" value="85070591730234615865843651857942057263" /></div>
+        <div class="field"><label for="order_factors">Pairwise-coprime order factors</label><input id="order_factors" value="85070591730234615865843651857942057263" /></div>
+        <div class="field"><label for="secret">Validation scalar (optional, not emitted)</label><input id="secret" value="796" /></div>
+        <div class="field"><label for="bound">Smoothness bound</label><input id="bound" value="1000003" /></div>
+        <div class="field"><label for="large_prime_bound">Large-prime bound (0 disables)</label><input id="large_prime_bound" value="4294967295" /></div>
+        <div class="field"><label for="candidates">Total candidates</label><input id="candidates" value="1048576" /></div>
+        <div class="field"><label for="batch_size">Candidates per batch</label><input id="batch_size" value="32768" /></div>
+        <div class="field"><label for="max_pending">Max pending batches</label><input id="max_pending" value="1" /></div>
+        <div class="field"><label for="max_columns">Max columns</label><input id="max_columns" value="65536" /></div>
+        <div class="field"><label for="max_relations">Max relations</label><input id="max_relations" value="1048576" /></div>
+        <div class="field"><label for="seed">Seed</label><input id="seed" value="20261209" /></div>
+        <div class="field"><label for="device">Collection device</label><select id="device"><option value="cpu">CPU</option><option value="cuda" selected>CUDA</option></select></div>
+        <div class="field"><label for="library">CUDA record format</label><select id="library"><option value="v3">v3 · 256-bit</option><option value="v4">v4 · 512-bit</option><option value="v5">v5 · 1024-bit</option><option value="v6">v6 · 2048-bit</option><option value="v7">v7 · 4096-bit</option><option value="v8">v8 · 8192-bit</option><option value="v9">v9 · 16384-bit</option></select></div>
+        <div class="field"><label for="linear_solver">Linear solver</label><select id="linear_solver"><option value="gaussian">Gaussian</option><option value="wiedemann" selected>Wiedemann</option><option value="block-wiedemann">Block Wiedemann</option><option value="matrix-wiedemann">Matrix block Wiedemann</option></select></div>
+        <div class="field"><label for="block_width">Block width</label><input id="block_width" value="4" /></div>
+        <div class="field"><label for="large_prime_max_edges">Max partial edges</label><input id="large_prime_max_edges" value="262144" /></div>
+        <div class="field"><label for="large_prime_max_vertices">Max graph vertices</label><input id="large_prime_max_vertices" value="262145" /></div>
+        <div class="field"><label for="large_prime_max_cycle_length">Max cycle length</label><input id="large_prime_max_cycle_length" value="4096" /></div>
+        <div class="field"><label for="large_prime_max_factor_steps">Max residual factor steps</label><input id="large_prime_max_factor_steps" value="100000" /></div>
+      </div>
+      <div class="checks">
+        <label><input id="native_csr" type="checkbox" checked /> Native pinned CSR</label>
+        <label><input id="filter_singletons" type="checkbox" checked /> Iterative singleton filter</label>
+        <label><input id="large_prime_promote" type="checkbox" checked /> Factor-base promotion</label>
+        <label><input id="until_identifiable" type="checkbox" /> Stop when identifiable</label>
+        <label><input id="collect_only" type="checkbox" /> Collection only</label>
+        <label><input id="use_dag" type="checkbox" /> Compiled CPU DAG</label>
+      </div>
+      <div class="controls"><button id="runBtn" type="submit">Start real run</button><button id="stopBtn" class="danger" type="button" disabled>Stop run</button><button id="pauseBtn" class="secondary" type="button">Pause polling</button></div>
+    </details>
+  </form>
+
+  <div class="card">
+    <h2>Scheduler stage</h2>
+    <div class="stages" id="stages"><div class="stage" data-stage="initializing">Initialize</div><div class="stage" data-stage="collection">Collect &amp; assemble</div><div class="stage" data-stage="projection">Measure rank</div><div class="stage" data-stage="solving">Solve &amp; CRT</div><div class="stage" data-stage="finished">Verify &amp; finish</div></div>
+    <div class="controls" style="margin-top:12px"><label for="historySlider">Recorded event history</label><input id="historySlider" type="range" min="0" max="0" value="0" disabled /><span id="historyLabel" class="status">0 events</span></div>
+  </div>
+
+  <div class="card">
+    <h2>Actual 3D large-prime relation graph</h2>
+    <div class="graph-controls">
+      <button id="graphRotate" class="secondary" type="button">Pause rotation</button>
+      <button id="graphLayout" class="secondary" type="button">Pause layout</button>
+      <button id="graphReset" class="secondary" type="button">Reset view</button>
+      <button id="graphMath" class="secondary" type="button">Hide math labels</button>
+      <button id="graphFlow" class="secondary" type="button">Pause animation</button>
+      <span id="graphStats">No graph received</span>
+    </div>
+    <canvas id="relation3D" width="1100" height="520"></canvas>
+    <div class="legend">
+      <span><i class="dot" style="background:#38bdf8"></i>Root / prime vertices</span>
+      <span><i class="dot" style="background:#475569"></i>Tree edges</span>
+      <span><i class="dot" style="background:#34d399"></i>Cycle edges</span>
+      <span><i class="dot" style="background:#f472b6"></i>Latest closing path</span>
+      <span>Coordinates are layout only; vertices, edges, and cycles are actual solver data. Moving particles visualize relation activity, not algebraic direction. Drag to rotate, wheel to zoom, hover for edge algebra, and click to pin a vertex or relation.</span>
+    </div>
+    <div id="graphSelection">No vertex or edge selected.</div>
+    <pre id="edgeMath">No relation selected.</pre>
+  </div>
+
+  <div class="kpis">
+    <div class="kpi"><div class="label">Candidates</div><div class="val" id="kCandidates">—</div><div class="sub" id="kBatches">No batches</div></div>
+    <div class="kpi"><div class="label">Smooth / verified rows</div><div class="val" id="kRows">—</div><div class="sub" id="kFalse">False rows: —</div></div>
+    <div class="kpi"><div class="label">Partial graph edges</div><div class="val" id="kEdges">—</div><div class="sub" id="kDensity">Density: —</div></div>
+    <div class="kpi"><div class="label">Graph cycles</div><div class="val" id="kCycles">—</div><div class="sub" id="kTrees">Tree edges: —</div></div>
+    <div class="kpi"><div class="label">Matrix rank</div><div class="val" id="kRank">Not measured</div><div class="sub" id="kDof">Deficit: —</div></div>
+    <div class="kpi"><div class="label">Identifiability</div><div class="val" id="kIdentifiable">—</div><div class="sub" id="kTarget">Target pivot: —</div></div>
+    <div class="kpi"><div class="label">Measured rank / second</div><div class="val" id="kThroughput">—</div><div class="sub" id="kWall">Wall: —</div></div>
+    <div class="kpi"><div class="label">Scalar verification</div><div class="val" id="kScalar">—</div><div class="sub" id="kSolver">—</div></div>
+  </div>
+
+  <div class="grid">
+    <div class="card"><h2>Measured density × rank trajectory</h2><canvas id="phaseCanvas" width="700" height="380"></canvas><div class="legend"><span><i class="dot" style="background:var(--cycle)"></i>Projection measured</span><span><i class="dot" style="background:var(--accent)"></i>Latest measured state</span><span>Only events containing an actual projection are plotted.</span></div></div>
+    <div class="card"><h2>Rank composition and null-space deficit</h2><div class="stacked-bar"><div id="barSmooth" class="seg-smooth"></div><div id="barCycle" class="seg-cycle"></div></div><div class="legend"><span><i class="dot" style="background:var(--smooth)"></i>Smooth (<span id="legSmooth">—</span>)</span><span><i class="dot" style="background:var(--cycle)"></i>Cycles (<span id="legCycle">—</span>)</span><span><i class="dot" style="background:#334155"></i>Null DOF (<span id="legDof">—</span>)</span></div><h2 style="margin-top:18px">Actual parameters</h2><pre id="parameters">Start a run to populate exact scheduler arguments.</pre></div>
+  </div>
+
+  <div class="grid">
+    <div class="card"><h2>Received scheduler events</h2><div id="eventLog">No events.</div></div>
+    <div class="card"><h2>Process / error output</h2><pre id="stderr">No process output.</pre></div>
+  </div>
+</div>
+
+<script>
+  const byId = id => document.getElementById(id);
+  const stageOrder = ["initializing", "collection", "projection", "solving", "finished"];
+  const numericFields = ["p","g","h","group_order","secret","bound","large_prime_bound","candidates","batch_size","max_pending","max_columns","max_relations","seed","block_width","large_prime_max_edges","large_prime_max_vertices","large_prime_max_cycle_length","large_prime_max_factor_steps"];
+  const booleanFields = ["native_csr","filter_singletons","large_prime_promote","until_identifiable","collect_only","use_dag"];
+  let events = [], latestState = null, polling = true, followLatest = true, timer = null;
+  const number = value => typeof value === "number" && Number.isFinite(value);
+  const integer = value => number(value) ? value.toLocaleString() : "—";
+  const seconds = value => number(value) ? `${value.toFixed(3)}s` : "—";
+  const graphOf = event => event?.large_prime || event?.report?.large_prime || null;
+  const projectionOf = event => event?.projection || event?.report?.projection || null;
+  const reportOf = event => latestState?.report || event?.report || null;
+
+  async function api(path, options) {
+    const response = await fetch(path, options);
+    const data = await response.json();
+    if (!response.ok || data.error) throw new Error(data.error || `HTTP ${response.status}`);
+    return data;
+  }
+
+  const DIFFICULTY_PRESETS = {
+    toy: {
+      p:"2311",g:"3",h:"1142",secret:"796",group_order:"2310",order_factors:"2,3,5,7,11",bound:"13",large_prime_bound:"100",candidates:"4096",batch_size:"256",max_pending:"1",max_columns:"256",max_relations:"256000",seed:"20261209",device:"cpu",library:"v3",linear_solver:"wiedemann",block_width:"4",large_prime_max_edges:"65536",large_prime_max_vertices:"65537",large_prime_max_cycle_length:"4096",large_prime_max_factor_steps:"1000",native_csr:false,large_prime_promote:true,filter_singletons:true,until_identifiable:false,collect_only:false,use_dag:false
+    },
+    medium: {
+      p:"1076639122687368446432459",g:"4",h:"243212914586199086733597",secret:"796",group_order:"538319561343684223216229",order_factors:"538319561343684223216229",bound:"100003",large_prime_bound:"1048576",candidates:"1048576",batch_size:"32768",max_pending:"1",max_columns:"65536",max_relations:"1048576",seed:"20261209",device:"cuda",library:"v3",linear_solver:"wiedemann",block_width:"4",large_prime_max_edges:"262144",large_prime_max_vertices:"262145",large_prime_max_cycle_length:"4096",large_prime_max_factor_steps:"100000",native_csr:true,large_prime_promote:true,filter_singletons:true,until_identifiable:false,collect_only:false,use_dag:false
+    },
+    hard: {
+      p:"170141183460469231731687303715884114527",g:"25",h:"28477743919961987485859537494207825327",secret:"796",group_order:"85070591730234615865843651857942057263",order_factors:"85070591730234615865843651857942057263",bound:"1000003",large_prime_bound:"4294967295",candidates:"1048576",batch_size:"32768",max_pending:"1",max_columns:"65536",max_relations:"1048576",seed:"20261209",device:"cuda",library:"v3",linear_solver:"wiedemann",block_width:"4",large_prime_max_edges:"262144",large_prime_max_vertices:"262145",large_prime_max_cycle_length:"4096",large_prime_max_factor_steps:"100000",native_csr:true,large_prime_promote:true,filter_singletons:true,until_identifiable:false,collect_only:false,use_dag:false
+    }
+  };
+
+  function applyDifficultyPreset(name) {
+    const preset=DIFFICULTY_PRESETS[name];
+    if(!preset) return;
+    for(const [key,value] of Object.entries(preset)) {
+      const field=byId(key);
+      if(!field) continue;
+      if(booleanFields.includes(key)) field.checked=value;
+      else field.value=value;
+    }
+    byId("status").textContent=`${name} preset loaded · click Start real run`;
+  }
+
+  document.querySelectorAll("[data-preset]").forEach(button=>button.addEventListener("click",()=>applyDifficultyPreset(button.dataset.preset)));
+
+  function configuration() {
+    const config = { device:byId("device").value, library:byId("library").value, linear_solver:byId("linear_solver").value, order_factors:byId("order_factors").value.trim() };
+    for (const key of numericFields) { const value = byId(key).value.trim(); if (value !== "") config[key] = value; }
+    for (const key of booleanFields) config[key] = byId(key).checked;
+    return config;
+  }
+
+  function updateStages(event) {
+    const stage = event?.stage || "initializing";
+    const phase = stage === "batch-submitted" || stage === "batch-intake" ? "collection" : stage;
+    const current = Math.max(0, stageOrder.indexOf(phase));
+    document.querySelectorAll(".stage").forEach((node, index) => {
+      node.classList.toggle("active", phase !== "finished" && index === current);
+      node.classList.toggle("done", index < current || phase === "finished" && index === current);
+    });
+  }
+
+  const counterAnimations = new Map();
+
+  function animateCounter(id, target, formatter) {
+    const element=byId(id);
+    if(!number(target)) { counterAnimations.delete(id);element.textContent="—";return; }
+    const previous=counterAnimations.get(id);
+    if(previous?.target===target) return;
+    const animation={target,value:previous?.value ?? 0,start:performance.now()};
+    counterAnimations.set(id,animation);
+    function frame(now) {
+      if(counterAnimations.get(id)!==animation) return;
+      const fraction=Math.min(1,(now-animation.start)/700), eased=1-Math.pow(1-fraction,3);
+      animation.value=animation.value+(target-animation.value)*eased;
+      element.textContent=formatter(animation.value);
+      element.classList.add("counting");
+      if(fraction<1) requestAnimationFrame(frame);
+      else { animation.value=target;element.textContent=formatter(target);element.classList.remove("counting"); }
+    }
+    requestAnimationFrame(frame);
+  }
+
+  function updateKpis(event) {
+    const graph = graphOf(event), projection = projectionOf(event), report = reportOf(event);
+    const total = event?.candidates_total, submitted = event?.candidates_submitted;
+    animateCounter("kCandidates", submitted, value=>`${integer(value)} / ${integer(total)}`);
+    animateCounter("kBatches", event?.batches_submitted, value=>`${integer(value)} batches · ${integer(event?.relation_count)} intake rows`);
+    const smooth = graph?.smooth ?? event?.cache_stats?.smooth ?? report?.cache_stats?.smooth;
+    const verifiedRows = event?.verified_relations ?? report?.verified_relations ?? event?.relation_count;
+    animateCounter("kRows", smooth, value=>`${integer(value)} / ${integer(verifiedRows)}`);
+    const falseRows = event?.false_relations ?? report?.false_relations ?? event?.cache_stats?.false;
+    byId("kFalse").textContent = `False rows: ${integer(falseRows)}`;
+    const edges = graph?.partial_edges;
+    animateCounter("kEdges", edges, integer);
+    const unknowns = projection?.unknowns ?? event?.unknowns;
+    byId("kDensity").textContent = number(edges) && number(unknowns) && unknowns > 0 ? `Density: ${(edges/unknowns).toFixed(4)} edges/var` : "Density: —";
+    const cycles = graph?.cycle_relations;
+    animateCounter("kCycles", cycles, integer);
+    byId("kTrees").textContent = `Tree edges: ${integer(graph?.tree_edges)}`;
+    const rank = projection?.matrix_rank;
+    if(number(rank)) animateCounter("kRank", rank, value=>`${integer(value)} / ${integer(projection.unknowns)}`);
+    else byId("kRank").textContent="Not measured";
+    const deficit = projection?.nonpivot_columns;
+    animateCounter("kDof", deficit, value=>`Deficit: ${integer(value)} DOF`);
+    byId("kIdentifiable").textContent = projection ? (projection.target_identifiable ? "Identifiable" : "Not identifiable") : "—";
+    byId("kIdentifiable").style.color = projection?.target_identifiable ? "var(--cycle)" : "var(--warn)";
+    byId("kTarget").textContent = projection ? `Target pivot: ${projection.target_pivot}` : "Target pivot: —";
+    const throughput = report?.effective_full_rank_relations_per_second ?? (number(rank) && event?.wall_seconds > 0 ? rank/event.wall_seconds : null);
+    animateCounter("kThroughput", throughput, value=>value.toFixed(3));
+    const liveWall=latestState?.running && event?.timestamp ? Math.max(0,Date.now()/1000-event.timestamp)+(event.wall_seconds || 0) : event?.wall_seconds;
+    byId("kWall").textContent = `Wall: ${seconds(liveWall)}`;
+    const scalar = report?.scalar;
+    byId("kScalar").textContent = report ? (scalar === null ? "No scalar" : `d = ${scalar}`) : "Pending";
+    byId("kScalar").style.color = report?.match ? "var(--cycle)" : report ? "var(--warn)" : "var(--text)";
+    byId("kSolver").textContent = report ? `${report.status} · ${report.solver}` : `${event?.solver || "—"} · width ${event?.block_width || "—"}`;
+    const smoothShare = number(projection?.unknowns) && number(smooth) ? 100*smooth/projection.unknowns : 0;
+    const cycleShare = number(projection?.unknowns) && number(cycles) ? 100*cycles/projection.unknowns : 0;
+    byId("barSmooth").style.width = `${Math.max(0,Math.min(100,smoothShare))}%`;
+    byId("barCycle").style.width = `${Math.max(0,Math.min(100-smoothShare,cycleShare))}%`;
+    byId("legSmooth").textContent = integer(smooth); byId("legCycle").textContent = integer(cycles); byId("legDof").textContent = integer(deficit);
+    const params = event?.parameters;
+    byId("parameters").textContent = params ? Object.entries(params).map(([key,value]) => `${key}: ${typeof value === "object" ? JSON.stringify(value) : value}`).join("\n") : "Waiting for scheduler initialization.";
+  }
+
+  function drawChart(event) {
+    const canvas = byId("phaseCanvas"), ctx = canvas.getContext("2d"), W=canvas.width, H=canvas.height;
+    ctx.clearRect(0,0,W,H);
+    const points = events.filter(item => {
+      const projection = projectionOf(item), graph = graphOf(item);
+      return projection && number(projection.matrix_rank) && number(projection.unknowns) && projection.unknowns > 0 && graph && number(graph.partial_edges);
+    }).map(item => ({ event:item, x:graphOf(item).partial_edges/projectionOf(item).unknowns, y:100*projectionOf(item).matrix_rank/projectionOf(item).unknowns }));
+    const pad={left:55,right:25,top:25,bottom:45}, plotW=W-pad.left-pad.right, plotH=H-pad.top-pad.bottom;
+    const maxX=Math.max(1,...points.map(point=>point.x))*1.08, toX=x=>pad.left+x/maxX*plotW, toY=y=>pad.top+plotH-y/100*plotH;
+    ctx.font="11px system-ui"; ctx.lineWidth=1;
+    for(let y=0;y<=100;y+=20){ const py=toY(y); ctx.strokeStyle="#1e293b";ctx.beginPath();ctx.moveTo(pad.left,py);ctx.lineTo(W-pad.right,py);ctx.stroke();ctx.fillStyle="#64748b";ctx.textAlign="right";ctx.fillText(`${y}%`,pad.left-8,py+4); }
+    for(let i=0;i<=5;i++){ const x=maxX*i/5,px=toX(x);ctx.strokeStyle="#1e293b";ctx.beginPath();ctx.moveTo(px,pad.top);ctx.lineTo(px,pad.top+plotH);ctx.stroke();ctx.fillStyle="#64748b";ctx.textAlign="center";ctx.fillText(x.toFixed(2),px,H-pad.bottom+18); }
+    ctx.fillStyle="#94a3b8";ctx.textAlign="center";ctx.fillText("Measured partial edges / variables",pad.left+plotW/2,H-9);
+    ctx.save();ctx.translate(15,pad.top+plotH/2);ctx.rotate(-Math.PI/2);ctx.fillText("Measured rank saturation",0,0);ctx.restore();
+    if(points.length>1){ctx.beginPath();points.forEach((point,index)=>index?ctx.lineTo(toX(point.x),toY(point.y)):ctx.moveTo(toX(point.x),toY(point.y)));ctx.strokeStyle="rgba(148,163,184,.55)";ctx.lineWidth=2;ctx.stroke();}
+    for(const point of points){const active=point.event===event;ctx.beginPath();ctx.arc(toX(point.x),toY(point.y),active?7:4,0,Math.PI*2);ctx.fillStyle=active?"#38bdf8":"#34d399";ctx.fill();}
+    if(!points.length){ctx.fillStyle="#94a3b8";ctx.textAlign="center";ctx.fillText("No measured projection yet",W/2,H/2);}
+  }
+
+  function renderEventLog() {
+    byId("eventLog").innerHTML = events.length ? events.slice(-9).reverse().map(event => `<div>#${event.sequence} · ${event.stage} · ${seconds(event.wall_seconds)}</div>`).join("") : "No events.";
+  }
+
+  function render() {
+    const event = events[Number(byId("historySlider").value)] || events[events.length-1];
+    byId("historyLabel").textContent = `${events.length} events${event ? ` · #${event.sequence} ${event.stage}` : ""}`;
+    updateStages(event); updateKpis(event); drawChart(event); renderEventLog();
+  }
+
+  let graphPayload=null, graphNodes=[], graphEdges=[], graphNodeMap=new Map();
+  let graphRotX=-0.35, graphRotY=0.55, graphZoom=1, graphAuto=true, graphLayout=true;
+  let graphDrag=null, graphSelected=null, graphSelectedEdge=null, graphHoverEdge=null;
+  let graphHoverPoint=null, graphMathLabels=true, graphFlow=true, graphFrame=0;
+
+  function initialGraphPosition(id) {
+    if(id===0) return {x:0,y:0,z:0,vx:0,vy:0,vz:0};
+    const angle=id*2.399963229728653, z=1-2*((id%1024)+0.5)/1024;
+    const radial=Math.sqrt(Math.max(0,1-z*z)), scale=1.4+(id%17)*0.055;
+    return {x:scale*radial*Math.cos(angle),y:scale*radial*Math.sin(angle),z:scale*z,vx:0,vy:0,vz:0};
+  }
+
+  function primeProduct(primes) {
+    const counts=new Map();
+    for(const prime of primes) counts.set(prime,(counts.get(prime)||0)+1);
+    return [...counts.entries()].sort((a,b)=>BigInt(a[0])<BigInt(b[0])?-1:1).map(([prime,count])=>count===1?prime:`${prime}^${count}`).join(" · ") || "1";
+  }
+
+  function coreProduct(coefficients) {
+    if(!graphPayload || !coefficients.length) return "1";
+    return coefficients.map(term=>`${graphPayload.graph.factor_base[term.column]}^${term.exponent}`).join(" · ");
+  }
+
+  function relationEquation(edge) {
+    return `g^${edge.a} · h^${edge.b} ≡ (${coreProduct(edge.coefficients)}) · (${primeProduct(edge.primes)})  (mod p)`;
+  }
+
+  function cycleEquation(cycle) {
+    const combination=cycle.terms.map((term,index)=>`${index===0?(term.sign<0?"− ":""):term.sign<0?" − ":" + "}e#${term.edge}`).join("");
+    const status=cycle.remaining_incidence ? `uncancelled incidence: ${JSON.stringify(cycle.remaining_incidence)}` : "large-prime incidence cancelled";
+    return `${combination}\n⇒ g^${cycle.a} · h^${cycle.b} ≡ ${coreProduct(cycle.coefficients)}  (mod p)\n${cycle.reason} · ${status}`;
+  }
+
+  function updateMathPanel() {
+    const edge=graphEdges.find(item=>item.id===graphHoverEdge) || graphEdges.find(item=>item.id===graphSelectedEdge);
+    if(edge) {
+      byId("edgeMath").textContent=`e#${edge.id} · ${edge.kind} · ${edge.cycle?"cycle edge":"tree edge"}\n${relationEquation(edge)}`;
+      return;
+    }
+    const cycle=graphPayload?.graph.latest_cycle;
+    if(cycle) { byId("edgeMath").textContent=cycleEquation(cycle);return; }
+    const latest=graphEdges[graphEdges.length-1];
+    byId("edgeMath").textContent=latest ? `e#${latest.id} · ${latest.kind}\n${relationEquation(latest)}` : "No relation selected.";
+  }
+
+  function nearestGraphEdge(point, maximum=9) {
+    let best=null;
+    for(const edge of graphEdges) {
+      const left=graphNodeMap.get(edge.left)?.screen,right=graphNodeMap.get(edge.right)?.screen;
+      if(!left || !right) continue;
+      const dx=right.x-left.x,dy=right.y-left.y,length=dx*dx+dy*dy;
+      const fraction=length ? Math.max(0,Math.min(1,((point.x-left.x)*dx+(point.y-left.y)*dy)/length)) : 0;
+      const x=left.x+fraction*dx,y=left.y+fraction*dy,distance=Math.hypot(point.x-x,point.y-y);
+      if(distance<maximum && (!best || distance<best.distance)) best={edge,x,y,distance};
+    }
+    return best;
+  }
+
+  function updateGraph(payload) {
+    if(!payload) {
+      graphPayload=null;graphNodes=[];graphEdges=[];graphNodeMap=new Map();graphSelected=null;
+      graphSelectedEdge=null;graphHoverEdge=null;
+      byId("graphStats").textContent="No large-prime graph received";
+      byId("graphSelection").textContent="Enable a nonzero large-prime bound and run the collector.";
+      byId("edgeMath").textContent="No relation selected.";
+      return;
+    }
+    if(graphPayload?.sequence===payload.sequence) return;
+    const previous=new Map(graphNodes.map(node=>[node.id,node]));
+    graphPayload=payload;
+    graphNodes=payload.graph.vertices.map(vertex=>({...vertex,...((previous.get(vertex.id)||initialGraphPosition(vertex.id)))}));
+    graphNodeMap=new Map(graphNodes.map(node=>[node.id,node]));
+    graphEdges=payload.graph.edges;
+    if(graphSelected && !graphNodeMap.has(graphSelected)) graphSelected=null;
+    if(!graphEdges.some(edge=>edge.id===graphSelectedEdge)) graphSelectedEdge=graphEdges[graphEdges.length-1]?.id ?? null;
+    graphHoverEdge=null;
+    const graph=payload.graph;
+    byId("graphStats").textContent=`${integer(graph.visible_edges)} / ${integer(graph.total_edges)} edges · ${integer(graph.vertices.length)} / ${integer(graph.total_vertices)} vertices · ${integer(graph.cycle_edges)} cycle edges · ${integer(graph.truncated_edges)} omitted · event #${payload.sequence}`;
+    byId("graphSelection").textContent=graph.latest_cycle ? `Latest path: ${graph.latest_cycle.edges.length} edges · ${graph.latest_cycle.reason}. Click a vertex or edge for exact algebra.` : "No cycle path yet. Click a vertex or edge for exact algebra.";
+    updateMathPanel();
+  }
+
+  function graphLayoutStep() {
+    if(!graphLayout || graphNodes.length<2) return;
+    const count=graphNodes.length;
+    for(const node of graphNodes) { node.fx=-0.001*node.x;node.fy=-0.001*node.y;node.fz=-0.001*node.z; }
+    for(const edge of graphEdges) {
+      const left=graphNodeMap.get(edge.left),right=graphNodeMap.get(edge.right);
+      if(!left || !right) continue;
+      const dx=right.x-left.x,dy=right.y-left.y,dz=right.z-left.z;
+      const distance=Math.max(0.02,Math.hypot(dx,dy,dz));
+      const desired=edge.left===0?0.45:0.72, strength=0.003*(distance-desired)/distance;
+      const fx=dx*strength,fy=dy*strength,fz=dz*strength;
+      left.fx+=fx;left.fy+=fy;left.fz+=fz;right.fx-=fx;right.fy-=fy;right.fz-=fz;
+    }
+    const stride=Math.max(1,Math.floor(count/32));
+    for(let index=0;index<count;index++) {
+      const node=graphNodes[index];
+      for(let sample=1;sample<=6;sample++) {
+        const other=graphNodes[(index+sample*stride)%count];
+        if(node===other) continue;
+        const dx=node.x-other.x,dy=node.y-other.y,dz=node.z-other.z;
+        const distance=Math.max(0.03,Math.hypot(dx,dy,dz));
+        const strength=0.00065/(distance*distance*distance);
+        node.fx+=dx*strength;node.fy+=dy*strength;node.fz+=dz*strength;
+      }
+    }
+    for(const node of graphNodes) {
+      node.vx=Math.max(-0.04,Math.min(0.04,0.84*(node.vx+node.fx)));
+      node.vy=Math.max(-0.04,Math.min(0.04,0.84*(node.vy+node.fy)));
+      node.vz=Math.max(-0.04,Math.min(0.04,0.84*(node.vz+node.fz)));
+      node.x+=node.vx;node.y+=node.vy;node.z+=node.vz;
+    }
+    const root=graphNodeMap.get(0);
+    if(root) { root.x=0;root.y=0;root.z=0;root.vx=0;root.vy=0;root.vz=0; }
+  }
+
+  function projectGraphNode(node, canvas) {
+    const cosY=Math.cos(graphRotY),sinY=Math.sin(graphRotY);
+    const cosX=Math.cos(graphRotX),sinX=Math.sin(graphRotX);
+    const x=cosY*node.x-sinY*node.z, z1=sinY*node.x+cosY*node.z;
+    const y=cosX*node.y-sinX*z1, z=sinX*node.y+cosX*z1;
+    const perspective=3.8/(3.8+z), scale=Math.min(canvas.width,canvas.height)*0.21*graphZoom;
+    return {x:canvas.width/2+x*scale*perspective,y:canvas.height/2+y*scale*perspective,z,scale:perspective};
+  }
+
+  function drawGraph() {
+    const canvas=byId("relation3D"),ctx=canvas.getContext("2d");
+    ctx.clearRect(0,0,canvas.width,canvas.height);
+    if(!graphPayload) {
+      ctx.fillStyle="#94a3b8";ctx.font="15px system-ui";ctx.textAlign="center";
+      ctx.fillText("No large-prime relation graph received",canvas.width/2,canvas.height/2);
+      return;
+    }
+    const latest=new Set(graphPayload.graph.latest_cycle?.edges || []);
+    const projections=new Map(graphNodes.map(node=>[node.id,projectGraphNode(node,canvas)]));
+    const edges=graphEdges.map(edge=>({edge,left:projections.get(edge.left),right:projections.get(edge.right)})).filter(edge=>edge.left&&edge.right);
+    edges.sort((a,b)=>(a.left.z+a.right.z)-(b.left.z+b.right.z));
+    const flowTime=performance.now()/1000;
+    for(const {edge,left,right} of edges) {
+      const depth=Math.max(0.2,Math.min(1,0.65-(left.z+right.z)/12));
+      ctx.beginPath();ctx.moveTo(left.x,left.y);ctx.lineTo(right.x,right.y);
+      ctx.strokeStyle=latest.has(edge.id)?`rgba(244,114,182,${depth})`:edge.cycle?`rgba(52,211,153,${depth})`:`rgba(71,85,105,${depth})`;
+      const pulse=latest.has(edge.id)?0.5+0.5*Math.sin(flowTime*4+edge.id):0;
+      ctx.lineWidth=latest.has(edge.id)?2.2+pulse:edge.cycle?1.3:0.7;ctx.stroke();
+    }
+    if(graphFlow) {
+      for(const {edge,left,right} of edges) {
+        const active=latest.has(edge.id) || edge.id===graphSelectedEdge || edge.id===graphHoverEdge ||
+          (!latest.size && (edge.id+Math.floor(flowTime*3))%47===0);
+        if(!active) continue;
+        const fraction=(flowTime*0.38+edge.id*0.137)%1;
+        const x=left.x+(right.x-left.x)*fraction,y=left.y+(right.y-left.y)*fraction;
+        ctx.beginPath();ctx.arc(x,y,latest.has(edge.id)?3.2:2.2,0,Math.PI*2);
+        ctx.fillStyle=latest.has(edge.id)?"#f472b6":"#38bdf8";ctx.fill();
+      }
+    }
+    const nodes=graphNodes.slice().sort((a,b)=>projections.get(a.id).z-projections.get(b.id).z);
+    for(const node of nodes) {
+      const point=projections.get(node.id), radius=(node.id===0?6:3.2)*Math.max(0.55,point.scale);
+      ctx.beginPath();ctx.arc(point.x,point.y,radius,0,Math.PI*2);
+      ctx.fillStyle=node.id===0?"#38bdf8":node.id===graphSelected?"#facc15":"#818cf8";ctx.fill();
+      if(latest.size && graphPayload.graph.latest_cycle?.vertices.includes(node.id)) {ctx.strokeStyle="#f472b6";ctx.lineWidth=1.6;ctx.stroke();}
+      node.screen=point;
+    }
+    if(graphMathLabels) {
+      ctx.font="10px system-ui";ctx.textAlign="left";
+      for(const {edge,left,right} of edges) {
+        if(!latest.has(edge.id) && edge.id!==graphSelectedEdge && edge.id!==graphHoverEdge) continue;
+        const x=(left.x+right.x)/2+5,y=(left.y+right.y)/2-5;
+        ctx.fillStyle=latest.has(edge.id)?"#f472b6":"#cbd5e1";
+        ctx.fillText(primeProduct(edge.primes),x,y);
+      }
+      const hovered=graphEdges.find(edge=>edge.id===graphHoverEdge);
+      if(hovered && graphHoverPoint) {
+        const text=`g^${hovered.a} · h^${hovered.b} = (${coreProduct(hovered.coefficients)}) · (${primeProduct(hovered.primes)})`;
+        ctx.fillStyle="#e2e8f0";ctx.font="11px system-ui";
+        ctx.fillText(text.length>95?text.slice(0,92)+"…":text,graphHoverPoint.x+12,graphHoverPoint.y-12);
+      }
+    }
+  }
+
+  function resetGraphView() {
+    graphRotX=-0.35;graphRotY=0.55;graphZoom=1;
+    for(const node of graphNodes) Object.assign(node,initialGraphPosition(node.id));
+  }
+
+  function graphPointer(event) {
+    const canvas=byId("relation3D"),rect=canvas.getBoundingClientRect();
+    return {x:(event.clientX-rect.left)*canvas.width/rect.width,y:(event.clientY-rect.top)*canvas.height/rect.height};
+  }
+
+  byId("relation3D").addEventListener("pointerdown",event=>{
+    const point=graphPointer(event);graphDrag={...point,moved:0};
+    byId("relation3D").setPointerCapture(event.pointerId);
+  });
+  byId("relation3D").addEventListener("pointermove",event=>{
+    const point=graphPointer(event);
+    if(!graphDrag) {
+      const hit=nearestGraphEdge(point);
+      graphHoverEdge=hit?.edge.id ?? null;graphHoverPoint=hit?point:null;
+      updateMathPanel();return;
+    }
+    const dx=point.x-graphDrag.x,dy=point.y-graphDrag.y;
+    graphRotY+=dx*0.006;graphRotX+=dy*0.006;graphDrag.moved+=Math.abs(dx)+Math.abs(dy);
+    graphDrag.x=point.x;graphDrag.y=point.y;
+  });
+  byId("relation3D").addEventListener("pointerup",event=>{
+    if(graphDrag && graphDrag.moved<5) {
+      const point=graphPointer(event);
+      let nearest=null,distance=15;
+      for(const node of graphNodes) {
+        if(!node.screen) continue;
+        const current=Math.hypot(point.x-node.screen.x,point.y-node.screen.y);
+        if(current<distance){nearest=node;distance=current;}
+      }
+      if(nearest) {
+        graphSelected=nearest.id;graphSelectedEdge=null;
+        const degree=graphEdges.filter(edge=>edge.left===nearest.id||edge.right===nearest.id).length;
+        byId("graphSelection").textContent=`Prime ${nearest.prime} · vertex ${nearest.id} · ${degree} visible incident edges`;
+      } else {
+        const hit=nearestGraphEdge(point,12);
+        graphSelected=null;graphSelectedEdge=hit?.edge.id ?? null;
+        byId("graphSelection").textContent=hit ? `Relation e#${hit.edge.id} pinned` : "No vertex or edge selected.";
+      }
+      updateMathPanel();
+    }
+    graphDrag=null;
+  });
+  byId("relation3D").addEventListener("pointerleave",()=>{graphHoverEdge=null;graphHoverPoint=null;updateMathPanel();});
+  byId("relation3D").addEventListener("wheel",event=>{event.preventDefault();graphZoom=Math.max(0.35,Math.min(4,graphZoom*Math.exp(-event.deltaY*0.001)));},{passive:false});
+  byId("graphRotate").addEventListener("click",()=>{graphAuto=!graphAuto;byId("graphRotate").textContent=graphAuto?"Pause rotation":"Resume rotation";});
+  byId("graphLayout").addEventListener("click",()=>{graphLayout=!graphLayout;byId("graphLayout").textContent=graphLayout?"Pause layout":"Resume layout";});
+  byId("graphReset").addEventListener("click",resetGraphView);
+  byId("graphMath").addEventListener("click",()=>{graphMathLabels=!graphMathLabels;byId("graphMath").textContent=graphMathLabels?"Hide math labels":"Show math labels";});
+  byId("graphFlow").addEventListener("click",()=>{graphFlow=!graphFlow;byId("graphFlow").textContent=graphFlow?"Pause animation":"Resume animation";});
+
+  function graphTick() {
+    if(graphFrame++%3===0) graphLayoutStep();
+    if(graphAuto && !graphDrag) graphRotY+=0.0018;
+    drawGraph();requestAnimationFrame(graphTick);
+  }
+  requestAnimationFrame(graphTick);
+
+  function updateProcess(state) {
+    latestState=state;
+    const event=state.event;
+    const status=byId("status");
+    status.textContent=state.running ? `Running · ${event?.stage || "starting"}` : event?.stage === "finished" ? `${state.process_state} · ${state.report?.status || event.report?.status}` : state.process_state;
+    status.className=`status ${state.report?.match ? "good" : !state.running && state.returncode !== 0 ? "bad" : ""}`;
+    byId("runBtn").disabled=state.running;byId("stopBtn").disabled=!state.running;
+    byId("stderr").textContent=state.stderr || "No process output.";
+    updateGraph(state.graph);
+  }
+
+  async function refresh() {
+    if(!polling) return;
+    try {
+      const state=await api("/api/state"); updateProcess(state);
+      const received=state.events?.length ? state.events : (state.event ? [state.event] : []);
+      for(const event of received) { if(!events.some(item=>item.sequence===event.sequence)) events.push(event); }
+      if(received.length) { events.sort((a,b)=>a.sequence-b.sequence);byId("historySlider").max=String(events.length-1);byId("historySlider").disabled=false;if(followLatest)byId("historySlider").value=String(events.length-1); }
+      render();
+    } catch(error) { byId("status").textContent=`API error: ${error.message}`;byId("status").className="status bad"; }
+  }
+
+  byId("configForm").addEventListener("submit", async event => {
+    event.preventDefault();
+    try { events=[];latestState=null;byId("historySlider").value="0";byId("historySlider").max="0";byId("historySlider").disabled=true;followLatest=true;await api("/api/run",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(configuration())});await refresh(); } catch(error) { byId("status").textContent=error.message;byId("status").className="status bad"; }
+  });
+  byId("stopBtn").addEventListener("click", async () => { try { await api("/api/stop",{method:"POST"});await refresh(); } catch(error) { byId("status").textContent=error.message; } });
+  byId("pauseBtn").addEventListener("click", () => { polling=!polling;byId("pauseBtn").textContent=polling?"Pause polling":"Resume polling";if(polling)refresh(); });
+  byId("historySlider").addEventListener("input", event => { followLatest=Number(event.target.value)===events.length-1;render(); });
+  timer=setInterval(refresh,300);refresh();
+</script>
+</body>
+</html>
