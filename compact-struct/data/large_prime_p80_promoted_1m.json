@@ -1,0 +1,210 @@
+{
+  "results": [
+    {
+      "bits": 80,
+      "bound": 100003,
+      "large_prime_bound": 1048576,
+      "candidates": 1048576,
+      "report": {
+        "status": "underdetermined",
+        "solver": "insufficient-rank",
+        "projection": {
+          "rows": 730,
+          "matrix_rank": 730,
+          "unknowns": 9594,
+          "nonpivot_columns": 8864,
+          "target_pivot": false,
+          "target_identifiable": false,
+          "inconsistent": false
+        },
+        "devices": [
+          "cuda"
+        ],
+        "batches_submitted": 32,
+        "collection_seconds": 0.8873437771690078,
+        "solve_seconds": 6.610835883009713,
+        "total_seconds": 7.498179660178721,
+        "wall_seconds": 70.6161479440052,
+        "effective_full_rank_relations_per_second": 10.33757888604814,
+        "verified_relations": 730,
+        "materialized_relation_rows": 730,
+        "false_relations": 0,
+        "columns": 9593,
+        "cache_stats": {
+          "probes": 1048576,
+          "hits": 40,
+          "new": 0,
+          "discarded": 0,
+          "false": 0,
+          "retained": 730,
+          "smooth": 690,
+          "pair_closures": 0,
+          "gcd_relations": 0,
+          "gcd_splits": 0,
+          "gcd_terms": 0,
+          "duplicates": 0
+        },
+        "large_prime": {
+          "records": 262144,
+          "smooth": 282,
+          "single_large_prime": 3,
+          "double_large_prime": 0,
+          "closed_relations": 282,
+          "cycle_relations": 0,
+          "tree_edges": 3,
+          "partial_edges": 3,
+          "vertices": 4,
+          "invalid_records": 0,
+          "duplicates": 0,
+          "duplicate_partials": 0,
+          "duplicate_full_relations": 0,
+          "zero_relations": 0,
+          "odd_cycles": 0,
+          "uncancelled_cycles": 0,
+          "long_cycles": 0,
+          "discarded_edges": 0,
+          "discarded_vertices": 0,
+          "discarded_relations": 0,
+          "factor_work_exhausted": 0,
+          "repeated_large_primes": 0,
+          "rejected_residuals": 261859,
+          "factor_steps": 491789,
+          "max_factor_steps_observed": 1797,
+          "max_cycle_observed": 0,
+          "promotions": 1224,
+          "promotion_passes": 1,
+          "deferred_records": 65536,
+          "overflow_records": 786432
+        },
+        "singleton_filter": {
+          "input_rows": 730,
+          "output_rows": 730,
+          "removed_rows": 0,
+          "removed_columns": 1224,
+          "passes": 1
+        },
+        "retained_bytes": {
+          "intake": 131420760,
+          "relation_arena": 574784,
+          "total": 131995544
+        },
+        "cache_hit_rate": 3.814697265625e-05,
+        "candidates": 0,
+        "verified": 0,
+        "scalar": null,
+        "secret": 796,
+        "match": false
+      },
+      "gates": {
+        "nonzero_after_singleton_filter": true,
+        "rank_deficit": 8864,
+        "target_identifiable": false,
+        "scalar_match": false
+      }
+    }
+  ],
+  "best_effective_rank_throughput": {
+    "80": {
+      "bits": 80,
+      "bound": 100003,
+      "large_prime_bound": 1048576,
+      "candidates": 1048576,
+      "report": {
+        "status": "underdetermined",
+        "solver": "insufficient-rank",
+        "projection": {
+          "rows": 730,
+          "matrix_rank": 730,
+          "unknowns": 9594,
+          "nonpivot_columns": 8864,
+          "target_pivot": false,
+          "target_identifiable": false,
+          "inconsistent": false
+        },
+        "devices": [
+          "cuda"
+        ],
+        "batches_submitted": 32,
+        "collection_seconds": 0.8873437771690078,
+        "solve_seconds": 6.610835883009713,
+        "total_seconds": 7.498179660178721,
+        "wall_seconds": 70.6161479440052,
+        "effective_full_rank_relations_per_second": 10.33757888604814,
+        "verified_relations": 730,
+        "materialized_relation_rows": 730,
+        "false_relations": 0,
+        "columns": 9593,
+        "cache_stats": {
+          "probes": 1048576,
+          "hits": 40,
+          "new": 0,
+          "discarded": 0,
+          "false": 0,
+          "retained": 730,
+          "smooth": 690,
+          "pair_closures": 0,
+          "gcd_relations": 0,
+          "gcd_splits": 0,
+          "gcd_terms": 0,
+          "duplicates": 0
+        },
+        "large_prime": {
+          "records": 262144,
+          "smooth": 282,
+          "single_large_prime": 3,
+          "double_large_prime": 0,
+          "closed_relations": 282,
+          "cycle_relations": 0,
+          "tree_edges": 3,
+          "partial_edges": 3,
+          "vertices": 4,
+          "invalid_records": 0,
+          "duplicates": 0,
+          "duplicate_partials": 0,
+          "duplicate_full_relations": 0,
+          "zero_relations": 0,
+          "odd_cycles": 0,
+          "uncancelled_cycles": 0,
+          "long_cycles": 0,
+          "discarded_edges": 0,
+          "discarded_vertices": 0,
+          "discarded_relations": 0,
+          "factor_work_exhausted": 0,
+          "repeated_large_primes": 0,
+          "rejected_residuals": 261859,
+          "factor_steps": 491789,
+          "max_factor_steps_observed": 1797,
+          "max_cycle_observed": 0,
+          "promotions": 1224,
+          "promotion_passes": 1,
+          "deferred_records": 65536,
+          "overflow_records": 786432
+        },
+        "singleton_filter": {
+          "input_rows": 730,
+          "output_rows": 730,
+          "removed_rows": 0,
+          "removed_columns": 1224,
+          "passes": 1
+        },
+        "retained_bytes": {
+          "intake": 131420760,
+          "relation_arena": 574784,
+          "total": 131995544
+        },
+        "cache_hit_rate": 3.814697265625e-05,
+        "candidates": 0,
+        "verified": 0,
+        "scalar": null,
+        "secret": 796,
+        "match": false
+      },
+      "gates": {
+        "nonzero_after_singleton_filter": true,
+        "rank_deficit": 8864,
+        "target_identifiable": false,
+        "scalar_match": false
+      }
+    }
+  }
+}

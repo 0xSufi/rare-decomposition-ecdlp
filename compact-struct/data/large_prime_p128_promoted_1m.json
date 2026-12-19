@@ -1,0 +1,210 @@
+{
+  "results": [
+    {
+      "bits": 128,
+      "bound": 1000003,
+      "large_prime_bound": 4294967295,
+      "candidates": 1048576,
+      "report": {
+        "status": "underdetermined",
+        "solver": "insufficient-rank",
+        "projection": {
+          "rows": 7,
+          "matrix_rank": 7,
+          "unknowns": 78500,
+          "nonpivot_columns": 78493,
+          "target_pivot": false,
+          "target_identifiable": false,
+          "inconsistent": false
+        },
+        "devices": [
+          "cuda"
+        ],
+        "batches_submitted": 32,
+        "collection_seconds": 4.696612808154896,
+        "solve_seconds": 0.0186882889829576,
+        "total_seconds": 4.7153010971378535,
+        "wall_seconds": 52.15280790399993,
+        "effective_full_rank_relations_per_second": 0.1342209610820039,
+        "verified_relations": 7,
+        "materialized_relation_rows": 7,
+        "false_relations": 0,
+        "columns": 78499,
+        "cache_stats": {
+          "probes": 1048576,
+          "hits": 0,
+          "new": 0,
+          "discarded": 0,
+          "false": 0,
+          "retained": 7,
+          "smooth": 7,
+          "pair_closures": 0,
+          "gcd_relations": 0,
+          "gcd_splits": 0,
+          "gcd_terms": 0,
+          "duplicates": 0
+        },
+        "large_prime": {
+          "records": 262144,
+          "smooth": 4,
+          "single_large_prime": 8,
+          "double_large_prime": 10,
+          "closed_relations": 4,
+          "cycle_relations": 0,
+          "tree_edges": 18,
+          "partial_edges": 18,
+          "vertices": 29,
+          "invalid_records": 0,
+          "duplicates": 0,
+          "duplicate_partials": 0,
+          "duplicate_full_relations": 0,
+          "zero_relations": 0,
+          "odd_cycles": 0,
+          "uncancelled_cycles": 0,
+          "long_cycles": 0,
+          "discarded_edges": 0,
+          "discarded_vertices": 0,
+          "discarded_relations": 0,
+          "factor_work_exhausted": 0,
+          "repeated_large_primes": 0,
+          "rejected_residuals": 262122,
+          "factor_steps": 6596686,
+          "max_factor_steps_observed": 79595,
+          "max_cycle_observed": 0,
+          "promotions": 12,
+          "promotion_passes": 1,
+          "deferred_records": 65536,
+          "overflow_records": 786432
+        },
+        "singleton_filter": {
+          "input_rows": 7,
+          "output_rows": 7,
+          "removed_rows": 0,
+          "removed_columns": 12,
+          "passes": 1
+        },
+        "retained_bytes": {
+          "intake": 149120576,
+          "relation_arena": 6932,
+          "total": 149127508
+        },
+        "cache_hit_rate": 0.0,
+        "candidates": 0,
+        "verified": 0,
+        "scalar": null,
+        "secret": 796,
+        "match": false
+      },
+      "gates": {
+        "nonzero_after_singleton_filter": true,
+        "rank_deficit": 78493,
+        "target_identifiable": false,
+        "scalar_match": false
+      }
+    }
+  ],
+  "best_effective_rank_throughput": {
+    "128": {
+      "bits": 128,
+      "bound": 1000003,
+      "large_prime_bound": 4294967295,
+      "candidates": 1048576,
+      "report": {
+        "status": "underdetermined",
+        "solver": "insufficient-rank",
+        "projection": {
+          "rows": 7,
+          "matrix_rank": 7,
+          "unknowns": 78500,
+          "nonpivot_columns": 78493,
+          "target_pivot": false,
+          "target_identifiable": false,
+          "inconsistent": false
+        },
+        "devices": [
+          "cuda"
+        ],
+        "batches_submitted": 32,
+        "collection_seconds": 4.696612808154896,
+        "solve_seconds": 0.0186882889829576,
+        "total_seconds": 4.7153010971378535,
+        "wall_seconds": 52.15280790399993,
+        "effective_full_rank_relations_per_second": 0.1342209610820039,
+        "verified_relations": 7,
+        "materialized_relation_rows": 7,
+        "false_relations": 0,
+        "columns": 78499,
+        "cache_stats": {
+          "probes": 1048576,
+          "hits": 0,
+          "new": 0,
+          "discarded": 0,
+          "false": 0,
+          "retained": 7,
+          "smooth": 7,
+          "pair_closures": 0,
+          "gcd_relations": 0,
+          "gcd_splits": 0,
+          "gcd_terms": 0,
+          "duplicates": 0
+        },
+        "large_prime": {
+          "records": 262144,
+          "smooth": 4,
+          "single_large_prime": 8,
+          "double_large_prime": 10,
+          "closed_relations": 4,
+          "cycle_relations": 0,
+          "tree_edges": 18,
+          "partial_edges": 18,
+          "vertices": 29,
+          "invalid_records": 0,
+          "duplicates": 0,
+          "duplicate_partials": 0,
+          "duplicate_full_relations": 0,
+          "zero_relations": 0,
+          "odd_cycles": 0,
+          "uncancelled_cycles": 0,
+          "long_cycles": 0,
+          "discarded_edges": 0,
+          "discarded_vertices": 0,
+          "discarded_relations": 0,
+          "factor_work_exhausted": 0,
+          "repeated_large_primes": 0,
+          "rejected_residuals": 262122,
+          "factor_steps": 6596686,
+          "max_factor_steps_observed": 79595,
+          "max_cycle_observed": 0,
+          "promotions": 12,
+          "promotion_passes": 1,
+          "deferred_records": 65536,
+          "overflow_records": 786432
+        },
+        "singleton_filter": {
+          "input_rows": 7,
+          "output_rows": 7,
+          "removed_rows": 0,
+          "removed_columns": 12,
+          "passes": 1
+        },
+        "retained_bytes": {
+          "intake": 149120576,
+          "relation_arena": 6932,
+          "total": 149127508
+        },
+        "cache_hit_rate": 0.0,
+        "candidates": 0,
+        "verified": 0,
+        "scalar": null,
+        "secret": 796,
+        "match": false
+      },
+      "gates": {
+        "nonzero_after_singleton_filter": true,
+        "rank_deficit": 78493,
+        "target_identifiable": false,
+        "scalar_match": false
+      }
+    }
+  }
+}

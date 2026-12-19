@@ -134,6 +134,11 @@ def decode_record(relation, factor_base):
             coefficients, residual)
 
 
+def coefficient_list(coefficients):
+    return [{"column": int(column), "exponent": int(exponent)}
+            for column, exponent in sorted(coefficients.items()) if exponent]
+
+
 def row_key(row):
     a, b, coefficients = row
     return a, b, tuple(sorted((column, exponent)
@@ -177,6 +182,8 @@ class LargePrimeClosure:
         self.parent = [0]
         self.partial_keys = set()
         self.full_keys = set()
+        self.cycle_edges = set()
+        self.latest_cycle = None
         self.stats = {
             "records": 0, "smooth": 0, "single_large_prime": 0,
             "double_large_prime": 0, "closed_relations": 0,
@@ -266,7 +273,7 @@ class LargePrimeClosure:
         signs = self._cycle_signs(vertices)
         if signs is None:
             self.stats["odd_cycles"] += 1
-            return
+            return {"closed": False, "reason": "odd-cycle"}
         a, b, coefficients, _ = edge
         incidence = {}
         for prime in edge[3]:
@@ -282,21 +289,27 @@ class LargePrimeClosure:
                 incidence[prime] = incidence.get(prime, 0) + sign
         if any(prime != 1 and exponent for prime, exponent in incidence.items()):
             self.stats["uncancelled_cycles"] += 1
-            return
-        self._emit((a, b, coefficients), cycle=True)
+            return {"closed": False, "reason": "uncancelled", "a": str(a), "b": str(b),
+                    "coefficients": coefficient_list(coefficients),
+                    "remaining_incidence": {str(prime): exponent
+                                            for prime, exponent in incidence.items()
+                                            if prime != 1 and exponent}}
+        emitted = self._emit((a, b, coefficients), cycle=True)
+        return {"closed": emitted, "reason": "closed" if emitted else "not-emitted",
+                "a": str(a), "b": str(b), "coefficients": coefficient_list(coefficients)}
 
     def _emit(self, row, cycle=False):
         if not any(row[2].values()) and row[0] == 0 and row[1] == 0:
             self.stats["zero_relations"] += 1
-            return
+            return False
         key = row_key(row)
         if key in self.full_keys:
             self.stats["duplicates"] += 1
             self.stats["duplicate_full_relations"] += 1
-            return
+            return False
         if len(self.rows) >= self.max_relations:
             self.stats["discarded_relations"] += 1
-            return
+            return False
         self.full_keys.add(key)
         self.rows.append((row[0], row[1],
                           {column: exponent for column, exponent in row[2].items()
@@ -304,6 +317,7 @@ class LargePrimeClosure:
         self.stats["closed_relations"] += 1
         if cycle:
             self.stats["cycle_relations"] += 1
+        return True
 
     def add_edge(self, edge):
         a, b, coefficients, primes = edge
@@ -349,41 +363,95 @@ class LargePrimeClosure:
         self.adjacency[indices[1]].append((indices[0], edge_index))
         self.stats["partial_edges"] = len(self.edges)
         if cycle is not None:
-            self._close_cycle((a, b, dict(coefficients), tuple(primes)), *cycle)
+            result = self._close_cycle((a, b, dict(coefficients), tuple(primes)), *cycle)
+            closed = result.pop("closed")
+            self.cycle_edges.add(edge_index)
+            self.cycle_edges.update(cycle[1])
+            signs = self._cycle_signs(cycle[0])
+            terms = ([{"edge": edge, "sign": sign}
+                      for edge, sign in zip(cycle[1], signs)] if signs else [])
+            terms.append({"edge": edge_index, "sign": 1})
+            self.latest_cycle = {
+                "vertices": cycle[0], "edges": cycle[1] + [edge_index],
+                "closed": closed, "terms": terms, **result,
+            }
+
+    def graph_snapshot(self, max_edges=4096):
+        selected = set(self.latest_cycle["edges"] if self.latest_cycle else ())
+        for index in range(len(self.edges) - 1, -1, -1):
+            if len(selected) >= max_edges:
+                break
+            selected.add(index)
+        prime_by_index = {index: prime for prime, index in self.vertices.items()}
+        vertex_ids = {0}
+        edges = []
+        for index in sorted(selected):
+            left, right, a, b, coefficients, primes = self.edges[index]
+            vertex_ids.update((left, right))
+            kind = ("repeated" if len(set(primes)) < len(primes) else
+                    "root" if left == 0 else "double")
+            edges.append({
+                "id": index, "left": left, "right": right,
+                "a": str(a), "b": str(b),
+                "coefficients": coefficient_list(coefficients),
+                "primes": [str(prime) for prime in primes], "kind": kind,
+                "cycle": index in self.cycle_edges,
+            })
+        vertices = [{"id": index, "prime": str(prime_by_index[index])}
+                    for index in sorted(vertex_ids)]
+        latest_cycle = None
+        if self.latest_cycle is not None:
+            latest_cycle = {
+                **self.latest_cycle,
+                "vertices": list(self.latest_cycle["vertices"]),
+                "edges": list(self.latest_cycle["edges"]),
+                "terms": [dict(term) for term in self.latest_cycle["terms"]],
+            }
+        return {
+            "schema": "compact-struct/relation-graph-v1",
+            "factor_base": [str(value) for value in self.factor_base],
+            "vertices": vertices, "edges": edges, "latest_cycle": latest_cycle,
+            "total_vertices": len(self.vertices), "total_edges": len(self.edges),
+            "visible_edges": len(edges), "truncated_edges": len(self.edges) - len(edges),
+            "cycle_edges": len(self.cycle_edges),
+        }
+
+    def add_decoded(self, a, b, coefficients, residual):
+        self.stats["records"] += 1
+        factors, reason, steps = classify_residual(
+            residual, self.large_prime_bound, self.smooth_bound,
+            self.max_factor_steps)
+        self.stats["factor_steps"] += steps
+        self.stats["max_factor_steps_observed"] = max(
+            self.stats["max_factor_steps_observed"], steps)
+        if factors is None:
+            if reason == "factor_work_exhausted":
+                self.stats["factor_work_exhausted"] += 1
+            elif reason == "repeated_large_prime":
+                self.stats["repeated_large_primes"] += 1
+            else:
+                self.stats["rejected_residuals"] += 1
+            return factors, reason
+        if not factors:
+            self.stats["smooth"] += 1
+            self._emit((a, b, coefficients))
+            return factors, reason
+        self.stats["single_large_prime" if len(set(factors)) == 1
+                   else "double_large_prime"] += 1
+        if reason == "single_power":
+            self.stats["repeated_large_primes"] += 1
+        self.add_edge((a, b, coefficients, factors))
+        return factors, reason
 
     def add_batch(self, data):
         if tuple(int(value) for value in data["factor_base"]) != self.factor_base:
             raise ValueError("factor base changed between large-prime batches")
         for relation in data["relations"]:
-            self.stats["records"] += 1
             decoded = decode_record(relation, self.factor_base)
             if decoded is None:
                 self.stats["invalid_records"] += 1
                 continue
-            a, b, coefficients, residual = decoded
-            factors, reason, steps = classify_residual(
-                residual, self.large_prime_bound, self.smooth_bound,
-                self.max_factor_steps)
-            self.stats["factor_steps"] += steps
-            self.stats["max_factor_steps_observed"] = max(
-                self.stats["max_factor_steps_observed"], steps)
-            if factors is None:
-                if reason == "factor_work_exhausted":
-                    self.stats["factor_work_exhausted"] += 1
-                elif reason == "repeated_large_prime":
-                    self.stats["repeated_large_primes"] += 1
-                else:
-                    self.stats["rejected_residuals"] += 1
-                continue
-            if not factors:
-                self.stats["smooth"] += 1
-                self._emit((a, b, coefficients))
-                continue
-            self.stats["single_large_prime" if len(set(factors)) == 1
-                       else "double_large_prime"] += 1
-            if reason == "single_power":
-                self.stats["repeated_large_primes"] += 1
-            self.add_edge((a, b, coefficients, factors))
+            self.add_decoded(*decoded)
         return self.rows, self.stats
 
     def retained_bytes(self):
@@ -399,4 +467,115 @@ class LargePrimeClosure:
             total += sum(sys.getsizeof(column) + sys.getsizeof(exponent)
                          for column, exponent in edge[4].items())
         total += sum(sys.getsizeof(neighbors) for neighbors in self.adjacency)
+        return total
+
+
+class PromotingLargePrimeClosure:
+    """Bounded deferred-residual retry with large-prime factor-base promotion."""
+
+    def __init__(self, factor_base, large_prime_bound, max_records=262144,
+                 max_deferred=65536, max_promotions=4096, **budgets):
+        self.initial_factor_base = tuple(int(value) for value in factor_base)
+        self.factor_base = self.initial_factor_base
+        self.large_prime_bound = int(large_prime_bound)
+        self.budgets = budgets
+        self.max_records = int(max_records)
+        self.max_deferred = int(max_deferred)
+        self.max_promotions = int(max_promotions)
+        if min(self.max_records, self.max_deferred, self.max_promotions) < 1:
+            raise ValueError("promotion budgets must be positive")
+        self.closure = LargePrimeClosure(self.factor_base, self.large_prime_bound, **budgets)
+        self.records = []
+        self.deferred = []
+        self.invalid_records = 0
+        self.overflow_records = 0
+        self.promotions = 0
+        self.promotion_passes = 0
+        self.promoted = False
+
+    @property
+    def rows(self):
+        return self.closure.rows
+
+    @property
+    def stats(self):
+        result = dict(self.closure.stats)
+        result.update({
+            "invalid_records": self.invalid_records + self.closure.stats["invalid_records"],
+            "promotions": self.promotions,
+            "promotion_passes": self.promotion_passes,
+            "deferred_records": len(self.deferred),
+            "overflow_records": self.overflow_records,
+        })
+        return result
+
+    def add_batch(self, data):
+        if tuple(int(value) for value in data["factor_base"]) != self.initial_factor_base:
+            raise ValueError("factor base changed between large-prime batches")
+        for relation in data["relations"]:
+            decoded = decode_record(relation, self.initial_factor_base)
+            if decoded is None:
+                self.invalid_records += 1
+                continue
+            a, b, coefficients, residual = decoded
+            record = (a, b, dict(coefficients), residual)
+            if len(self.records) < self.max_records:
+                self.records.append(record)
+            else:
+                self.overflow_records += 1
+            factors, _ = self.closure.add_decoded(a, b, coefficients, residual)
+            if factors is None and len(self.deferred) < self.max_deferred:
+                self.deferred.append(record)
+        self.promoted = False
+        return self.rows, self.stats
+
+    def promote(self):
+        if self.promoted:
+            return self.rows, self.stats
+        self.promoted = True
+        if not self.deferred:
+            return self.rows, self.stats
+        factor_base = list(self.initial_factor_base)
+        promotions = {}
+        while len(promotions) < self.max_promotions:
+            known = set(self.closure.vertices).difference({1}, set(promotions))
+            added = []
+            for _, _, _, residual in self.deferred:
+                for prime in sorted(known):
+                    if residual % prime == 0:
+                        if prime not in promotions:
+                            promotions[prime] = len(factor_base)
+                            factor_base.append(prime)
+                            added.append(prime)
+                        break
+                if len(promotions) >= self.max_promotions:
+                    break
+            if not added:
+                break
+            self.promotion_passes += 1
+            closure = LargePrimeClosure(factor_base, self.large_prime_bound, **self.budgets)
+            for a, b, original, original_residual in self.records:
+                coefficients = dict(original)
+                residual = original_residual
+                for prime, column in promotions.items():
+                    while residual % prime == 0:
+                        coefficients[column] = coefficients.get(column, 0) + 1
+                        residual //= prime
+                closure.add_decoded(a, b, coefficients, residual)
+            self.closure = closure
+        self.factor_base = tuple(factor_base)
+        self.promotions = len(promotions)
+        return self.rows, self.stats
+
+    def graph_snapshot(self, max_edges=4096):
+        return self.closure.graph_snapshot(max_edges)
+
+    def retained_bytes(self):
+        total = self.closure.retained_bytes()
+        total += sys.getsizeof(self.records) + sys.getsizeof(self.deferred)
+        for a, b, coefficients, residual in self.records:
+            total += sys.getsizeof(a) + sys.getsizeof(b) + sys.getsizeof(residual)
+            total += sys.getsizeof(coefficients)
+            total += sum(sys.getsizeof(column) + sys.getsizeof(exponent)
+                         for column, exponent in coefficients.items())
         return total

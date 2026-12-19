@@ -11,8 +11,8 @@ import numpy as np
 
 from binary_format import RELATION_DTYPE_WIDE
 from cuda_harness import filter_singleton_cofactors
-from large_prime import (LargePrimeClosure, classify_residual, decode_record,
-                         verify_closed_row)
+from large_prime import (LargePrimeClosure, PromotingLargePrimeClosure,
+                         classify_residual, decode_record, verify_closed_row)
 
 
 P = 2311
@@ -142,6 +142,46 @@ def synthetic_checks():
     print("edge, vertex, relation, cycle-length, and factor-work bounds are enforced")
 
 
+def promotion_checks():
+    p, g = 10007, 5
+    factor_base = FACTOR_BASE
+    h = pow(g, 796, p)
+    logarithms = {pow(g, exponent, p): exponent for exponent in range(p - 1)}
+    specifications = [({0: 1}, 17, 0), ({1: 1}, 17 * 19 * 23, 1),
+                      ({2: 1}, 19 * 23, 2)]
+    relations = []
+    for coefficients, residual, b in specifications:
+        value = residual
+        cols, exps = [], []
+        for column, exponent in sorted(coefficients.items()):
+            value *= factor_base[column] ** exponent
+            cols.append(column)
+            exps.append(exponent)
+        a = logarithms[value * pow(h, -b, p) % p]
+        relation = np.zeros(1, dtype=RELATION_DTYPE_WIDE)
+        relation[0] = (value, residual, a, b, len(cols),
+                       cols + [0] * (64 - len(cols)),
+                       exps + [0] * (64 - len(exps)))
+        relations.append(relation)
+    closure = PromotingLargePrimeClosure(factor_base, 1000, max_promotions=1)
+    closure.add_batch({"factor_base": factor_base,
+                       "relations": np.concatenate(relations)})
+    if closure.rows:
+        raise SystemExit("triple residual was accepted before promotion")
+    closure.promote()
+    if (closure.promotions != 1 or closure.promotion_passes != 1 or
+            closure.stats["cycle_relations"] != 1 or len(closure.rows) != 2 or
+            17 not in closure.factor_base):
+        raise SystemExit(f"bounded factor-base promotion failed: {closure.stats}")
+    for row in closure.rows:
+        if not verify_closed_row(row, p, g, h, closure.factor_base):
+            raise SystemExit(f"promoted relation failed exact verification: {row}")
+    graph = closure.graph_snapshot()
+    if graph["factor_base"][-1] != "17" or not graph["latest_cycle"]["closed"]:
+        raise SystemExit("promoted graph telemetry is inconsistent")
+    print("bounded promotion rebuilt and verified one cycle from a deferred triple residual")
+
+
 def scheduler_check():
     output = os.path.join(tempfile.mkdtemp(), "large_prime_scheduler.json")
     subprocess.run([
@@ -164,10 +204,29 @@ def scheduler_check():
         raise SystemExit(f"scheduler graph-closure control failed: {report}")
     print(f"scheduler recovered scalar 796 from {report['verified_relations']} closed rows "
           f"({graph['cycle_relations']} graph cycles), with zero false relations")
+    promoted_output = os.path.join(tempfile.mkdtemp(), "large_prime_promoted_scheduler.json")
+    subprocess.run([
+        sys.executable, "scheduler.py", "--mode", "ff-dlp", "--device", "cpu",
+        "--p", str(P), "--g", str(G), "--h", str(H), "--secret", "796",
+        "--group-order", "2310", "--order-factors", "2,3,5,7,11",
+        "--bound", "13", "--large-prime-bound", "100", "--large-prime-promote",
+        "--large-prime-max-factor-steps", "1000", "--filter-singleton-cofactors",
+        "--candidates", "4096", "--batch-size", "256", "--max-pending", "1",
+        "--max-columns", "256", "--output", promoted_output,
+    ], check=True, capture_output=True, text=True, timeout=120,
+        env={**os.environ, "PYTHONPATH": "../decomposition/scripts:."})
+    with open(promoted_output) as handle:
+        promoted = json.load(handle)
+    if (promoted["scalar"] != 796 or not promoted["match"] or
+            promoted["false_relations"] or promoted["large_prime"]["promotions"] < 1):
+        raise SystemExit(f"scheduler factor-base promotion failed: {promoted}")
+    print(f"promotion scheduler recovered scalar 796 with "
+          f"{promoted['large_prime']['promotions']} promoted columns")
 
 
 def main():
     synthetic_checks()
+    promotion_checks()
     scheduler_check()
     print("large-prime graph closure checks passed")
 

@@ -43,6 +43,8 @@ def run_case(args, bits, bound, large_prime_bound, candidates):
         "--max-columns", "65536", "--max-relations", str(candidates),
         "--seed", str(args.seed), "--output", output,
     ]
+    if args.promote:
+        command.append("--large-prime-promote")
     try:
         subprocess.run(command, check=True, capture_output=True, text=True,
                        timeout=args.timeout,
@@ -91,6 +93,8 @@ def main():
     parser.add_argument("--max-cycle-length", type=int, default=4096)
     parser.add_argument("--max-factor-steps", type=int, default=100000)
     parser.add_argument("--secret", type=int, default=796)
+    parser.add_argument("--promote", action="store_true",
+                        help="retry deferred residuals with factor-base promotion")
     parser.add_argument("--seed", type=int, default=20261209)
     parser.add_argument("--timeout", type=float, default=900)
     parser.add_argument("--output", default="-")
