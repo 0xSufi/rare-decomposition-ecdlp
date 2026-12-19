@@ -9,7 +9,11 @@ serialization gate, not a higher-field performance claim.
 import argparse
 import json
 from pathlib import Path
+import sys
 import time
+
+if hasattr(sys, "set_int_max_str_digits"):
+    sys.set_int_max_str_digits(0)
 
 import numpy as np
 
