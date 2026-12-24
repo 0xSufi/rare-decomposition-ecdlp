@@ -287,7 +287,7 @@ It returns `incomplete` when unknowns exceed the budget; it never converts an un
 
 ### U50 HLS
 
-`fpga/src/sieve.cpp` implements a bounded candidate generator, trial-division sieve, and cofactor relation stream:
+`fpga/src/sieve.cpp` implements a bounded exponent-walk generator, trial-division sieve, and cofactor relation stream:
 
 - AXI-Lite control scalars;
 - three `m_axi` memory ports;
@@ -295,7 +295,9 @@ It returns `incomplete` when unknowns exceed the budget; it never converts an un
 - fixed relation capacity;
 - deterministic overflow counters.
 
-`fpga/test/tb_sieve.cpp` verifies the standalone C++ model.
+`fpga/host/walk.h` derives a deterministic starting exponent `a0`, a fixed `b`, and a stride coprime to the group order from the existing seed. The host precomputes `x0 = g^a0 h^b mod p` and `step = g^stride mod p`. Each kernel iteration emits the current relation and advances with `a = (a + stride) mod order` and `x = x * step mod p`, replacing two per-candidate modular exponentiations with one modular multiplication. Different runner seeds provide different fixed-`b` lanes without changing the scheduler CLI or packed relation format.
+
+`fpga/test/tb_sieve.cpp` verifies the standalone C++ model. It checks every exponent and group element against direct modular exponentiation, checks each factorization identity and the recurrence, and exercises exponent wraparound.
 
 `fpga/host/xrt_runner.cpp` is a working XRT runtime integration:
 
@@ -303,11 +305,11 @@ It returns `incomplete` when unknowns exceed the budget; it never converts an un
 - selects the `compact_sieve` compute unit;
 - allocates host-only buffers;
 - performs H2D/D2H synchronization;
-- runs a warm-up and timed invocation;
+- initializes and passes the host-precomputed walk to warm-up and timed invocations;
 - writes the same packed binary relation format as CUDA;
 - reports bitstream load and kernel seconds.
 
-It has been compiled against the server’s XRT 2.26 libraries.
+It has been compiled against the server’s XRT 2.26 libraries. Existing `compact_sieve` xclbins must be regenerated because the kernel scalar interface now takes the five walk parameters instead of `g`, `h`, and `seed`.
 
 ## Reproduction commands
 
@@ -655,18 +657,18 @@ ECDLP acceleration gate against Pollard/BSGS: **FAIL**. Its positive gate remain
 
 ## U50 HLS measurement
 
-Standalone Vitis HLS synthesis succeeded for `xcu50-fsvh2104-2LV-e` at a 5 ns target:
+Standalone Vitis HLS synthesis of the exponent-walk kernel succeeded for `xcu50-fsvh2104-2LV-e` at a 5 ns target:
 
 - estimated Fmax: 273.97 MHz;
-- estimated total resources: 20,754 LUT, 27,837 FF, 91 DSP, 8 BRAM_18K;
+- estimated total resources: 18,124 LUT, 23,121 FF, 11 DSP, 8 BRAM_18K;
 - generated Verilog and VHDL under `fpga/sieve_prj/solution/impl/verilog` and `impl/vhdl`;
-- C++ testbench emitted 128 relations, 23 smooth, 105 cofactor, zero false witnesses.
+- C++ testbench emitted 128 relations, 21 smooth, 107 cofactor, with stride 337, 18 exponent wraps, and zero false witnesses.
 
-Loop constraints were not satisfied: the modular reduction loop reached II 70. This is a correct synthesizable prototype, not a fast accelerator.
+Removing per-candidate exponentiation reduced the estimates from 20,754 LUT, 27,837 FF, and 91 DSP to the values above. Loop constraints were still not satisfied: the trial-division modular-remainder loop reached II 71, and candidate advancement retains a sequential 64-bit modular reduction. This is a correct synthesizable prototype, not a fast accelerator. The full server `make check` passed with reference checks through 23,209 bits.
 
-Custom xclbin gate: **BLOCKED**. The exact `xilinx_u50lv_gen3x4_xdma_base_2` platform is absent from local Vitis. The `make platform-check` command reproduces `ERROR: [v++ 60-1258] No valid platform was found`.
+Custom xclbin gate: **BLOCKED**. The clean-room U50LV platform packages are present on the server, but the active card shell is `xilinx_u50lv_gen3x4_xdma_base_2`, not the matching clean-room shell. No `compact_sieve` xclbin has been linked or loaded, and switching the card shell was not attempted.
 
-Runtime integration gate: **PASSES for host plumbing**. The XRT runner compiles on the server and loads the existing U50LV `verify.xclbin`. It reaches the expected clean error:
+Runtime integration gate: **PASSES for host plumbing**. The updated XRT runner compiles on the server and loads the existing U50LV `verify.xclbin`. It reaches the expected clean error:
 
 ```json
 {"device":"fpga","status":"error","message":"No such kernel 'compact_sieve': Invalid argument"}
@@ -687,8 +689,8 @@ This proves device selection, xclbin loading, and kernel lookup are integrated. 
 
 ## Current blockers and next steps
 
-1. **FPGA platform:** install or supply Vitis platform files for `xilinx_u50lv_gen3x4_xdma_base_2`, then compile and run an overlay.
-2. **FPGA II:** redesign the modular loop with fixed modulus/Barrett pipelines and streaming AXI-Stream kernels.
+1. **FPGA xclbin:** build against the clean-room U50LV platform and run with its matching shell; the AMD and clean-room xclbins are not interchangeable.
+2. **FPGA II:** replace both trial-division and candidate-advance modular reduction with fixed-modulus/Barrett pipelines and streaming AXI-Stream kernels.
 3. **Full finite-field solve:** the 40-60-bit ladder now measures collection/coverage at real index-calculus sizes, but no ladder-scale *solve* has been run; mapping/solve cost in Python still dominates and needs a compiled path before a ladder-size recovery claim is possible.
 4. **ECDLP server:** order 541/2113 now pass with a 10-second query budget; order 8011 remains unknown and needs a faster exact solver or larger bounded budget.
 5. **Sparse linear algebra:** replace the current prime-power projection with block Wiedemann or a structured sparse solver for realistic column counts.
