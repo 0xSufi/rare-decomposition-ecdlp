@@ -2,6 +2,8 @@
 #include <cstdio>
 #include <cstring>
 
+#include "../host/walk.h"
+
 #define FB_MAX 64
 
 struct Relation {
@@ -22,22 +24,19 @@ struct Stats {
 };
 
 void compact_sieve(const uint32_t *, uint32_t, uint32_t, uint64_t, uint64_t,
-                   uint64_t, uint64_t, uint64_t, Relation *, Stats *);
+                   uint64_t, uint64_t, uint64_t, uint64_t, uint64_t,
+                   Relation *, Stats *);
 
-inline uint64_t splitmix64(uint64_t x) {
-    x += 0x9e3779b97f4a7c15ULL;
-    uint64_t z = x;
-    z = (z ^ (z >> 30)) * 0xbf58476d1ce4e5b9ULL;
-    z = (z ^ (z >> 27)) * 0x94d049bb133111ebULL;
-    return z ^ (z >> 31);
+inline uint64_t reference_mul_mod(uint64_t a, uint64_t b, uint64_t modulus) {
+    return (uint64_t)(((__uint128_t)a * b) % modulus);
 }
 
-inline uint64_t pow_mod(uint64_t base, uint64_t exponent, uint64_t modulus) {
+inline uint64_t reference_pow_mod(uint64_t base, uint64_t exponent, uint64_t modulus) {
     uint64_t result = 1;
     base %= modulus;
     while (exponent != 0) {
-        if (exponent & 1) result = (result * base) % modulus;
-        base = (base * base) % modulus;
+        if (exponent & 1) result = reference_mul_mod(result, base, modulus);
+        base = reference_mul_mod(base, base, modulus);
         exponent >>= 1;
     }
     return result;
@@ -47,10 +46,11 @@ int main() {
     const uint64_t p = 2311;
     const uint64_t order = p - 1;
     const uint64_t g = 3;
-    const uint64_t h = pow_mod(g, 796, p);
+    const uint64_t h = reference_pow_mod(g, 796, p);
     const uint32_t bound = 13;
     const uint32_t candidates = 128;
     const uint64_t seed = 20261209;
+    const WalkParams walk = make_walk(p, order, g, h, seed);
 
     uint32_t factor_base[FB_MAX];
     uint32_t fb_count = 0;
@@ -65,28 +65,40 @@ int main() {
     Relation relations[candidates];
     std::memset(relations, 0, sizeof(relations));
     Stats stats{};
-    compact_sieve(factor_base, fb_count, candidates, p, order, g, h, seed,
+    compact_sieve(factor_base, fb_count, candidates, p, order,
+                  walk.a0, walk.b, walk.stride, walk.x0, walk.step,
                   relations, &stats);
 
     uint32_t false_count = 0;
+    uint32_t wraps = 0;
+    uint64_t expected_a = walk.a0;
+    uint64_t expected_x = walk.x0;
     for (uint32_t i = 0; i < stats.emitted; ++i) {
-        uint64_t state = splitmix64(seed + i * 0x9e3779b97f4a7c15ULL);
-        uint32_t a = (uint32_t)(state % order);
-        state = splitmix64(state + 1);
-        uint32_t b = (uint32_t)(state % order);
-        uint64_t expected_x = pow_mod(g, a, p) * pow_mod(h, b, p) % p;
+        uint64_t direct_x = reference_mul_mod(reference_pow_mod(g, expected_a, p),
+                                              reference_pow_mod(h, walk.b, p), p);
         uint64_t product = relations[i].cofactor;
         for (uint32_t j = 0; j < relations[i].count; ++j) {
-            product = product * pow_mod(factor_base[relations[i].cols[j]],
-                                        relations[i].exps[j], p) % p;
+            product = reference_mul_mod(
+                product, reference_pow_mod(factor_base[relations[i].cols[j]],
+                                           relations[i].exps[j], p), p);
         }
-        if (relations[i].a != a || relations[i].b != b ||
-            relations[i].value != expected_x || product != expected_x) {
+        if (expected_x != direct_x || relations[i].a != expected_a ||
+            relations[i].b != walk.b || relations[i].value != direct_x ||
+            product != direct_x) {
             ++false_count;
         }
+        expected_a += walk.stride;
+        if (expected_a >= order) {
+            expected_a -= order;
+            ++wraps;
+        }
+        expected_x = reference_mul_mod(expected_x, walk.step, p);
     }
 
-    printf("emitted=%u smooth=%u cofactor=%u overflow=%u false=%u\n",
-           stats.emitted, stats.smooth, stats.cofactor, stats.overflow, false_count);
-    return false_count == 0 && stats.emitted == candidates ? 0 : 1;
+    bool walk_ok = walk_gcd(walk.stride, order) == 1 &&
+                   walk.step == reference_pow_mod(g, walk.stride, p) && wraps != 0;
+    printf("emitted=%u smooth=%u cofactor=%u overflow=%u false=%u stride=%llu wraps=%u\n",
+           stats.emitted, stats.smooth, stats.cofactor, stats.overflow, false_count,
+           (unsigned long long)walk.stride, wraps);
+    return false_count == 0 && stats.emitted == candidates && walk_ok ? 0 : 1;
 }

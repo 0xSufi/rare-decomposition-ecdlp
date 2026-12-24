@@ -11,6 +11,8 @@
 #include <string>
 #include <vector>
 
+#include "walk.h"
+
 #define FB_MAX 64
 #define REL_MAX 262144
 
@@ -50,25 +52,6 @@ struct Header {
 };
 #pragma pack(pop)
 
-static uint64_t splitmix64(uint64_t x) {
-    x += 0x9e3779b97f4a7c15ULL;
-    uint64_t z = x;
-    z = (z ^ (z >> 30)) * 0xbf58476d1ce4e5b9ULL;
-    z = (z ^ (z >> 27)) * 0x94d049bb133111ebULL;
-    return z ^ (z >> 31);
-}
-
-static uint64_t pow_mod(uint64_t base, uint64_t exponent, uint64_t modulus) {
-    uint64_t result = 1;
-    base %= modulus;
-    while (exponent) {
-        if (exponent & 1) result = (result * base) % modulus;
-        base = (base * base) % modulus;
-        exponent >>= 1;
-    }
-    return result;
-}
-
 static uint32_t parse_u32(const char *text) {
     return (uint32_t)strtoul(text, nullptr, 10);
 }
@@ -106,8 +89,9 @@ int main(int argc, char **argv) {
         else if (!strcmp(argv[i], "--candidates")) candidates = parse_u32(value("--candidates"));
         else { fprintf(stderr, "unknown option %s\n", argv[i]); return 2; }
     }
-    if (xclbin_path.empty() || p < 3 || bound < 2 || candidates == 0 || candidates > REL_MAX) {
-        fprintf(stderr, "--xclbin and positive bounded sizes are required\n");
+    if (xclbin_path.empty() || p < 3 || p > UINT32_MAX || bound < 2 ||
+        candidates == 0 || candidates > REL_MAX) {
+        fprintf(stderr, "--xclbin, a 32-bit prime field, and positive bounded sizes are required\n");
         return 2;
     }
 
@@ -120,6 +104,7 @@ int main(int argc, char **argv) {
         if (prime) primes.push_back(value);
     }
     if (primes.empty()) return 2;
+    const WalkParams walk = make_walk(p, p - 1, g, h, seed);
 
     try {
         xrt::device device(device_name);
@@ -148,11 +133,14 @@ int main(int argc, char **argv) {
         bo_relations.sync(XCL_BO_SYNC_BO_TO_DEVICE);
         bo_stats.sync(XCL_BO_SYNC_BO_TO_DEVICE);
 
-        auto warm = kernel(bo_factors, (uint32_t)primes.size(), 16, p, p - 1, g, h, seed,
+        auto warm = kernel(bo_factors, (uint32_t)primes.size(),
+                           candidates < 16 ? candidates : 16, p, p - 1,
+                           walk.a0, walk.b, walk.stride, walk.x0, walk.step,
                            bo_relations, bo_stats);
         warm.wait();
         started = std::chrono::steady_clock::now();
-        auto run = kernel(bo_factors, (uint32_t)primes.size(), candidates, p, p - 1, g, h, seed,
+        auto run = kernel(bo_factors, (uint32_t)primes.size(), candidates, p, p - 1,
+                          walk.a0, walk.b, walk.stride, walk.x0, walk.step,
                           bo_relations, bo_stats);
         run.wait();
         double kernel_seconds = std::chrono::duration<double>(std::chrono::steady_clock::now() - started).count();

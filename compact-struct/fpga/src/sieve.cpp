@@ -20,33 +20,16 @@ struct Stats {
     uint32_t overflow;
 };
 
-inline uint64_t splitmix64(uint64_t x) {
-    x += 0x9e3779b97f4a7c15ULL;
-    uint64_t z = x;
-    z = (z ^ (z >> 30)) * 0xbf58476d1ce4e5b9ULL;
-    z = (z ^ (z >> 27)) * 0x94d049bb133111ebULL;
-    return z ^ (z >> 31);
-}
-
-inline uint64_t pow_mod(uint64_t base, uint64_t exponent, uint64_t modulus) {
-    uint64_t result = 1;
-    base %= modulus;
-    while (exponent != 0) {
-        if (exponent & 1) result = (result * base) % modulus;
-        base = (base * base) % modulus;
-        exponent >>= 1;
-    }
-    return result;
-}
-
 void compact_sieve(const uint32_t *factor_base,
                    uint32_t fb_count,
                    uint32_t candidates,
                    uint64_t p,
                    uint64_t order,
-                   uint64_t g,
-                   uint64_t h,
-                   uint64_t seed,
+                   uint64_t a0,
+                   uint64_t b,
+                   uint64_t stride,
+                   uint64_t x0,
+                   uint64_t step,
                    Relation *relations,
                    Stats *stats) {
 #pragma HLS INTERFACE m_axi port=factor_base offset=slave bundle=gmem0
@@ -56,9 +39,11 @@ void compact_sieve(const uint32_t *factor_base,
 #pragma HLS INTERFACE s_axilite port=candidates bundle=control
 #pragma HLS INTERFACE s_axilite port=p bundle=control
 #pragma HLS INTERFACE s_axilite port=order bundle=control
-#pragma HLS INTERFACE s_axilite port=g bundle=control
-#pragma HLS INTERFACE s_axilite port=h bundle=control
-#pragma HLS INTERFACE s_axilite port=seed bundle=control
+#pragma HLS INTERFACE s_axilite port=a0 bundle=control
+#pragma HLS INTERFACE s_axilite port=b bundle=control
+#pragma HLS INTERFACE s_axilite port=stride bundle=control
+#pragma HLS INTERFACE s_axilite port=x0 bundle=control
+#pragma HLS INTERFACE s_axilite port=step bundle=control
 #pragma HLS INTERFACE s_axilite port=return bundle=control
 #pragma HLS INLINE off
 
@@ -71,15 +56,11 @@ void compact_sieve(const uint32_t *factor_base,
     uint32_t smooth = 0;
     uint32_t cofactor_count = 0;
     uint32_t overflow = 0;
+    uint64_t a = a0;
+    uint64_t x = x0;
 
     for (uint32_t index = 0; index < candidates; ++index) {
 #pragma HLS LOOP_TRIPCOUNT min=1 max=262144
-        uint64_t state = splitmix64(seed + index * 0x9e3779b97f4a7c15ULL);
-        uint32_t a = (uint32_t)(state % order);
-        state = splitmix64(state + 1);
-        uint32_t b = (uint32_t)(state % order);
-
-        uint64_t x = (pow_mod(g, a, p) * pow_mod(h, b, p)) % p;
         uint32_t residual = (uint32_t)x;
         uint8_t count = 0;
 
@@ -118,6 +99,9 @@ void compact_sieve(const uint32_t *factor_base,
         } else {
             ++overflow;
         }
+        a += stride;
+        if (a >= order) a -= order;
+        x = (x * step) % p;
     }
 
     stats->emitted = emitted;

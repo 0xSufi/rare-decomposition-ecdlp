@@ -421,7 +421,9 @@ server-sync:
 	scp -o BatchMode=yes c/dlp_engine.c c/dlp_engine_mp.c c/dlp_engine_mp8.c c/dlp_engine_mp16.c c/dlp_engine_mp32.c c/dlp_engine_mp64.c c/dlp_engine_mp128.c c/dlp_engine_mp256.c c/dlp_engine_mp512.c c/cofactor_arena.cpp c/csr_krylov.cpp $(SERVER):$(REMOTE_DIR)/c/
 	scp -o BatchMode=yes cuda/dlp_collect.cu cuda/dlp_collect_mp.cu cuda/dlp_collect_mp8.cu cuda/dlp_collect_mp16.cu cuda/dlp_collect_mp32.cu cuda/dlp_collect_mp64.cu cuda/dlp_collect_mp128.cu cuda/dlp_collect_mp256.cu cuda/dlp_library.cu cuda/dlp_library_mp.cu cuda/dlp_library_mp8.cu cuda/dlp_library_mp16.cu cuda/dlp_library_mp32.cu cuda/dlp_library_mp64.cu cuda/dlp_library_mp128.cu cuda/dlp_library_mp256.cu $(SERVER):$(REMOTE_DIR)/cuda/
 	scp -o BatchMode=yes build/dlp_engine $(SERVER):$(REMOTE_DIR)/build/
-	scp -o BatchMode=yes fpga/host/xrt_runner.cpp $(SERVER):$(REMOTE_DIR)/fpga/host/
+	scp -o BatchMode=yes fpga/host/xrt_runner.cpp fpga/host/walk.h $(SERVER):$(REMOTE_DIR)/fpga/host/
+	scp -o BatchMode=yes fpga/src/sieve.cpp $(SERVER):$(REMOTE_DIR)/fpga/src/
+	scp -o BatchMode=yes fpga/test/tb_sieve.cpp $(SERVER):$(REMOTE_DIR)/fpga/test/
 	scp -o BatchMode=yes ../viz.html $(SERVER):$(REMOTE_DIR)/../viz.html
 
 check: c-check mp-check dag-check ff-check ecdlp-check
